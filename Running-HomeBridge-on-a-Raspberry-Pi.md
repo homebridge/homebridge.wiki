@@ -14,8 +14,10 @@ sudo apt-get upgrade
 The easiest way to install Node is by using the prebuilt arm64 version hosted by a 3rd party:
 
 ```sh
-wget http://node-arm.herokuapp.com/node_latest_armhf.deb
-sudo dpkg -i node_latest_armhf.deb
+echo "deb http://node-arm.herokuapp.com/ /" | sudo tee --append /etc/apt/sources.list
+sudo apt-get update
+sudo apt-get install node
+node -v
 ```
 
 ## Install Avahi
