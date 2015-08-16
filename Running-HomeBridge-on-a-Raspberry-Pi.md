@@ -51,3 +51,7 @@ sudo apt-get install libavahi-compat-libdnssd-dev
 ## Proceed as Usual
 
 Now you can simply follow the instructions in the [README](/nfarina/homebridge) to install HomeBridge and start it up.
+
+## Running Homebridge on Bootup
+
+If you would like your Pi to start up Homebridge automatically on reboot, you will need to install an "init script". This free [init script template](https://github.com/fhd/init-script-template) is a great place to start.
