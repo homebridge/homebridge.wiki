@@ -67,6 +67,13 @@ sudo nano /etc/init.d/homebridge
 Now you'll need to modify the top of the file. Here's an example:
 
 ```sh
+#!/bin/sh
+### BEGIN INIT INFO
+# Provides: homebridge
+# Required-Start:    $remote_fs $syslog
+[...snip...]
+### END INIT INFO
+
 dir="/home/pi/homebridge"
 cmd="DEBUG=* node app.js"
 user="root"
@@ -74,10 +81,11 @@ user="root"
 
 This assumes you have installed Homebridge to `/home/pi/homebridge`.
 
-Now type CTRL+o to save, then enter, then CTRL+x to exit. Now change the file permissions:
+Now type CTRL+o to save, then enter, then CTRL+x to exit. Now change the file permissions and "install" the script:
 
 ```sh
-sudo chmod +x /etc/init.d/homebridge
+sudo chmod 755 /etc/init.d/homebridge
+sudo update-rc.d homebridge defaults
 ```
 
 And you should be able to start it up like this:
