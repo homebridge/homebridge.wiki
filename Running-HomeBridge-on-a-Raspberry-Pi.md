@@ -2,7 +2,27 @@
 
 Running HomeBridge on a Raspberry Pi is straightforward. These instructions have been tested on a Raspberry Pi 2 with default Raspbian OS installed via NOOBS.
 
+For help installing an operating system like NOOBS on your Pi, check the [official Raspberry Pi documentation](https://www.raspberrypi.org/help/noobs-setup/).
+
+## Finding your Pi
+
+After you install the operation system and plug your Pi into your network (and into power), you'll need to locate it so you can `ssh` into it and run some commands.
+
+The default "Raspbian" OS will automatically broadcast its present on your network under the mDNS name "Pi". If you are using Mac or Linux, you can reach your Pi easily:
+
+```sh
+ssh pi.local
+```
+
+The default username for Raspberry Pi is usually `pi` and the default password is `raspberry`.
+
+If you have a different OS installed on your Pi or you can't find it via `pi.local` then you can try connecting to your home router by pointing your web browser at somewhere like [http://192.168.0.1](), [http://192.168.1.1](), [http://10.1.1.1]() etc. (this depends on the router you're using and your network setup). Once you are logged in, you can usually find a list of devices connected to your network under "DHCP".
+
+On Windows, you can't type `ssh` but you can use a free tool like [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to connect to your Pi.
+
 ## Basic setup
+
+Once you're logged into your Pi, you should begin by updating the default system packages (note that these commands may be different if you are not running Raspbian OS).
 
 ```sh
 sudo apt-get update
