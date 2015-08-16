@@ -55,3 +55,40 @@ Now you can simply follow the instructions in the [README](/nfarina/homebridge) 
 ## Running Homebridge on Bootup
 
 If you would like your Pi to start up Homebridge automatically on reboot, you will need to install an "init script". This free [init script template](https://github.com/fhd/init-script-template) is a great place to start.
+
+For example, first go to the [raw template file](https://raw.githubusercontent.com/fhd/init-script-template/master/template) and select the whole page and copy it to your clipboard. Then connect to your pi:
+
+```sh
+ssh pi.local
+sudo nano /etc/init.d/homebridge
+[paste clipboard contents]
+```
+
+Now you'll need to modify the top of the file. Here's an example:
+
+```sh
+dir="/home/pi/homebridge"
+cmd="DEBUG=* node app.js"
+user="root"
+```
+
+This assumes you have installed Homebridge to `/home/pi/homebridge`.
+
+Now type CTRL+o to save, then enter, then CTRL+x to exit. Now change the file permissions:
+
+```sh
+sudo chmod +x /etc/init.d/homebridge
+```
+
+And you should be able to start it up like this:
+
+```sh
+sudo /etc/init.d/homebridge start
+```
+
+To view the running logs, you can `tail` the output log or error log:
+
+```sh
+tail -f /var/log/homebridge.log
+tail -f /var/log/homebridge.err
+```
