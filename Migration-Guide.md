@@ -7,3 +7,9 @@ Additionally, if you add or remove accessories later, you don't need to do anyth
 ## Old Accessories Are Gone
 
 If you were using Homebridge before this change, any Accessories you have previously added will not work in HomeKit anymore. They will be re-published behind the bridge, but you'll need to delete the old ones from your iOS device manually. Unfortunately this means any scenes, triggers, etc. will need to be re-setup after adding the bridge.
+
+## More to Come
+
+Homebridge is growing up, and needs to be able to handle a larger scale than it handles today. See the [Roadmap](https://github.com/nfarina/homebridge/wiki/Roadmap) to get an idea of where things are headed.
+
+As breaking changes are pushed to master, we'll document them here.
