@@ -3,21 +3,27 @@ Roadmap
 
 #### Higher level API for implementing accessories
 
-Right now implementing an accessory involves a copying and pasting a large amount of boilerplate code, tweaking it, then grafting it onto a class. There are many roads to a much more developer-friendly API.
+*Almost Done. See the [New API](https://github.com/KhaosT/HAP-NodeJS#api) in HAP-NodeJS that will be exposed to Homebridge shortly.*
 
- - Creating objects then adding callbacks and emitters [proposal](/nfarina/homebridge/issues/57)
- - Subclassing accessory-specific classes (e.g. `class HueLight extends Accessory.Light`).
- - Others?
+Previously:
 
-It might be nice to pick a popular JS library (i.e. React) and mimic their API. For instance, React allows for both ES5-style components and ES6-style classes for those using Babel.
+> Right now implementing an accessory involves a copying and pasting a large amount of boilerplate code, tweaking it, then grafting it onto a class. There are many roads to a much more developer-friendly API.
+>
+> - Creating objects then adding callbacks and emitters [proposal](/nfarina/homebridge/issues/57)
+> - Subclassing accessory-specific classes (e.g. `class HueLight extends Accessory.Light`).
+> - Others?
 
 #### Explore "Bridged Mode"
 
-Right now HomeBridge creates a separate "server" for each accessory, meaning it advertises itself as an independent "object" on your network. The implication is that you now must add each accessory to HomeKit separately, typing in the same PIN code over and over.
+*Done (in master).*
 
-HomeKit supports "bridged" accessories where you can add a single bridge that exposes an (arbitrary?) number of "bridged accessories". This way you can add the bridge, enter one PIN code, and get all your accessories into HomeKit in one shot. However, this needs to be tested. And for instance, what happens when the list of accessories changes? Does HomeKit figure this out automatically?
+Previously:
 
-[Some discussion below the merge here](/nfarina/homebridge/pull/54#issuecomment-118391501)
+> Right now HomeBridge creates a separate "server" for each accessory, meaning it advertises itself as an independent "object" on your network. The implication is that you now must add each accessory to HomeKit separately, typing in the same PIN code over and over.
+>
+> HomeKit supports "bridged" accessories where you can add a single bridge that exposes an (arbitrary?) number of "bridged accessories". This way you can add the bridge, enter one PIN code, and get all your accessories into HomeKit in one shot. However, this needs to be tested. And for instance, what happens when the list of accessories changes? Does HomeKit figure this out automatically?
+>
+> [Some discussion below the merge here](/nfarina/homebridge/pull/54#issuecomment-118391501)
 
 #### Unify Accessories and Platforms?
 
