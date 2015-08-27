@@ -52,7 +52,7 @@ sudo apt-get install libavahi-compat-libdnssd-dev
 
 Now you can simply follow the instructions in the [README](/nfarina/homebridge) to install HomeBridge and start it up.
 
-## Running Homebridge on Bootup [INCOMPLETE]
+## Running Homebridge on Bootup
 
 If you would like your Pi to start up Homebridge automatically on reboot, you will need to install an "init script". This free [init script template](https://github.com/fhd/init-script-template) is a great place to start.
 
@@ -70,8 +70,12 @@ Now you'll need to modify the top of the file. Here's an example:
 #!/bin/sh
 ### BEGIN INIT INFO
 # Provides: homebridge
-# Required-Start:    $remote_fs $syslog
-[...snip...]
+# Required-Start:    $network $remote_fs $syslog
+# Required-Stop:     $remote_fs $syslog
+# Default-Start:     2 3 4 5
+# Default-Stop:      0 1 6
+# Short-Description: Start daemon at boot time
+# Description:       Enable service provided by daemon.
 ### END INIT INFO
 
 dir="/home/pi/homebridge"
@@ -88,7 +92,7 @@ sudo chmod 755 /etc/init.d/homebridge
 sudo update-rc.d homebridge defaults
 ```
 
-And you should be able to start it up like this:
+It should now run when your Pi reboots. You can also start it up manually like this:
 
 ```sh
 sudo /etc/init.d/homebridge start
