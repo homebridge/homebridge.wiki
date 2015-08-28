@@ -31,6 +31,7 @@ The `config`object is an array containing data from the *config.json* file in ho
   - end lines with a comma, not a semicolon
   - comments do not really parse on all plattforms, do not try to use `//`
   - as always in case sensitive languages, pay attention to CASE!
+
 # Functionality in the prototype using homebridge and HAP-NodeJS API
 The sample introduces some demo helpers in lines 21 to 70, you can have a look at these later.
 The main API usage starts with
