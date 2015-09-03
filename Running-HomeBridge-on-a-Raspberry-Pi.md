@@ -79,7 +79,7 @@ Now you'll need to modify the top of the file. Here's an example:
 ### END INIT INFO
 
 dir="/home/pi/homebridge"
-cmd="npm run start"
+cmd="DEBUG=* node app.js"
 user="root"
 ```
 
