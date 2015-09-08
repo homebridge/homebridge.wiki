@@ -74,5 +74,47 @@ myAccessoryType1.prototype = {
 
 module.exports.platform = myPlatform;
 ````
+# Async callbacks during discovery
+As happened with the Sonos platform shim, asynchronous multiple callbacks can get hard to catch, if you do not know upfront how many devices will be discovered, and your API call back for each device.
 
-## WORK IN PROGRESS
+In Sonos lately a timeout event was used to return the array, so the callback is not placed *below* the gathering code but prepared before:
+
+````javascript
+        // collector array for the devices from callbacks
+        var devicesFound = [];
+        // tell the sonos callbacks if timeout already occured
+        var timeout = false;
+        
+        // the timeout event will push the accessories back
+        setTimeout(function(){
+            timeout=true;
+            callback(devicesFound);
+        }, this.discoveryTimeout);
+        
+        
+        sonos.search(function (device) {
+            that.log("Found device at " + device.host);
+
+            device.deviceDescription(function (err, description) {
+                if (description["zoneType"] != '11' && description["zoneType"] != '8') { // 8 is the Sonos SUB
+                    var roomName = description["roomName"];
+                    
+                    if (!roomNamesFound[roomName]) {
+                        roomNamesFound[roomName] = true;
+                        that.log("Found playable device - " + roomName);
+                        if (timeout) {
+                            that.log("Ignored: Discovered after timeout (Set deviceDiscoveryTimeout parameter in Sonos section of config.json)");
+                        }
+                        // device is an instance of sonos.Sonos
+                        var accessory = new SonosAccessory(that.log, that.config, device, description);
+                        // add it to the collector array
+                        devicesFound.push(accessory);
+                    }
+                    else {
+                        that.log("Ignoring playable device with duplicate room name - " + roomName);
+                    }
+                }
+            });
+        });
+````
+## THIS DOC IS WORK IN PROGRESS
