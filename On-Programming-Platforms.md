@@ -4,7 +4,10 @@ You should have been through the [sample https shim](https://github.com/nfarina/
 
 # Platforms
 The main difference between an accessory shim and a platform shim is that a platform shim returns a bunch of accessories at once. Ideal is this in cases where the accessories allow a form of automated discovery, as in the Sonos platform, which I took as a basis for this Wiki page.
-But even if you do not have an auto-discovery available, the platform shim can nevertheless be an alternative to single shims if the configuration is placed outside config.json (*why should that be?*)
+But even if you do not have an auto-discovery available, the platform shim can nevertheless be an alternative to single shims 
+  - if the configuration is placed outside config.json (*why should that be?*)
+  - if they share a common set of properties, such as addresses, credentials etc.
+  - if in a bright and distant future everything will be asynchonous...
   
 
 # Skeleton of a platform shim
@@ -71,4 +74,5 @@ myAccessoryType1.prototype = {
 
 module.exports.platform = myPlatform;
 ````
+
 ## WORK IN PROGRESS
