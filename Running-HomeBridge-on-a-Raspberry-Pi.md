@@ -1,3 +1,7 @@
+# IMPORTANT
+
+This guide currently results in the just-released NodeJS 4.0.0 version which is not yet compatible with Homebridge. Stay tuned while we update the guide.
+
 ## Introduction
 
 Running HomeBridge on a Raspberry Pi is straightforward. These instructions have been tested on a Raspberry Pi 2 with default Raspbian OS installed via NOOBS.
