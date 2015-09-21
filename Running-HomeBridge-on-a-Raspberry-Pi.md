@@ -35,14 +35,7 @@ sudo apt-get upgrade
 
 ## Install Node
 
-The easiest way to install Node is by using the prebuilt arm64 version hosted by a 3rd party:
-
-```sh
-echo "deb http://node-arm.herokuapp.com/ /" | sudo tee --append /etc/apt/sources.list
-sudo apt-get update
-sudo apt-get install node
-node -v
-```
+Starting with version 4.0.0, NodeJS now supports ARM-based platforms like Raspberry Pi by default. You can [follow the instructions here](http://blog.wia.io/installing-node-js-v4-0-0-on-a-raspberry-pi/) to get it installed.
 
 ## Install Avahi
 
