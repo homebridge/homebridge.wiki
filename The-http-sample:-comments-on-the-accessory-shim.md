@@ -82,10 +82,11 @@ In our example, the callback passed is a method called setPowerState defined fur
 Let's add another characteristics instead: A brightness control (if our light switch device is capable of dimming)
 ````javascript
     lightbulbService
-      .addCharacteristic(new Characteristic.Brightness())
+      .addCharacteristic(Characteristic.Brightness)
       .on('set', this.setBrightness.bind(this));
 ````
-As Brightness is an optional characteristic, it was not included into the template directly, we have to add it with `new`
+As Brightness is an optional characteristic, it was not included into the template directly, we have to add it.
+
 
 Finally return the services to the API as an array:
 ````javascript
