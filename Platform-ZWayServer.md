@@ -74,8 +74,6 @@ Only used in conjunction with the `opt_in` configuration option above, this mark
 
 #### Homebridge.IsPrimary
 
-*NOT YET MERGED*
-
 This overrides or supplements Homebridge's logic for figuring out what kind of Accessory or Services to build from your Z-Way devices, and sometimes how to use the multiple devices within an Accessory. This is particularly useful if Homebridge gets it wrong by default, or the components of your device are unusual or ambiguous.
 
 For instance, if you have a Devolo Door/Window sensor but are primarily using it for a temperature sensor, you could tag the temperature sensor device with `Homebridge.IsPrimary`, which would change the way the device is reported to HomeKit.
@@ -84,21 +82,15 @@ For another example, the Aeon Labs RGB Bulb has three dimmers: one for the color
 
 #### Homebridge.Accessory.Id:*value*
 
-*NOT YET MERGED*
-
 Manually specifies the Accessory identifier to use for this device. This has the effect of allowing you to split or merge devices that would be grouped differently by default by Homebridge's translation logic.
 
 For instance, many Z-Wave devices include a temperature sensor that has nothing to do with their primary function (such as an outlet switch), so you could give that temperature sensor a different Accessory Id, and it would appear to HomeKit as a separate Accessory. Or, if you have a Danfoss Living Connect thermostat (which does not report the room temperature via Z-Wave) and a temperature monitoring device in the same room, you could give them the same ID and Homebridge would bridge them as a single device on the HomeKit side. 
 
 #### Homebridge.Characteristic.Description:*value*
 
-*NOT YET MERGED*
-
 This tag lets you override the description for the Characteristic(s) created from this device. This may affect the way the Characteristic is displayed in your HomeKit app.
 
 #### Homebridge.Service.Type:*value*
-
-*NOT YET MERGED*
 
 This tag allows you to explicitly specify what kind of HomeKit Service to create for an accessory. This is only supported for a specific set of cases, and even then may break your bridge! It will only be effective on the primary device of a Service, so either on the primary device of an Accessory or on a device like the Aeon Labs RGB bulb which has multiple dimmers which have to be split off into their own Services.
 
