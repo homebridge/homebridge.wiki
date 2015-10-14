@@ -110,7 +110,7 @@ typedef unsigned __int64 uint64_t;
 
 1 - Start GIT-CMD
 
-2 - Console command: git clone https://github.com/nfarina/homebridge.git
+2 - _Console command:_ git clone https://github.com/nfarina/homebridge.git
 
 3 - Edit the package.json (C:\Users\Patcher\homebridge\package.json)
 
@@ -185,10 +185,10 @@ containing devices you actually own.",
     ]
 }
 ```
-5 - Console command: cd homebridge
+5 - _Console command:_ cd homebridge
 
-6 - Console command: npm install
+6 - _Console command:_ npm install
 
-7 - Console command: node app
+7 - _Console command:_ node app
 
 8 - Homebridge runs hopefully :)
