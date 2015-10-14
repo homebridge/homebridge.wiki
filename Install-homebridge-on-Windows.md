@@ -1,4 +1,4 @@
-**First, you need follow software:**
+### **First, you need follow software:**
 
 1 - GIT (https://git-scm.com/download/win)
 
@@ -82,7 +82,7 @@ typedef unsigned __int64 uint64_t;
 8.4 - Save the file unistd.h
 
 
-**Install Now with the following order:**
+### **Install Now with the following order:**
 
 01 - Visual Studio Community (C:\Program Files (x86)\Microsoft Visual Studio 14.0)
 
@@ -106,7 +106,7 @@ typedef unsigned __int64 uint64_t;
 10 - RESTART Computer
 
 
-**Running Homebridge:**
+### **Running Homebridge:**
 
 1 - Start GIT-CMD
 
