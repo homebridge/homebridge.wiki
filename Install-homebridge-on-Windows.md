@@ -14,7 +14,7 @@
 
 7 - getopt.h & getopt.c (http://www.codeproject.com/Articles/157001/Full-getopt-Port-for-Unicode-and-Multibyte-Microso -> Download source - 6.4 KB)
 
-8 - unistd.h (you make self -> Source: KhaosT/HAP-NodeJS#113)
+8 - unistd.h (you make self -> Source: https://github.com/KhaosT/HAP-NodeJS/issues/113)
 
 8.1 - Create a file named unistd.h
 
