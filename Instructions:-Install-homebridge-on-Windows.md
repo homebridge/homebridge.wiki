@@ -1,10 +1,9 @@
 I have running Homebridge on a WIndows 7 64bit.
 It's a long way...
 
-
------------------------------------------------
+===============================================
 First, you need follow software:
------------------------------------------------
+===============================================
 1 - GIT (https://git-scm.com/download/win)
 2 - Visual Studio Community (https://www.visualstudio.com/products/visual-studio-community-vs)
 3 - Python  2.7.10 (https://www.python.org/downloads/)
