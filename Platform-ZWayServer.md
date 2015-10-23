@@ -17,10 +17,10 @@ Generally speaking, the following types of devices will work:
 * Temperature sensors
 * Door/window sensors
 * Light sensors (needs work)
+* Motion sensors
 
 Additional devices in progress:
 
-* Motion sensors
 * Water/contact sensors
 * Remotes/buttons (maybe...looks tricky)
 
@@ -98,6 +98,10 @@ This tag allows you to explicitly specify what kind of HomeKit Service to create
 
 You can specify `Homebridge.Service.Type:Switch` on a dimmer to treat that device as a standard switch instead of a dimmer. Besides doing this just out of preference, this is handy on the aforementioned Aeon Labs RGB bulb's extra "white" dimmers, because the primary (color) dimmer actually controls the dimming of the two whites.
 
+##### `sensorBinary` as Contact or Motion sensor
+
+A contact sensor or motion sensor may only be reported by Z-Way as a `sensorBinary`, which is too vague to determine its purpose. In this case you must specify `Homebridge.Service.Type:MotionSensor` or `Homebridge.Service.Type:ContactSensor` so that the bridge will know how to report the device. See also `Homebridge.Characteristic.Type` below. 
+
 ##### Door/Window Sensor Service
 
 There is not really a direct analogue to a `Door/Window` sensor in HomeKit--the possibilities are `GarageDoor`, `Door`, `Window`, and `ContactSensor`. The first three are really designed for door or window *controls* instead of sensors, and then the last one is a very generic type of sensor. Homebridge now lets you choose which of these four to use for your sensor by specifying one of the following values in this tag:
@@ -116,7 +120,7 @@ There will be additional devices and use cases where this will be used. If you t
 
 #### Homebridge.ContactSensorState.Invert
 
-If you have a `ContactSensor` (currently only supported for `Door/Window` sensors), this will invert the state reported to HomeKit. This is useful if you are using the `ContactSensor` Service type for a `Door/Window` sensor, and you want it to show "Yes" when open and "No" when closed, which may be more intuitive. The default for a `ContactSensor` is to show "Yes" when there is contact (in the case of a door, when it's closed) and "No" when there is no contact (which for a door is when it's open).
+If you have a `ContactSensor`, this will invert the state reported to HomeKit. This is useful if you are using the `ContactSensor` Service type for a `Door/Window` sensor, and you want it to show "Yes" when open and "No" when closed, which may be more intuitive. The default for a `ContactSensor` is to show "Yes" when there is contact (in the case of a door, when it's closed) and "No" when there is no contact (which for a door is when it's open).
 
 #### Homebridge.Characteristic.Type:*value*
 
