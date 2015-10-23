@@ -98,13 +98,25 @@ This tag allows you to explicitly specify what kind of HomeKit Service to create
 
 You can specify `Homebridge.Service.Type:Switch` on a dimmer to treat that device as a standard switch instead of a dimmer. Besides doing this just out of preference, this is handy on the aforementioned Aeon Labs RGB bulb's extra "white" dimmers, because the primary (color) dimmer actually controls the dimming of the two whites.
 
-##### Door/Window sensor as `GarageDoor` or `Door`
+##### Door/Window Sensor Service
 
-Coming soon...
+There is not really a direct analogue to a `Door/Window` sensor in HomeKit--the possibilities are `GarageDoor`, `Door`, `Window`, and `ContactSensor`. The first three are really designed for door or window *controls* instead of sensors, and then the last one is a very generic type of sensor. Homebridge now lets you choose which of these four to use for your sensor by specifying one of the following values in this tag:
+
+* `GarageDoor`: This is the old default, and may make the most sense if you have an apartment with a single door. It reports the door as "Open" or "Closed" in most apps, and you get iOS notifications when the door opens or closes. However, if you have an actual garage door opener that is controllable by Siri, when you say "Open the Garage Door," Siri will try to also open your door sensor...which will fail, and she will complain, which can be annoying. It also adds a required "ObstructionDetected" sensor, which does nothing.
+* `Door`: This is the new default and avoids the "multiple" Garage Door problem above. However it reports position in percent (always 0% for closed or 100% for open), and still generates iOS notifications when the door opens and closes. It will also have a "PositionState" characteristic, which is always "Stopped".
+* `Window`: This is identical to `Door`, but may be categorized differently by Siri or in apps.
+* `ContactSensor`: This treats the `Door/Window` sensor as a simple contact sensor (on or off). This has two main advantages:
+  a. It's the simplest option, and doesn't have any superfluous, non-working characteristics.
+  b. You don't get any iOS notifications for state changes, so pick this if you find those annoying.
+  But, you won't be able to ask Siri about the state of the "Door", and app support for this characteristic has been historically lacking (Eve works great now). Also note that you can invert the value with `Homebridge.ContactSensorState.Invert`, which may result in a more intuitive value being shown.
 
 ##### More
 
 There will be additional devices and use cases where this will be used. If you think you have a good use case for this that is not supported by the current code, please submit an issue with the guidelines above.
+
+#### Homebridge.ContactSensorState.Invert
+
+If you have a `ContactSensor` (currently only supported for `Door/Window` sensors), this will invert the state reported to HomeKit. This is useful if you are using the `ContactSensor` Service type for a `Door/Window` sensor, and you want it to show "Yes" when open and "No" when closed, which may be more intuitive. The default for a `ContactSensor` is to show "Yes" when there is contact (in the case of a door, when it's closed) and "No" when there is no contact (which for a door is when it's open).
 
 #### Homebridge.Characteristic.Type:*value*
 
