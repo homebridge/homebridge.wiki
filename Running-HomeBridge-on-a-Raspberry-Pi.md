@@ -45,6 +45,13 @@ This is required by the `mdns` package in `HAP-NodeJS` library.
 sudo apt-get install libavahi-compat-libdnssd-dev
 ```
 
+## Install Kerberos dev libraries
+
+This stops an error building some of the node modules later
+
+```sh
+sudo apt-get install libkrb5-dev
+```
 ## Proceed as Usual
 
 Now you can simply follow the instructions in the [README](/nfarina/homebridge) to install HomeBridge and start it up.
