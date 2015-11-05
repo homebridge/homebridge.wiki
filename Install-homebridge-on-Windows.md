@@ -1,4 +1,4 @@
-### **This instructions is for the old homebridge. Update for the new homebridge follows...**
+### **_This instructions is for the old homebridge. Update for the new homebridge follows..._**
 
 ### **First, you need follow software:**
 
