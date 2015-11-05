@@ -1,3 +1,5 @@
+### **This instructions is for the old homebridge. Update for the new homebridge follows...**
+
 ### **First, you need follow software:**
 
 1 - GIT (https://git-scm.com/download/win)
