@@ -1,3 +1,11 @@
+**outdated with homebridge 0.2.0**
+This wiki page needs refurbishing as the API has somewhat changed with the new plugin system. Basically you need a new function "on top" that registers your platform with homebridge. While this page has not been updated, please refer to the sample accessory for the outline of the requirements.
+
+
+***
+
+
+ 
 # Preamble
 If you got tired coding single shims for accessory types you might want to program a platform shim.
 You should have been through the [sample https shim](https://github.com/nfarina/homebridge/wiki/The-http-sample:-comments-on-the-accessory-shim) at least!
