@@ -1,5 +1,5 @@
 # Goal
-This list is going to be a reference for confirmed Siri homekit commands in multiple languages. Discussions regarding new and unconfirmed commands are supposed to be held on slack in the #siricommands channel: https://homebridge.slack.com/messages/siricommands
+This list is going to be a reference for confirmed Siri homekit commands in multiple languages. Discussions regarding new and unconfirmed commands are supposed to be held on slack in the #siricommands channel: https://homebridgeteam.slack.com/messages/siricommands
 
 Pleas add languages of interest at will!
 
