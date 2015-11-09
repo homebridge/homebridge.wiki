@@ -1,7 +1,7 @@
 # Goal
 This list is going to be a reference for confirmed Siri homekit commands in multiple languages. Discussions regarding new and unconfirmed commands are supposed to be held on slack in the #siricommands channel: https://homebridgeteam.slack.com/messages/siricommands
 
-Pleas add languages of interest at will!
+Please add languages of interest at will!
 
 ***
 
@@ -11,6 +11,8 @@ Confirmed commands
 <tr><td><b>Service</b></td><td><b>Action</b></td><td>English</td><td>German</td><td>French</td></tr>
 <tr><td><b>Lighbulb</b></td><td>On/Off</td><td>Turn on/off the light [in room/zone]</td><td>Schalte das Licht [in Raum/Bereich] an/aus</td><td> </td><td></tr>
 <tr><td><b>Switch</b></td><td>On/Off</td><td>Switch on/off the [service-name] [in room/zone]</td><td>Schalte [Service-Name] [in Raum/Bereich] an/aus</td><td> </td><td></tr>
-<tr><td><b>Thermostat</b></td><td>Query current temperature</td><td>What is the temperature in &lt;room&gt;</td><td>Wie warm ist es in &lt;Raum&gt;<br>Wie hoch ist die Temperatur in &lt;Raum&gt;</td><td> </td><td></tr>
+<tr><td><b>Thermostat</b></td><td>Query current temperature</td><td>What is the temperature in &lt;room&gt;</td><td>Wie warm ist es in &lt;Raum&gt;<br>Wie hoch ist die Temperatur in &lt;Raum&gt;(1)</td><td> </td><td></tr>
 </table>
 
+## Footnotes
+(1) In German, the two questions lead to different results: "How warm is it in room X?" is ansered with just a number, such as "21" (meaning 21°C); whereas "What is the temperature in room X?" results in an answer freely translated to "The thermostat is set to 21 degrees celsius", sounding like it was supposed to be the answer to the question for the TARGET temperatur, however, the temperature given by Siri is always the CURRENT temperature.
