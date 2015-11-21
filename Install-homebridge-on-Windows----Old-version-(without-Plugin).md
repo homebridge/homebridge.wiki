@@ -1,4 +1,4 @@
-### **_This instructions is for the old homebridge. Update for the new homebridge (with plugins) follows..._**
+### **_This instructions is for the old homebridge -> Without Plugin!._**
 
 ### **First, you need follow software:**
 
