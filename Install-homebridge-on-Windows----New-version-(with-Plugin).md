@@ -1,3 +1,5 @@
+### **_This instructions is for the new homebridge -> With Plugin!_**
+
 ### **First, you need follow software:**
 
 1 - GIT (https://git-scm.com/download/win)
