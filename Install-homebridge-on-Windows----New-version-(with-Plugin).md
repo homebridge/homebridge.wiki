@@ -132,7 +132,7 @@ typedef unsigned __int64 uint64_t;
 
 4.1.3 - mkdir .homebridge
 
-5 - Copy "config-sample.json" from "C:\Users\xxx\AppData\Roaming\npm\node_modules\homebridge-http\" to "C:\Users\xxx\.homebridge\"
+5 - Copy "config-sample.json" from "C:\Users\xxx\AppData\Roaming\npm\node_modules\homebridge-http\" to "C:\Users\xxx\\.homebridge\"
 
 5.1 - Rename the "config-sample.json" to "config.json" (C:\Users\xxx\\.homebridge\)
 
