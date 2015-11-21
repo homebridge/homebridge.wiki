@@ -1,4 +1,4 @@
-### **_This instructions is for the old homebridge -> Without Plugin!._**
+### **_This instructions is for the old homebridge -> Without Plugin!_**
 
 ### **First, you need follow software:**
 
