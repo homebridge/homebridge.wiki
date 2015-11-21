@@ -124,14 +124,14 @@ typedef unsigned __int64 uint64_t;
 
 4 - Check if folder "C:\Users\xxx\\.homebridge\" exists
 
-4.1 - When folder "C:\Users\xxx\.homebridge\" not exists you create this over Windows-CMD
+4.1 - When folder "C:\Users\xxx\\.homebridge\" not exists you create this over Windows-CMD
 -> Open Windows-CMD
 --> CD C:\Users\xxx\
 --->  mkdir .homebridge
 
 5 - Copy "config-sample.json" from "C:\Users\xxx\AppData\Roaming\npm\node_modules\homebridge-http\" to "C:\Users\xxx\.homebridge\"
 
-5.1 - Rename the "config-sample.json" to "config.json" (C:\Users\xxx\.homebridge\)
+5.1 - Rename the "config-sample.json" to "config.json" (C:\Users\xxx\\.homebridge\)
 
 6 - _Console command:_ cd C:\Users\xxx\AppData\Roaming\npm\node_modules\homebridge\bin
 
