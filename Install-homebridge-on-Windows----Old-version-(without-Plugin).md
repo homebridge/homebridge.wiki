@@ -86,6 +86,8 @@ typedef unsigned __int64 uint64_t;
 
 ### **Install Now with the following order:**
 
+** - The Windows User-Account must have administrator rights!
+
 01 - Visual Studio Community (C:\Program Files (x86)\Microsoft Visual Studio 14.0)
 
 02 - Python 2.7.10 (C:\Python27)
@@ -109,6 +111,8 @@ typedef unsigned __int64 uint64_t;
 
 
 ### **Running Homebridge:**
+
+** - The Windows User-Account must have administrator rights!
 
 1 - Start GIT-CMD
 
