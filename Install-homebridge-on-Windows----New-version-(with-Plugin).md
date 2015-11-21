@@ -122,7 +122,7 @@ typedef unsigned __int64 uint64_t;
 
 3 - _Console command:_ npm install -g homebridge-http
 
-4 - Check if folder "C:\Users\xxx\.homebridge\" exists
+4 - Check if folder "C:\Users\xxx\\.homebridge\" exists
 
 4.1 - When folder "C:\Users\xxx\.homebridge\" not exists you create this over Windows-CMD
 -> Open Windows-CMD
