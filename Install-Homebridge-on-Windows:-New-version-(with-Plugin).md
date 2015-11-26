@@ -22,7 +22,6 @@
 
 8.2 - Open the file unistd.h with Notepad
 
-
 8.3* - Copy following text in the file unistd.h
 => Version from Patcher (https://github.com/nfarina/homebridge/wiki/Install-Homebridge-on-Windows:-Old-version-%28without-Plugin%29)
 ```
@@ -81,7 +80,6 @@ typedef unsigned __int64 uint64_t;
 
 #endif /* unistd.h */
 ```
-
 
 8.3* - Or copy following text in the file unistd.h
 => Version from WilliamHF (https://github.com/nfarina/homebridge/issues/402)
