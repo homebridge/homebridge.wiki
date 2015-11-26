@@ -83,7 +83,7 @@ typedef unsigned __int64 uint64_t;
 ```
 
 
-8.3* - Copy following text in the file unistd.h
+8.3* - Or copy following text in the file unistd.h
 => Version from WilliamHF (https://github.com/nfarina/homebridge/issues/402)
 
 ```
