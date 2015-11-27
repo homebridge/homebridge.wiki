@@ -180,6 +180,7 @@ typedef unsigned __int64 uint64_t;
 1 - Start GIT-CMD
 
 2 - _Console command:_ git clone https://github.com/nfarina/homebridge.git
+
 2* - The last old Version: https://github.com/nfarina/homebridge/tree/eda8e91d0f37c0c319c6b0481e300e61fb1a38d1
 
 3 - Edit the package.json (C:\Users\xxx\homebridge\package.json)
