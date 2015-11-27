@@ -1,6 +1,6 @@
 ### **_This instructions is for the old Homebridge without Plugin!_**
 
-### **_Update: 27 November 2015_**
+### **_Updated: 27 November 2015_**
 
 ### **First, you need follow software:**
 
