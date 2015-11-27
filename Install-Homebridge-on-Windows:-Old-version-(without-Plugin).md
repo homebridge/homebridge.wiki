@@ -175,11 +175,13 @@ typedef unsigned __int64 uint64_t;
 
 ** - The Windows User-Account must have administrator rights!
 
+** - xxx = Your Windows Username (C:\Users\xxx\...)
+
 1 - Start GIT-CMD
 
 2 - _Console command:_ git clone https://github.com/nfarina/homebridge.git
 
-3 - Edit the package.json (C:\Users\Patcher\homebridge\package.json)
+3 - Edit the package.json (C:\Users\xxx\homebridge\package.json)
 
 3.1 - My package.json file:
 
@@ -210,9 +212,9 @@ typedef unsigned __int64 uint64_t;
 }
 ```
 
-4 - Copy config-sample.json to config.json (C:\Users\Patcher\homebridge\)
+4 - Copy config-sample.json to config.json (C:\Users\xxx\homebridge\)
 
-4.1 - Edit config.json (C:\Users\Patcher\homebridge\config.json)
+4.1 - Edit config.json (C:\Users\xxx\homebridge\config.json)
 
 4.2 - My config.json file:
 
