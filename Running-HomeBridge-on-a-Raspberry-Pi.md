@@ -1,7 +1,3 @@
-# IMPORTANT
-
-This guide currently results in the just-released NodeJS 4.0.0 version which is not yet compatible with Homebridge. Stay tuned while we update the guide.
-
 ## Introduction
 
 Running HomeBridge on a Raspberry Pi is straightforward. These instructions have been tested on a Raspberry Pi 2 with default Raspbian OS installed via NOOBS.
@@ -36,6 +32,8 @@ sudo apt-get upgrade
 ## Install Node
 
 Starting with version 4.0.0, NodeJS now supports ARM-based platforms like Raspberry Pi by default. You can [follow the instructions here](http://blog.wia.io/installing-node-js-v4-0-0-on-a-raspberry-pi/) to get it installed.
+
+Following those instructions explicitly will install version 4.0.0. There are many new versions published since then; to install the latest version (or any other version), modify those instructions with the appropriate directory in the [nodejs.org repository](https://nodejs.org/dist/).
 
 ## Install Avahi
 
