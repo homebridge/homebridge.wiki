@@ -29,6 +29,35 @@ sudo apt-get update
 sudo apt-get upgrade
 ```
 
+## Install C++14
+
+At the time of this writing, Raspbian is based on Debian Wheezy, which comes with a C++ compiler that is too old for some of the packages Homebridge requires. You'll need to [follow these instructions](https://solarianprogrammer.com/2015/01/13/raspberry-pi-raspbian-install-gcc-compile-cpp-14-programs/) to install an updated version of the C++14 compiler.
+
+You should be able to type:
+
+```sh
+> g++-4.9 -v
+...
+gcc version 4.9.2 (Raspbian 4.9.2-10) 
+```
+
+Now you have the needed compiler, but it is not yet set to be the _default_ compiler. You can fix that using [the instructions here](http://lektiondestages.blogspot.com/2013/05/installing-and-switching-gccg-versions.html).
+
+In my case I simply did this:
+
+```sh
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4. 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.9
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 40 --slave /usr/bin/g++ g++ /usr/bin/g++-4.7
+```
+
+You should be able to now type:
+
+```sh
+> g++ -v
+...
+gcc version 4.9.2 (Raspbian 4.9.2-10) 
+```
+
 ## Install Node
 
 Starting with version 4.0.0, NodeJS now supports ARM-based platforms like Raspberry Pi by default. You can [follow the instructions here](http://blog.wia.io/installing-node-js-v4-0-0-on-a-raspberry-pi/) to get it installed.
