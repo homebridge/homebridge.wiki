@@ -46,7 +46,7 @@ Now you have the needed compiler, but it is not yet set to be the _default_ comp
 In my case I simply did this:
 
 ```sh
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4. 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.9
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.9 60 --slave /usr/bin/g++ g++ /usr/bin/g++-4.9
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.6 40 --slave /usr/bin/g++ g++ /usr/bin/g++-4.7
 ```
 
