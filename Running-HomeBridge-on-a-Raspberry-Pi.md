@@ -102,12 +102,12 @@ Now you'll need to modify the top of the file. Here's an example:
 # Description:       Enable service provided by daemon.
 ### END INIT INFO
 
-dir="/home/pi/homebridge"
-cmd="DEBUG=* node app.js"
-user="root"
+dir="/home/pi"
+cmd="DEBUG=* /usr/local/bin/homebridge"
+user="pi"
 ```
 
-This assumes you have installed Homebridge to `/home/pi/homebridge`.
+This assumes you have installed Homebridge globally via `sudo npm install -g homebridge`.
 
 Now type CTRL+o to save, then enter, then CTRL+x to exit. Now change the file permissions and "install" the script:
 
