@@ -8,10 +8,11 @@ Please add languages of interest at will!
 Confirmed commands
 
 <table>
-<tr><td><b>Service</b></td><td><b>Action</b></td><td>English</td><td>German</td><td>French</td></tr>
-<tr><td><b>Lighbulb</b></td><td>On/Off</td><td>Turn on/off the light [in room/zone]</td><td>Schalte das Licht [in Raum/Bereich] an/aus</td><td> </td><td></tr>
+<tr><td><b>Service</b></td><td><b>Action</b></td><td>English</td><td>German</td><td>French</td><td>Italian</td></tr>
+<tr><td><b>Lighbulb</b></td><td>On/Off</td><td>Turn on/off the light [in room/zone]</td><td>Schalte das Licht [in Raum/Bereich] an/aus</td><td> </td><td>Accendi le luci[In una stanza/In una zona]</td></tr>
 <tr><td><b>Switch</b></td><td>On/Off</td><td>Switch on/off the [service-name] [in room/zone]</td><td>Schalte [Service-Name] [in Raum/Bereich] an/aus</td><td> </td><td></tr>
 <tr><td><b>Thermostat</b></td><td>Query current temperature</td><td>What is the temperature in &lt;room&gt;</td><td>Wie warm ist es in &lt;Raum&gt;<br>Wie hoch ist die Temperatur in &lt;Raum&gt;(1)</td><td> </td><td></tr>
+<tr><td><b>Shutters</b></td><td>Up/Down</td><td></td><td></td><td> </td><td>Abbassa/Alza la tapparella</td></tr>
 </table>
 
 ## Footnotes
