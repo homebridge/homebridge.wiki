@@ -1,6 +1,6 @@
 # Preamble
 If you made to here, you probably want to create your own accessory, as your favorite toy doesn't yet show up in the list of shims.
-The http.js is a very basic shim you can use for getting acquainted to the API. In this wiki page you'll find some hints on the code.
+The [http.js](https://github.com/nfarina/homebridge-legacy-plugins/blob/47520541156b820ce2c8e21d2ba4a0e761ffc36a/accessories/Http.js) is a very basic shim you can use for getting acquainted to the API. In this wiki page you'll find some hints on the code.
 # Basics
 An accessory has to export a function literally called `accessory`.
 ````javascript
