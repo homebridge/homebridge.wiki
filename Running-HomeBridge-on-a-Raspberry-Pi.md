@@ -29,6 +29,11 @@ sudo apt-get update
 sudo apt-get upgrade
 ```
 
+For OSMC or other stripped down Raspberry OS, you may need to install git and make
+```sh
+sudo apt-get install git-core make
+```
+
 ## Install C++14 (Raspbian Wheezy Only)
 
 If you are running a version of the Raspbian OS based on Debian Wheezy, it comes with a C++ compiler that is too old for some of the packages Homebridge requires. You'll need to [follow these instructions](https://solarianprogrammer.com/2015/01/13/raspberry-pi-raspbian-install-gcc-compile-cpp-14-programs/) to install an updated version of the C++14 compiler.
