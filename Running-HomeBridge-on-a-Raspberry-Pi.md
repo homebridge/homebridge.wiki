@@ -81,7 +81,7 @@ sudo apt-get install libavahi-compat-libdnssd-dev
 
 Now you can simply follow the instructions in the [README](/nfarina/homebridge) to install HomeBridge and start it up.
 
-## Running Homebridge on Bootup
+## Running Homebridge on Bootup (init.d)
 
 If you would like your Pi to start up Homebridge automatically on reboot, you will need to install an "init script". This free [init script template](https://github.com/fhd/init-script-template) is a great place to start.
 
@@ -133,3 +133,28 @@ To view the running logs, you can `tail` the output log or error log:
 tail -f /var/log/homebridge.log
 tail -f /var/log/homebridge.err
 ```
+## Running Homebridge on Bootup (systemd)
+
+On newer Raspberry Pi and Debian systems, managing of services with `init.d` is (transparently) replaced with `systemd`. If you wish to use `systemd` for running Homebridge on boot, you can find instructions in a Gist under [johannrichard/homebridge](https://gist.github.com/johannrichard/0ad0de1feb6adb9eb61a/). As you can see, the service definition is much shorter than a comparable init.d script.
+
+Download the two files and place `homebridge` under `/etc/default` and `homebridge.service` under `/etc/systemd/system` on your Raspberry Pi.
+
+### Configuration
+In order to use the systemd service as is, the following folders and user have to exists:
+* A system user named `homebridge`. You can easily create this user with `useradd --system homebridge` or choose a different name
+* A directory called `/var/homebridge`, writable by the user created above, and a corresponding `config.json` file in that directory. Homebridge by default looks for its configuration in `/home/<username>/.homebridge`. This is unsuitable for services and the `-U /var/homebridge` flag ensures the config is read from a different place.
+
+Then Enable and run the service (first time) with the following commands:
+```
+systemctl daemon-reload
+systemctl enable homebridge
+systemctl start homebridge
+```
+You can check the status of the service by calling 
+```
+systemctl status homebridge
+```
+On subsequent reboots, it should start automatically, if not, use the `journalctl -u homebridge` to check the error cause. 
+
+### Notes 
+* The service will restart after 10 seconds if it fails for any reason (or if you kill it for example with `kill -s SIGSEGV <pid>`)
