@@ -125,4 +125,7 @@ In Sonos lately a timeout event was used to return the array, so the callback is
             });
         });
 ````
+In `homebridge-platform-wemo` the configuration file contains an option to specify the number of devices that are expected and if that number is not detected the `homebridge` process is Errored to force a rescan to ensure that the user's Homekit configuration isn't broken. That module's [README](https://github.com/rudders/homebridge-platform-wemo) explains more. A revision to that module will shortly see the addition of persisting the previous configuration so this ugly forced restart is not necessary.
+
+
 ## THIS DOC IS WORK IN PROGRESS
