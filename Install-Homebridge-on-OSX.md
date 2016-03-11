@@ -30,7 +30,7 @@
     * `launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist` 
 
 * Run the following in a terminal to manually stop homebridge background process:
-    * `launchctl unlaod ~/Library/LaunchAgents/com.homebridge.server.plist`
+    * `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`
 
 Contents of `com.homebridge.server.plist`:
 
