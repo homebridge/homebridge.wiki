@@ -1,5 +1,24 @@
 # Work in Progress
 
+## Install Node.js
+
+* Download and install Nodejs (https://nodejs.org/en/download/)
+    * LTS and Stable releases should both work
+
+## Install Homebridge and any plugins
+
+* Install homebridge globally
+    * `sudo npm -g install homebridge`
+
+* Install plugins globally
+    * `sudo npm -g install [name of plugin]`
+
+* Create and edit the Homebridge configuration file `~/.homebridge/config.json`
+    * Please refer to the [Homebridge Readme](https://github.com/nfarina/homebridge) and individual plugin instructions on creating the `config.json` file
+
+* Run Homebridge from terminal to make sure everything is set up correctly
+    * `homebridge`
+
 ## How to automatically start Homebridge with `launchd`
 
 * Create a launchd plist file for Homebridge in `~/Library/LaunchAgents`
@@ -38,3 +57,16 @@ Contents of `com.homebridge.server.plist`:
     </dict>
     </plist>
 
+## Updating plugins
+
+Periodically, plugins or homebridge may be updated.  To see if there are any updates you can run the following command to see what is available:
+
+`npm -g outdated`
+
+To update a particular plugin or homebridge itself, run:
+
+`sudo npm -g update [homebridge | name-of-plugin]`
+
+To force an update, you can re-install it to force the latest version:
+
+`sudo npm -g install [homebridge | name-of-plugin]`
