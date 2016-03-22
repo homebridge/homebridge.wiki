@@ -1,5 +1,9 @@
 # Work in Progress
 
+## Install Xcode
+
+* go to the Mac App Store and install Xcode
+
 ## Install Node.js
 
 * Download and install Nodejs (https://nodejs.org/en/download/)
