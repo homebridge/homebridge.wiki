@@ -1,4 +1,4 @@
-If you want to run Homebridge in full debug mode run the following command `DEBUG=* homebridge -D`.    
+To run Homebridge in full debug mode run the following command `DEBUG=* homebridge -D`.    
 
 The first thing you may be asking is "where is my /persist folder to reset the pairing information"? The location is the same on all platforms ~/.homebridge/persist
 i.e .homebridge in the users home folder.
@@ -7,6 +7,8 @@ rm -rf persist`. If you prefer using a gui to access the files use `open ~/.home
    
 Receiving " Error: Not a valid username: DD: 33: 4E: F4: DF: 31 . Must be 6 pairs of colon-separated hexadecimal chars (A-F 0-9), like a MAC address." This issue is rooted in your config.json username as the error state. In this example the issue is the second "D". The correctly formatted version would look like "D3:33:4E:F4:DF:31".   
 
-What app should I use with homekit? Well right now there is a documented discussion with multiple people sharing their opinions which can be found [Here](https://github.com/nfarina/homebridge/issues/520).   
-
 Have you ever received an `EADDRINUSE` error? Well this error is caused by when some other program is trying to use the port that homebridge is trying to use. This is normally caused by a homebridge process running in the background without you realizing it.
+
+Trying to setup Remote Access and having lots of issues? Click on this [Link](https://support.apple.com/en-us/HT204893) to be directed to Apple's website for the almost all the ways to fix remote access. 
+
+What app should I use with homekit? Well right now there is a documented discussion with multiple people sharing their opinions which can be found [Here](https://github.com/nfarina/homebridge/issues/520).   
