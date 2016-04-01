@@ -7,4 +7,4 @@ rm -rf persist`. If you prefer using a gui to access the files use `open ~/.home
    
 Receiving " Error: Not a valid username: DD: 33: 4E: F4: DF: 31 . Must be 6 pairs of colon-separated hexadecimal chars (A-F 0-9), like a MAC address." This issue is rooted in your config.json username as the error state. In this example the issue is the second "D". The correctly formatted version would look like "D3:33:4E:F4:DF:31".   
 
-What app should I use with homekit? Well right now there is a documented discussion with multiple people sharing their opinions which can be found [https://github.com/nfarina/homebridge/issues/520](Here)
+What app should I use with homekit? Well right now there is a documented discussion with multiple people sharing their opinions which can be found [Here](https://github.com/nfarina/homebridge/issues/520)
