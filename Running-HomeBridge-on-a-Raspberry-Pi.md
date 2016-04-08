@@ -31,7 +31,7 @@ sudo apt-get upgrade
 
 For OSMC or other stripped down Raspberry OS, you may need to install git and make
 ```sh
-sudo apt-get install git-core make
+sudo apt-get install git make
 ```
 
 ## Install C++14 (Raspbian Wheezy Only)
