@@ -46,7 +46,7 @@ Here the magic begins. You have to implement a `getServices` function that retur
     // the default values for things like serial number, model, etc.
     var informationService = new Service.AccessoryInformation();
 ````
-Here the new service, an AccessoryInformation service is created using an template. You'll find these templates in https://github.com/KhaosT/HAP-NodeJS/lib/gen/HomeKitTypes.js below the characteristics templates.
+Here the new service, an AccessoryInformation service is created using an template. You'll find these templates in https://github.com/KhaosT/HAP-NodeJS/blob/master/lib/gen/HomeKitTypes.js below the characteristics templates.
 (BTW: there must only be one AccessoryInformation service per device)
 
 The informationService then is filled with properties. The `Characteristic.NAME` objects are templates again from the file above. HAP-NodeJS creates new objects from these templates for you.
@@ -92,7 +92,6 @@ Finally return the services to the API as an array:
 ````javascript
     return [informationService, lightbulbService];
 ```` 
-
 
 
 
