@@ -1,22 +1,22 @@
 ### **_This instructions is for the new Homebridge with Plugin!_**
 
-### **_Updated: 27 November 2015_**
+### **_Updated: 31 Mai 2016_**
 
 ### **First, you need follow software:**
 
-1 - GIT (https://git-scm.com/download/win)
+1 - GIT 2.8.3 32BIT (https://git-scm.com/download/win)
 
-2 - Visual Studio Community (https://www.visualstudio.com/products/visual-studio-community-vs)
+2 - Visual Studio Community 2015 (https://www.visualstudio.com/products/visual-studio-community-vs)
 
-3 - Python 2.7.10 (https://www.python.org/downloads/)
+3 - Python 2.7.11 32BIT (https://www.python.org/downloads/)
 
-4 - Open SSL 1.0.2 (http://www.heise.de/download/win32-openssl.html)
+4 - Open SSL 1.0.2h 32BIT (http://slproweb.com/products/Win32OpenSSL.html)
 
-5 - Nodejs v4.2.2 (https://nodejs.org/en/download/)
+5 - Nodejs v5.0.0 32BIT (https://nodejs.org/en/download/releases/)
 
-6 - Bonjour for Developers (https://developer.apple.com/bonjour/)
+6 - Bonjour for Developers 3.0.0.10 (https://developer.apple.com/bonjour/)
 
-7 - getopt.h & getopt.c (http://www.codeproject.com/Articles/157001/Full-getopt-Port-for-Unicode-and-Multibyte-Microso => Download source - 6.4 KB)
+7 - getopt.h & getopt.c (http://www.codeproject.com/KB/cpp/getopt4win/getopt_mb_uni_src.zip)
 
 8 - unistd.h (do it yourself => Source: https://github.com/KhaosT/HAP-NodeJS/issues/113)
 
@@ -151,26 +151,24 @@ typedef unsigned __int64 uint64_t;
 
 ** - The Windows User-Account must have administrator rights!
 
-01 - Visual Studio Community (C:\Program Files (x86)\Microsoft Visual Studio 14.0)
+1 - Visual Studio Community (C:\Program Files (x86)\Microsoft Visual Studio 14.0)
 
-02 - Python 2.7.10 (C:\Python27)
+2 - Python (C:\Python27)
+**=> By user settings: Enable path**
 
-03 - Open SSL (C:\OpenSSL-Win32)
+3 - Open SSL (C:\OpenSSL-Win32)
 
-04 - GIT (C:\Program Files (x86)\Git)
+4 - GIT (C:\Program Files (x86)\Git)
 
-05 - Nodejs (C:\Program Files (x86)\nodejs)
+5 - Nodejs (C:\Program Files (x86)\nodejs)
 
-06 - Bonjour for Developers (C:\Program Files (x86)\Bonjour SDK)
+6 - Bonjour for Developers (C:\Program Files (x86)\Bonjour SDK)
 
-07 - RESTART Computer
+7 - RESTART Computer
 
-08 - Copy getopt.h, getopt.c and unistd.h to "C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include\"
+8 - Copy getopt.h, getopt.c and unistd.h to "C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\include\"
 
-09 - You create a system environment variables -> Name: python | value: C:\Python27\python.exe
- (http://www.microsoft.com/resources/documentation/windows/xp/all/proddocs/en-us/sysdm_advancd_environmnt_addchange_variable.mspx?mfr=true)
-
-10 - RESTART Computer
+9 - RESTART Computer
 
 
 ### **Running Homebridge:**
@@ -179,6 +177,10 @@ typedef unsigned __int64 uint64_t;
 
 ** - xxx = Your Windows Username (C:\Users\xxx\...)
 
+1 - Open Visual Studio Community and create a C++ Project to install "dev environment"
+
+2 - RESTART Computer
+
 1 - Start GIT-CMD
 
 2 - _Console command:_ npm install -g homebridge
@@ -186,6 +188,7 @@ typedef unsigned __int64 uint64_t;
 3 - _Console command:_ npm install -g homebridge-http
 
 4 - Check if folder "C:\Users\xxx\\.homebridge\" exists
+**=> The folder is invisible!**
 
 4.1 - When folder "C:\Users\xxx\\.homebridge\" not exists you create this over Windows-CMD
 
