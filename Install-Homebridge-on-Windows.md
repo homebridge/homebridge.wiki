@@ -152,7 +152,7 @@ typedef unsigned __int64 uint64_t;
 1 - Visual Studio Community (C:\Program Files (x86)\Microsoft Visual Studio 14.0)
 
 2 - Python (C:\Python27)
-**-> By user settings: Enable path**
+**=> By user settings: Enable path**
 
 3 - Open SSL (C:\OpenSSL-Win32)
 
@@ -186,7 +186,7 @@ typedef unsigned __int64 uint64_t;
 3 - _Console command:_ npm install -g homebridge-http
 
 4 - Check if folder "C:\Users\xxx\\.homebridge\" exists
-**-> The folder is invisible!**
+**=> The folder is invisible!**
 
 4.1 - When folder "C:\Users\xxx\\.homebridge\" not exists you create this over Windows-CMD
 
