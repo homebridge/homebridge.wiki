@@ -23,7 +23,7 @@
 8.2 - Open the file unistd.h with Notepad
 
 8.3* - Copy following text in the file unistd.h
-=> Version of Patcher (https://github.com/KhaosT/HAP-NodeJS/issues/113)
+**=> Version of Patcher** (https://github.com/KhaosT/HAP-NodeJS/issues/113)
 ```
 #ifndef _UNISTD_H
 #define _UNISTD_H 1
@@ -82,7 +82,7 @@ typedef unsigned __int64 uint64_t;
 ```
 
 8.3* - Or copy following text in the file unistd.h
-=> Version of WilliamHF (https://github.com/nfarina/homebridge/issues/402)
+**=> Version of WilliamHF** (https://github.com/nfarina/homebridge/issues/402)
 
 ```
 #ifndef _UNISTD_H
