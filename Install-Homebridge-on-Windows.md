@@ -1,6 +1,6 @@
 ### **_Updated: 31 Mai 2016_**
 
-### **First, you need follow software:**
+### **-Step 1: You need follow software:**
 
 1 - GIT 2.8.3 32BIT (https://git-scm.com/download/win)
 
@@ -145,7 +145,7 @@ typedef unsigned __int64 uint64_t;
 8.4 - Save the file unistd.h
 
 
-### **Install Now with the following order:**
+### **-Step 2: Install Now with the following order:**
 
 ** - The Windows User-Account must have administrator rights!
 
@@ -169,7 +169,7 @@ typedef unsigned __int64 uint64_t;
 9 - RESTART Computer
 
 
-### **Running Homebridge:**
+### **-Step 3: Running Homebridge:**
 
 ** - The Windows User-Account must have administrator rights!
 
