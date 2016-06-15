@@ -1,4 +1,4 @@
-### **_Updated: 31 Mai 2016_**
+### **_Updated: 15 June 2016_**
 
 ### **- Step 1: You need follow software**
 
