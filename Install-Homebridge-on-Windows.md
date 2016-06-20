@@ -1,4 +1,4 @@
-### **_Updated: 15 June 2016_**
+### **_Updated: 20 June 2016_**
 
 ### **- Step 1: You need follow software**
 
@@ -169,15 +169,20 @@ typedef unsigned __int64 uint64_t;
 9 - RESTART Computer
 
 
-### **- Step 3: Running Homebridge**
+### **- Step 3: Configuration Visual Studio**
 
 ** - The Windows User-Account must have administrator rights!
-
-** - xxx = Your Windows Username (C:\Users\xxx\...)
 
 1 - Open Visual Studio Community and create a C++ Project to install "dev environment"
 
 2 - RESTART Computer
+
+
+### **- Step 4: Running Homebridge**
+
+** - The Windows User-Account must have administrator rights!
+
+** - xxx = Your Windows Username (C:\Users\xxx\...)
 
 1 - Start GIT-CMD
 
