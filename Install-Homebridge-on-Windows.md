@@ -145,7 +145,7 @@ typedef unsigned __int64 uint64_t;
 8.4 - Save the file unistd.h
 
 
-### **- Step 2: Install Now with the following order**
+### **- Step 2: Install with the following order**
 
 ** - The Windows User-Account must have administrator rights!
 
