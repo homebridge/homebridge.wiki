@@ -1,6 +1,6 @@
 ### **_Updated: 01 July 2016_**
 
-### **General information**
+### **- General information**
 
 _This Howto is for Windows 7 64BIT & Windows 10 64BIT._
 _All Programs installed with 32BIT except Microsoft Visual Studio and Apple Bonjour._
