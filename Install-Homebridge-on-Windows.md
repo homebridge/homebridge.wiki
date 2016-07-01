@@ -153,7 +153,7 @@ typedef unsigned __int64 uint64_t;
 
 ### **- Step 2: Install with the following order**
 
-**** - The Windows User-Account must have administrator rights!**
+** ** - The Windows User-Account must have administrator rights!**
 
 1 - Visual Studio Community (C:\Program Files (x86)\Microsoft Visual Studio 14.0)
 
