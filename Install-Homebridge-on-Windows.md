@@ -2,8 +2,8 @@
 
 ### **- General information:**
 
-_This Howto is for Windows 7 64BIT & Windows 10 64BIT._
-_All Programs installed with 32BIT except Microsoft Visual Studio and Apple Bonjour._
+This Howto is for Windows 7 64BIT & Windows 10 64BIT.
+All Programs installed with 32BIT except Microsoft Visual Studio and Apple Bonjour.
 
 ### **- Step 1: You need follow software**
 
