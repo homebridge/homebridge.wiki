@@ -153,7 +153,7 @@ typedef unsigned __int64 uint64_t;
 
 ### **- Step 2: Install with the following order**
 
-** - The Windows User-Account must have administrator rights!
+**** - The Windows User-Account must have administrator rights!**
 
 1 - Visual Studio Community (C:\Program Files (x86)\Microsoft Visual Studio 14.0)
 
@@ -177,7 +177,7 @@ typedef unsigned __int64 uint64_t;
 
 ### **- Step 3: Configuration Visual Studio**
 
-** - The Windows User-Account must have administrator rights!
+**** - The Windows User-Account must have administrator rights!**
 
 1 - Open Visual Studio Community and create a C++ Project to install "dev environment"
 
@@ -186,9 +186,9 @@ typedef unsigned __int64 uint64_t;
 
 ### **- Step 4: Running Homebridge**
 
-** - The Windows User-Account must have administrator rights!
+**** - The Windows User-Account must have administrator rights!**
 
-** - xxx = Your Windows Username (C:\Users\xxx\...)
+**** - xxx = Your Windows Username (C:\Users\xxx\...)**
 
 1 - Start GIT-CMD
 
