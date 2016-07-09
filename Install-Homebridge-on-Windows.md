@@ -20,6 +20,8 @@ All Programs installed with 32BIT except Microsoft Visual Studio and Apple Bonjo
 
 6 - Bonjour for Developers 3.0.0.10 (https://developer.apple.com/bonjour/)
 
+6.1 - Alternate download location for Bonjour SDK (http://www.softpedia.com/get/Programming/SDK-DDK/Bonjour-SDK.shtml)
+
 7 - getopt.h & getopt.c (http://www.codeproject.com/KB/cpp/getopt4win/getopt_mb_uni_src.zip)
 
 8 - unistd.h (do it yourself => Source: https://github.com/KhaosT/HAP-NodeJS/issues/113)
@@ -194,6 +196,8 @@ typedef unsigned __int64 uint64_t;
 
 2 - _Console command:_ npm install -g homebridge
 
+2.1 - If npm install fails with error C2373: "__pfnDliNotifyHook2", try the workaround here: https://stackoverflow.com/questions/38149603/npm-install-fails-with-error-c2373-with-vs2015-update-3
+
 3 - _Console command:_ npm install -g homebridge-http
 
 4 - Check if folder "C:\Users\xxx\\.homebridge\" exists
@@ -216,3 +220,5 @@ typedef unsigned __int64 uint64_t;
 7 - _Console command:_ node homebridge
 
 8 - Homebridge runs hopefully :)
+
+8.1 - If iOS apps cannot pair to HomeBridge, you may need to add a firewall rules to allow port 51826 (Control Panel > System Security > Windows Firewall > Advanced Settings > Create New Rule to allow TCP 51826)
