@@ -4,6 +4,20 @@ The first thing you may be asking is "where is my /persist folder to reset the p
 i.e .homebridge in the users home folder.
 Mac OS X hides folders and files that start with a "." So to delete the file from terminal commandline use the below commands: `cd ~/.homebridge
 rm -rf persist`. If you prefer using a gui to access the files use `open ~/.homebridge`.
+
+Homebridge logs to two places:
+
+1. /var/log/homebridge.log
+2. /var/log/homebridge.err
+
+**PROTIP**: unix has the `tail` command, it makes it really nice to see logs in real time.
+
+Assuming you have homebridge running, from that server run one of the following commands to see what is getting logged live.
+
+```
+tail -f /var/log/homebridge.log
+tail -f /var/log/homebridge.err
+```
    
 Receiving " Error: Not a valid username: DD: 33: 4E: F4: DF: 31 . Must be 6 pairs of colon-separated hexadecimal chars (A-F 0-9), like a MAC address." This issue is rooted in your config.json username as the error state. In this example the issue is the second "D". The correctly formatted version would look like "D3:33:4E:F4:DF:31".   
 
