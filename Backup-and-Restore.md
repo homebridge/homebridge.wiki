@@ -1,5 +1,5 @@
 # Important Note
-NOTE: This document was created from an empirical test of my setup. I do not have a complete understanding of the internals of Homebridge. The instructions below apply to and have been tested on a Raspberry Pi. The information on the persist folder and config.json should be relevant. The specifics of my procedures probably won't apply. You have been warned.
+NOTE: This document was created from an empirical test of my setup. I do not have a complete understanding of the internals of Homebridge. The instructions below apply to and have been tested on a Raspberry Pi. The information on the persist folder and config.json should be relevant. The specifics of my procedures probably won't apply if you're using something else. You have been warned.
 
 Now on to the good stuff.
 
