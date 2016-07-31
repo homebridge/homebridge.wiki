@@ -4,10 +4,10 @@ NOTE: This document was created from an empirical test of my setup. I do not hav
 Now on to the good stuff.
 
 # Backing up
-The configuration and identity information for your setup exists in two files.
+The configuration and identity information for your setup in these two locations.
 
-* ~/.homebridge/config.json
-* ~/.homebridge/persist
+* ~/.homebridge/config.json (Configuration file. You had to create this to make your system work.)
+* ~/.homebridge/persist (Directory. You need the whole thing and it's contents.)
 
 If you are using init.d, the startup config is stored in /etc/init.d/homebridge. If you're using systemd instead, you're on your own. I tried using that and couldn't figure it out so I just defaulted back to systemd.
 
