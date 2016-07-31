@@ -12,7 +12,7 @@ The configuration and identity information for your setup exists in two files.
 If you are using init.d, the startup config is stored in /etc/init.d/homebridge. If you're using systemd instead, you're on your own. I tried using that and couldn't figure it out so I just defaulted back to systemd.
 
 ## Getting the files
-Using FileZilla (or your favorite sftp client), [connect to your Raspberry Pi by sftp.](https://www.raspberrypi.org/documentation/remote-access/ssh/sftp.md). Upload the config.json, persist directory, and (if applicable) init.d.
+Using FileZilla (or your favorite sftp client), [connect to your Raspberry Pi by sftp](https://www.raspberrypi.org/documentation/remote-access/ssh/sftp.md). Upload the config.json, persist directory, and (if applicable) init.d.
 
 # Restoring
 * Setup your new Raspberry Pi. I set mine up with the same IP address through my router for convenience sake. I do not think, but i do not know if this is necessary.
