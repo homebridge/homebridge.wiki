@@ -95,7 +95,7 @@ node-gyp BUILDTYPE=Release rebuild
 Now you can simply follow the instructions in the [README](/nfarina/homebridge) to install HomeBridge and start it up.
 
 ## Running Homebridge on Boot (/etc/rc.local)
-If you would like your Pi to start up Homebridge automatically on reboot, you need to edit the `/etc/rc.local` file.
+If you would like your Pi to start up Homebridge automatically on reboot, you need to edit the Pi's `/etc/rc.local` file.
 
 Add this line before the `exit 0` line:
 ```sh
