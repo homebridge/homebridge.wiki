@@ -11,7 +11,7 @@ After you install the operating system and plug your Pi into your network (and i
 The default "Raspbian" OS will automatically broadcast its presence on your network under the mDNS name "Pi". If you are using Mac or Linux, you can reach your Pi easily:
 
 ```sh
-ssh pi.local
+ssh pi@raspberrypi.local
 ```
 
 The default username for Raspberry Pi is usually `pi` and the default password is `raspberry`.
