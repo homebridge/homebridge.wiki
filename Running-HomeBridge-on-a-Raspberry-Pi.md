@@ -14,7 +14,7 @@ The default "Raspbian" OS will automatically broadcast its presence on your netw
 ssh pi@raspberrypi.local
 ```
 
-The default username for Raspberry Pi is usually `pi` and the default password is `raspberry`.
+The default username for Raspbian is `pi` and the default password is `raspberry`.
 
 If you have a different OS installed on your Pi or you can't find it via `pi.local` then you can try connecting to your home router by pointing your web browser at somewhere like [http://192.168.0.1](), [http://192.168.1.1](), [http://10.1.1.1]() etc. (this depends on the router you're using and your network setup). Once you are logged in, you can usually find a list of devices connected to your network under "DHCP".
 
