@@ -110,7 +110,7 @@ If you would like your Pi to start up Homebridge automatically on reboot, you wi
 For example, first go to the [raw template file](https://raw.githubusercontent.com/fhd/init-script-template/master/template) and select the whole page and copy it to your clipboard. Then connect to your pi:
 
 ```sh
-ssh pi.local
+ssh pi@raspberrypi.local
 sudo nano /etc/init.d/homebridge
 [paste clipboard contents]
 ```
