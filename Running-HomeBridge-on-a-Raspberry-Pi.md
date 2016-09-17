@@ -6,19 +6,19 @@ For help installing an operating system like NOOBS on your Pi, check the [offici
 
 ## Finding your Pi
 
-After you install the operating system and plug your Pi into your network (and into power), you'll need to locate it so you can `ssh` into it and run some commands.
+After you install the operating system and connect your Pi to your network (and into power), you'll need to locate it so you can `ssh` into it and run some commands.
 
-The default "Raspbian" OS will automatically broadcast its presence on your network under the mDNS name "Pi". If you are using Mac or Linux, you can reach your Pi easily:
+The default "Raspbian" OS will automatically broadcast its presence on your network under the mDNS name "raspberrypi". If you are using Mac or Linux, you can reach your Pi easily:
 
 ```sh
 ssh pi@raspberrypi.local
 ```
 
-The default username for Raspbian is `pi` and the default password is `raspberry`.
+The default username for Raspbian is `pi` and the password is `raspberry`.
 
-If you have a different OS installed on your Pi or you can't find it via `pi.local` then you can try connecting to your home router by pointing your web browser at somewhere like [http://192.168.0.1](), [http://192.168.1.1](), [http://10.1.1.1]() etc. (this depends on the router you're using and your network setup). Once you are logged in, you can usually find a list of devices connected to your network under "DHCP".
+If you have a different OS installed on your Pi or you can't find it via `pi@raspberrypi.local` then you can try connecting to your home router by pointing your web browser at somewhere like [http://192.168.0.1](), [http://192.168.1.1](), [http://10.1.1.1]() etc. (this depends on the router you're using and your network setup). Once you are logged in, you can usually find a list of devices connected to your network under "DHCP".
 
-Windows does not support `ssh` on the commandline, but you can use a free SSH client like [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to connect to your Pi.
+Windows does not support `ssh` on the command line, but you can use a free SSH client like [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to connect to your Pi.
 
 ## Basic setup
 
@@ -34,7 +34,7 @@ For OSMC or other stripped down Raspberry OS, you may need to install git and ma
 sudo apt-get install git make
 ```
 
-## Install C++14 (Raspbian Wheezy Only)
+## Install C++14 (Skip if this part if you are on Raspbian Jessie)
 
 If you are running a version of the Raspbian OS based on Debian Wheezy, it comes with a C++ compiler that is too old for some of the packages Homebridge requires. You'll need to [follow these instructions](https://solarianprogrammer.com/2015/01/13/raspberry-pi-raspbian-install-gcc-compile-cpp-14-programs/) to install an updated version of the C++14 compiler.
 
@@ -81,6 +81,13 @@ This is required by the `mdns` package in `HAP-NodeJS` library.
 
 ```sh
 sudo apt-get install libavahi-compat-libdnssd-dev
+```
+
+## Install Homebridge and dependencies
+```
+sudo npm install -g --unsafe-perm homebridge hap-nodejs node-gyp
+cd /usr/lib/node_modules/homebridge/mdns
+node-gyp BUILDTYPE=Release rebuild
 ```
 
 ## Proceed as Usual
