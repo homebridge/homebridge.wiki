@@ -69,6 +69,12 @@ Starting with version 4.0.0, NodeJS now supports ARM-based platforms like Raspbe
 
 Following those instructions explicitly will install version 4.0.0. There are many new versions published since then; to install the latest version (or any other version), modify those instructions with the appropriate directory in the [nodejs.org repository](https://nodejs.org/dist/).
 
+You can also install the latest version of Node (6.x.x), with these commands:
+```sh
+curl deb.nodesource.com/setup_6.x | sudo bash
+sudo apt-get install nodejs
+```
+
 ## Install Avahi
 
 This is required by the `mdns` package in `HAP-NodeJS` library.
