@@ -75,12 +75,12 @@ curl deb.nodesource.com/setup_6.x | sudo bash
 sudo apt-get install nodejs
 ```
 
-## Install Avahi
+## Install Avahi and other Dependencies
 
 This is required by the `mdns` package in `HAP-NodeJS` library.
 
 ```sh
-sudo apt-get install libavahi-compat-libdnssd-dev
+sudo apt-get install libavahi-compat-libdnssd-dev screen
 ```
 
 ## Install Homebridge and dependencies
@@ -93,6 +93,15 @@ node-gyp BUILDTYPE=Release rebuild
 ## Proceed as Usual
 
 Now you can simply follow the instructions in the [README](/nfarina/homebridge) to install HomeBridge and start it up.
+
+## Running Homebridge on Boot (/etc/rc.local)
+If you would like your Pi to start up Homebridge automatically on reboot, you need to edit the `/etc/rc.local` file.
+
+Add this line before the `exit 0` line:
+```sh
+su -c "screen -dmS homebridge homebridge" -s /bin/sh pi
+```
+
 
 ## Running Homebridge on Bootup (init.d)
 
