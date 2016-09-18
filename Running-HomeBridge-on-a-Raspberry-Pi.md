@@ -1,6 +1,6 @@
 ## Introduction
 
-Running HomeBridge on a Raspberry Pi is straightforward. These instructions have been tested on a Raspberry Pi 2 with default Raspbian OS installed via NOOBS.
+Running HomeBridge on a Raspberry Pi is straightforward. These instructions have been tested on a Raspberry Pi 2 with default Raspbian OS installed via NOOBS, and a Raspberry Pi 3 with [minimal Raspbian](https://www.raspberrypi.org/downloads/raspbian/).
 
 For help installing an operating system like NOOBS on your Pi, check the [official Raspberry Pi documentation](https://www.raspberrypi.org/help/noobs-setup/).
 
