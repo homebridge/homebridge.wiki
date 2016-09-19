@@ -87,10 +87,9 @@ sudo apt-get install libavahi-compat-libdnssd-dev screen
 ```sh
 sudo npm install -g --unsafe-perm homebridge hap-nodejs node-gyp
 cd /usr/lib/node_modules/homebridge/
-sudo npm install bignum
+sudo npm install --unsafe-perm bignum
 cd mdns
-mdns
-node-gyp BUILDTYPE=Release rebuild
+sudo node-gyp BUILDTYPE=Release rebuild
 ```
 
 ## Proceed as Usual
