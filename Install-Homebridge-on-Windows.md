@@ -14,7 +14,7 @@ All Programs installed with 32BIT except Microsoft Visual Studio and Apple Bonjo
 
 3 - Python 2.7.11 32BIT (https://www.python.org/downloads/)
 
-4 - Open SSL 1.0.2h 32BIT (http://slproweb.com/products/Win32OpenSSL.html)
+4 - Open SSL 1.0.2h 64BIT (http://slproweb.com/products/Win32OpenSSL.html)
 
 5 - Nodejs v5.0.0 32BIT (https://nodejs.org/en/download/releases/)
 
