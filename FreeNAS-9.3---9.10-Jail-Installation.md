@@ -1,5 +1,7 @@
 OK everyone, I believe I have worked out how to get Homebridge installed in a jail in FreeNAS/FreeBSD 9.3. It took a bit of Googling and poking around in things, but you should be able to create a standard jail, log in, and paste the following into a terminal window to get Homebridge installed (I recommend enabling sshd and using putty or another SSH client):
 
+## FreeNAS 9.3
+
     pkg install -y node npm dbus avahi-libdns
     sysrc dbus_enable="YES"
     sysrc avahi_daemon_enable="YES"
@@ -13,11 +15,29 @@ OK everyone, I believe I have worked out how to get Homebridge installed in a ja
     mkdir ~/.homebridge
     cp /usr/local/lib/node_modules/homebridge/config-sample.json ~/.homebridge/config.json
 
+## FreeNAS 9.10
+
+    pkg install -y node npm dbus avahi-libdns gcc
+    sysrc dbus_enable="YES"
+    sysrc avahi_daemon_enable="YES"
+    ln -s /usr/local/include/avahi-compat-libdns_sd/dns_sd.h /usr/include/dns_sd.h
+    npm install bignum
+    npm install -g homebridge
+    npm install -g homebridge-smartthings
+    npm install -g pm2
+    service dbus start
+    service avahi-daemon start
+    pm2 startup
+    sysrc pm2_enable="YES"
+    mkdir ~/.homebridge
+    cp /usr/local/lib/node_modules/homebridge/config-sample.json ~/.homebridge/config.json
+
 You'll have to edit the ~/.homebridge/config.json to work with your particular configuration, but that should be documented fairly well elsewhere in the Wiki. 
 
 Once you have your config.json file built and working, run:
 
     pm2 start homebridge -- -D
+    pm2 save
 
 to start Homebridge and have it run as a daemon. PM2 will automatically start the process at boot-time, so no need for any further hackery in that department. :)
 
