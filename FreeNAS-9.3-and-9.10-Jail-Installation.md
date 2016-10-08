@@ -1,3 +1,6 @@
+_All credit to @axemann for these instructions._
+***
+
 OK everyone, I believe I have worked out how to get Homebridge installed in a jail in FreeNAS/FreeBSD 9.3. It took a bit of Googling and poking around in things, but you should be able to create a standard jail, log in, and paste the following into a terminal window to get Homebridge installed (I recommend enabling sshd and using putty or another SSH client):
 
 ## FreeNAS 9.3
