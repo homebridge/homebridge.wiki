@@ -1,3 +1,23 @@
+
+<!-- toc -->
+
+- [Introduction](#introduction)
+- [Finding your Pi](#finding-your-pi)
+- [Basic setup preperations](#basic-setup-preperations)
+- [Install C++14 (Skip if this part if you are on Raspbian Jessie)](#install-c14-skip-if-this-part-if-you-are-on-raspbian-jessie)
+- [Install Node](#install-node)
+- [Install Avahi and other Dependencies](#install-avahi-and-other-dependencies)
+- [Install Homebridge and dependencies](#install-homebridge-and-dependencies)
+- [Proceed as Usual](#proceed-as-usual)
+- [Running Homebridge on Bootup](#running-homebridge-on-bootup)
+- [Running Homebridge on Bootup (systemd)](#running-homebridge-on-bootup-systemd)
+  * [Configuration](#configuration)
+  * [Notes](#notes)
+- [Running Homebridge on Bootup (init.d)](#running-homebridge-on-bootup-initd)
+- [Running Homebridge on Boot (/etc/rc.local) using Screen](#running-homebridge-on-boot-etcrclocal-using-screen)
+
+<!-- tocstop -->
+
 ## Introduction
 
 Running HomeBridge on a Raspberry Pi is straightforward. These instructions have been tested on a Raspberry Pi 2 with default Raspbian OS installed via NOOBS, and a Raspberry Pi 3 with [Raspbian Jessie Lite](https://www.raspberrypi.org/downloads/raspbian/).
@@ -20,7 +40,7 @@ If you have a different OS installed on your Pi or you can't find it via `pi@ras
 
 Windows does not support `ssh` on the command line, but you can use a free SSH client like [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to connect to your Pi.
 
-## Basic setup
+## Basic setup preperations
 
 Once you're logged into your Pi, you should begin by updating the default system packages (note that these commands may be different if you are not running Raspbian OS).
 
@@ -80,7 +100,7 @@ sudo apt-get install nodejs
 This is required by the `mdns` package in `HAP-NodeJS` library.
 
 ```sh
-sudo apt-get install libavahi-compat-libdnssd-dev screen
+sudo apt-get install libavahi-compat-libdnssd-dev
 ```
 
 ## Install Homebridge and dependencies
@@ -96,13 +116,37 @@ sudo node-gyp BUILDTYPE=Release rebuild
 
 Now you can simply follow the instructions in the [README](/nfarina/homebridge) to install HomeBridge and start it up.
 
-## Running Homebridge on Boot (/etc/rc.local)
-If you would like your Pi to start up Homebridge automatically on reboot, you need to edit the Pi's `/etc/rc.local` file.
+## Running Homebridge on Bootup
 
-Add this line before the `exit 0` line:
-```sh
-su -c "screen -dmS homebridge homebridge" -s /bin/sh pi
+Note that you should first make sure you can successfully run HomeBridge manually as described in the main [README](/nfarina/homebridge)
+
+If you are new to Linux and the Raspberry Pi, it is recommended you read the instructions for all three methods before implementing your chosen method.
+
+## Running Homebridge on Bootup (systemd)
+
+On newer Raspberry Pi and Debian systems (Jessie +), managing of services with `init.d` is (transparently) replaced with `systemd`. If you wish to use `systemd` for running Homebridge on boot, you can find instructions in a Gist under [johannrichard/homebridge](https://gist.github.com/johannrichard/0ad0de1feb6adb9eb61a/). As you can see, the service definition is much shorter than a comparable init.d script.
+
+Download the two files and place `homebridge` under `/etc/default` and `homebridge.service` under `/etc/systemd/system` on your Raspberry Pi.
+
+### Configuration
+In order to use the systemd service as is, the following folders and user have to exists:
+* A system user named `homebridge`. You can easily create this user with `useradd --system homebridge` or choose a different name
+* A directory called `/var/homebridge`, writable by the user created above, and a corresponding `config.json` file in that directory. Homebridge by default looks for its configuration in `/home/<username>/.homebridge`. This is unsuitable for services and the `-U /var/homebridge` flag ensures the config is read from a different place.
+
+Then Enable and run the service (first time) with the following commands:
 ```
+systemctl daemon-reload
+systemctl enable homebridge
+systemctl start homebridge
+```
+You can check the status of the service by calling 
+```
+systemctl status homebridge
+```
+On subsequent reboots, it should start automatically, if not, use the `journalctl -u homebridge` to check the error cause. 
+
+### Notes 
+* The service will restart after 10 seconds if it fails for any reason (or if you kill it for example with `kill -s SIGSEGV <pid>`)
 
 
 ## Running Homebridge on Bootup (init.d)
@@ -157,28 +201,34 @@ To view the running logs, you can `tail` the output log or error log:
 tail -f /var/log/homebridge.log
 tail -f /var/log/homebridge.err
 ```
-## Running Homebridge on Bootup (systemd)
 
-On newer Raspberry Pi and Debian systems, managing of services with `init.d` is (transparently) replaced with `systemd`. If you wish to use `systemd` for running Homebridge on boot, you can find instructions in a Gist under [johannrichard/homebridge](https://gist.github.com/johannrichard/0ad0de1feb6adb9eb61a/). As you can see, the service definition is much shorter than a comparable init.d script.
+## Running Homebridge on Boot (/etc/rc.local) using Screen
 
-Download the two files and place `homebridge` under `/etc/default` and `homebridge.service` under `/etc/systemd/system` on your Raspberry Pi.
+If you would like your Pi to start up HomeBridge automatically in a Screen session on reboot, you need to install Screen and edit the Pi's `/etc/rc.local` file.
 
-### Configuration
-In order to use the systemd service as is, the following folders and user have to exists:
-* A system user named `homebridge`. You can easily create this user with `useradd --system homebridge` or choose a different name
-* A directory called `/var/homebridge`, writable by the user created above, and a corresponding `config.json` file in that directory. Homebridge by default looks for its configuration in `/home/<username>/.homebridge`. This is unsuitable for services and the `-U /var/homebridge` flag ensures the config is read from a different place.
+Install Screen
 
-Then Enable and run the service (first time) with the following commands:
+```sh
+sudo apt-get install screen
 ```
-systemctl daemon-reload
-systemctl enable homebridge
-systemctl start homebridge
-```
-You can check the status of the service by calling 
-```
-systemctl status homebridge
-```
-On subsequent reboots, it should start automatically, if not, use the `journalctl -u homebridge` to check the error cause. 
 
-### Notes 
-* The service will restart after 10 seconds if it fails for any reason (or if you kill it for example with `kill -s SIGSEGV <pid>`)
+Edit `/etc/rc.local`
+
+```sh
+sudo nano /etc/rc.local
+```
+
+Add this line before the `exit 0` line:
+```sh
+su -c "screen -dmS homebridge homebridge" -s /bin/sh pi
+```
+
+Hit Ctrl+X, Y to save and exit.
+
+Using `rc.local` is similar to adding things to your Login items on macOS or putting things in your Startup folder on Windows. The command is run once when you boot the Pi.
+
+The example above will open HomeBridge using Screen. Screen acts like a separate terminal session that is run on the server rather than on your local computer. The advantage of this is that you can disconnect from the server without disrupting whatever was running in the Screen session. Typically when you open a terminal session session from one computer to another, when you exit (or get disconnected) everything running in the session at that time would be stopped (read more here: https://www.rackaid.com/blog/linux-screen-tutorial-and-how-to/).
+
+Unless you are familiar with Screen or have a specific reason for using Screen, it is recommended that you set up HomeBridge as a Service using `systemd` or `init.d`. If running Jessie or above then ideally `systemd` (especially if you are new to Linux)
+
+Whilst it would get HomeBridge running on boot, using Screen does add an extra layer of complexity. Using a Service is considered the "correct" way and has other advantages notably self restarting after a fail.
