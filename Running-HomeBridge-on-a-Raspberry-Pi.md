@@ -1,4 +1,5 @@
 
+
 <!-- toc -->
 
 - [Introduction](#introduction)
@@ -6,6 +7,8 @@
 - [Basic setup preperations](#basic-setup-preperations)
 - [Install C++14 (Skip if this part if you are on Raspbian Jessie)](#install-c14-skip-if-this-part-if-you-are-on-raspbian-jessie)
 - [Install Node](#install-node)
+  * [Node.js manual install](#nodejs-manual-install)
+  * [Node.js package manager (apt-get) install](#nodejs-package-manager-apt-get-install)
 - [Install Avahi and other Dependencies](#install-avahi-and-other-dependencies)
 - [Install Homebridge and dependencies](#install-homebridge-and-dependencies)
 - [Proceed as Usual](#proceed-as-usual)
@@ -85,14 +88,35 @@ gcc version 4.9.2 (Raspbian 4.9.2-10)
 
 ## Install Node
 
-Starting with version 4.0.0, NodeJS now supports ARM-based platforms like Raspberry Pi by default. You can [follow the instructions here](http://blog.wia.io/installing-node-js-v4-0-0-on-a-raspberry-pi/) to get it installed.
+Starting with version 4.0.0, NodeJS now supports ARM-based platforms like Raspberry Pi by default.
+
+You can manually install Node.js or ideally you can add it to your apt-get source list to install and update using the built in package manager.
+
+### Node.js manual install
+
+To manually install Node.js you can follow either of these guides:
+
+* [Installing Node.js v4.0.0 on a Raspberry Pi (All Models)](http://blog.wia.io/installing-node-js-v4-0-0-on-a-raspberry-pi/)
+* [Installing Node.js on a Raspberry Pi 3](http://blog.wia.io/installing-node-js-on-a-raspberry-pi-3)
 
 Following those instructions explicitly will install version 4.0.0. There are many new versions published since then; to install the latest version (or any other version), modify those instructions with the appropriate directory in the [nodejs.org repository](https://nodejs.org/dist/).
 
-You can also install the latest version of Node (6.x.x), with these commands:
+Remember that although there are more recent versions 5 & 6 available, newer doesn't always mean better. Nodejs recommends you install the **latest stable version (4.6.0)**
+
+### Node.js package manager (apt-get) install
+
+To install the recommended stable version (4.6.0) of Node ([as documented on nodejs.org](https://nodejs.org/en/download/package-manager/)) use the following commands:
+
 ```sh
-curl deb.nodesource.com/setup_6.x | sudo bash
-sudo apt-get install nodejs
+curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
+
+You could alternatively install the latest version of Node (6.x.x), with the following commands:
+
+```sh
+curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+sudo apt-get install -y nodejs
 ```
 
 ## Install Avahi and other Dependencies
