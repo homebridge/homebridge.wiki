@@ -4,7 +4,7 @@
 
 - [Introduction](#introduction)
 - [Finding your Pi](#finding-your-pi)
-- [Basic setup preperations](#basic-setup-preperations)
+- [Basic setup preparations](#basic-setup-preparations)
 - [Install C++14 (Skip if this part if you are on Raspbian Jessie)](#install-c14-skip-if-this-part-if-you-are-on-raspbian-jessie)
 - [Install Node](#install-node)
   * [Node.js manual install](#nodejs-manual-install)
@@ -43,7 +43,7 @@ If you have a different OS installed on your Pi or you can't find it via `pi@ras
 
 Windows does not support `ssh` on the command line, but you can use a free SSH client like [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) to connect to your Pi.
 
-## Basic setup preperations
+## Basic setup preparations
 
 Once you're logged into your Pi, you should begin by updating the default system packages (note that these commands may be different if you are not running Raspbian OS).
 
