@@ -130,9 +130,9 @@ sudo apt-get install libavahi-compat-libdnssd-dev
 ## Install Homebridge and dependencies
 ```sh
 sudo npm install -g --unsafe-perm homebridge hap-nodejs node-gyp
-cd /usr/lib/node_modules/homebridge/
+cd /usr/local/lib/node_modules/homebridge/
 sudo npm install --unsafe-perm bignum
-cd /usr/lib/node_modules/hap-nodejs/node_modules/mdns
+cd /usr/local/lib/node_modules/hap-nodejs/node_modules/mdns
 sudo node-gyp BUILDTYPE=Release rebuild
 ```
 
