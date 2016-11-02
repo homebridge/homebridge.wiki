@@ -96,23 +96,14 @@ You can manually install Node.js or ideally you can add it to your apt-get sourc
 
 To manually install Node.js you can follow either of these guides:
 
-* [Installing Node.js v4.0.0 on a Raspberry Pi (All Models)](http://blog.wia.io/installing-node-js-v4-0-0-on-a-raspberry-pi/)
+* [Installing Node.js v4.0.0 on a Raspberry Pi (All Models)](http://blog.wia.io/installing-node-js-v4-0-0-on-a-raspberry-pi/).
 * [Installing Node.js on a Raspberry Pi 3](http://blog.wia.io/installing-node-js-on-a-raspberry-pi-3)
 
-Following those instructions explicitly will install version 4.0.0. There are many new versions published since then; to install the latest version (or any other version), modify those instructions with the appropriate directory in the [nodejs.org repository](https://nodejs.org/dist/).
-
-Remember that although there are more recent versions 5 & 6 available, newer doesn't always mean better. Nodejs recommends you install the **latest stable version (4.6.0)**
+Following those instructions explicitly will install version 4.0.0. There are many new versions published since then; to install the latest version (or any other version, homebridge now requires a minimal nodejs version of v5.10.0), modify those instructions with the appropriate directory in the [nodejs.org repository](https://nodejs.org/dist/).
 
 ### Node.js package manager (apt-get) install
 
-To install the recommended stable version (4.6.0) of Node ([as documented on nodejs.org](https://nodejs.org/en/download/package-manager/)) use the following commands:
-
-```sh
-curl -sL https://deb.nodesource.com/setup_4.x | sudo -E bash -
-sudo apt-get install -y nodejs
-```
-
-You could alternatively install the latest version of Node (6.x.x), with the following commands:
+To install the recommended stable version (6.9.1) of Node ([as documented on nodejs.org](https://nodejs.org/en/download/package-manager/)) use the following commands:
 
 ```sh
 curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
