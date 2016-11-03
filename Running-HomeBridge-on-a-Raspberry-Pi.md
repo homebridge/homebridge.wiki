@@ -118,7 +118,8 @@ This is required by the `mdns` package in `HAP-NodeJS` library.
 sudo apt-get install libavahi-compat-libdnssd-dev
 ```
 
-## Install Homebridge and dependencies (note that `/usr/local/lib` should be replaced with `/usr/lib/` if you installed node using apt-get method above)
+## Install Homebridge and dependencies 
+(note that `/usr/local/lib` should be replaced with `/usr/lib/` if you installed node using apt-get method above)
 ```sh
 sudo npm install -g --unsafe-perm homebridge hap-nodejs node-gyp
 cd /usr/local/lib/node_modules/homebridge/
