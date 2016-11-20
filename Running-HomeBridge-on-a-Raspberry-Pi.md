@@ -247,4 +247,4 @@ The example above will open HomeBridge using Screen. Screen acts like a separate
 
 Unless you are familiar with Screen or have a specific reason for using Screen, it is recommended that you set up HomeBridge as a Service using `systemd` or `init.d`. If running Jessie or above then ideally `systemd` (especially if you are new to Linux)
 
-Whilst it would get HomeBridge running on boot, using Screen does add an extra layer of complexity. Using a Service is considered the "correct" way and has other advantages notably self restarting after a fail.
+Whilst it would get HomeBridge running on boot, using Screen does add an extra layer of complexity. Using a Service is considered the "correct" way and has other advantages notably self restarting after a fail.t
