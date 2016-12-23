@@ -16,7 +16,7 @@ Step 2 create new user:
 Step 3 create new directory and copy config.json and set rights: 
 
 	mkdir /var/homebridge
-	cp ~/.homebridge/config.sjon /var/homebridge
+	cp ~/.homebridge/config.json /var/homebridge
 	chmod -R 0777 /var/homebridge 
 	
 Step 4 Create new start script homebridge in init.d directory:
