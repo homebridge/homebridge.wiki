@@ -2,3 +2,6 @@
 
 Here is a guide on how to control wireless power outlets using HomeBridge
 https://timleland.com/use-siri-to-control-wireless-power-outlets-homebridge/
+
+
+***
