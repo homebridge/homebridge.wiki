@@ -36,6 +36,8 @@
 * Run the following in a terminal to manually stop homebridge background process:
     * `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`
 
+You can log the output of Homebridge to a file, just adapt the `/path/to/logfile.log` in the following snippet to your liking.
+
 Contents of `com.homebridge.server.plist`:
 
     <?xml version="1.0" encoding="UTF-8"?>
@@ -53,6 +55,8 @@ Contents of `com.homebridge.server.plist`:
             <string>/usr/local/bin/homebridge</string>
             <string>-I</string>
         </array>
+        <key>StandardOutPath</key>
+                <string>/path/to/logfile.log</string>
         <key>EnvironmentVariables</key>
         <dict>
                 <key>PATH</key>
