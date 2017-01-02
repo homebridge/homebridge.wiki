@@ -57,6 +57,8 @@ Contents of `com.homebridge.server.plist`:
         </array>
         <key>StandardOutPath</key>
                 <string>/path/to/logfile.log</string>
+        <key>StandardErrorPath</key>
+                <string>/path/to/logfile.log</string>
         <key>EnvironmentVariables</key>
         <dict>
                 <key>PATH</key>
