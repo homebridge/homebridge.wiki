@@ -88,6 +88,11 @@ You should be able to now type:
 gcc version 4.9.2 (Raspbian 4.9.2-10) 
 ```
 
+For OSMC or other stripped down Raspberry OS, you may need to install g++
+```sh
+sudo apt-get install g++
+```
+
 ## Install Node
 
 Starting with version 4.0.0, NodeJS now supports ARM-based platforms like Raspberry Pi by default.
