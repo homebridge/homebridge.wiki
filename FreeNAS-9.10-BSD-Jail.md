@@ -54,10 +54,19 @@ sysrc pm2_enable="YES"
 10. Test homebridge installation.
     - `homebridge`
     - CTRL-C to kill.
-11. Install homebridge plugins.
+11. Install homebridge plugins (example: Nest and Wink).
 ```
-npm install -g homebridge-wink
 npm install -g homebridge-nest
-
-
+npm install -g homebridge-wink
+touch ~/package.json #Workaround for Wink issue.
+```
+12. Retest homebridge installation.
+13. Modify the config.json with your settings.
+    - `vi ~/.homebridge/config.json
+14. Retest homebridge installation.
+15. Once homebridge is working, set it up to always run.
+```
+pm2 start homebridge -- -D
+pm2 save
+```
 
