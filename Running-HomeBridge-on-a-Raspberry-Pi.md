@@ -59,7 +59,7 @@ For OSMC or other stripped down Raspberry OS, you may need to install git and ma
 sudo apt-get install git make
 ```
 
-## Install C++14 (Skip if this part if you are on Raspbian Jessie)
+## Install C++14 (Skip this part if you are on Raspbian Jessie)
 
 If you are running a version of the Raspbian OS based on Debian Wheezy, it comes with a C++ compiler that is too old for some of the packages Homebridge requires. You'll need to [follow these instructions](https://solarianprogrammer.com/2015/01/13/raspberry-pi-raspbian-install-gcc-compile-cpp-14-programs/) to install an updated version of the C++14 compiler.
 
