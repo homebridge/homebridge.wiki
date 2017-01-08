@@ -36,37 +36,35 @@ I went through this process and wanted to share the exact steps for anyone who m
 8. Use putty (or alternative) to SSH into your FreeBSD jail at the configured Static IP <static_ip>.
     - Login to FreeBSD jail with root:passwd.
 9. Install homebridge.
-```
-pkg install -y node npm dbus avahi-libdns gcc git
-sysrc dbus_enable="YES"
-sysrc avahi_daemon_enable="YES"
-ln -s /usr/local/include/avahi-compat-libdns_sd/dns_sd.h /usr/include/dns_sd.h
-npm install bignum
-npm install -g homebridge
-service dbus start
-service avahi-daemon start
-mkdir ~/.homebridge
-cp /usr/local/lib/node_modules/homebridge/config-sample.json ~/.homebridge/config.json
-npm install -g pm2
-pm2 startup
-sysrc pm2_enable="YES"
-```
+
+        pkg install -y node npm dbus avahi-libdns gcc git
+        sysrc dbus_enable="YES"
+        sysrc avahi_daemon_enable="YES"
+        ln -s /usr/local/include/avahi-compat-libdns_sd/dns_sd.h /usr/include/dns_sd.h
+        npm install bignum
+        npm install -g homebridge
+        service dbus start
+        service avahi-daemon start
+        mkdir ~/.homebridge
+        cp /usr/local/lib/node_modules/homebridge/config-sample.json ~/.homebridge/config.json
+        npm install -g pm2
+        pm2 startup
+        sysrc pm2_enable="YES"
 10. Test homebridge installation.
     - `homebridge`
     - CTRL-C to kill.
 11. Install homebridge plugins (example: Nest and Wink).
-```
-npm install -g homebridge-nest
-npm install -g homebridge-wink
-touch ~/package.json #Workaround for Wink issue.
-```
+
+        npm install -g homebridge-nest
+        npm install -g homebridge-wink
+        touch ~/package.json #Workaround for Wink issue.
 12. Retest homebridge installation.
 13. Modify the config.json with your settings.
-    - `vi ~/.homebridge/config.json
+    - `vi ~/.homebridge/config.json`
 14. Retest homebridge installation.
 15. Once homebridge is working, set it up to always run.
-```
-pm2 start homebridge -- -D
-pm2 save
-```
+
+        pm2 start homebridge -- -D
+        pm2 save
+
 
