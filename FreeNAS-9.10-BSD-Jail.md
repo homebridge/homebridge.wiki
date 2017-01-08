@@ -16,7 +16,7 @@ I went through this process and wanted to share the exact steps for anyone who m
    - Jail:
      - Jail Name: Homebridge
      - Template: FreeBSD
-     - IPv4 address: <static_ip>
+     - IPv4 address: \<static_ip\>
      - Autostart: Checked
      - VIMAGE: Checked
      - All other options default (or based on your custom configuration)
@@ -33,7 +33,7 @@ I went through this process and wanted to share the exact steps for anyone who m
 7. Change root password.
     - `passwd`
     - Follow prompts to change root password.
-8. Use putty (or alternative) to SSH into your FreeBSD jail at the configured Static IP <static_ip>.
+8. Use putty (or alternative) to SSH into your FreeBSD jail at the configured Static IP \<static_ip\>.
     - Login to FreeBSD jail with root:passwd.
 9. Install homebridge.
 
