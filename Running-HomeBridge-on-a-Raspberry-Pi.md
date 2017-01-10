@@ -154,7 +154,7 @@ Download the two files and place `homebridge` under `/etc/default` and `homebrid
 ### Configuration
 In order to use the systemd service as is, the following folders and user have to exists:
 * A system user named `homebridge`. You can easily create this user with `useradd --system homebridge` or choose a different name
-* A directory called `/var/homebridge`, writable by the user created above, and a corresponding `config.json` file in that directory. Homebridge by default looks for its configuration in `/home/<username>/.homebridge`. This is unsuitable for services and the `-U /var/homebridge` flag ensures the config is read from a different place.
+* A directory called `/var/lib/homebridge`, writable by the user created above, and a corresponding `config.json` file in that directory. Homebridge by default looks for its configuration in `/home/<username>/.homebridge`. This is unsuitable for services and the `-U /var/lib/homebridge` flag ensures the config is read from a different place.
 
 Then Enable and run the service (first time) with the following commands:
 ```
