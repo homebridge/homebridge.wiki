@@ -16,4 +16,4 @@ Confirmed commands
 </table>
 
 ## Footnotes
-(1) In German, the two questions lead to different results: "How warm is it in room X?" is ansered with just a number, such as "21" (meaning 21°C); whereas "What is the temperature in room X?" results in an answer freely translated to "The thermostat is set to 21 degrees celsius", sounding like it was supposed to be the answer to the question for the TARGET temperatur, however, the temperature given by Siri is always the CURRENT temperature.
+(1) In German, the two questions lead to different results: "How warm is it in room X?" is answered with just a number, such as "21" (meaning 21°C); whereas, "What is the temperature in room X?" results in an answer freely translated to "The thermostat is set to 21 degrees celsius", sounding like it was supposed to be the answer to the question for the TARGET temperature, however, the temperature given by Siri is always the CURRENT temperature.
