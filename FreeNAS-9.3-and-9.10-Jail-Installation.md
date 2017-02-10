@@ -30,7 +30,7 @@ OK everyone, I believe I have worked out how to get Homebridge installed in a ja
     npm install -g pm2
     service dbus start
     service avahi-daemon start
-    pm2 startup
+    pm2 startup rcd
     sysrc pm2_enable="YES"
     mkdir ~/.homebridge
     cp /usr/local/lib/node_modules/homebridge/config-sample.json ~/.homebridge/config.json
