@@ -169,6 +169,7 @@ typedef unsigned __int64 uint64_t;
 5 - Nodejs (C:\Program Files (x86)\nodejs)
 
 6 - Bonjour for Developers (C:\Program Files (x86)\Bonjour SDK)
+* Note the Bonjour SDK installer will ignore requests to install to a different directory and always install to C:\Program Files (x86)\Bonjour SDK.  If you'd like it in a different directory, just move the folder and update the BONJOUR_SDK_HOME Environment Variable to match the new location.
 
 7 - RESTART Computer
 
