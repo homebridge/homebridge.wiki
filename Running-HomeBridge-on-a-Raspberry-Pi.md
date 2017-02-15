@@ -117,7 +117,17 @@ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
-Seems this not working anymore and you need to grab Node binaries for *armv6* from here https://nodejs.org/en/download/
+Seems this not working anymore and you need to grab Node binaries for *armv6* from ([here]
+(https://nodejs.org/en/download/))
+
+Example:
+```sh
+wget https://nodejs.org/dist/v6.9.5/node-v6.9.5-linux-armv6l.tar.xz
+tar xJvf node-v6.9.5-linux-armv6l.tar.xz
+sudo mkdir -p /opt/node
+sudo mv node-v6.9.5-linux-armv6l/* /opt/node/*
+```
+Add to */etc/environment* the string *PATH='/opt/node/bin:$PATH"* and re login.
 
 ## Install Avahi and other Dependencies
 
