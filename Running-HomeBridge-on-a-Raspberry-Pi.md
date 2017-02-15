@@ -9,6 +9,7 @@
 - [Install Node](#install-node)
   * [Node.js manual install](#nodejs-manual-install)
   * [Node.js package manager (apt-get) install](#nodejs-package-manager-apt-get-install)
+  * [Node.js binaries install](#nodejs-binaries-install)
 - [Install Avahi and other Dependencies](#install-avahi-and-other-dependencies)
 - [Install Homebridge and dependencies](#install-homebridge-and-dependencies)
 - [Proceed as Usual](#proceed-as-usual)
@@ -117,7 +118,9 @@ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
-Seems this not working anymore and you need to grab Node binaries for *armv6* from ([here]
+### Node.js binaries install
+
+Seems above not working anymore and you need to grab Node binaries for *armv6* from ([here]
 (https://nodejs.org/en/download/))
 
 Example:
