@@ -142,7 +142,7 @@ sudo apt-get install libavahi-compat-libdnssd-dev
 ```
 
 ## Install Homebridge and dependencies 
-(note that `/usr/local/lib` should be replaced with `/usr/lib/` if you installed node using apt-get method above)
+(note that `/usr/local/lib` should be replaced with `/usr/lib/` if you installed node using apt-get method above or with `/opt/node/lib/` if binary method used)
 ```sh
 sudo npm install -g --unsafe-perm homebridge hap-nodejs node-gyp
 cd /usr/local/lib/node_modules/homebridge/
