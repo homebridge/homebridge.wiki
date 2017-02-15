@@ -117,6 +117,8 @@ curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
+Seems this not working anymore and you need to grab Node binaries for *armv6* from here https://nodejs.org/en/download/
+
 ## Install Avahi and other Dependencies
 
 This is required by the `mdns` package in `HAP-NodeJS` library.
