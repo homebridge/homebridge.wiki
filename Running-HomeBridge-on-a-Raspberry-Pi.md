@@ -128,7 +128,7 @@ Example:
 wget https://nodejs.org/dist/v6.9.5/node-v6.9.5-linux-armv6l.tar.xz
 tar xJvf node-v6.9.5-linux-armv6l.tar.xz
 sudo mkdir -p /opt/node
-sudo mv node-v6.9.5-linux-armv6l/* /opt/node/*
+sudo mv node-v6.9.5-linux-armv6l/* /opt/node/
 sudo update-alternatives --install "/usr/bin/node" "node" "/opt/node/bin/node" 1
 sudo update-alternatives --install "/usr/bin/npm" "npm" "/opt/node/bin/npm" 1
 ```
