@@ -119,8 +119,9 @@ sudo apt-get install -y nodejs
 ```
 
 You can get the latest by doing this:
-'''curl -sL https://deb.nodesource.com/setup_7.x | sudo bash -
-'''
+```sh
+curl -sL https://deb.nodesource.com/setup_7.x | sudo bash -
+```
 
 ### Node.js binaries install
 
