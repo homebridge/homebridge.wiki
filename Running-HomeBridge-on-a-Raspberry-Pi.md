@@ -28,6 +28,8 @@ Running HomeBridge on a Raspberry Pi is straightforward. These instructions have
 
 For help installing an operating system like NOOBS on your Pi, check the [official Raspberry Pi documentation](https://www.raspberrypi.org/help/noobs-setup/).
 
+For a video (in English), check [this](https://youtu.be/_S66mtwNkQo) out.
+
 ## Finding your Pi
 
 After you install the operating system and connect your Pi to your network (and into power), you'll need to locate it so you can `ssh` into it and run some commands.
