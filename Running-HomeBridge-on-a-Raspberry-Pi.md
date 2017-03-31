@@ -155,8 +155,14 @@ This is required by the `mdns` package in `HAP-NodeJS` library.
 sudo apt-get install libavahi-compat-libdnssd-dev
 ```
 
-## Install Homebridge and dependencies 
-(note that `/usr/local/lib` should be replaced with `/usr/lib/` if you installed node using apt-get method above or with `/opt/node/lib/` if binary method used)
+## Proceed as Usual
+
+Now you can simply follow the instructions in the [README](/nfarina/homebridge) to install HomeBridge and start it up.
+
+## Alternate Installation (Untested)
+
+If the "proceed as usual" section above didn't work for you, you might try these instructions which another user posted (but I have not verified because the simple `npm install -g homebridge` worked for me):
+
 ```sh
 sudo npm install -g --unsafe-perm homebridge hap-nodejs node-gyp
 cd /usr/local/lib/node_modules/homebridge/
@@ -165,9 +171,7 @@ cd /usr/local/lib/node_modules/hap-nodejs/node_modules/mdns
 sudo node-gyp BUILDTYPE=Release rebuild
 ```
 
-## Proceed as Usual
-
-Now you can simply follow the instructions in the [README](/nfarina/homebridge) to install HomeBridge and start it up.
+(note that `/usr/local/lib` should be replaced with `/usr/lib/` if you installed node using apt-get method above or with `/opt/node/lib/` if binary method used)
 
 ## Running Homebridge on Bootup
 
