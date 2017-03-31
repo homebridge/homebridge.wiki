@@ -100,34 +100,33 @@ sudo apt-get install g++
 
 Starting with version 4.0.0, NodeJS now supports ARM-based platforms like Raspberry Pi by default.
 
-You can manually install Node.js or ideally you can add it to your apt-get source list to install and update using the built in package manager.
+### Node.js package manager install (Easiest, Preferred)
 
-### Node.js manual install
+If you are running a newish Raspberry Pi with an ARMv7 chip or better, you can install NodeJS using their apt-get repository. [Follow the instructions here](https://nodejs.org/en/download/package-manager/#debian-and-ubuntu-based-linux-distributions).
 
-To manually install Node.js you can follow either of these guides:
-
-* [Installing Node.js v4.0.0 on a Raspberry Pi (All Models)](http://blog.wia.io/installing-node-js-v4-0-0-on-a-raspberry-pi/).
-* [Installing Node.js on a Raspberry Pi 3](http://blog.wia.io/installing-node-js-on-a-raspberry-pi-3)
-
-Following those instructions explicitly will install version 4.0.0. There are many new versions published since then; to install the latest version (or any other version, homebridge now requires a minimal nodejs version of v5.10.0), modify those instructions with the appropriate directory in the [nodejs.org repository](https://nodejs.org/dist/).
-
-### Node.js package manager (apt-get) install
-
-To install the recommended stable version (6.9.1) of Node ([as documented on nodejs.org](https://nodejs.org/en/download/package-manager/)) use the following commands:
-
+Example:
 ```sh
-curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
-You can get the latest by doing this:
+To check what chip your Raspberry Pi has, type:
+
 ```sh
-curl -sL https://deb.nodesource.com/setup_7.x | sudo bash -
+uname -a
 ```
+
+The response will look something like:
+
+```sh
+Linux raspberrypi 4.4.50-v7+ #970 SMP Mon Feb 20 19:18:29 GMT 2017 **armv7l** GNU/Linux
+```
+
+Notice the **armv7l** which indicates that this method will work.
 
 ### Node.js binaries install
 
-Seems above not working anymore and you need to grab Node binaries for *armv6* from ([here]
+If you have an older ARM chip, you can grab Node binaries for *armv6* from ([here]
 (https://nodejs.org/en/download/))
 
 Example:
@@ -139,6 +138,15 @@ sudo mv node-v6.9.5-linux-armv6l/* /opt/node/
 sudo update-alternatives --install "/usr/bin/node" "node" "/opt/node/bin/node" 1
 sudo update-alternatives --install "/usr/bin/npm" "npm" "/opt/node/bin/npm" 1
 ```
+
+### Node.js manual install
+
+To manually install Node.js you can follow either of these guides:
+
+* [Installing Node.js v4.0.0 on a Raspberry Pi (All Models)](http://blog.wia.io/installing-node-js-v4-0-0-on-a-raspberry-pi/).
+* [Installing Node.js on a Raspberry Pi 3](http://blog.wia.io/installing-node-js-on-a-raspberry-pi-3)
+
+Following those instructions explicitly will install version 4.0.0. There are many new versions published since then; to install the latest version (or any other version, homebridge now requires a minimal nodejs version of v5.10.0), modify those instructions with the appropriate directory in the [nodejs.org repository](https://nodejs.org/dist/).
 
 ## Install Avahi and other Dependencies
 
