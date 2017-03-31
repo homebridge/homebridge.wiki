@@ -119,7 +119,7 @@ uname -a
 The response will look something like:
 
 ```sh
-Linux raspberrypi 4.4.50-v7+ #970 SMP Mon Feb 20 19:18:29 GMT 2017 **armv7l** GNU/Linux
+Linux raspberrypi 4.4.50-v7+ 970 SMP Mon Feb 20 19:18:29 GMT 2017 **armv7l** GNU/Linux
 ```
 
 Notice the **armv7l** which indicates that this method will work.
