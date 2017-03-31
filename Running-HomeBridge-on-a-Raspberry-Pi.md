@@ -126,8 +126,7 @@ Notice the **armv7l** which indicates that this method will work.
 
 ### Node.js binaries install
 
-If you have an older ARM chip, you can grab Node binaries for *armv6* from ([here]
-(https://nodejs.org/en/download/))
+If you have an older ARM chip, you can grab Node binaries for *armv6* from [here](https://nodejs.org/en/download/).
 
 Example:
 ```sh
