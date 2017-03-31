@@ -40,7 +40,7 @@ The default "Raspbian" OS will automatically broadcast its presence on your netw
 ssh pi@raspberrypi.local
 ```
 
-> SSH disabled by default; can be enabled by creating a file with name "ssh" in boot partition
+> Note that in SSH is disabled by default in recent version of Raspbian; [see this page for instructions to re-enable it](https://www.raspberrypi.org/blog/a-security-update-for-raspbian-pixel/).
 
 The default username for Raspbian is `pi` and the password is `raspberry`.
 
