@@ -163,6 +163,8 @@ Now you can simply follow the instructions in the [README](/nfarina/homebridge) 
 
 If the "proceed as usual" section above didn't work for you, you might try these instructions which another user posted (but I have not verified because the simple `npm install -g homebridge` worked for me):
 
+**Only try these if normal way doesn't work!**
+
 ```sh
 sudo npm install -g --unsafe-perm homebridge hap-nodejs node-gyp
 cd /usr/local/lib/node_modules/homebridge/
