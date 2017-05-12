@@ -18,9 +18,10 @@ Confirmed commands
 
 <tr><td><b>Shutters</b></td><td>Up/Down</td><td></td><td>Öffne/Schließe die Jalousien in <Raum></td><td>Monte/Descend [Nom-du-rideau]</td><td>Abbassa/Alza la tapparella [nome]</td><td></td></tr>
 <tr>
-  <td>Garage door</td>
-  <td>open [name of garage door service]</td>
-  <td>Öffne [Name des Tor-Service]</td>
+  <td><b>Garage door</b></td>
+  <td>Open/close</td>
+  <td>open/close [name of garage door service]</td>
+  <td>Öffne/Schließe [Name des Tor-Service]</td>
 </tr>
 </table>
 
