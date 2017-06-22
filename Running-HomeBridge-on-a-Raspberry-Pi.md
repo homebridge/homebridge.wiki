@@ -183,6 +183,8 @@ If you are new to Linux and the Raspberry Pi, it is recommended you read the ins
 
 ## Running Homebridge on Bootup (systemd)
 
+Follow this [Guide](https://timleland.com/setup-homebridge-to-start-on-bootup/)
+
 On newer Raspberry Pi and Debian systems (Jessie +), managing of services with `init.d` is (transparently) replaced with `systemd`. If you wish to use `systemd` for running Homebridge on boot, you can find instructions in a Gist under [johannrichard/homebridge](https://gist.github.com/johannrichard/0ad0de1feb6adb9eb61a/). As you can see, the service definition is much shorter than a comparable init.d script.
 
 Download the two files and place `homebridge` under `/etc/default` and `homebridge.service` under `/etc/systemd/system` on your Raspberry Pi.
