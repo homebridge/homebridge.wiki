@@ -6,5 +6,5 @@
 
 ***
 
-### Start homebridge on Boot
+### Start Homebridge on Boot
 [Link to Guide](https://timleland.com/setup-homebridge-to-start-on-bootup/)
