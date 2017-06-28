@@ -40,7 +40,7 @@ function SamplePlatform(log, config, api) {
 Dynamic platforms get all their accessories cached. To work with these cached accessories, the platform gets called for each accessory read from the cache on homebridge startup:  
 ### function *YourPlatform*.prototype.configureAccessory(accessory)  
 the parameter accessory is of the type PlatformAccessory
-
+**tbc**
 
 
 ## API
@@ -61,11 +61,13 @@ validates an uuidString and returns *boolean*
 returns an uuidString from a binary buffer representing an UUID
 
 
+**tbc**
+
 
 ## Events
 ### didFinishLaunching
 
-
+**tbc**
 
 
 
