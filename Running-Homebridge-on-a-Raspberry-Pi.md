@@ -24,7 +24,7 @@
 
 ## Introduction
 
-Running HomeBridge on a Raspberry Pi is straightforward. These instructions have been tested on a Raspberry Pi 2 with default Raspbian OS installed via NOOBS, and a Raspberry Pi 3 with [Raspbian Jessie Lite](https://www.raspberrypi.org/downloads/raspbian/).
+Running Homebridge on a Raspberry Pi is straightforward. These instructions have been tested on a Raspberry Pi B+ with Raspbian, a Raspberry Pi 2 with Raspbian, and a Raspberry Pi 3 with [Raspbian Jessie Lite](https://www.raspberrypi.org/downloads/raspbian/).
 
 For help installing an operating system like NOOBS on your Pi, check the [official Raspberry Pi documentation](https://www.raspberrypi.org/help/noobs-setup/).
 
@@ -145,7 +145,7 @@ To manually install Node.js you can follow either of these guides:
 * [Installing Node.js v4.0.0 on a Raspberry Pi (All Models)](http://blog.wia.io/installing-node-js-v4-0-0-on-a-raspberry-pi/).
 * [Installing Node.js on a Raspberry Pi 3](http://blog.wia.io/installing-node-js-on-a-raspberry-pi-3)
 
-Following those instructions explicitly will install version 4.0.0. There are many new versions published since then; to install the latest version (or any other version, homebridge now requires a minimal nodejs version of v5.10.0), modify those instructions with the appropriate directory in the [nodejs.org repository](https://nodejs.org/dist/).
+Following those instructions explicitly will install version 4.0.0. There are many new versions published since then; to install the latest version (or any other version, Homebridge now requires a minimal Node.js version of v5.10.0), modify those instructions with the appropriate directory in the [nodejs.org repository](https://nodejs.org/dist/).
 
 ## Install Avahi and other Dependencies
 
@@ -157,7 +157,7 @@ sudo apt-get install libavahi-compat-libdnssd-dev
 
 ## Proceed as Usual
 
-Now you can simply follow the instructions in the [README](/nfarina/homebridge) to install HomeBridge and start it up.
+Now you can simply follow the instructions in the [README](/nfarina/homebridge) to install Homebridge and start it up.
 
 ## Alternate Installation (Untested)
 
@@ -177,7 +177,7 @@ sudo node-gyp BUILDTYPE=Release rebuild
 
 ## Running Homebridge on Bootup
 
-Note that you should first make sure you can successfully run HomeBridge manually as described in the main [README](/nfarina/homebridge)
+Note that you should first make sure you can successfully run Homebridge manually as described in the main [README](/nfarina/homebridge)
 
 If you are new to Linux and the Raspberry Pi, it is recommended you read the instructions for all three methods before implementing your chosen method.
 
@@ -265,7 +265,7 @@ tail -f /var/log/homebridge.err
 
 ## Running Homebridge on Boot (/etc/rc.local) using Screen
 
-If you would like your Pi to start up HomeBridge automatically in a Screen session on reboot, you need to install Screen and edit the Pi's `/etc/rc.local` file.
+If you would like your Pi to start up Homebridge automatically in a Screen session on reboot, you need to install Screen and edit the Pi's `/etc/rc.local` file.
 
 Install Screen
 
@@ -288,8 +288,8 @@ Hit Ctrl+X, Y to save and exit.
 
 Using `rc.local` is similar to adding things to your Login items on macOS or putting things in your Startup folder on Windows. The command is run once when you boot the Pi.
 
-The example above will open HomeBridge using Screen. Screen acts like a separate terminal session that is run on the server rather than on your local computer. The advantage of this is that you can disconnect from the server without disrupting whatever was running in the Screen session. Typically when you open a terminal session session from one computer to another, when you exit (or get disconnected) everything running in the session at that time would be stopped (read more here: https://www.rackaid.com/blog/linux-screen-tutorial-and-how-to/).
+The example above will open Homebridge using Screen. Screen acts like a separate terminal session that is run on the server rather than on your local computer. The advantage of this is that you can disconnect from the server without disrupting whatever was running in the Screen session. Typically when you open a terminal session session from one computer to another, when you exit (or get disconnected) everything running in the session at that time would be stopped (read more here: https://www.rackaid.com/blog/linux-screen-tutorial-and-how-to/).
 
-Unless you are familiar with Screen or have a specific reason for using Screen, it is recommended that you set up HomeBridge as a Service using `systemd` or `init.d`. If running Jessie or above then ideally `systemd` (especially if you are new to Linux)
+Unless you are familiar with Screen or have a specific reason for using Screen, it is recommended that you set up Homebridge as a Service using `systemd` or `init.d`. If running Jessie or above then ideally `systemd` (especially if you are new to Linux)
 
-Whilst it would get HomeBridge running on boot, using Screen does add an extra layer of complexity. Using a Service is considered the "correct" way and has other advantages notably self restarting after a fail.
+Whilst it would get Homebridge running on boot, using Screen does add an extra layer of complexity. Using a Service is considered the "correct" way and has other advantages notably self restarting after a fail.
