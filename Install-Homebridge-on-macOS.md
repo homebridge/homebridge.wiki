@@ -2,7 +2,7 @@
 
 ## Install Xcode
 
-* go to the Mac App Store and install Xcode
+* Go to the Mac App Store and install Xcode
 
 ## Install Node.js
 
@@ -11,7 +11,7 @@
 
 ## Install Homebridge and any plugins
 
-* Install homebridge globally
+* Install Homebridge globally
     * `sudo npm -g install homebridge`
 
 * Install plugins globally
@@ -30,7 +30,7 @@
 
 * Homebridge will now start automatically at boot and will restart if it crashes. 
 
-* Run the following in a terminal to manually start homebridge background process:
+* Run the following in a terminal to manually start Homebridge background process:
     * `launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist` 
 
 * Run the following in a terminal to manually stop homebridge background process:
@@ -69,11 +69,11 @@ Contents of `com.homebridge.server.plist`:
 
 ## Updating plugins
 
-Periodically, plugins or homebridge may be updated.  To see if there are any updates you can run the following command to see what is available:
+Periodically, Homebridge/plugins may be updated. To see if there are any updates you can run the following command to see what is available:
 
 `npm -g outdated`
 
-To update a particular plugin or homebridge itself, run:
+To update a particular plugin or Homebridge itself, run:
 
 `sudo npm -g update [homebridge | name-of-plugin]`
 
