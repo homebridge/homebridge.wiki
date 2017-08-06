@@ -1,3 +1,4 @@
+```
 {
 	"bridge": {
 		"name": "Homebridge",
@@ -15,4 +16,4 @@
 		"platforms": []
 	}
 }
-
+```
