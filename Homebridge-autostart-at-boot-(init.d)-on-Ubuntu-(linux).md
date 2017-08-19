@@ -24,7 +24,7 @@ Step 4 Create new start script homebridge in init.d directory:
 	vi /etc/init.d/homebridge
 
 ---> paste default script from here: [https://raw.githubusercontent.com/fhd/init-script-template/master/template](https://raw.githubusercontent.com/fhd/init-script-template/master/template)
----> modify the dir,cmd and user so the homebridge file looks like:
+---> modify the dir,cmd and user so the homebridge file looks like (note: running on HA Hassbian line 13 of this code was cmd="DEBUG=* /usr/local/bin/homebridge -U /var/homebridge":
 	
 	#!/bin/sh
 	### BEGIN INIT INFO
