@@ -4,7 +4,7 @@
 
 * Go to the Mac App Store and install Xcode
      * go to xcode-open developer tool-more developer tool
-     * download command line tools according to your system version and reboot（cannot install homebridge without it on macos serria）
+     * download command line tools according to your system version and reboot（**cannot install homebridge without it on macos serria**）
 
 ## Install Node.js
 
