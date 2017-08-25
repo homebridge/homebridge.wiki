@@ -3,8 +3,8 @@
 ## Install Xcode
 
 * Go to the Mac App Store and install Xcode
-   *go to xcode-open developer tool-more developer tool
-    *download command line tools according to your system version
+     * go to xcode-open developer tool-more developer tool
+     * download command line tools according to your system version
 
 ## Install Node.js
 
