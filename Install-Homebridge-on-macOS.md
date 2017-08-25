@@ -3,7 +3,7 @@
 ## Install Xcode
 
 * Go to the Mac App Store and install Xcode
-     * （**If you cannot install homebgrdge after xcode and node.JS，look at this tip** ） go to xcode-open developer tool-more developer tool & download command line tools according to your system version and reboot
+    
 
 ## Install Node.js
 
@@ -17,6 +17,12 @@
 
 * Install plugins globally
     * `sudo npm -g install [name of plugin]`
+
+
+ * （**If you cannot install homebgrdge after xcode and node.JS，look at this tip** ）
+         after install xcode and nodejs ,cannot install homebridge ，Terminal error like
+"ERR! node-gyp rebuild","Failed at the mdns@2.3.3 install script."
+    *  open xcode and go to "xcode"-"open developer tool"-"more developer tool" & download "command line tools" according to your system version and reboot
 
 * Create and edit the Homebridge configuration file `~/.homebridge/config.json`
     * Please refer to the [Homebridge Readme](https://github.com/nfarina/homebridge) and individual plugin instructions on creating the `config.json` file
