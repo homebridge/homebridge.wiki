@@ -1,4 +1,4 @@
-Adapted from https://github.com/nfarina/homebridge/wiki/FreeNAS-9.3-and-9.10-Jail-Installation and https://github.com/nfarina/homebridge/wiki/FreeNAS-9.10-BSD-Jail
+Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](https://github.com/nfarina/homebridge/wiki/FreeNAS-9.3-and-9.10-Jail-Installation) and [FreeNAS 9.10 BSD Jail](https://github.com/nfarina/homebridge/wiki/FreeNAS-9.10-BSD-Jail).
 
 1. Create a jail
 
