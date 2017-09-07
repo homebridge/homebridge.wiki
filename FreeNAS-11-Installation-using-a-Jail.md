@@ -15,12 +15,12 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](https://github.com/nfarina
 	- SSH into your FreeNas Box
 	
 	```shell
-	$ ssh root@192.168.0.100
+	ssh root@192.168.0.100
 	```
 	
 	- Lookup the jail id of the HomeBridge jail
 	
-	```shell
+	```console
 	$ jls
 	   JID  IP Address      Hostname                      Path
 	    17  192.168.0.151   homebridge                    /mnt/Jails/homebridge
@@ -28,33 +28,33 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](https://github.com/nfarina
 
 3. Login to that jail (optionally specifying a shell)
 
-	```shell
+	```console
 	$ jexec 17 csh
 	root@homebridge$ 
 	```
 	
 4. Update any packages in that shell (optional, but good practice)
 
-	```shell
+	```console
 	pkg update && pkg upgrade
 	```
 
 5. Install and activate system dependencies
 
-	```shell
-	$ pkg install -y node npm dbus avahi-libdns gcc
-	$ sysrc dbus_enable="YES"
-	$ sysrc avahi_daemon_enable="YES"
-	$ ln -s /usr/local/include/avahi-compat-libdns_sd/dns_sd.h /usr/include/dns_sd.h
-	$ service dbus start
-	$ service avahi-daemon start
+	```console
+	pkg install -y node npm dbus avahi-libdns gcc
+	sysrc dbus_enable="YES"
+	sysrc avahi_daemon_enable="YES"
+	ln -s /usr/local/include/avahi-compat-libdns_sd/dns_sd.h /usr/include/dns_sd.h
+	service dbus start
+	service avahi-daemon start
 	```
 
 6. Install homebridge itself
 
 	Note the `--unsafe-perm`, which allows access to `/usr/local/lib/node_modules/homebridge/node_modules/mdns/.node-gyp`
 
-	```
+	```console
 	npm install -g --unsafe-perm homebridge
 	mkdir ~/.homebridge
 	cp /usr/local/lib/node_modules/homebridge/config-sample.json ~/.homebridge/config.json
@@ -66,19 +66,19 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](https://github.com/nfarina
 	
 	 For example:
 	
-	 ```shell
+	 ```console
 	 npm install -g homebridge-nest
 	 ```
 
 8. Modify the config.json with your settings.
 
-	```
+	```console
 	nano ~/.homebridge/config.json
 	```
 
 9. Test it's working by running it manually
 	
-	```shell
+	```console
 	$ homebridge
 	No plugins found. See the README for information on installing plugins.
 	Loaded config.json with 1 accessories and 1 platforms.
@@ -90,7 +90,7 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](https://github.com/nfarina
 
 10. (Optional) Install a process manager to keep homebridge running (and started on jail boot)
 	
-	```
+	```console
 	npm install -g pm2
 	pm2 startup rcd
 	sysrc pm2_enable="YES"
@@ -98,7 +98,7 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](https://github.com/nfarina
 
 11. (Optional) Once homebridge is working, set it up to always run using pm2
 
-	```
+	```console
 	pm2 start homebridge -- -D
 	pm2 save
 	```
