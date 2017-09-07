@@ -4,11 +4,11 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](https://github.com/nfarina
 
 	- Jails > Add Jail
 	- Jail:
-	 - Jail Name: Homebridge
-	 - Template: ---
-	 - IPv4 address: <static_ip>
-	 - Autostart: Yes
-	 - VIMAGE: Yes
+		- Jail Name: Homebridge
+		- Template: ---
+		- IPv4 address: <static_ip>
+		- Autostart: Yes
+		- VIMAGE: Yes
 	
 2. Open a Shell to the Jail
 
