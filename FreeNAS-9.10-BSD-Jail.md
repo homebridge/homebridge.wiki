@@ -53,6 +53,8 @@ I went through this process and wanted to share the exact steps for anyone who m
 
 10. Test homebridge installation.
     - `homebridge`
+     >Then there may be some error in the CLI (e.g. Platform error),don't  worry ,just modify you configuration file  `~/.homebridge/config.json` ,this usually because you don't install any device module but the "hue" light had been wrote in the config.json.
+
     - CTRL-C to kill.
 11. Install homebridge plugins (example: Nest and Wink).
 
@@ -67,4 +69,3 @@ I went through this process and wanted to share the exact steps for anyone who m
 
         pm2 start homebridge -- -D
         pm2 save
-
