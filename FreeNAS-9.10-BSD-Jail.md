@@ -42,14 +42,15 @@ I went through this process and wanted to share the exact steps for anyone who m
         sysrc avahi_daemon_enable="YES"
         ln -s /usr/local/include/avahi-compat-libdns_sd/dns_sd.h /usr/include/dns_sd.h
         npm install bignum
-        npm install -g homebridge
+        npm install -g homebridge --unsafe-perm=true --allow-root
         service dbus start
         service avahi-daemon start
         mkdir ~/.homebridge
         cp /usr/local/lib/node_modules/homebridge/config-sample.json ~/.homebridge/config.json
-        npm install -g pm2
-        pm2 startup
+        npm install -g pm2  --unsafe-perm=true --allow-root
+        pm2 startup rcd
         sysrc pm2_enable="YES"
+
 10. Test homebridge installation.
     - `homebridge`
     - CTRL-C to kill.
@@ -66,5 +67,4 @@ I went through this process and wanted to share the exact steps for anyone who m
 
         pm2 start homebridge -- -D
         pm2 save
-
 
