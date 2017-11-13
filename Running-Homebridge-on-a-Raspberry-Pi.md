@@ -106,7 +106,7 @@ If you are running a newish Raspberry Pi with an ARMv7 chip or better, you can i
 
 Example:
 ```sh
-curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
