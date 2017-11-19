@@ -35,6 +35,12 @@
 * Create a launchd plist file for Homebridge in `~/Library/LaunchAgents`
     * Example name `com.homebridge.server.plist`
 
+* Permissions must be correct on ~/Launchagents/ folder and the ~/Launchagents/com.homebridge.server.plist file. Replace username with your username for the following four commands.
+    * `sudo chown username ~/Launchagents/`
+    * `sudo chown username ~/Launchagents/com.homebridge.server.plist`
+    * `chmod ~/Launchagents/`
+    * `chmod 600 ~/Launchagents/com.homebridge.server.plist`
+
 * Homebridge will now start automatically at boot and will restart if it crashes. 
 
 * Run the following in a terminal to manually start Homebridge background process:
@@ -45,35 +51,36 @@
 
 You can log the output of Homebridge to a file, just adapt the `/path/to/logfile.log` in the following snippet to your liking.
 
-Contents of `com.homebridge.server.plist`:
-
+Contents of `com.homebridge.server.plist` (Replace username with your username in the plist):
+'''
     <?xml version="1.0" encoding="UTF-8"?>
     <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
     <plist version="1.0">
     <dict>
         <key>RunAtLoad</key>
-        <true/>
+            <true/>
         <key>KeepAlive</key>
-        <true/>
+            <true/>
         <key>Label</key>
-        <string>com.homebridge.server</string>
+            <string>com.homebridge.server</string>
         <key>ProgramArguments</key>
-        <array>
-            <string>/usr/local/bin/homebridge</string>
-            <string>-I</string>
-        </array>
+            <array>
+                 <string>/usr/local/bin/homebridge</string>
+                 <string>-I</string>
+            </array>
         <key>StandardOutPath</key>
-                <string>/path/to/logfile.log</string>
+            <string>/Users/username/.homebridge/logfile.log</string>
         <key>StandardErrorPath</key>
-                <string>/path/to/logfile.log</string>
+            <string>/Users/username/.homebridge/logfile.log</string>
         <key>EnvironmentVariables</key>
-        <dict>
-                <key>PATH</key>
-                <string>/usr/local/bin/:$PATH</string>
-        </dict>
+            <dict>
+            <key>PATH</key>
+                <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+            <key>HOME</key>
+                <string>/Users/username</string>
     </dict>
     </plist>
-
+'''
 ## Updating plugins
 
 Periodically, Homebridge/plugins may be updated. To see if there are any updates you can run the following command to see what is available:
