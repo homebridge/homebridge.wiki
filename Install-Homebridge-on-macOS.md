@@ -33,13 +33,14 @@
 ## How to automatically start Homebridge with `launchd`
 
 * Create a launchd plist file for Homebridge in `~/Library/LaunchAgents`
-    * Example name `com.homebridge.server.plist`
+    * Example: `touch ~/LaunchAgents/com.homebridge.server.plist`
+    * Contents of file in section below
 
-* Permissions must be correct on ~/Launchagents/ folder and the ~/Launchagents/com.homebridge.server.plist file. Replace username with your username for the following four commands.
-    * `sudo chown username ~/Launchagents/`
-    * `sudo chown username ~/Launchagents/com.homebridge.server.plist`
-    * `chmod ~/Launchagents/`
-    * `chmod 600 ~/Launchagents/com.homebridge.server.plist`
+* Permissions must be correct on ~/LaunchAgents/ folder and the ~/Launchagents/com.homebridge.server.plist file. Replace username with your username for the following four commands.
+    * `sudo chown username ~/LaunchAgents/`
+    * `sudo chown username ~/LaunchAgents/com.homebridge.server.plist`
+    * `chmod ~/LaunchAgents/`
+    * `chmod 600 ~/LaunchAgents/com.homebridge.server.plist`
 
 * Homebridge will now start automatically at boot and will restart if it crashes. 
 
@@ -49,9 +50,10 @@
 * Run the following in a terminal to manually stop homebridge background process:
     * `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`
 
-You can log the output of Homebridge to a file, just adapt the `/Users/username/.homebridge/logfile.log` in the following snippet to your liking. Ensure the full paths are always used.
+* You can log the output of Homebridge to a file, just adapt the `/Users/username/.homebridge/logfile.log` in the following snippet to your liking. Ensure the full paths are always used.
 
-Contents of `com.homebridge.server.plist` (Replace username with your username in the plist):
+## Contents of `~/LaunchAgents/com.homebridge.server.plist`
+(Replace username with your username in the plist):
 
     <?xml version="1.0" encoding="UTF-8"?>
     <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
