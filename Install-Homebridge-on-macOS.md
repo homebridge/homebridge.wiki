@@ -49,37 +49,37 @@
 * Run the following in a terminal to manually stop homebridge background process:
     * `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`
 
-You can log the output of Homebridge to a file, just adapt the `/path/to/logfile.log` in the following snippet to your liking.
+You can log the output of Homebridge to a file, just adapt the `/Users/username/.homebridge/logfile.log` in the following snippet to your liking. Ensure the full paths are always used.
 
 Contents of `com.homebridge.server.plist` (Replace username with your username in the plist):
 
-`    <?xml version="1.0" encoding="UTF-8"?>`
-    `<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">`
-    `<plist version="1.0">`
-    `<dict>`
-        `<key>RunAtLoad</key>`
-            `<true/>`
-        `<key>KeepAlive</key>`
-            `<true/>`
-        `<key>Label</key>`
-            `<string>com.homebridge.server</string>`
-        `<key>ProgramArguments</key>`
-            `<array>`
-                 `<string>/usr/local/bin/homebridge</string>`
-                 `<string>-I</string>`
-            `</array>`
-        `<key>StandardOutPath</key>`
-            `<string>/Users/username/.homebridge/logfile.log</string>`
-        `<key>StandardErrorPath</key>`
-            `<string>/Users/username/.homebridge/logfile.log</string>`
-        `<key>EnvironmentVariables</key>`
-            `<dict>`
-            `<key>PATH</key>`
-                `<string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>`
-            `<key>HOME</key>`
-                `<string>/Users/username</string>`
-    `</dict>`
-    `</plist>`
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+    <plist version="1.0">
+    <dict>
+        <key>RunAtLoad</key>
+            <true/>
+        <key>KeepAlive</key>
+            <true/>
+        <key>Label</key>
+            <string>com.homebridge.server</string>
+        <key>ProgramArguments</key>
+            <array>
+                 <string>/usr/local/bin/homebridge</string>
+                 <string>-I</string>
+            </array>
+        <key>StandardOutPath</key>
+            <string>/Users/username/.homebridge/logfile.log</string>
+        <key>StandardErrorPath</key>
+            <string>/Users/username/.homebridge/logfile.log</string>
+        <key>EnvironmentVariables</key>
+            <dict>
+            <key>PATH</key>
+                <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+            <key>HOME</key>
+                <string>/Users/username</string>
+            </dict>
+    </plist>
 
 ## Updating plugins
 
