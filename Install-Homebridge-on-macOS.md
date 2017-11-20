@@ -81,6 +81,7 @@
             <key>HOME</key>
                 <string>/Users/username</string>
             </dict>
+    </dict>
     </plist>
 
 ## Updating plugins
