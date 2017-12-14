@@ -1,4 +1,4 @@
-# Information: Work in progress
+**Note:**
 This document is a work in progress, and users are encouraged to improve and update.
 
 # Installation and configuration steps
