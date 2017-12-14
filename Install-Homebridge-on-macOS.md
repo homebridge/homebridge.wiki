@@ -39,7 +39,7 @@ In addition to completing the steps above, you will need to add `--unsafe-perm` 
 
 For the avoidance of doubt, you should use the following command for installation:
 
-`sudo npm -g install homebridge `--unsafe-perm`
+`sudo npm -g install homebridge --unsafe-perm`
 
 For more information, see [https://github.com/nfarina/homebridge/issues/1628](https://github.com/nfarina/homebridge/issues/1628).
 
