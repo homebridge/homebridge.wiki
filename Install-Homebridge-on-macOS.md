@@ -1,48 +1,76 @@
-# Work in Progress
+# Information: Work in progress
+This document is a work in progress, and users are encouraged to improve and update.
 
-## Install Xcode
+# Installation and configuration steps
+## 1) Install Xcode
 
-* Go to the Mac App Store and install Xcode
+1. Open the App Store on your macOS device, and [install XCode](https://itunes.apple.com/au/app/xcode/id497799835?mt=12).
+2. Open Xcode once, then quit the application.
     
+## 2) Install Node.js
 
-## Install Node.js
+Download and install Nodejs (https://nodejs.org/en/download/). Note: Both LTS and Stable releases should work.
 
-* Download and install Nodejs (https://nodejs.org/en/download/)
-    * LTS and Stable releases should both work
+## 3) Install Homebridge
 
-## Install Homebridge and any plugins
+Open terminal, and run the following command to install Homebridge globally:
 
-* Install Homebridge globally
-    * `sudo npm -g install homebridge`
+`sudo npm -g install homebridge`
 
-* Install plugins globally
-    * `sudo npm -g install [name of plugin]`
+### Installation errors
 
+**MDNS install script error**
 
- * （**If you cannot install homebgrdge after xcode and node.JS，look at this tip** ）
-         after install xcode and nodejs ,cannot install homebridge ，Terminal error like
-"ERR! node-gyp rebuild","Failed at the mdns@2.3.3 install script."
-    *  open xcode and go to "xcode"-"open developer tool"-"more developer tool" & download "command line tools" according to your system version and reboot
+After installing both xcode and nodejs, you may receive the following error message when using the above nom install command:
 
-* Create and edit the Homebridge configuration file `~/.homebridge/config.json`
-    * Please refer to the [Homebridge Readme](https://github.com/nfarina/homebridge) and individual plugin instructions on creating the `config.json` file
+`ERR! node-gyp rebuild","Failed at the mdns@2.3.3 install script.`
 
-* Run Homebridge from terminal to make sure everything is set up correctly
-    * `homebridge`
+To correct this error:
+1. Open Xcode.
+2. From the Xcode menu, navigate to Open developer tool > More developer tools
+3. Login to the Apple Developer website with your Apple ID.
+4. Once logged in, download and install the Xcode command line tools for your macOS version.
+5. Reboot.
 
-## How to automatically start Homebridge with `launchd`
+## 4) Install Homebridge plugins
 
-* Create a launchd plist file for Homebridge in `~/Library/LaunchAgents`
+Install the relevant Homebridge plugins globally, using the following terminal command:
+
+`sudo npm -g install [name of plugin]`
+
+To find a list of available plugins, and the information needed for each within the `config.json` file, go to:
+[https://www.npmjs.com/search?q=homebridge](https://www.npmjs.com/search?q=homebridge)
+
+## 5) Create the config file
+Create and edit your Homebridge configuration file `~/.homebridge/config.json`.
+
+Refer to the [Homebridge Readme](https://github.com/nfarina/homebridge) for instructions on where this file should be located, how to edit it.
+
+An example file can be found at `config-sample.json`.
+
+# Running Homebridge
+
+## Run Homebridge for the first time
+
+From terminal, run the following command to make sure everything is set up correctly:
+
+`homebridge`
+
+If Homebridge runs successfully, you should be able to pair it using the displayed instructions using the Home app on your supported iOS device.
+
+## Starting Homebridge automatically with `launchd`
+
+1. Create a launchd plist file for Homebridge in `~/Library/LaunchAgents`
     * Example: `touch ~/Library/LaunchAgents/com.homebridge.server.plist`
     * Contents of file in section below
 
-* Permissions must be correct on ~/Library/LaunchAgents/ folder and the ~/Library/LaunchAgents/com.homebridge.server.plist file. Replace username with your username for the following four commands.
+2. Permissions must be correct on ~/Library/LaunchAgents/ folder and the ~/Library/LaunchAgents/com.homebridge.server.plist file. Replace username with your username for the following four commands.
     * `sudo chown username ~/Library/LaunchAgents/`
     * `sudo chown username ~/Library/LaunchAgents/com.homebridge.server.plist`
     * `chmod ~/Library/LaunchAgents/`
     * `chmod 600 ~/Library/LaunchAgents/com.homebridge.server.plist`
 
-* Homebridge will now start automatically at boot and will restart if it crashes. 
+3. Homebridge will now start automatically at boot and will restart if it crashes. 
 
 * Run the following in a terminal to manually start Homebridge background process:
     * `launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist` 
@@ -50,7 +78,26 @@
 * Run the following in a terminal to manually stop homebridge background process:
     * `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`
 
-* You can log the output of Homebridge to a file, just adapt the `/Users/username/.homebridge/logfile.log` in the following snippet to your liking. Ensure the full paths are always used.
+# Maintenance
+
+## Updating Homebridge and plugins
+
+Periodically, Homebridge and its plugins may be updated. To see if there are any updates you can run the following command to see what is available:
+
+`npm -g outdated`
+
+To update a particular plugin or Homebridge itself, run:
+
+`sudo npm -g update [homebridge | name-of-plugin]`
+
+To force an update, you can re-install it to force the latest version:
+
+`sudo npm -g install [homebridge | name-of-plugin]`
+
+# Troubleshooting
+
+## Logfiles
+You can log the output of Homebridge to a file, just adapt the `/Users/username/.homebridge/logfile.log` in the following snippet to your liking. Ensure the full paths are always used.
 
 ## Contents of `~/Library/LaunchAgents/com.homebridge.server.plist`
 (Replace username with your username in the plist):
@@ -83,17 +130,3 @@
             </dict>
     </dict>
     </plist>
-
-## Updating plugins
-
-Periodically, Homebridge/plugins may be updated. To see if there are any updates you can run the following command to see what is available:
-
-`npm -g outdated`
-
-To update a particular plugin or Homebridge itself, run:
-
-`sudo npm -g update [homebridge | name-of-plugin]`
-
-To force an update, you can re-install it to force the latest version:
-
-`sudo npm -g install [homebridge | name-of-plugin]`
