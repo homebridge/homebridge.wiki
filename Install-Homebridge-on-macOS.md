@@ -71,9 +71,43 @@ If Homebridge runs successfully, you should be able to pair it using the display
 
 ## Starting Homebridge automatically with `launchd`
 
-1. Create a launchd plist file for Homebridge in `~/Library/LaunchAgents`
-    * Example: `touch ~/Library/LaunchAgents/com.homebridge.server.plist`
-    * Contents of file in section below
+1. Create a launchd plist file for Homebridge in `~/Library/LaunchAgents`:
+`touch ~/Library/LaunchAgents/com.homebridge.server.plist`
+
+2. Edit the plist file you just created, adding the following content:
+
+**Note:** Ensure that you update the `username` portion of the path with your username, shown in the String values for the Key StandardOutPath, StandardErrorPath, and HOME.
+
+
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+    <plist version="1.0">
+    <dict>
+        <key>RunAtLoad</key>
+            <true/>
+        <key>KeepAlive</key>
+            <true/>
+        <key>Label</key>
+            <string>com.homebridge.server</string>
+        <key>ProgramArguments</key>
+            <array>
+                 <string>/usr/local/bin/homebridge</string>
+                 <string>-I</string>
+            </array>
+        <key>StandardOutPath</key>
+            <string>/Users/username/.homebridge/logfile.log</string>
+        <key>StandardErrorPath</key>
+            <string>/Users/username/.homebridge/logfile.log</string>
+        <key>EnvironmentVariables</key>
+            <dict>
+            <key>PATH</key>
+                <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+            <key>HOME</key>
+                <string>/Users/username</string>
+            </dict>
+    </dict>
+    </plist>
+
 
 2. Permissions must be correct on ~/Library/LaunchAgents/ folder and the ~/Library/LaunchAgents/com.homebridge.server.plist file. Replace username with your username for the following four commands.
     * `sudo chown username ~/Library/LaunchAgents/`
@@ -109,35 +143,3 @@ To force an update, you can re-install it to force the latest version:
 
 ## Logfiles
 You can log the output of Homebridge to a file, just adapt the `/Users/username/.homebridge/logfile.log` in the following snippet to your liking. Ensure the full paths are always used.
-
-## Contents of `~/Library/LaunchAgents/com.homebridge.server.plist`
-(Replace username with your username in the plist):
-
-    <?xml version="1.0" encoding="UTF-8"?>
-    <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-    <plist version="1.0">
-    <dict>
-        <key>RunAtLoad</key>
-            <true/>
-        <key>KeepAlive</key>
-            <true/>
-        <key>Label</key>
-            <string>com.homebridge.server</string>
-        <key>ProgramArguments</key>
-            <array>
-                 <string>/usr/local/bin/homebridge</string>
-                 <string>-I</string>
-            </array>
-        <key>StandardOutPath</key>
-            <string>/Users/username/.homebridge/logfile.log</string>
-        <key>StandardErrorPath</key>
-            <string>/Users/username/.homebridge/logfile.log</string>
-        <key>EnvironmentVariables</key>
-            <dict>
-            <key>PATH</key>
-                <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
-            <key>HOME</key>
-                <string>/Users/username</string>
-            </dict>
-    </dict>
-    </plist>
