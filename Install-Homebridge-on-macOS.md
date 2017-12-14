@@ -31,6 +31,17 @@ To correct this error:
 3. Login to the Apple Developer website with your Apple ID.
 4. Once logged in, download and install the Xcode command line tools for your macOS version.
 5. Reboot.
+6. With Terminal open, re-run the command to install Homebridge.
+
+**Additional MDNS install script error instructions for High Sierra Users**
+
+In addition to completing the steps above, you will need to add `--unsafe-perm` onto the end of the command line instruction for installing Homebridge, to overcome the MDNS install script error.
+
+For the avoidance of doubt, you should use the following command for installation:
+
+`sudo npm -g install homebridge `--unsafe-perm`
+
+For more information, see [https://github.com/nfarina/homebridge/issues/1628](https://github.com/nfarina/homebridge/issues/1628).
 
 ## 4) Install Homebridge plugins
 
