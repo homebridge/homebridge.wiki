@@ -209,6 +209,7 @@ On subsequent reboots, it should start automatically, if not, use the `journalct
 ### Notes 
 * The service will restart after 10 seconds if it fails for any reason (or if you kill it for example with `kill -s SIGSEGV <pid>`)
 * You might also try the tips in this [Tutorial](https://timleland.com/setup-homebridge-to-start-on-bootup/).
+* To see the homebridge output, call `sudo journalctl -au homebridge`.  Make sure to specify `-n`, or the QR code won't be displayed.
 
 ## Running Homebridge on Bootup (init.d)
 
