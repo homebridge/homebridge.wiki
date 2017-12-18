@@ -163,13 +163,6 @@ To overcome this, using Terminal, run the following command to prevent the compu
 
 `sudo systemsetup -setcomputersleep Never`
 
-# Configuration tips
-
-## Remove need for sudo with NPM commands
-You can remove the need for a specific user to need the `sudo` command when installing NPM's by adding the following line to the User Specification section of your `/etc/sudoers` file:
-
-`username        ALL = NOPASSWD; /usr/local/bin/npm`
-
 # Uninstalling
 
 If you need to uninstall Homebridge, ensure the Homebridge server is first stopped - either by:
