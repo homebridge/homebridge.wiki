@@ -69,7 +69,7 @@ From terminal, run the following command to make sure everything is set up corre
 
 If Homebridge runs successfully, you should be able to pair it using the displayed instructions using the Home app on your supported iOS device.
 
-## Starting Homebridge automatically with `launchd`
+## Starting Homebridge automatically with launchd
 
 1. Create a launchd plist file for Homebridge in `~/Library/LaunchAgents`:
 `touch ~/Library/LaunchAgents/com.homebridge.server.plist`
@@ -141,5 +141,36 @@ To force an update, you can re-install it to force the latest version:
 
 # Troubleshooting
 
-## Logfiles
-You can log the output of Homebridge to a file, just adapt the `/Users/username/.homebridge/logfile.log` in the following snippet to your liking. Ensure the full paths are always used.
+## Creating and viewing logfiles
+If you used launchd to run Homebridge (as described above), then the log files for your Homebridge installation will be available at:
+
+`/Users/username/.homebridge/logfile.log`
+
+**Note:** Replace `username` with the username which Homebridge is running under.
+
+To view the log file, load it using your preferred viewer. From Terminal - you can run the following command to view the log file as it is updated:
+
+`tail -f ~/.homebridge/logfile.log`
+
+# Uninstalling
+
+If you need to uninstall Homebridge, ensure the Homebridge server is first stopped - either by:
+
+1. If started from the terminal window, pressing Command + C to quit the process, OR
+2. If started using launchd, running the following command:
+`launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`
+
+Once Homebridge is stopped, run:
+
+`npm uninstall -g homebridge`
+
+Note: This may not remove configuration files, or logs, and the user may need to remove these manually.
+
+## Removing platforms required for Homebridge
+
+### NPM
+For information on removing NPM, see:
+[https://docs.npmjs.com/misc/removing-npm](https://docs.npmjs.com/misc/removing-npm)
+
+### Node.JS
+You may need to do some research to work out how to uninstall this if you need to.
