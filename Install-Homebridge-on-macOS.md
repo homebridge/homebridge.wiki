@@ -124,7 +124,7 @@ If Homebridge runs successfully, you should be able to pair it using the display
     * `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`
 
 * Combine the two commands in a terminal to restart homebridge background process (Handy if using [homebridge-server](https://www.npmjs.com/package/homebridge-server) or [homebridge-config-ui](https://www.npmjs.com/package/homebridge-config-ui) to manage your Homebridge instance via a web interface):
-    * `launchctl unload ~/Library/LaunchAgents/com.homebridge.plist && launchctl load ~/Library/LaunchAgents/com.homebridge.plist`
+    * `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist && launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist`
 
 # Maintenance
 
