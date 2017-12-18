@@ -123,6 +123,9 @@ If Homebridge runs successfully, you should be able to pair it using the display
 * Run the following in a terminal to manually stop homebridge background process:
     * `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`
 
+* Combine the two commands in a terminal to restart homebridge background process (Handy if using [homebridge-server](https://www.npmjs.com/package/homebridge-server) or [homebridge-config-ui](https://www.npmjs.com/package/homebridge-config-ui) to manage your Homebridge instance via a web interface):
+    * `launchctl unload ~/Library/LaunchAgents/com.homebridge.plist && launchctl load ~/Library/LaunchAgents/com.homebridge.plist`
+
 # Maintenance
 
 ## Updating Homebridge and plugins
@@ -151,6 +154,15 @@ If you used launchd to run Homebridge (as described above), then the log files f
 To view the log file, load it using your preferred viewer. From Terminal - you can run the following command to view the log file as it is updated:
 
 `tail -f ~/.homebridge/logfile.log`
+
+## iOS Home app showing Updating...
+
+Often, you may find that when loading the iOS Home app, the devices exposed using homebridge will show the status of `Updating...` for a long period of time.
+
+To overcome this, using Terminal, run the following command to prevent the computer homebridge is installed on from going to sleep:
+
+`sudo systemsetup -setcomputersleep Never`
+
 
 # Uninstalling
 
