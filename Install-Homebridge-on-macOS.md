@@ -20,6 +20,7 @@ Open terminal, and run the following command to install Homebridge globally:
 ### Installation errors
 
 **homebridge osx user "root" does not have permission to access the dev dir ...**
+
 add tag: --unsafe-perm
 `sudo npm --unsafe-perm -g install homebridge`
 
