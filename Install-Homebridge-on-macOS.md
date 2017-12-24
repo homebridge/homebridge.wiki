@@ -19,6 +19,9 @@ Open terminal, and run the following command to install Homebridge globally:
 
 ### Installation errors
 
+**Do not have root access**
+follow guide here: https://support.apple.com/en-ca/HT204012
+
 **homebridge osx user "root" does not have permission to access the dev dir ...**
 
 add tag: --unsafe-perm
