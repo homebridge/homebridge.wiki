@@ -19,15 +19,6 @@ Open terminal, and run the following command to install Homebridge globally:
 
 ### Installation errors
 
-**Do not have root access**
-
-follow guide here: https://support.apple.com/en-ca/HT204012
-
-**homebridge osx user "root" does not have permission to access the dev dir ...**
-
-add tag: --unsafe-perm
-`sudo npm --unsafe-perm -g install homebridge`
-
 **MDNS install script error**
 
 After installing both xcode and nodejs, you may receive the following error message when using the above nom install command:
@@ -51,6 +42,17 @@ For the avoidance of doubt, you should use the following command for installatio
 `sudo npm -g install homebridge --unsafe-perm`
 
 For more information, see [https://github.com/nfarina/homebridge/issues/1628](https://github.com/nfarina/homebridge/issues/1628).
+
+**If installing as root**
+
+> WARNING: Be aware that enabling and using the root account can be dangerous to your operating system, and may require a full erase and install to undo any changes made as the root user.
+
+> NOTE: Installation of Homebridge as the root user is not needed. You can safely install and run Homebridge as any normal user of the machine, remembering to use `sudo` in any terminal commands to invoke elevated privileges.
+
+By default, macOS does not enable the root account. Follow the instructions in this Apple Knowledgebase article to enable the root user:
+
+[https://support.apple.com/en-ca/HT204012](https://support.apple.com/en-ca/HT204012)
+
 
 ## 4) Install Homebridge plugins
 
