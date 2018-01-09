@@ -15,13 +15,14 @@ Download and install Nodejs (https://nodejs.org/en/download/). Note: Both LTS an
 
 Open terminal, and run the following command to install Homebridge globally:
 
-`sudo npm -g install homebridge`
+    * `sudo npm -g install homebridge`   (macOS Sierra and earlier)
+    * `sudo npm -g install homebridge --unsafe-perm`  (macOS High Sierra)
 
 ### Installation errors
 
 **MDNS install script error**
 
-After installing both xcode and nodejs, you may receive the following error message when using the above nom install command:
+After installing both xcode and nodejs, you may receive the following error message when using the above npm install command:
 
 `ERR! node-gyp rebuild","Failed at the mdns@2.3.3 install script.`
 
@@ -39,7 +40,7 @@ In addition to completing the steps above, you will need to add `--unsafe-perm` 
 
 For the avoidance of doubt, you should use the following command for installation:
 
-`sudo npm -g install homebridge --unsafe-perm`
+    * `sudo npm -g install homebridge --unsafe-perm`
 
 For more information, see [https://github.com/nfarina/homebridge/issues/1628](https://github.com/nfarina/homebridge/issues/1628).
 
@@ -58,7 +59,7 @@ By default, macOS does not enable the root account. Follow the instructions in t
 
 Install the relevant Homebridge plugins globally, using the following terminal command:
 
-`sudo npm -g install [name of plugin]`
+    * `sudo npm -g install [name of plugin]`
 
 To find a list of available plugins, and the information needed for each within the `config.json` file, go to:
 [https://www.npmjs.com/search?q=homebridge](https://www.npmjs.com/search?q=homebridge)
@@ -84,7 +85,7 @@ If Homebridge runs successfully, you should be able to pair it using the display
 
 1. Create a launchd plist file for Homebridge in `~/Library/LaunchAgents`:
 
-`touch ~/Library/LaunchAgents/com.homebridge.server.plist`
+    * `touch ~/Library/LaunchAgents/com.homebridge.server.plist`
 
 2. Edit the plist file you just created, adding the following content:
 
