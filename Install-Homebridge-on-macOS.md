@@ -13,10 +13,12 @@ Download and install Nodejs (https://nodejs.org/en/download/). Note: Both LTS an
 
 ## 3) Install Homebridge
 
-Open terminal, and run the following command to install Homebridge globally:
+* Open terminal, and run the following command to install Homebridge globally:
 
-    * `sudo npm -g install homebridge`         (macOS Sierra and earlier)
-    * `sudo npm -g install homebridge --unsafe-perm`  (macOS High Sierra)
+    * `sudo npm -g install homebridge`                 (macOS Sierra and earlier)
+    * `sudo npm -g install homebridge --unsafe-perm`   (macOS High Sierra)
+
+If installation proceeds without error, go to step 4.
 
 ### Installation errors
 
@@ -34,11 +36,11 @@ To correct this error:
 5. Reboot.
 6. With Terminal open, re-run the command to install Homebridge.
 
-**Additional MDNS install script error instructions for High Sierra Users**
+**MDNS install script error instructions for High Sierra Users**
 
-In addition to completing the steps above, you will need to add `--unsafe-perm` onto the end of the command line instruction for installing Homebridge, to overcome the MDNS install script error.
+In addition to completing the steps above, High Sierra users need to add `--unsafe-perm` onto the end of the command line instruction for installing Homebridge, to overcome the MDNS install script error.
 
-For the avoidance of doubt, you should use the following command for installation:
+* For the avoidance of doubt, High Sierra users must use the following command for installation:
 
     * `sudo npm -g install homebridge --unsafe-perm`
 
@@ -50,14 +52,11 @@ For more information, see [https://github.com/nfarina/homebridge/issues/1628](ht
 
 > NOTE: Installation of Homebridge as the root user is not needed. You can safely install and run Homebridge as any normal user of the machine, remembering to use `sudo` in any terminal commands to invoke elevated privileges.
 
-By default, macOS does not enable the root account. Follow the instructions in this Apple Knowledgebase article to enable the root user:
-
-[https://support.apple.com/en-ca/HT204012](https://support.apple.com/en-ca/HT204012)
-
+By default, macOS does not enable the root account. To enable the root user, see [https://support.apple.com/en-ca/HT204012](https://support.apple.com/en-ca/HT204012).
 
 ## 4) Install Homebridge plugins
 
-Install the relevant Homebridge plugins globally, using the following terminal command:
+* Install the relevant Homebridge plugins globally, using the following terminal command:
 
     * `sudo npm -g install [name of plugin]`
 
