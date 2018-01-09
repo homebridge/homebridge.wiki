@@ -121,10 +121,10 @@ If Homebridge runs successfully, you should be able to pair it using the display
     </plist>
 
 
-3. Permissions must be correct on ~/Library/LaunchAgents/ folder and the ~/Library/LaunchAgents/com.homebridge.server.plist file. Replace username with your username for the following four commands.
-    * `sudo chown username ~/Library/LaunchAgents/`
+3. Permissions must be correct on ~/Library/LaunchAgents folder and the ~/Library/LaunchAgents/com.homebridge.server.plist file. Replace username with your username for the following four commands.
+    * `sudo chown username ~/Library/LaunchAgents`
     * `sudo chown username ~/Library/LaunchAgents/com.homebridge.server.plist`
-    * `chmod 600 ~/Library/LaunchAgents/`
+    * `chmod 600 ~/Library/LaunchAgents`
     * `chmod 600 ~/Library/LaunchAgents/com.homebridge.server.plist`
 
 4. Homebridge will now start automatically at boot and will restart if it crashes. 
