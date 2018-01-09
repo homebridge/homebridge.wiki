@@ -15,7 +15,7 @@ Download and install Nodejs (https://nodejs.org/en/download/). Note: Both LTS an
 
 Open terminal, and run the following command to install Homebridge globally:
 
-    * `sudo npm -g install homebridge`   (macOS Sierra and earlier)
+    * `sudo npm -g install homebridge`         (macOS Sierra and earlier)
     * `sudo npm -g install homebridge --unsafe-perm`  (macOS High Sierra)
 
 ### Installation errors
