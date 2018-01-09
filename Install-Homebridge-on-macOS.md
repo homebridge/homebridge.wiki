@@ -83,6 +83,7 @@ If Homebridge runs successfully, you should be able to pair it using the display
 ## Starting Homebridge automatically with launchd
 
 1. Create a launchd plist file for Homebridge in `~/Library/LaunchAgents`:
+
 `touch ~/Library/LaunchAgents/com.homebridge.server.plist`
 
 2. Edit the plist file you just created, adding the following content:
@@ -123,7 +124,7 @@ If Homebridge runs successfully, you should be able to pair it using the display
 3. Permissions must be correct on ~/Library/LaunchAgents/ folder and the ~/Library/LaunchAgents/com.homebridge.server.plist file. Replace username with your username for the following four commands.
     * `sudo chown username ~/Library/LaunchAgents/`
     * `sudo chown username ~/Library/LaunchAgents/com.homebridge.server.plist`
-    * `chmod ~/Library/LaunchAgents/`
+    * `chmod 600 ~/Library/LaunchAgents/`
     * `chmod 600 ~/Library/LaunchAgents/com.homebridge.server.plist`
 
 4. Homebridge will now start automatically at boot and will restart if it crashes. 
