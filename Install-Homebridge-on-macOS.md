@@ -121,9 +121,9 @@ If Homebridge runs successfully, you should be able to pair it using the display
     </plist>
 
 
-3. Permissions must be correct on ~/Library/LaunchAgents folder and the ~/Library/LaunchAgents/com.homebridge.server.plist file. Replace username with your username for the following four commands.
-    * `sudo chown username ~/Library/LaunchAgents`
-    * `sudo chown username ~/Library/LaunchAgents/com.homebridge.server.plist`
+3. Permissions must be correct on ~/Library/LaunchAgents folder and the ~/Library/LaunchAgents/com.homebridge.server.plist file. 
+    * `sudo chown $(whoami) ~/Library/LaunchAgents`
+    * `sudo chown $(whoami) ~/Library/LaunchAgents/com.homebridge.server.plist`
     * `sudo chmod 700 ~/Library/LaunchAgents`
     * `sudo chmod 600 ~/Library/LaunchAgents/com.homebridge.server.plist`
 
