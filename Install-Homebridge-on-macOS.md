@@ -64,11 +64,18 @@ To find a list of available plugins, and the information needed for each within 
 [https://www.npmjs.com/search?q=homebridge](https://www.npmjs.com/search?q=homebridge)
 
 ## 5) Create the config file
-Create and edit your Homebridge configuration file `~/.homebridge/config.json`.
 
-Refer to the [Homebridge Readme](https://github.com/nfarina/homebridge) for instructions on where this file should be located, how to edit it.
+* Enter the following command: `nano /Users/YourUsername/.homebridge/config.json`
+    * be sure to change the YourUserName to your particular username
+* Paste in the content of the sample [config-sample.json](https://github.com/nfarina/homebridge/blob/master/config-sample.json)
+* Delete the entitreity of line 5 (the port number) to avoid any issues with your particular setup.
+* Modify the username
+* Modify the PIN
+* Type `^X` then `Y` then `ENTER` to save your changes. 
 
-An example file can be found at `config-sample.json`.
+Refer to the [Homebridge Readme](https://github.com/nfarina/homebridge) for additional instructions on where this file should be located and how to edit it.
+
+**Note:** If you've created config.json in the wrong location, the correct location will be displayed when you first run Homebridge (see below).
 
 # Running Homebridge
 
