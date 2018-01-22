@@ -7,16 +7,22 @@ This document is a work in progress, and users are encouraged to improve and upd
 1. Open the App Store on your macOS device, and [install XCode](https://itunes.apple.com/au/app/xcode/id497799835?mt=12).
 2. Open Xcode once, then quit the application.
     
-## 2) Install Node.js
+## 2) Install _homebrew_ — a package manager for macOS — by opening _terminal_ and running the following command:
 
-Download and install Nodejs (https://nodejs.org/en/download/). Note: Both LTS and Stable releases should work.
+`/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
-## 3) Install Homebridge
+## 3) Install Node via homebrew by opening _terminal_ and running the following command:
+
+`brew install node`
+
+**Note:** By installing Node via homebrew, you will not need superuser (sudo) permissions when installing Homebridge and Homebridge plugins. 
+
+## 4) Install Homebridge
 
 * Open terminal, and run the following command to install Homebridge globally:
 
-    * `sudo npm -g install homebridge`                 (macOS Sierra and earlier)
-    * `sudo npm -g install homebridge --unsafe-perm`   (macOS High Sierra)
+    * `npm -g install homebridge`                 (macOS Sierra and earlier)
+    * `npm -g install homebridge --unsafe-perm`   (macOS High Sierra)
 
 If installation proceeds without error, go to step 4.
 
@@ -42,7 +48,7 @@ In addition to completing the steps above, High Sierra users need to add `--unsa
 
 * For the avoidance of doubt, High Sierra users must use the following command for installation:
 
-    * `sudo npm -g install homebridge --unsafe-perm`
+    * `npm -g install homebridge --unsafe-perm`
 
 For more information, see [https://github.com/nfarina/homebridge/issues/1628](https://github.com/nfarina/homebridge/issues/1628).
 
@@ -50,20 +56,20 @@ For more information, see [https://github.com/nfarina/homebridge/issues/1628](ht
 
 > WARNING: Be aware that enabling and using the root account can be dangerous to your operating system, and may require a full erase and install to undo any changes made as the root user.
 
-> NOTE: Installation of Homebridge as the root user is not needed. You can safely install and run Homebridge as any normal user of the machine, remembering to use `sudo` in any terminal commands to invoke elevated privileges.
+> NOTE: Installation of Homebridge as the root user is not needed. You can safely install and run Homebridge as any normal user of the machine. If Node has been installed using homebrew, using `sudo` in any terminal commands to invoke elevated privileges should only be required when adjusting launchd permissions (below).
 
 By default, macOS does not enable the root account. To enable the root user, see [https://support.apple.com/en-ca/HT204012](https://support.apple.com/en-ca/HT204012).
 
-## 4) Install Homebridge plugins
+## 5) Install Homebridge plugins
 
 * Install the relevant Homebridge plugins globally, using the following terminal command:
 
-    * `sudo npm -g install [name of plugin]`
+    * `npm -g install [name of plugin]`
 
 To find a list of available plugins, and the information needed for each within the `config.json` file, go to:
 [https://www.npmjs.com/search?q=homebridge](https://www.npmjs.com/search?q=homebridge)
 
-## 5) Create the config file
+## 6) Create the config file
 
 * Enter the following command: `nano /Users/YourUsername/.homebridge/config.json`
     * be sure to change the YourUserName to your particular username
@@ -91,7 +97,7 @@ If Homebridge runs successfully, you should be able to pair it using the display
 
 1. Create a launchd plist file for Homebridge in `~/Library/LaunchAgents`:
 
-    * `touch ~/Library/LaunchAgents/com.homebridge.server.plist`
+    * `nano ~/Library/LaunchAgents/com.homebridge.server.plist`
 
 2. Edit the plist file you just created, adding the following content:
 
@@ -134,7 +140,7 @@ If Homebridge runs successfully, you should be able to pair it using the display
     * `sudo chmod 700 ~/Library/LaunchAgents`
     * `sudo chmod 600 ~/Library/LaunchAgents/com.homebridge.server.plist`
 
-4. Homebridge will now start automatically at boot and will restart if it crashes. 
+4. Reboot your computer. Homebridge will now start automatically at boot and will restart if it crashes. 
 
 * Run the following in a terminal to manually start Homebridge background process:
     * `launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist` 
