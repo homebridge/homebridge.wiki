@@ -10,7 +10,7 @@ These Windows 64 bit install instructions have been tested with Nodejs v8.9.4 so
 * Leave all the defaults as-is when installing.
 
 ## C.	Install Windows Build Tools
-Right-click the Windows Menu Bar start icon and choose “Windows PowerShell (Admin)”, then execute the command:
+Open a Windows Command Prompt in Administrative mode. To do that, Click on the Windows Menu Bar start icon and start typing "cmd". When you see the application "Command Prompt" appear in the search results, right click on it and choose “Run as Administrator."  Do NOT use Windows PowerShell for this -- for some reason, this step fails if you use PowerShell instead of Command Prompt.
 
      npm install -g windows-build-tools
 Be patient - this one takes a while (about 5 minutes). At times, it will look like nothing is happening or that it may be done installing. If you don’t see the command prompt, just continue to wait. 
@@ -20,12 +20,12 @@ Download Open SSL 1.0.2n 64BIT from: https://slproweb.com/download/Win64jim0588.
 *  You must use the 1.0.x series of OpenSSL and not use the later 1.1.x series. This is because a library file has been renamed in the 1.1.x versions which causes compile errors during the installation of homebridge.
 
 ## E.	Install Homebridge
-Now install homebridge from a command (cmd) shell or Windows PowerShell using the command:
+Now install homebridge from a Windows Command Prompt (again, Run as Administrator as explained in 'C", above) using the command:
      npm install -g homebridge
 You will likely see a lot of compiler warning messages (yellow text) during this installation. They can be ignored.
 
 ## F.	Test Homebridge
-Open a new Windows PowerShel (Admin) and enter the command:
+Open a new Windows Command Prompt (yes, it must be a newly opened one - don't re-use the prompt from 'C' or 'E') and enter the command:
 
      homebridge
 You should see some text displayed and a QR code. If so, HomeBridge installed correctly.
