@@ -1,4 +1,9 @@
-# I. Installing Homebridge on Windows 64-bit
+# I. Installing Homebridge on Windows 10
+
+These instructions were originally written or installing HomeBridge on Windows 10, 64  bit. They should also work for earlier versions of Windows. 
+
+** Update Feb. 26-2018 - The instructions should also work on 32-bit windows. Links for downloadinng 32-bit components have been added.
+
 ## A.	Install Bonjour SDK for Developers
 Download and then install Bonjour for Developers 3.0.0.10 from:  (https://developer.apple.com/bonjour/) then select the “Bonjour SDK for Windows” and then “Bonjour SDK for Windows v3.0” to download.
 * You’ll need to sign up for a free Apple developer account.
@@ -8,6 +13,8 @@ Download and then install Bonjour for Developers 3.0.0.10 from:  (https://develo
 These Windows 64 bit install instructions have been tested with Nodejs v8.9.4 so its recommended that you use that. Earlier version of NodeJS may work but haven’t been tested.
 * Download and then install Nodejs v8.9.4 64BIT from: https://nodejs.org/dist/v8.9.4/node-v8.9.4-x64.msi   
 * Leave all the defaults as-is when installing.
+
+(32-bit: If installing on 32 bit, download: https://nodejs.org/dist/v8.9.4/node-v8.9.4-x86.msi instead.)
 
 ## C.	Install Windows Build Tools
 Open a Windows Command Prompt in Administrative mode. To do that, Click on the Windows Menu Bar start icon and start typing "cmd". When you see the application "Command Prompt" appear in the search results, right click on it and choose “Run as Administrator."  Do NOT use Windows PowerShell for this -- for some reason, this step fails if you use PowerShell instead of Command Prompt.
@@ -19,10 +26,18 @@ Be patient - this one takes a while (about 5 minutes). At times, it will look li
 Download Open SSL 1.0.2n 64BIT from: https://slproweb.com/download/Win64jim0588.OpenSSL-1_0_2n.exe   
 *  You must use the 1.0.x series of OpenSSL and not use the later 1.1.x series. This is because a library file has been renamed in the 1.1.x versions which causes compile errors during the installation of homebridge.
 
+* During installation of OpenSSL, one of the displayed dialog boxes will ask you where you want to copy the OpenSSL DLLs. Choose the option to copy to “The OpenSSL binaries (/bin) directory”
+
+(32-bit: If installing on 32 bit, download: http://slproweb.com/download/Win32OpenSSL-1_0_2n.exe instead.)
+
+
 ## E.	Install Homebridge
-Now install homebridge from a Windows Command Prompt (again, Run as Administrator as explained in 'C", above) using the command:
+You must open a *new" Windows Command Prompt for this step. DO NOT re-use the Windows Command Prompt that you used in Step "C", above. This is because the OpenSLL installation sets certain Windows environmental variables and they won't be recognized until a new Command Prompt is started.
+
+Now install homebridge from a *new* Windows Command Prompt (again, Run as Administrator as explained in 'C", above) using the command:
      npm install -g homebridge
 You will likely see a lot of compiler warning messages (yellow text) during this installation. They can be ignored.
+
 
 ## F.	Test Homebridge
 Open a new Windows Command Prompt (yes, it must be a newly opened one - don't re-use the prompt from 'C' or 'E') and enter the command:
