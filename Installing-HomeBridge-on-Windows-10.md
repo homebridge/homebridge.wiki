@@ -2,6 +2,8 @@
 
 These instructions were originally written or installing HomeBridge on Windows 10, 64  bit. They should also work for earlier versions of Windows. 
 
+Prefer Word or PDF Instructions - A copy of these instructions, along with instructions to automatically start HomeBridge at login, and with inserted screen shots can be found at: https://github.com/jvmahon/homebridge-homeseer/tree/master/docs
+
 ** Update Feb. 26-2018 - The instructions should also work on 32-bit windows. Links for downloadinng 32-bit components have been added.
 
 ## A.	Install Bonjour SDK for Developers
