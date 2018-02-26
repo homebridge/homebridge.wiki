@@ -6,6 +6,8 @@ Prefer Word or PDF Instructions - A copy of these instructions, along with instr
 
 ** Update Feb. 26-2018 - The instructions should also work on 32-bit windows. Links for downloadinng 32-bit components have been added.
 
+You should perform the following steps using the account that you will use to run HomeBridge.  This is because, by default, certain HomeBridge modules are installed in the logged-in user's account at: C:\Users\ _your user name_ \AppData\Roaming\npm\node_modules and will not be accessible from other Windows accounts. I've found it helpful to set up a specific Windows "user" just for the running of HomeBridge (e.g., set up a new user under the login name "HomeBridge" or something like that, and then do the installation when logged in as that user).
+
 ## A.	Install Bonjour SDK for Developers
 Download and then install Bonjour for Developers 3.0.0.10 from:  (https://developer.apple.com/bonjour/) then select the “Bonjour SDK for Windows” and then “Bonjour SDK for Windows v3.0” to download.
 * You’ll need to sign up for a free Apple developer account.
