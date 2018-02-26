@@ -6,6 +6,8 @@ Prefer Word or PDF Instructions - A copy of these instructions, along with instr
 
 ** Update Feb. 26-2018 - The instructions should also work on 32-bit windows. Links for downloadinng 32-bit components have been added.
 
+** There are a number of steps that say to use Windows Command Prompt. Do NOT try to use Windows PowerShell instead. The install will fail if Windows PowerShell is used instead of Command Prompt. **
+
 You should perform the following steps using the account that you will use to run HomeBridge.  This is because, by default, certain HomeBridge modules are installed in the logged-in user's account at: C:\Users\ _your user name_ \AppData\Roaming\npm\node_modules and will not be accessible from other Windows accounts. I've found it helpful to set up a specific Windows "user" just for the running of HomeBridge (e.g., set up a new user under the login name "HomeBridge" or something like that, and then do the installation when logged in as that user).
 
 ## A.	Install Bonjour SDK for Developers
