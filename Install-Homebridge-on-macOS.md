@@ -11,6 +11,7 @@ This document is a work in progress, and users are encouraged to improve and upd
 
 `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
 
+**Note:** If you have issues getting Command Line Tools installed you can resolve it by downloading the package directly. This site has a great guide http://railsapps.github.io/xcode-command-line-tools.html
 ## 3) Install Node via homebrew by opening _terminal_ and running the following command:
 
 `brew install node`
