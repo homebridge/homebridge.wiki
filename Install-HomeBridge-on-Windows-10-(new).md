@@ -47,7 +47,7 @@ Download Open SSL 1.0.2n 64BIT from: https://slproweb.com/download/Win64OpenSSL-
 You must open a *new" Windows Command Prompt for this step. DO NOT re-use the Windows Command Prompt that you used in Step "C", above. This is because the OpenSLL installation sets certain Windows environmental variables and they won't be recognized until a new Command Prompt is started.
 
 Now install homebridge from a *new* Windows Command Prompt (again, Run as Administrator as explained in 'C", above) using the command:
-     npm install -g homebridge
+     **npm install -g homebridge**
 You will likely see a lot of compiler warning messages (yellow text) during this installation. They can be ignored.
 
 
