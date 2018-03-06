@@ -1,12 +1,11 @@
 
 ### **_Updated: 24 Feb. 2018_**
-### A simplified Windows installation procedure can be found at the Wiki page: [[Installing HomeBridge on Windows 10  - 64 Bit]]
+### A simplified Windows installation procedure can be found at the Wiki page: [Installing HomeBridge on Windows 10](https://github.com/nfarina/homebridge/wiki/Installing-HomeBridge-on-Windows-10)
 
 
 ### **_Updated: 09 July 2016_**
 
 ### **- General information:**
-# If installing on Windows 10 - 64 bit, use the updated instructions found at: [[Installing HomeBridge on Windows 10  - 64 Bit]]
 
 This How-to is for Windows 7 & 10 64BIT (Windows 7 & 10 32BIT is untested).
 
