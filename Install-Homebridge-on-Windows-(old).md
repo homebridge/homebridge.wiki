@@ -6,6 +6,9 @@
 
 ***
 
+***
+Created by [PatcherMustermann](https://github.com/PatcherMustermann)
+***
 
 ### **_Updated: 09 July 2016_**
 
