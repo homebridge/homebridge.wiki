@@ -36,7 +36,7 @@ Be patient - this one takes a while (about 5 minutes). At times, it will look li
 
 ## D.	Install OpenSSL 64-bit
 Download Open SSL 1.0.2n 64BIT from: https://slproweb.com/download/Win64OpenSSL-1_0_2n.exe
-*  You must use the 1.0.x series of OpenSSL and not use the later 1.1.x series. This is because a library file has been renamed in the 1.1.x versions which causes compile errors during the installation of homebridge.
+*  You must use the 1.0.x series of OpenSSL and **not use the later 1.1.x series**. This is because a library file has been renamed in the 1.1.x versions which causes compile errors during the installation of homebridge.
 
 * During installation of OpenSSL, one of the displayed dialog boxes will ask you where you want to copy the OpenSSL DLLs. Choose the option to copy to “The OpenSSL binaries (/bin) directory”
 
