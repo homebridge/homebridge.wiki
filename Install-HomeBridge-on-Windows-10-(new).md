@@ -67,7 +67,7 @@ You will now need to create a config.json file for homebridge. By default, this 
 
 Do not use version 1.1 of OpenSSL!! Version 1.1.x of OpenSSL has renamed certain library files and, as a result, it will cause installation failure.  
 
-## B.	Loss of Data Warning c42444 – Conversion from crypto_int64 to unsigned char
+## B.	Loss of Data Warning c4244 – Conversion from crypto_int64 to unsigned char
 During installation of the “ed25519” module (which is automatically installed during the “npm install -g homebridge) stage, you may get numerous compiler warnings along the lines of:
 ..\src\ed25519\sc_muladd.c(367): warning C4244: '=': conversion from 'crypto_int64' to 'unsigned char', possible loss of data [C:\Users\XXXXX\AppData\Roaming\npm\node_modules\ed25519\build\ed25519.vcxproj]
  
