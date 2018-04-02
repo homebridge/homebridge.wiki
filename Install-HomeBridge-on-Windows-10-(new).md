@@ -14,7 +14,7 @@ Prefer Word or PDF Instructions - A copy of these instructions, along with instr
 
 ** There are a number of steps that say to use Windows Command Prompt. **Do NOT try to use Windows PowerShell** instead. The install will fail if Windows PowerShell is used instead of Command Prompt. **
 
-You should perform the following steps using the account that you will use to run HomeBridge.  This is because, by default, certain HomeBridge modules are installed in the logged-in user's account at: C:\Users\ _your user name_ \AppData\Roaming\npm\node_modules and will not be accessible from other Windows accounts. I've found it helpful to set up a specific Windows "user" just for the running of HomeBridge (e.g., set up a new user under the login name "HomeBridge" or something like that, and then do the installation when logged in as that user).
+You should perform the following steps using the account that you will use to run HomeBridge.  This is because, by default, certain HomeBridge modules are installed in the logged-in user's account at: `C:\Users\_your user name_\AppData\Roaming\npm\node_modules` and will not be accessible from other Windows accounts. I've found it helpful to set up a specific Windows "user" just for the running of HomeBridge (e.g., set up a new user under the login name "HomeBridge" or something like that, and then do the installation when logged in as that user).
 
 ## A.	Install Bonjour SDK for Developers
 Download and then install Bonjour for Developers 3.0.0.10 from:  (https://developer.apple.com/bonjour/) then select the “Bonjour SDK for Windows” and then “Bonjour SDK for Windows v3.0” to download.
@@ -29,37 +29,39 @@ These Windows 64 bit install instructions have been tested with Nodejs v8.9.4 so
 (32-bit: If installing on 32 bit, download: https://nodejs.org/dist/v8.9.4/node-v8.9.4-x86.msi instead.)
 
 ## C.	Install Windows Build Tools
-Open a Windows Command Prompt in Administrative mode. To do that, Click on the Windows Menu Bar start icon and start typing "cmd". When you see the application "Command Prompt" appear in the search results, right click on it and choose “Run as Administrator."  Do NOT use Windows PowerShell for this -- for some reason, this step fails if you use PowerShell instead of Command Prompt.
+Open a **Windows Command Prompt in Administrative mode**. To do that, Click on the Windows Menu Bar start icon and start typing "cmd". When you see the application "Command Prompt" appear in the search results, right click on it and choose “Run as Administrator."  Do NOT use Windows PowerShell for this -- for some reason, this step fails if you use PowerShell instead of Command Prompt.
 
      npm install -g windows-build-tools
 Be patient - this one takes a while (about 5 minutes). At times, it will look like nothing is happening or that it may be done installing. If you don’t see the command prompt, just continue to wait. 
 
 ## D.	Install OpenSSL 64-bit
-Download Open SSL 1.0.2n 64BIT from: https://slproweb.com/download/Win64OpenSSL-1_0_2n.exe
+Download Open SSL 1.0.2o 64BIT from: https://slproweb.com/download/Win64OpenSSL-1_0_2o.exe
 *  You must use the 1.0.x series of OpenSSL and **not use the later 1.1.x series**. This is because a library file has been renamed in the 1.1.x versions which causes compile errors during the installation of homebridge.
 
 * During installation of OpenSSL, one of the displayed dialog boxes will ask you where you want to copy the OpenSSL DLLs. Choose the option to copy to “The OpenSSL binaries (/bin) directory”
 
-(32-bit: If installing on 32 bit, download: http://slproweb.com/download/Win32OpenSSL-1_0_2n.exe instead.)
+(32-bit: If installing on 32 bit, download: https://slproweb.com/download/Win32OpenSSL-1_0_2o.exe instead.)
 
 
 ## E.	Install Homebridge
-You must open a *new" Windows Command Prompt for this step. DO NOT re-use the Windows Command Prompt that you used in Step "C", above. This is because the OpenSLL installation sets certain Windows environmental variables and they won't be recognized until a new Command Prompt is started.
+You must open a ***new" Windows Command Prompt in Administrative Mode** for this step. DO NOT re-use the Windows Command Prompt that you used in Step "C", above. This is because the OpenSLL installation sets certain Windows environmental variables and they won't be recognized until a new Command Prompt is started.
 
 Now install homebridge from a *new* Windows Command Prompt (again, Run as Administrator as explained in 'C", above) using the command:
-     **npm install -g homebridge**
+
+     npm install -g homebridge
 You will likely see a lot of compiler warning messages (yellow text) during this installation. They can be ignored.
 
 
 ## F.	Test Homebridge
-Open a new Windows Command Prompt (yes, it must be a newly opened one - don't re-use the prompt from 'C' or 'E') and enter the command:
+Open a **new Windows Command Prompt** (yes, it must be a newly opened one - don't re-use the prompt from 'C' or 'E') and enter the command:
 
      homebridge
 You should see some text displayed and a QR code. If so, HomeBridge installed correctly.
 
 ## G. File Locations
 You will now need to create a config.json file for homebridge. By default, this should be placed in the folder:
-   c:\users\ _[Your Root User Directory]_ \\.homebridge
+
+     %userprofile%\.homebridge
 
 # II.	Advice on Common Problems:
 
