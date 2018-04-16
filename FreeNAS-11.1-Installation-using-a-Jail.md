@@ -15,7 +15,7 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](), [FreeNAS 9.10 BSD Jail]
 	- SSH into your FreeNas Box
 	
 	```shell
-	ssh root@192.168.0.100
+	ssh 
 	```
 	
 	- Lookup the jail id of the HomeBridge jail
@@ -30,7 +30,7 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](), [FreeNAS 9.10 BSD Jail]
 
 	```console
 	$ jexec 17 csh
-	root@homebridge$ 
+	root$ 
 	```
 	
 4. Update any packages in that shell (optional, but good practice)
@@ -58,10 +58,10 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](), [FreeNAS 9.10 BSD Jail]
 
 7. Install homebridge itself
 
-	Note the `--unsafe-perm`, which allows access to `/usr/local/lib/node_modules/homebridge/node_modules/mdns/.node-gyp`
+	Note the `--unsafe-perm`, which allows access to `/usr/local/lib/node_modules/homebridge/node_modules/mdns/.node-gyp`.
         Remember to set python executable location first
 	```console
-        setenv PYTHON /usr/local/bin/python2.7
+   setenv PYTHON /usr/local/bin/python2.7
 	npm install -g --unsafe-perm homebridge
 	mkdir ~/.homebridge
 	cp /usr/local/lib/node_modules/homebridge/config-sample.json ~/.homebridge/config.json
