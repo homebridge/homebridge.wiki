@@ -1,4 +1,4 @@
-Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](https://github.com/nfarina/homebridge/wiki/FreeNAS-9.3-and-9.10-Jail-Installation), [FreeNAS 9.10 BSD Jail](https://github.com/nfarina/homebridge/wiki/FreeNAS-9.10-BSD-Jail) and [FreeNAS 11 Installation using a Jail by Pez Cuckow](https://github.com/nfarina/homebridge/wiki/FreeNAS-11-Installation-using-a-Jail)
+Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](), [FreeNAS 9.10 BSD Jail]() and [FreeNAS 11 Installation using a Jail by Pez Cuckow]()
 
 1. Create a jail
 
@@ -59,8 +59,9 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](https://github.com/nfarina
 7. Install homebridge itself
 
 	Note the `--unsafe-perm`, which allows access to `/usr/local/lib/node_modules/homebridge/node_modules/mdns/.node-gyp`
-
+        Remember to set python executable location first
 	```console
+        setenv PYTHON /usr/local/bin/python2.7
 	npm install -g --unsafe-perm homebridge
 	mkdir ~/.homebridge
 	cp /usr/local/lib/node_modules/homebridge/config-sample.json ~/.homebridge/config.json
@@ -68,7 +69,7 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](https://github.com/nfarina
 
 8. Install homebridge plugins of your choice
 
-	 You can explore all available plugins at the NPM website by [searching for the keyword `homebridge-plugin`](https://www.npmjs.com/search?q=homebridge-plugin). 
+	 You can explore all available plugins at the NPM website by [searching for the keyword `homebridge-plugin`](). 
 	
 	 For example:
 	
