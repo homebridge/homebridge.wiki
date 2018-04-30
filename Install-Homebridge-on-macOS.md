@@ -4,7 +4,7 @@ This document is a work in progress, and users are encouraged to improve and upd
 # Installation and configuration steps
 ## 1) Install Xcode
 
-1. Open the App Store on your macOS device, and [install XCode](https://itunes.apple.com/au/app/xcode/id497799835?mt=12).
+1. Open the App Store on your macOS device, and [install Xcode](https://itunes.apple.com/au/app/xcode/id497799835?mt=12).
 2. Open Xcode once, then quit the application.
     
 ## 2) Install _homebrew_ — a package manager for macOS — by opening _terminal_ and running the following command:
