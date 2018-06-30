@@ -170,6 +170,17 @@ To force an update, you can re-install it to force the latest version:
 
 # Troubleshooting
 
+## You see the error "throw new Error("The requested platform '" + name + "' was not registered by any plugin." on first load
+
+This means that one (or more) of the homebridge platforms or accessories called by your config.json file hasn't been installed.
+
+Check the packages you have installed by running the following command:
+`npm list -g --depth=0`
+
+Compare this against your config.json to ensure all your relevant packages are installed.
+
+Once you've identified the missing package, return to Step 5 above to install the missing package.
+
 ## Creating and viewing logfiles
 If you used launchd to run Homebridge (as described above), then the log files for your Homebridge installation will be available at:
 
