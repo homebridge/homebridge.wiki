@@ -18,7 +18,8 @@
   * [Configuration](#configuration)
   * [Notes](#notes)
 - [Running Homebridge on Bootup (init.d)](#running-homebridge-on-bootup-initd)
-- [Running Homebridge on Boot (/etc/rc.local) using Screen](#running-homebridge-on-boot-etcrclocal-using-screen)
+- [Running Homebridge on Bootup (/etc/rc.local) using Screen](#running-homebridge-on-boot-etcrclocal-using-screen)
+- [Running Homebridge on Bootup using pm2 a node.js process manager](#running-homebridge-on-boot-using-pm2)
 
 <!-- tocstop -->
 
@@ -294,3 +295,24 @@ The example above will open Homebridge using Screen. Screen acts like a separate
 Unless you are familiar with Screen or have a specific reason for using Screen, it is recommended that you set up Homebridge as a Service using `systemd` or `init.d`. If running Jessie or above then ideally `systemd` (especially if you are new to Linux)
 
 Whilst it would get Homebridge running on boot, using Screen does add an extra layer of complexity. Using a Service is considered the "correct" way and has other advantages notably self restarting after a fail.
+
+## Running Homebridge on Boot using pm2 a node.js process manager
+
+This assumes you have installed Homebridge globally via `sudo npm install -g homebridge`.
+
+First install pm2:
+```sh
+npm install -g pm2
+```
+Then:
+```sh
+pm2 startup
+```
+**_Follow the instructions on screen._**
+
+Then add homebridge to pm2:
+```sh
+pm2 start homebridge
+pm2 save
+```
+Homebridge will now run when your Pi reboots.
