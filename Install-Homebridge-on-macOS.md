@@ -25,7 +25,7 @@ This document is a work in progress, and users are encouraged to improve and upd
     * `npm -g install homebridge`                 (macOS Sierra and earlier)
     * `npm -g install homebridge --unsafe-perm`   (macOS High Sierra)
 
-If installation proceeds without error, go to step 4.
+If installation proceeds without error, go to step 5.
 
 ### Installation errors
 
