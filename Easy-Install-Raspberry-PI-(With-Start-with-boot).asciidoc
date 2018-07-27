@@ -1,4 +1,4 @@
-- Base
+- Install
 
 sudo apt-get update 
 
@@ -13,7 +13,7 @@ sudo apt-get install libavahi-compat-libdnssd-dev
 sudo npm install -g --unsafe-perm homebridge
 
 ------------------------------------------------------------------
-- Install Apps 
+- Plugins
 
 sudo npm install -g --unsafe-perm (name of plugin)
 
