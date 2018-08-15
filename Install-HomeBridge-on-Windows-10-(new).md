@@ -35,12 +35,12 @@ Open a **Windows Command Prompt in Administrative mode**. To do that, Click on t
 Be patient - this one takes a while (about 5 minutes). At times, it will look like nothing is happening or that it may be done installing. If you don’t see the command prompt, just continue to wait. 
 
 ## D.	Install OpenSSL 64-bit
-Download Open SSL 1.0.2o 64BIT from: https://slproweb.com/download/Win64OpenSSL-1_0_2o.exe
+Download Open SSL 1.0.2p 64BIT from: https://slproweb.com/download/Win64OpenSSL-1_0_2p.exe
 *  You must use the 1.0.x series of OpenSSL and **not use the later 1.1.x series**. This is because a library file has been renamed in the 1.1.x versions which causes compile errors during the installation of homebridge.
 
 * During installation of OpenSSL, one of the displayed dialog boxes will ask you where you want to copy the OpenSSL DLLs. Choose the option to copy to “The OpenSSL binaries (/bin) directory”
 
-(32-bit: If installing on 32 bit, download: https://slproweb.com/download/Win32OpenSSL-1_0_2o.exe instead.)
+(32-bit: If installing on 32 bit, download: https://slproweb.com/download/Win32OpenSSL-1_0_2p.exe instead.)
 
 
 ## E.	Install Homebridge
