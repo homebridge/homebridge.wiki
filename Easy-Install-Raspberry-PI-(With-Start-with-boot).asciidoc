@@ -1,39 +1,34 @@
-- Install
+## Install
 
-sudo apt-get update 
+`sudo apt-get update`
 
-sudo apt-get upgrade
+`sudo apt-get upgrade`
 
-curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+`sudo apt-get install curl`
 
-sudo apt-get install -y nodejs
+`curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -`
 
-sudo apt-get install libavahi-compat-libdnssd-dev
+`sudo apt-get install -y Node.js`
 
-sudo npm install -g --unsafe-perm homebridge
+`sudo apt-get install libavahi-compat-libdnssd-dev`
 
-------------------------------------------------------------------
-- Plugins
+`sudo npm install -g --unsafe-perm homebridge`
 
-sudo npm install -g --unsafe-perm (name of plugin)
+## Plugins
 
-------------------------------------------------------------------
+`sudo npm install -g --unsafe-perm (name of plugin)`
 
-- Start with boot
+## Start with boot
 
-sudo npm install -g pm2 --unsafe-perm
+`sudo npm install -g pm2 --unsafe-perm`
 
-pm2 startup
+`pm2 startup`
 
-copy the said command
+`pm2 start homebridge` ( `pm2 stop homebridge` to disable or exit )
 
-pm2 start homebridge ( pm2 stop homebridge to disable or exit )
+`pm2 save`
 
-pm2 save
-
-------------------------------------------------------------------
-
-Apps for Windows 
+## Apps for Windows 
 
 Putty  ( SSH )
 
