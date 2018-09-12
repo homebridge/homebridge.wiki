@@ -100,6 +100,8 @@ If Homebridge runs successfully, you should be able to pair it using the display
 
     * `nano ~/Library/LaunchAgents/com.homebridge.server.plist`
 
+**Note:** You can set this to run automatically for all users without having to be logged in to an account by placing this file in `/Library/LaunchDaemons` instead.
+
 2. Edit the plist file you just created, adding the following content:
 
 **Note:** Ensure that you update the `username` portion of the path with your username, shown in the String values for the Key StandardOutPath, StandardErrorPath, and HOME.
