@@ -5,7 +5,7 @@
 - [Introduction](#introduction)
 - [Finding your Pi](#finding-your-pi)
 - [Basic setup preparations](#basic-setup-preparations)
-- [Install C++14 (Skip if this part if you are on Raspbian Jessie)](#install-c14-skip-if-this-part-if-you-are-on-raspbian-jessie)
+- [Install C++14 (Skip this part if you are on Raspbian Jessie)](#install-c14-skip-if-this-part-if-you-are-on-raspbian-jessie)
 - [Install Node](#install-node)
   * [Node.js manual install](#nodejs-manual-install)
   * [Node.js package manager (apt-get) install](#nodejs-package-manager-apt-get-install)
