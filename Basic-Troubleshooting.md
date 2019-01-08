@@ -1,3 +1,4 @@
+# Debug Mode
 To run Homebridge in full debug mode run the following command `DEBUG=* homebridge -D`.    
 
 The first thing you may be asking is "where is my /persist folder to reset the pairing information"? The location is the same on all platforms ~/.homebridge/persist
