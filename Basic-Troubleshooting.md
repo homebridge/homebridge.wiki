@@ -1,4 +1,4 @@
-There does not yet exist a way to do basic troubleshooting. However, we encourage you to isolate your issues into the smallest parts possible and come up with a way to test each issue. 
+There does not yet exist a way to do systematic troubleshooting. However, we encourage you to isolate your issues into the smallest parts possible and come up with a way to test each issue. 
 
 For example, if you have permissions trouble or errors installing npm, solve that problem first by using any error messages to search for solutions. Once that problem is solved, move onto the next problem.
 
