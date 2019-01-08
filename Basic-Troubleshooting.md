@@ -1,9 +1,19 @@
+There does not yet exist a way to do basic troubleshooting. However, we encourage you to isolate your issues into the smallest parts possible and come up with a way to test each issue. 
+
+For example, if you have permissions trouble or errors installing npm, solve that problem first by using any error messages to search for solutions. Once that problem is solved, move onto the next problem.
+
 ## Debug Mode
 To run Homebridge in full debug mode run the following command `DEBUG=* homebridge -D`.    
 
+## Understanding where your files are
+Users running homebridge on Mac OS X may have difficulty locating their homebridge install and logs. This is because homebridge is installed in a _hidden_ folder that begins with a period: `.homebridge`
+
+By default, Mac OS X hides folders and files that start with a "period". To toggle file visibility, open a finder window and use the following shortcut: `cmd-shift .`
+
 The first thing you may be asking is "where is my /persist folder to reset the pairing information"? The location is the same on all platforms ~/.homebridge/persist
 i.e .homebridge in the users home folder.
-Mac OS X hides folders and files that start with a "period" So to delete the file from terminal commandline use the below commands: `cd ~/.homebridge
+
+So to delete the file from terminal commandline use the below commands: `cd ~/.homebridge
 rm -rf persist`. If you prefer using a gui to access the files use `open ~/.homebridge`.
 
 Homebridge logs to two places:
