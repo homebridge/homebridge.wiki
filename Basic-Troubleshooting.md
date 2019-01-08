@@ -5,17 +5,40 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 ## Debug Mode
 To run Homebridge in full debug mode run the following command `DEBUG=* homebridge -D`.    
 
-## Understanding where your files are
+## Validate config.json format
+By far the most common issues new homebridge users run into is formatting their configuration file. Many users will have misplaced comma for example.
+
+To prevent these errors, use an online JSON validator like [JSON Lint](https://jsonlint.com/) or one of the many utilities here: [Google Search: Json Validator](http://bit.ly/2akDXn0)
+
+As a side effect, most utilities format your configuration.
+
+## Understanding where your files are (Mac OS X)
 Users running homebridge on Mac OS X may have difficulty locating their homebridge install and logs. This is because homebridge is installed in a _hidden_ folder that begins with a period: `.homebridge`
 
-By default, Mac OS X hides folders and files that start with a "period". To toggle file visibility, open a finder window and use the following shortcut: `cmd-shift .`
+By default, Mac OS X hides folders and files that start with a "period". To toggle the visibility of these hidden files and folders, open a finder window and use the following shortcut: `cmd-shift .`
 
-The first thing you may be asking is "where is my /persist folder to reset the pairing information"? The location is the same on all platforms ~/.homebridge/persist
-i.e .homebridge in the users home folder.
+Once hidden file/folder visibility is toggled to the _on_ position, navigate to `Users/Your_Username` and the `.homebridge` folder will be visible.
 
-So to delete the file from terminal commandline use the below commands: `cd ~/.homebridge
+## Reset Pairing/Accessories
+Configuring homebridge with platforms and accessories typically requires a lot of trial and error. This applies both to the software setup, and adding accessories to HomeKit. 
+
+If you are stuck, you can reset homebridge/homekit and start again. Here's how:
+1. Delete any homebridge platforms/accessories from your Home app.
+1. Delete/remove any homebridge platforms/accessories from homekit.
+2. Delete all the files in the `.homebridge/persist` and `.homebridge/accessories`. Eg. `cd ~/.homebridge
 rm -rf persist`. If you prefer using a gui to access the files use `open ~/.homebridge`.
+3. Restart your computer/server (advanced users can quit/restart homebridge and any boot processes rather than reboot).
 
+## Home couldn't connect to this accessory
+Once you have homebridge successfully running, you may also get errors in the Home app when adding accessories. One common error occurs after scanning the QR code. While tryin to connect for 20 seconds or so, the following error is displayed: `Home couldn't connect to this accessory`.
+
+This _appears_ to result from some cache issue in the Home app as resetting homebridge (above) does not resolve the issue. This [WiFi trick](https://github.com/nfarina/homebridge/issues/1794) appears to work however:
+1. Reset Pairing/Accessories as described above.
+2. On your iOS device, use the `Forget Network` feature in your WiFi settings.
+3. Rejoin your WiFi network.
+4. Attempt to add the homebridge platforms/accessories as you normally would.
+
+## Examine logs for errors
 Homebridge logs to two places:
 
 1. /var/log/homebridge.log
@@ -30,19 +53,29 @@ tail -f /var/log/homebridge.log
 tail -f /var/log/homebridge.err
 ```
 
-Validate your configuation file online, many issues could be resolved if this step is followed.
-You can find many utilities here: [Google Search: Json Validator](http://bit.ly/2akDXn0)
-As a side effect, most utilites format your configuration.
+## Error - Not a valid username
+This error results from a problem in the config.json file and may look something like this:
 
-Receiving " Error: Not a valid username: DD: 33: 4E: F4: DF: 31 . Must be 6 pairs of colon-separated hexadecimal chars (A-F 0-9), like a MAC address." This issue is rooted in your config.json username as the error state. In this example the issue is the second "D". The correctly formatted version would look like "D3:33:4E:F4:DF:31".   
+```
+Receiving " Error: Not a valid username: DD: 33: 4E: F4: DF: 31 . Must be 6 pairs of colon-separated hexadecimal chars (A-F 0-9), like a MAC address." 
+```
 
-Have you ever received an `Error: listen EADDRINUSE`? Well this error is a Generic TCP/IP message thrown by nodejs apps trying to listen on a port already being listened to.. This is normally caused by a homebridge process running in the background without you realizing it.
+In this example the issue is the second "D". The correctly formatted version would look like "D3:33:4E:F4:DF:31".   
 
-Trying to setup Remote Access and having lots of issues? Click on this [Link](https://support.apple.com/en-us/HT204893) to be directed to Apple's website for the almost all the ways to fix remote access. 
+## Error - EADDRINUSE
+This error is a Generic TCP/IP message thrown by nodejs apps trying to listen on a port already being listened to. This is normally caused by a homebridge process running in the background without you realizing it. If you've set your homebridge install to run when your system starts up, try removing this until your setup/config is complete. 
 
-What app should I use with homekit? Well right now there is a documented discussion with multiple people sharing their opinions which can be found [Here](https://github.com/nfarina/homebridge/issues/520).
+## Remote Access
+Are you trying to setup Remote Access to your homebridge server/computer? You'll need to search for resources specific to remote access to your system (ubuntu, Windows, Apple, etc... 
 
-# Asking for help
+Remote access support for Apple can be found [here](https://support.apple.com/en-us/HT204893).
+
+## Best Homekit app
+Originally (2016) there was some [discussion](https://github.com/nfarina/homebridge/issues/520) about apps to use to manage homekit apps. However, may people are simply using Apple's native Home app. This is the best choice for beginners.
+
+Alternatives to Home that are well-rated and actively developed as of this writing (Jan 2019) include [Home 3](https://itunes.apple.com/us/app/home-3/id995994352?mt=8) (paid) and [Home Assistant](https://itunes.apple.com/us/app/home-assistant-open-source-home-automation/id1099568401?mt=8) (the latter is for super-advanced users who are running home-assistant.io and have integrated their homekit devices into home assistant).  
+
+## Asking for help
 To help problem diagnosis, please provide the following information:
 
 1. Your configuration file, **please remove the sensitive information**
