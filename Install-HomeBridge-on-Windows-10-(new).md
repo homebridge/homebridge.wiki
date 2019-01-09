@@ -8,9 +8,9 @@ Created by [jvmahon](https://github.com/jvmahon)
 
 These instructions were originally written or installing HomeBridge on Windows 10, 64  bit. They should also work for earlier versions of Windows. 
 
-Prefer Word or PDF Instructions - A copy of these instructions, along with instructions to automatically start HomeBridge at login, and with inserted screen shots can be found at: https://github.com/jvmahon/homebridge-homeseer/tree/master/docs
+These instructions were originally cut / pasted from here:  [https://github.com/jvmahon/homebridge-homeseer/wiki/Windows-10-Installation](https://github.com/jvmahon/homebridge-homeseer/wiki/Windows-10-Installation). A more updated version of these instructions may exist at that location so its recommended that you check there for an update!
 
-** Update Feb. 26-2018 - The instructions should also work on 32-bit windows. Links for downloadinng 32-bit components have been added.
+** Update Feb. 26-2018 - The instructions should also work on 32-bit windows. Links for downloading 32-bit components have been added.
 
 ** There are a number of steps that say to use Windows Command Prompt. **Do NOT try to use Windows PowerShell** instead. The install will fail if Windows PowerShell is used instead of Command Prompt. **
 
