@@ -24,10 +24,11 @@ Configuring homebridge with platforms and accessories typically requires a lot o
 
 If you are stuck, you can reset homebridge/homekit and start again. Here's how:
 1. Delete any homebridge platforms/accessories from your Home app.
-1. Delete/remove any homebridge platforms/accessories from homekit.
-2. Delete all the files in the `.homebridge/persist` and `.homebridge/accessories`. Eg. `cd ~/.homebridge
+2. Delete/remove any homebridge platforms/accessories from homekit.
+3. Delete all the files in the `.homebridge/persist` and `.homebridge/accessories`. Eg. `cd ~/.homebridge
 rm -rf persist`. If you prefer using a gui to access the files use `open ~/.homebridge`.
-3. Restart your computer/server (advanced users can quit/restart homebridge and any boot processes rather than reboot).
+4. Change your PIN and username in `config.json`.
+5. Restart your computer/server (advanced users can quit/restart homebridge and any boot processes rather than reboot).
 
 ## Home couldn't connect to this accessory
 Once you have homebridge successfully running, you may also get errors in the Home app when adding accessories. One common error occurs after scanning the QR code. While tryin to connect for 20 seconds or so, the following error is displayed: `Home couldn't connect to this accessory`.
