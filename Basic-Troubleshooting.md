@@ -12,10 +12,10 @@ To prevent these errors, use an online JSON validator like [JSON Lint](https://j
 
 As a side effect, most utilities format your configuration.
 
-## Understanding where your files are (Mac OS X)
-Users running homebridge on Mac OS X may have difficulty locating their homebridge install and logs. This is because homebridge is installed in a _hidden_ folder that begins with a period: `.homebridge`
+## Understanding where your files are (macOS)
+Users running homebridge on macOS may have difficulty locating their homebridge install and logs. This is because homebridge is installed in a _hidden_ folder that begins with a period: `.homebridge`
 
-By default, Mac OS X hides folders and files that start with a "period". To toggle the visibility of these hidden files and folders, open a finder window and use the following shortcut: `cmd-shift .`
+By default, macOS hides folders and files that start with a "period". To toggle the visibility of these hidden files and folders, open a finder window and use the following shortcut: `cmd-shift .`
 
 Once hidden file/folder visibility is toggled to the _on_ position, navigate to `Users/Your_Username` and the `.homebridge` folder will be visible.
 
