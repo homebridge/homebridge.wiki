@@ -27,7 +27,7 @@ If you are stuck, you can reset homebridge/homekit and start again. Here's how:
 2. Delete/remove any homebridge platforms/accessories from homekit.
 3. Delete all the files in the `.homebridge/persist` and `.homebridge/accessories`. Eg. `cd ~/.homebridge
 rm -rf persist`. If you prefer using a gui to access the files use `open ~/.homebridge`.
-4. Change your PIN and username in `config.json`.
+4. Change your username in `config.json`.
 5. Restart your computer/server (advanced users can quit/restart homebridge and any boot processes rather than reboot).
 
 ## Home couldn't connect to this accessory
