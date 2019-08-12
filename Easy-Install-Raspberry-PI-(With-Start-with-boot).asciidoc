@@ -1,17 +1,9 @@
 ## Install
 `sudo -i`
 
-`apt-get update`
-
-`apt-get upgrade`
-
-`apt-get install curl`
-
 `curl -sL https://deb.nodesource.com/setup_8.x | bash -`
 
-`apt-get install -y nodejs`
-
-`apt-get install libavahi-compat-libdnssd-dev`
+`apt-get install -y nodejs npm libavahi-compat-libdnssd-dev`
 
 `npm install -g --unsafe-perm homebridge`
 
