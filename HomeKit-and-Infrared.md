@@ -1,3 +1,0 @@
- Hello people. I have a project to control the air conditioner from Apple's HomeKit. One detail is that the air conditioner does not support HomeKit hahhaha. It would be my first step in this world and automation.
-
-I was thinking of building a system with an infrared emitter, so I would send a "command" via the iOS HOME app to this assembled system and this one would activate the infrared for air conditioning transmitting the command. I'm a beginner and have no idea where to start. Does anyone have assembly suggestions (which hardware and software to use) or links to let me know better. thankful
