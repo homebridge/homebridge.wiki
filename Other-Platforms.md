@@ -22,6 +22,7 @@ Homebridge can run on a Synology NAS devices that support Docker (typically thos
 * [Synology Homebridge Package Center Installer](https://github.com/oznu/homebridge-syno-spk#how-to-install)
 * [How to install Homebridge on Synology with Docker](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Synology)
 
-## Raspberry Pi (via init.d)
+## Other Raspberry Pi Guides
 
-* [Homebridge autostart at boot (init.d) on Ubuntu (linux)](https://github.com/nfarina/homebridge/wiki/Homebridge-autostart-at-boot-(init.d)-on-Ubuntu-(linux))
+* [[Homebridge autostart at boot (init.d) on Ubuntu (linux)|Homebridge autostart at boot (init.d) on Ubuntu (linux)]]
+* [[Easy Install Raspberry PI (With Start with boot)|Easy Install Raspberry PI (With Start with boot)]]
