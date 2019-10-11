@@ -1,1 +1,1 @@
-See example plugin. 
+See https://github.com/nfarina/homebridge#writing-plugins
