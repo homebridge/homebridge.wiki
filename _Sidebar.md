@@ -1,6 +1,7 @@
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
 
 ### Installation
+* [[Home]]
 * [[Raspberry Pi|Install Homebridge on Raspbian]]
 * [[Linux|Install Homebridge on Debian or Ubuntu Linux]]
 * [[macOS|Install Homebridge on macOS]]
@@ -18,5 +19,7 @@
 * [[Writing Plugins|Plugin Docs]]
 * [[Sample Plugins|https://github.com/nfarina/homebridge/tree/master/example-plugins]]
 * [[Cameras|Supporting IP Camera]]
+* [[Projects]]
+
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
