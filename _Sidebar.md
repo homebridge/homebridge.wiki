@@ -18,6 +18,7 @@
 ### Plugin Development
 * [[Writing Plugins|Plugin Docs]]
 * [[Sample Plugins|https://github.com/nfarina/homebridge/tree/master/example-plugins]]
+* [[On Programming Dynamic Platforms]]
 * [[Cameras|Supporting IP Camera]]
 * [[Projects]]
 
