@@ -19,7 +19,7 @@
   * [Notes](#notes)
 - [Running Homebridge on Bootup (init.d)](#running-homebridge-on-bootup-initd)
 - [Running Homebridge on Bootup (/etc/rc.local) using Screen](#running-homebridge-on-boot-etcrclocal-using-screen)
-- [Running Homebridge on Bootup using pm2 a node.js process manager](#running-homebridge-on-boot-using-pm2)
+- [Running Homebridge on Bootup using pm2 a node.js process manager](#running-homebridge-on-boot-using-pm2-a-nodejs-process-manager)
 
 <!-- tocstop -->
 
