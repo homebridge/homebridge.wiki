@@ -72,7 +72,7 @@ Are you trying to setup Remote Access to your homebridge server/computer? You'll
 Remote access support for Apple can be found [here](https://support.apple.com/en-us/HT204893).
 
 ## Best Homekit app
-Originally (2016) there was some [discussion](https://github.com/nfarina/homebridge/issues/520) about apps to use to manage homekit apps. However, may people are simply using Apple's native Home app. This is the best choice for beginners.
+Originally (2016) there was some [discussion](https://github.com/nfarina/homebridge/issues/520) about apps to use to manage homekit apps. However, many people are simply using Apple's native Home app. This is the best choice for beginners.
 
 Alternatives to Home that are well-rated and actively developed as of this writing (Jan 2019) include [Home 3](https://itunes.apple.com/us/app/home-3/id995994352?mt=8) (paid) and [Home Assistant](https://itunes.apple.com/us/app/home-assistant-open-source-home-automation/id1099568401?mt=8) (the latter is for super-advanced users who are running home-assistant.io and have integrated their homekit devices into home assistant).  
 
