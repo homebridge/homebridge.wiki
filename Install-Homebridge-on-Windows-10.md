@@ -74,7 +74,7 @@ To view your pairing QR code, you'll need to view the logs which are stored in t
 cat $HOME\.homebridge\homebridge.log -Wait -Tail 200
 ```
 
-To edit your `config.json` file you can open the `$HOME\.homebridge\config.log` file in a code editor of your choosing ([VS Code](https://code.visualstudio.com/) is a good option with syntax checking).
+To edit your `config.json` file you can open the `$HOME\.homebridge\config.json` file in a code editor of your choosing ([VS Code](https://code.visualstudio.com/) is a good option with syntax checking).
 
 **Do not edit the `config.json` file using the a word processor that does text formatting as this will corrupt the file.**
 
