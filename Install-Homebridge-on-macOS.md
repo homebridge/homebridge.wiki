@@ -53,7 +53,13 @@ npm install -g --unsafe-perm homebridge-config-ui-x@latest
 
 ## Step 3: Create Default config.json
 
-Your Homebridge `config.json` file is located at `~/.homebridge/config.json`. Please select **one** of the options below to create the initial `config.json` file on your system:
+Your Homebridge `config.json` file is located at `~/.homebridge/config.json`. Ensure the `~/.homebridge` folder exists by running this command:
+
+```
+mkdir -p ~/.homebridge
+```
+
+Please select **one** of the options below to create the initial `config.json` file on your system:
 
 <details>
 <summary>Click here to configure just Homebridge.</summary>
