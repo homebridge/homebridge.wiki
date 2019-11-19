@@ -125,6 +125,12 @@ EOL
 
 ## Step 4: Create Launchctl Service
 
+Ensure the `~/Library/LaunchAgents` folder exists:
+
+```
+mkdir -p ~/Library/LaunchAgents
+```
+
 Use the command below to create the required `~/Library/LaunchAgents/com.homebridge.server.plist` file:
 
 > **Copy and paste this entire block into the terminal as one command, then press enter!**<br>
