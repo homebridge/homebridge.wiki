@@ -1,3 +1,7 @@
+**_This page is frustratingly incomplete!**_  It badly needs information on the differences between old-style and new "dynamic" platforms, when you'd prefer one of their other, how their automatically saved configuration data are handled, and what new functions are required for the platform to add/remove accessories dynamically.  A basic example that discovers accessories at runtime and checks them against the cached list of accessories, adding/removing from the cached accessory list as needed would be very helpful. 
+
+***
+
 # On programming Platforms
 This is the second attempt to write a short API documentation. I once started a version 0.1 doc, and, oops, a year passed by and it was useless due to the new plugin system that came with 0.2  
 Now, again a year later, we have 0.4 and a system for dynamic platforms.  
