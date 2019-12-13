@@ -6,7 +6,6 @@ See the latest instructions on how to install Homebridge on a Raspberry Pi here:
 
 ---
 
-
 <!-- toc -->
 
 - [Introduction](#introduction)
@@ -14,19 +13,19 @@ See the latest instructions on how to install Homebridge on a Raspberry Pi here:
 - [Basic setup preparations](#basic-setup-preparations)
 - [Install C++14 (Skip this part if you are on Raspbian Jessie)](#install-c14-skip-if-this-part-if-you-are-on-raspbian-jessie)
 - [Install Node](#install-node)
-  * [Node.js manual install](#nodejs-manual-install)
-  * [Node.js package manager (apt-get) install](#nodejs-package-manager-apt-get-install)
+  * [Node.js package manager install (Easiest, Preferred)](#nodejs-package-manager-install-easiest-preferred)
   * [Node.js binaries install](#nodejs-binaries-install)
+  * [Node.js manual install](#nodejs-manual-install)
 - [Install Avahi and other Dependencies](#install-avahi-and-other-dependencies)
-- [Install Homebridge and dependencies](#install-homebridge-and-dependencies)
 - [Proceed as Usual](#proceed-as-usual)
+- [Alternate Installation (Untested)](#alternate-installation-untested)
 - [Running Homebridge on Bootup](#running-homebridge-on-bootup)
 - [Running Homebridge on Bootup (systemd)](#running-homebridge-on-bootup-systemd)
   * [Configuration](#configuration)
   * [Notes](#notes)
 - [Running Homebridge on Bootup (init.d)](#running-homebridge-on-bootup-initd)
 - [Running Homebridge on Bootup (/etc/rc.local) using Screen](#running-homebridge-on-boot-etcrclocal-using-screen)
-- [Running Homebridge on Bootup using pm2 a node.js process manager](#running-homebridge-on-boot-using-pm2-a-nodejs-process-manager)
+- [Running Homebridge on Bootup using pm2, a node.js process manager](#running-homebridge-on-boot-using-pm2-a-nodejs-process-manager)
 
 <!-- tocstop -->
 
@@ -303,7 +302,7 @@ Unless you are familiar with Screen or have a specific reason for using Screen, 
 
 Whilst it would get Homebridge running on boot, using Screen does add an extra layer of complexity. Using a Service is considered the "correct" way and has other advantages notably self restarting after a fail.
 
-## Running Homebridge on Boot using pm2 a node.js process manager
+## Running Homebridge on Boot using pm2, a node.js process manager
 
 This assumes you have installed Homebridge globally via `sudo npm install -g homebridge`.
 
