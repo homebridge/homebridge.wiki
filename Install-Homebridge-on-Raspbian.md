@@ -86,10 +86,10 @@ npm install -g --unsafe-perm homebridge-config-ui-x
 This is the user Homebridge will run under.
 
 ```shell
-useradd -m --system homebridge
+useradd -m --system -G video homebridge
 ```
 
-If you intended to run [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x), the homebridge user you just created will require password-less sudo permissions to perform actions like installing plugins and restarting Homebridge, to safely update your `/etc/sudoers` file run this command once:
+If you intend to run [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x), the homebridge user you just created will require password-less sudo permissions to perform actions like installing plugins and restarting Homebridge, to safely update your `/etc/sudoers` file run this command once:
 
 ```shell
 echo 'homebridge    ALL=(ALL) NOPASSWD: ALL' | sudo EDITOR='tee -a' visudo
