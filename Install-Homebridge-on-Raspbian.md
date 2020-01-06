@@ -234,9 +234,7 @@ chown -R homebridge: /var/lib/homebridge
 This will ensure Homebridge starts on boot:
 
 ```shell
-systemctl daemon-reload
-systemctl enable homebridge
-systemctl start homebridge
+systemctl daemon-reload && systemctl enable homebridge && systemctl start homebridge
 ```
 
 # Manage and Configure Homebridge
