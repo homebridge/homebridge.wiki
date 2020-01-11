@@ -26,7 +26,7 @@ Download Node.js from https://nodejs.org/en/download/ and run the installer with
 
 Open a new **Node.js Command Prompt** window as administrator, then check that Node.js and NPM have installed correctly by running the following commands:
 
-```powershell
+```
 # test node.js is working
 node -v
 
@@ -80,11 +80,11 @@ To view your pairing QR code, you'll need to view the logs which are stored in t
 hb-service logs
 ```
 
-To edit your `config.json` file you can open the `$HOME\.homebridge\config.log` file in a code editor of your choosing ([VS Code](https://code.visualstudio.com/) is a good option with syntax checking).
+To edit your `config.json` file you can open the `$HOME\.homebridge\config.json` file in a code editor of your choosing ([VS Code](https://code.visualstudio.com/) is a good option with syntax checking).
 
 **Do not edit the `config.json` file using the a word processor that does text formatting as this will corrupt the file.**
 
-After making any changes to your `config.json` you need to restart Homebridge using by stopping and starting the service in Task Manager. You can also run this command from a PowerShell prompt:
+After making any changes to your `config.json` you need to restart Homebridge using by stopping and starting the service in Task Manager. You can also run this command from a Node.js command prompt:
 
 ```
 hb-service stop
