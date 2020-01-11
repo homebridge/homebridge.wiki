@@ -9,6 +9,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
   * [With the Homebridge Config UI X plugin](#with-the-homebridge-config-ui-x-plugin)
   * [Using the command line](#using-the-command-line)
 - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
+- [Multiple Instances](#multiple-instances)
 - [Configuration Reference](#configuration-reference)
 
 # Prerequisites
