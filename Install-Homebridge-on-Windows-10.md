@@ -107,6 +107,14 @@ npm uninstall -g homebridge homebridge-config-ui-x
 
 You can optionally delete all Homebridge data stored in `$HOME\.homebridge` and uninstall Node.js.
 
+# Multiple Instances
+
+Some users like to run multiple instances of Homebridge.
+
+The `hb-service` command makes this easy to do via the `--service-name` flag.
+
+[See the `hb-service` documentation for instructions.](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
+
 # Configuration Reference
 
 This table contains important information about your setup. You can use the information provided here as a reference when configuring or troubleshooting your environment after setting up Homebridge using the instructions below.
