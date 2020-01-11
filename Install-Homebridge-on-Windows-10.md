@@ -62,7 +62,7 @@ If you see a Windows Firewall warning, make sure you grant Node.js permissions t
 
 The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) will allow you to install, remove and update plugins, and modify the Homebridge `config.json`.
 
-To access the UI go to `http://localhost:8080` in your browser.
+To access the UI go to `http://localhost:8581` in your browser.
 
 The default username is **admin** with password **admin**.
 
