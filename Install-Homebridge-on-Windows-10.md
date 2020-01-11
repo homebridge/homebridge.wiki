@@ -66,19 +66,25 @@ To access the UI go to `http://localhost:8581` in your browser.
 
 The default username is **admin** with password **admin**.
 
+<p align="center">
+  <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
+</p>
+
+Review the [Configuration Reference](#configuration-reference) at the bottom of this guide.
+
 ## Using the command line
 
-To view your pairing QR code, you'll need to view the logs which are stored in the `$HOME\.homebridge\homebridge.log` file. You can view the from a PowerShell prompt with this command:
+To view your pairing QR code, you'll need to view the logs which are stored in the `$HOME\.homebridge\homebridge.log` file. You can view the from a Node.js command prompt with this command:
 
 ```
-cat $HOME\.homebridge\homebridge.log -Wait -Tail 200
+hb-service logs
 ```
 
-To edit your `config.json` file you can open the `$HOME\.homebridge\config.json` file in a code editor of your choosing ([VS Code](https://code.visualstudio.com/) is a good option with syntax checking).
+To edit your `config.json` file you can open the `$HOME\.homebridge\config.log` file in a code editor of your choosing ([VS Code](https://code.visualstudio.com/) is a good option with syntax checking).
 
 **Do not edit the `config.json` file using the a word processor that does text formatting as this will corrupt the file.**
 
-After making any changes to your `config.json` you need to restart Homebridge using by stopping and starting the service in Task Manager. You can also run this command from a **PowerShell** prompt:
+After making any changes to your `config.json` you need to restart Homebridge using by stopping and starting the service in Task Manager. You can also run this command from a PowerShell prompt:
 
 ```
 hb-service stop
@@ -112,4 +118,4 @@ This table contains important information about your setup. You can use the info
 | **Restart Command**   | `hb-service restart`                                       |
 | **Stop Command**      | `hb-service stop`                                          |
 | **Start Command**     | `hb-service start`                                         |
-| **View Logs Command** | `cat $HOME\.homebridge\homebridge.log -Wait -Tail 200`     |
+| **View Logs Command** | `hb-sericce logs`                                          |
