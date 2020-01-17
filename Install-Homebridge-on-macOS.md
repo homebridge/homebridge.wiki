@@ -234,6 +234,6 @@ This table contains important information about your setup. You can use the info
 | **Config File Path**  | `~/.homebridge/config.json`                                              |
 | **Storage Path**      | `~/.homebridge`                                                          |
 | **Restart Command**   | Run the stop and start commands                                          |
-| **Stop Command**      | `launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist`      |
-| **Start Command**     | `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`    |
+| **Stop Command**      | `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`      |
+| **Start Command**     | `launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist`    |
 | **View Logs Command** | `tail -f ~/.homebridge/homebridge.log`                                      |
