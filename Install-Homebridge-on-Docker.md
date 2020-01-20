@@ -20,7 +20,7 @@ Before you get started, make sure you have the following ready:
 
 # Install Homebridge
 
-The [Homebridge Docker image](https://github.com/oznu/docker-homebridge) supports `amd64`, `arm32v6` and `arm64v8` host architectures. The correct image for you system will automatically be downloaded.
+The [Homebridge Docker image](https://github.com/oznu/docker-homebridge) supports `amd64`, `arm32v6` and `arm64v8` host architectures. The correct image for your system will automatically be downloaded.
 
 ## Step 1: Ensure Docker Compose is installed
 
