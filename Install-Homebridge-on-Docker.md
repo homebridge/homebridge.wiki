@@ -16,7 +16,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 Before you get started, make sure you have the following ready:
 
 * A Linux host with [Docker installed](https://docs.docker.com/install/) or a NAS that supports Docker.
-* Homebridge **does not work** when running in Docker for Mac or Docker for Windows.
+* Homebridge **does not work** when running in Docker for Mac or Docker for Windows due to [this](https://github.com/docker/for-mac/issues/68) and [this](https://github.com/docker/for-win/issues/543).
 
 # Install Homebridge
 
