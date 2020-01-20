@@ -102,15 +102,23 @@ docker exec homebridge npm uninstall homebridge-dummy
 
 The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) will allow you to install, remove and update plugins, modify the Homebridge `config.json` and restart Homebridge, and view the logs right from your web browser.
 
-If you chose to install [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x), go to `http://<ip of machine>:8080` in your browser.
+If you chose to enable [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x), go to `http://<ip of machine>:8080` in your browser.
 
-For example, `http://192.168.1.20:8080`. The default username is **admin** with password **admin**.
+For example, `http://192.168.1.20:8080`.
 
 To find the IP address of your machine you can run:
 
 ```
 hostname -I
 ```
+
+The default username is **admin** with password **admin**.
+
+<p align="center">
+  <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
+</p>
+
+Review the [Configuration Reference](#configuration-reference) at the bottom of this guide.
 
 # Major Node.js Version Updates
 
