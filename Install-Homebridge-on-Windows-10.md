@@ -10,6 +10,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
   * [Using the command line](#using-the-command-line)
 - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
 - [Multiple Instances](#multiple-instances)
+- [Additional Utilities](#additional-utilities)
 - [Configuration Reference](#configuration-reference)
 
 # Prerequisites
@@ -27,7 +28,7 @@ Download Node.js from https://nodejs.org/en/download/ and run the installer with
 
 Open a new **Node.js Command Prompt** window as administrator, then check that Node.js and NPM have installed correctly by running the following commands:
 
-```
+```bash
 # test node.js is working
 node -v
 
@@ -94,7 +95,7 @@ hb-service start
 
 # How To Uninstall Homebridge
 
-Delete the service:
+Delete the service run the following command from a Node.js administrator command prompt:
 
 ```
 hb-service uninstall
@@ -115,6 +116,24 @@ Some users like to run multiple instances of Homebridge.
 The `hb-service` command makes this easy to do via the `--service-name` flag.
 
 [See the `hb-service` documentation for instructions.](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
+
+# Additional Utilities
+
+Some plugins may require you to have [`git`](https://en.wikipedia.org/wiki/Git) installed, or the [`windows-build-tools`](https://www.npmjs.com/package/windows-build-tools) to compile native modules.
+
+### git
+
+While installing certain plugins you may encounter the `spawn git ENOENT` or `ENOGIT` error. To resolve this issue you need to install the `git` utility. You can download the installer from https://git-scm.com/downloads.
+
+### windows-build-tools
+
+The [`windows-build-tools`](https://www.npmjs.com/package/windows-build-tools) allow Homebridge plugins to compile native code for your platform. While increasingly rare, some plugins will require this. To install the [`windows-build-tools`](https://www.npmjs.com/package/windows-build-tools) open a **Node.js command prompt as an Administrator** and run:
+
+```
+npm install --global windows-build-tools
+```
+
+This command can take a very long time to run. Be patient.
 
 # Configuration Reference
 
