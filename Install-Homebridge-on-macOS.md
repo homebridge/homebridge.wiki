@@ -1,15 +1,12 @@
-This guide provides step-by-step instructions to show you how to install Homebridge on macOS as a service so it will automatically start on boot/login.
+This guide provides step-by-step instructions to show you how to install Homebridge on macOS as a service so it will automatically start on boot.
 
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
-  * [Step 1: Install Homebrew](#step-1-install-homebrew)
-  * [Step 2: Install Node.js and Homebridge](#step-2-install-nodejs-and-homebridge)
-  * [Step 3: Create Default config.json](#step-3-create-default-configjson)
-  * [Step 4: Create Launchctl Service](#step-4-create-launchctl-service)
-  * [Step 5: Start Homebridge](#step-5-start-homebridge)
-- [Manage and Configure Homebridge](#manage-and-configure-homebridge)
-  * [Using the command line](#using-the-command-line)
-  * [With the Homebridge Config UI X plugin](#with-the-homebridge-config-ui-x-plugin)
+  * [Step 1: Install Node.js](#step-1-install-nodejs)
+  * [Step 2: Install Homebridge and Homebridge Config UI X](#step-2-install-homebridge-and-homebridge-config-ui-x)
+  * [Step 3: Login to Homebridge Config UI X](#step-3-login-to-homebridge-config-ui-x)
+- [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
+- [Multiple Instances](#multiple-instances)
 - [Major Node.js Version Updates](#major-nodejs-version-updates)
 - [Configuration Reference](#configuration-reference)
 
@@ -23,217 +20,113 @@ Before you get started, make sure you have the following ready:
 
 # Installing Homebridge
 
-## Step 1: Install Homebrew
+## Step 1: Install Node.js
 
-[Homebrew](https://brew.sh/) is a package manager for macOS. You may be prompted to install some xcode utilities, ensure this completes successfully before proceeding to the next step.
+Download Node.js from https://nodejs.org/en/download/ and run the installer with all the default options selected.
 
-```shell
-/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+From a Terminal window test that Node.js is working:
+
+```bash
+# test node.js is working
+node -v
+
+# test npm is working
+npm -v
 ```
 
-## Step 2: Install Node.js and Homebridge
+## Step 2: Install Homebridge and Homebridge Config UI X
 
-Install Node.js using `brew`:
-
-```shell
-brew install node
-```
-
-Now install Homebridge:
+Install Homebridge and Homebridge Config UI X using the following command:
 
 ```
-npm install -g --unsafe-perm homebridge@latest
+sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
 ```
 
-If you want to be able to manage your Homebridge instance using a web based GUI, also install the [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) plugin now:
+To setup Homebridge as a service that will start on boot you can use the provided `hb-service` command.
 
 ```
-npm install -g --unsafe-perm homebridge-config-ui-x@latest
+sudo hb-service install
 ```
 
-## Step 3: Create Default config.json
+This command will do everything that is required to setup Homebridge and the Homebridge UI as a service.
 
-Your Homebridge `config.json` file is located at `~/.homebridge/config.json`. Ensure the `~/.homebridge` folder exists by running this command:
+The Homebridge service will be setup using the user account you are currently logged in as and does not require sudo/root privileges once setup.
 
-```
-mkdir -p ~/.homebridge
-```
+The default Homebridge `config.json` under `~/.homebridge` will be created it does not already exist.
 
-Please select **one** of the options below to create the initial `config.json` file on your system:
+## Step 3: Login to Homebridge Config UI X
 
-<details>
-<summary>Click here to configure just Homebridge.</summary>
-<br>
+The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
-Use the following command to create the default `config.json` file:
+Login to the web interface by going to `http://localhost:8581`.
 
-> **Copy and paste this entire block into the terminal as one command, then press enter!**<br>
-> **Do not use a text editor. This template includes variables that get populated by bash as the command is executed.**
+The default user is `admin` with password `admin`.
 
-```shell
-cat >/Users/$(whoami)/.homebridge/config.json <<EOL
-{
-    "bridge": {
-        "name": "Homebridge",
-        "username": "CB:22:3D:E2:CE:31",
-        "port": 51826,
-        "pin": "033-44-254"
-    },
-    "accessories": [],
-    "platforms": []
-}
-EOL
-```
+<p align="center">
+  <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
+</p>
 
-</details>
+Review the [Configuration Reference](#configuration-reference) at the bottom of this guide.
 
-<details>
-<summary>Click here to configure Homebridge with Homebridge Config UI X support.</summary>
-<br>
+# How To Uninstall Homebridge
 
-Use the following command to create the default `config.json` file:
-
-> **Copy and paste this entire block into the terminal as one command, then press enter!**<br>
-> **Do not use a text editor. This template includes variables that get populated by bash as the command is executed.**
-
-```shell
-cat >/Users/$(whoami)/.homebridge/config.json <<EOL
-{
-    "bridge": {
-        "name": "Homebridge",
-        "username": "CB:22:3D:E2:CE:31",
-        "port": 51826,
-        "pin": "033-44-254"
-    },
-    "accessories": [],
-    "platforms": [
-        {
-            "name": "Config",
-            "port": 8080,
-            "auth": "form",
-            "log": {
-                "method": "file",
-                "path": "/Users/$(whoami)/.homebridge/homebridge.log"
-            },
-            "platform": "config"
-        }
-    ]
-}
-EOL
-```
-</details>
-
-## Step 4: Create Launchctl Service
-
-Ensure the `~/Library/LaunchAgents` folder exists:
+To remove the Homebridge service run:
 
 ```
-mkdir -p ~/Library/LaunchAgents
+sudo hb-service uninstall
 ```
 
-Use the command below to create the required `~/Library/LaunchAgents/com.homebridge.server.plist` file:
-
-> **Copy and paste this entire block into the terminal as one command, then press enter!**<br>
-> **Do not use a text editor. This template includes variables that get populated by bash as the command is executed.**
-
-```shell
-cat >/Users/$(whoami)/Library/LaunchAgents/com.homebridge.server.plist <<EOL
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
-<plist version="1.0">
-<dict>
-    <key>RunAtLoad</key>
-        <true/>
-    <key>KeepAlive</key>
-        <true/>
-    <key>Label</key>
-        <string>com.homebridge.server</string>
-    <key>ProgramArguments</key>
-        <array>
-             <string>$(which homebridge)</string>
-             <string>-I</string>
-        </array>
-    <key>StandardOutPath</key>
-        <string>/Users/$(whoami)/.homebridge/homebridge.log</string>
-    <key>StandardErrorPath</key>
-        <string>/Users/$(whoami)/.homebridge/homebridge.log</string>
-    <key>EnvironmentVariables</key>
-        <dict>
-        <key>PATH</key>
-            <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
-        <key>HOME</key>
-            <string>/Users/$(whoami)</string>
-        </dict>
-</dict>
-</plist>
-EOL
-```
-
-## Step 5: Start Homebridge
-
-Start the `launchctl` service. This will ensure Homebridge starts on boot:
-
-```shell
-launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist
-```
-
-To stop Homebridge:
+To remove Homebridge and Homebridge Config UI X run:
 
 ```
-launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist
+sudo npm uninstall -g homebridge homebridge-config-ui-x
 ```
 
-# Manage and Configure Homebridge
+# Multiple Instances
 
-## Using the command line
+Some users like to run multiple instances of Homebridge.
 
-To view your pairing QR code, you'll need to view the logs. To do this run this command:
+The `hb-service` command makes this easy to do via the `--service-name` flag.
 
-```
-tail -f ~/.homebridge/homebridge.log
-```
+[See the `hb-service` documentation for instructions.](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
 
-To edit your `config.json` file you can open the `~/.homebridge/config.json` file in a code editor of your choosing ([VS Code](https://code.visualstudio.com/) is a good option with syntax checking).
-
-**Do not edit the `config.json` file using the macOS TextEdit app or other word processors as this will corrupt the file.**
-
-After making any changes to your `config.json` you need to restart Homebridge:
-
-```shell
-launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist
-launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist
-```
-
-## With the Homebridge Config UI X plugin
-
-The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) will allow you to install, remove and update plugins, modify the Homebridge `config.json` and restart Homebridge, and view the logs right from your web browser.
-
-If you chose to install [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x), go to `http://localhost:8080` in your browser. The default username is **admin** with password **admin**.
 
 # Major Node.js Version Updates
 
-To upgrade Node.js run:
-
-```
-brew upgrade node
-```
+You can upgrade Node.js using the same method you used to install it initially in [Step 1](#step-1-install-nodejs).
 
 After doing a major update to Node.js you may need to rebuild certain plugins:
 
 ```shell
-cd $(npm -g prefix)/lib/node_modules
-npm rebuild
+sudo hb-service rebuild
 ```
 
 # Configuration Reference
 
 This table contains important information about your setup. You can use the information provided here as a reference when configuring or troubleshooting your environment after setting up Homebridge using the instructions below.
 
-|                       | File Location / Command                                                  |
-|-----------------------|--------------------------------------------------------------------------|
-| **Config File Path**  | `~/.homebridge/config.json`                                              |
-| **Storage Path**      | `~/.homebridge`                                                          |
-| **Restart Command**   | Run the stop and start commands                                          |
-| **Stop Command**      | `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`      |
-| **Start Command**     | `launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist`    |
-| **View Logs Command** | `tail -f ~/.homebridge/homebridge.log`                                      |
+|                                  | File Location / Command                              |
+|----------------------------------|------------------------------------------------------|
+| **Config File Path**             | `~/.homebridge/config.json`                          |
+| **Storage Path**                 | `~/.homebridge`                                      |
+| **Restart Command**              | `sudo hb-service restart`                            |
+| **Stop Command**                 | `sudo hb-service stop`                               |
+| **Start Command**                | `sudo hb-service start`                              |
+| **View Logs Command**            | `hb-service logs `                                   |
+| **Launchctl Service File**       | `/Library/LaunchDaemons/com.homebridge.server.plist` |
+
+<details>
+<summary>Click here for the configuration reference for setups done before January 2020</summary>
+<br>
+
+|                                  | File Location / Command                                                  |
+|----------------------------------|--------------------------------------------------------------------------|
+| **Config File Path**             | `~/.homebridge/config.json`                                              |
+| **Storage Path**                 | `~/.homebridge`                                                          |
+| **Restart Command**              | Run the stop and start commands                                          |
+| **Stop Command**                 | `launchctl unload ~/Library/LaunchAgents/com.homebridge.server.plist`    |
+| **Start Command**                | `launchctl load ~/Library/LaunchAgents/com.homebridge.server.plist`      |
+| **View Logs Command**            | `tail -f ~/.homebridge/homebridge.log`                                   |
+| **Launchctl Service File**       | `~/Library/LaunchAgents/com.homebridge.server.plist`                     |
+
+</details>
