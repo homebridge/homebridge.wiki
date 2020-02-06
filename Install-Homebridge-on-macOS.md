@@ -52,7 +52,7 @@ This command will do everything that is required to setup Homebridge and the Hom
 
 The Homebridge service will be setup using the user account you are currently logged in as and does not require sudo/root privileges once setup.
 
-The default Homebridge `config.json` under `~/.homebridge` will be created it does not already exist.
+The Homebridge `config.json` can be found under `~/.homebridge` and will be created automatically if it does not already exist.
 
 ## Step 3: Login to Homebridge Config UI X
 
