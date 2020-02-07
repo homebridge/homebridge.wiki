@@ -11,7 +11,7 @@
 
 ### Troubleshooting
 * [[FAQ|Basic Troubleshooting]]
-* [[config.json Explained]]
+* [[Config.json Explained|Homebridge Config JSON Explained]]
 * [[Basic Troubleshooting]]
 * [[HomeKit Glossary of Terms]]
 * [[Backup and Restore]]
