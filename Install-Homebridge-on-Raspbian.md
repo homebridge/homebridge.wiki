@@ -1,49 +1,35 @@
-This guide provides step-by-step instructions to show you how to install Homebridge on Raspbian as a service so it will automatically start on boot.
+This guide provides step-by-step instructions to show you how to install Homebridge on Debian, Ubuntu or Raspbian as a service so it will automatically start on boot.
 
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
-  * [Step 1: Assume Root](#step-1-assume-root)
-  * [Step 2: Install Node.js and Homebridge](#step-2-install-nodejs-and-homebridge)
-  * [Step 3: Create Homebridge Service User](#step-3-create-homebridge-service-user)
-  * [Step 4: Create Homebridge Storage Directory](#step-4-create-homebridge-storage-directory)
-  * [Step 5: Create Default config.json](#step-5-create-default-configjson)
-  * [Step 6: Create Systemd Service](#step-6-create-systemd-service)
-    + [Create Service File](#create-service-file)
-    + [Create Environment File](#create-environment-file)
-  * [Step 7: Fix Permissions](#step-7-fix-permissions)
-  * [Step 8: Reload Systemd and Start Homebridge](#step-8-reload-systemd-and-start-homebridge)
-- [Manage and Configure Homebridge](#manage-and-configure-homebridge)
-  * [Using the command line](#using-the-command-line)
-  * [With the Homebridge Config UI X plugin](#with-the-homebridge-config-ui-x-plugin)
+  * [Step 1: Install Node.js](#step-1-install-nodejs)
+  * [Step 2: Install Homebridge and Homebridge Config UI X](#step-2-install-homebridge-and-homebridge-config-ui-x)
+  * [Step 3: Login to Homebridge Config UI X](#step-3-login-to-homebridge-config-ui-x)
+- [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
+- [Multiple Instances](#multiple-instances)
 - [Major Node.js Version Updates](#major-nodejs-version-updates)
 - [Configuration Reference](#configuration-reference)
-
 
 # Prerequisites
 
 Before you get started, make sure you have the following ready:
 
-* A Raspberry Pi running a recent version of [Raspbian OS](https://www.raspberrypi.org/downloads/raspbian/).
-* Access to the Terminal. This can be via the Raspbian Desktop Terminal app, or remotely via SSH. You will need the ability to copy and paste commands from this guide into the terminal.
-* This guide is intended for a fresh install of Raspbian, at the very least you should ensure you do not already have Homebridge or Node.js installed on your system before getting started.
+* A Debian, Ubuntu or Raspbian Linux machine.
+* Access to the Terminal. This can be via a desktop Terminal app, or remotely via SSH. You will need the ability to copy and paste commands from this guide into the terminal.
+* This guide is intended for a fresh install of Debian, Ubuntu or Raspbian Linux, at the very least you should ensure you do not already have Homebridge or Node.js installed on your system before getting started.
 
 # Installing Homebridge
 
-## Step 1: Assume Root
-
-All the steps in this guide assume you are running as the `root` user.
-
-```shell
-sudo su
-```
-
-## Step 2: Install Node.js and Homebridge
+## Step 1: Install Node.js
 
 Install the LTS version of Node.js from the official repository, as well as additional dependencies:
 
 ```shell
-curl -sL https://deb.nodesource.com/setup_12.x | bash -
-apt-get install -y nodejs gcc g++ make python
+# setup repo
+curl -sL https://deb.nodesource.com/setup_12.x | sudo bash -
+
+# install Node.js
+sudo apt-get install -y nodejs gcc g++ make python
 
 # test node is working
 node -v
@@ -60,7 +46,7 @@ node -v
 sudo apt-get update
 
 # install deps
-sudo apt-get install -y gcc g++ make python
+sudo apt-get install -y gcc g++ make python git
 
 # install node and npm
 curl -Lf# "https://unofficial-builds.nodejs.org/download/release/v12.15.0/node-v12.15.0-linux-armv6l.tar.gz" | sudo tar xzf - -C /usr/local --strip-components=1 --no-same-owner
@@ -71,230 +57,108 @@ node -v
 
 </details>
 
-Now install Homebridge:
+## Step 2: Install Homebridge and Homebridge Config UI X
+
+Install Homebridge and Homebridge Config UI X using the following command:
 
 ```
-npm install -g --unsafe-perm homebridge
+sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
 ```
 
-If you want to be able to manage your Homebridge instance using a web based GUI, also install the [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) plugin now:
+To setup Homebridge as a service that will start on boot you can use the provided `hb-service` command.
 
 ```
-npm install -g --unsafe-perm homebridge-config-ui-x
+sudo hb-service install --user homebridge
 ```
 
-## Step 3: Create Homebridge Service User
+<p align="center">
+  <img width="600px" src="https://user-images.githubusercontent.com/3979615/71888439-4291e580-3194-11ea-8687-a3d58f94ba47.gif">
+</p>
 
-This is the user Homebridge will run under.
+This command will do everything that is required to setup Homebridge and the Homebridge UI as a service on your system, it will create the `homebridge` user if it does not already exist, and create the default Homebridge `config.json` under `/var/lib/homebridge` if it does not already exist.
 
-```shell
-useradd -m --system -G video homebridge
-```
+When setting up Homebridge as a service using this command, the UI will stay online even if Homebridge is crashing due to a bad plugin or configuration error.
 
-If you intend to run [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x), the homebridge user you just created will require password-less sudo permissions to perform actions like installing plugins and restarting Homebridge, to safely update your `/etc/sudoers` file run this command once:
+## Step 3: Login to Homebridge Config UI X
 
-```shell
-echo 'homebridge    ALL=(ALL) NOPASSWD: ALL' | sudo EDITOR='tee -a' visudo
-```
+The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
-## Step 4: Create Homebridge Storage Directory
+Login to the web interface by going to `http://<ip address of your server>:8581`.
 
-This is where Homebridge will store all it's config and cache. Other plugins may also use this directory to store persistent data.
+The default user is `admin` with password `admin`.
 
-```shell
-mkdir -p /var/lib/homebridge
-```
-
-## Step 5: Create Default config.json
-
-Your Homebridge `config.json` file is located at `/var/lib/homebridge`. Please select **one** of the options below to create the initial `config.json` file on your system:
-
-<details>
-<summary>Click here to configure just Homebridge.</summary>
-<br>
-
-Use the following command to create the default `config.json` file:
-
-> **Copy and paste this entire block into the terminal as one command, then press enter!**
-
-```shell
-cat >/var/lib/homebridge/config.json <<EOL
-{
-    "bridge": {
-        "name": "Homebridge",
-        "username": "CB:22:3D:E2:CE:31",
-        "port": 51826,
-        "pin": "033-44-254"
-    },
-    "accessories": [],
-    "platforms": []
-}
-EOL
-```
-
-</details>
-
-<details>
-<summary>Click here to configure Homebridge with Homebridge Config UI X support.</summary>
-<br>
-
-Use the following command to create the default `config.json` file:
-
-> **Copy and paste this entire block into the terminal as one command, then press enter!**
-
-```shell
-cat >/var/lib/homebridge/config.json <<EOL
-{
-    "bridge": {
-        "name": "Homebridge",
-        "username": "CB:22:3D:E2:CE:31",
-        "port": 51826,
-        "pin": "033-44-254"
-    },
-    "accessories": [],
-    "platforms": [
-        {
-            "name": "Config",
-            "port": 8080,
-            "auth": "form",
-            "restart": "sudo -n systemctl restart homebridge",
-            "sudo": true,
-            "log": {
-                "method": "systemd"
-            },
-            "platform": "config"
-        }
-    ]
-}
-EOL
-```
-</details>
-
-## Step 6: Create Systemd Service
-
-### Create Service File
-
-Use the command below to create the required `/etc/systemd/system/homebridge.service` file:
-
-> **Copy and paste this entire block into the terminal as one command, then press enter!**<br>
-> **Do not use a text editor. This template includes variables that get populated by bash as the command is executed.**
-
-```shell
-cat >/etc/systemd/system/homebridge.service <<EOL
-[Unit]
-Description=Homebridge
-After=syslog.target network-online.target
-
-[Service]
-Type=simple
-User=homebridge
-EnvironmentFile=/etc/default/homebridge
-ExecStart=$(which homebridge) \$HOMEBRIDGE_OPTS
-Restart=on-failure
-RestartSec=3
-KillMode=process
-CapabilityBoundingSet=CAP_IPC_LOCK CAP_NET_ADMIN CAP_NET_BIND_SERVICE CAP_NET_RAW CAP_SETGID CAP_SETUID CAP_SYS_CHROOT CAP_CHOWN CAP_FOWNER CAP_DAC_OVERRIDE CAP_AUDIT_WRITE CAP_SYS_ADMIN
-AmbientCapabilities=CAP_NET_RAW
-
-[Install]
-WantedBy=multi-user.target
-EOL
-```
-
-### Create Environment File
-
-Use the command below to create the required `/etc/default/homebridge` file:
-
-> **Copy and paste this entire block into the terminal as one command!**<br>
-> **Do not use a text editor. This template includes variables that get populated by bash as the command is executed.**
-
-```shell
-cat >/etc/default/homebridge <<EOL
-# Defaults / Configuration options for homebridge
-# The following settings tells homebridge where to find the config.json file and where to persist the data (i.e. pairing and others)
-HOMEBRIDGE_OPTS=-U /var/lib/homebridge -I
-
-# If you uncomment the following line, homebridge will log more
-# You can display this via systemd's journalctl: journalctl -f -u homebridge
-# DEBUG=*
-
-# To enable web terminals via homebridge-config-ui-x uncomment the following line
-# HOMEBRIDGE_CONFIG_UI_TERMINAL=1
-EOL
-```
-
-## Step 7: Fix Permissions
-
-Ensure the `homebridge` user can access the storage directory:
-
-```shell
-chown -R homebridge: /var/lib/homebridge
-```
-
-## Step 8: Reload Systemd and Start Homebridge
-
-This will ensure Homebridge starts on boot:
-
-```shell
-systemctl daemon-reload && systemctl enable homebridge && systemctl start homebridge
-```
-
-# Manage and Configure Homebridge
-
-## Using the command line
-
-To view your pairing QR code, you'll need to view the logs. To do this run this command:
-
-```
-sudo journalctl -f -n 200 -u homebridge
-```
-
-To edit your `config.json` file you can use the `nano` text editor:
-
-```
-sudo nano /var/lib/homebridge/config.json
-```
-
-After making any changes to your `config.json` you need to restart Homebridge:
-
-```
-systemctl restart homebridge
-```
-
-## With the Homebridge Config UI X plugin
-
-The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) will allow you to install, remove and update plugins, modify the Homebridge `config.json` and restart Homebridge, and view the logs right from your web browser.
-
-If you chose to install [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x), go to `http://<ip of raspberry pi>:8080` in your browser.
-
-For example, `http://192.168.1.20:8080`. The default username is **admin** with password **admin**.
-
-To find the IP address of your Raspberry Pi you can run:
+To find the IP address of your server you can run:
 
 ```
 hostname -I
 ```
 
+<p align="center">
+  <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
+</p>
+
+Review the [Configuration Reference](#configuration-reference) at the bottom of this guide.
+
+# How To Uninstall Homebridge
+
+To remove the Homebridge service run:
+
+```
+sudo hb-service uninstall
+```
+
+To remove Homebridge and Homebridge Config UI X run:
+
+```
+sudo npm uninstall -g homebridge homebridge-config-ui-x
+```
+
+# Multiple Instances
+
+Some users like to run multiple instances of Homebridge.
+
+The `hb-service` command makes this easy to do via the `--service-name` flag.
+
+[See the `hb-service` documentation for instructions.](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
+
 # Major Node.js Version Updates
 
-This guide provides instructions on how to install the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. Should you need to upgrade to the next LTS in the future repeat the commands in Step 2 (this guide will be updated for each LTS).
+This guide provides instructions on how to install the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. Should you need to upgrade to the next LTS in the future repeat the commands in [Step 1](#step-1-install-nodejs) (this guide will be updated for each LTS).
 
 After doing a major update to Node.js you may need to rebuild certain plugins:
 
 ```shell
-cd $(npm -g prefix)/lib/node_modules
-npm rebuild
+sudo hb-service rebuild
 ```
 
 # Configuration Reference
 
 This table contains important information about your setup. You can use the information provided here as a reference when configuring or troubleshooting your environment after setting up Homebridge using the instructions below.
 
-|                       | File Location / Command              |
-|-----------------------|--------------------------------------|
-| **Config File Path**  | `/var/lib/homebridge/config.json`    |
-| **Storage Path**      | `/var/lib/homebridge`                |
-| **Restart Command**   | `systemctl restart homebridge`       |
-| **Stop Command**      | `systemctl stop homebridge`          |
-| **Start Command**     | `systemctl start homebridge`         |
-| **View Logs Command** | `journalctl -f -n 100 -u homebridge` |
+|                               | File Location / Command                  |
+|-------------------------------|------------------------------------------|
+| **Config File Path**          | `/var/lib/homebridge/config.json`        |
+| **Storage Path**              | `/var/lib/homebridge`                    |
+| **Restart Command**           | `sudo hb-service restart`                |
+| **Stop Command**              | `sudo hb-service stop`                   |
+| **Start Command**             | `sudo hb-service start`                  |
+| **View Logs Command**         | `sudo hb-service logs`                   |
+| **Systemd Service File**      | `/etc/systemd/system/homebridge.service` |
+| **Systemd Env File**          | `/etc/default/homebridge`                |
+
+<details>
+<summary>Click here for the configuration reference for setups done before January 2020</summary>
+<br>
+
+|                               | File Location / Command                  |
+|-------------------------------|------------------------------------------|
+| **Config File Path**          | `/var/lib/homebridge/config.json`        |
+| **Storage Path**              | `/var/lib/homebridge`                    |
+| **Restart Command**           | `systemctl restart homebridge`           |
+| **Stop Command**              | `systemctl stop homebridge`              |
+| **Start Command**             | `systemctl start homebridge`             |
+| **View Logs Command**         | `journalctl -f -n 100 -u homebridge`     |
+| **Systemd Service File**      | `/etc/systemd/system/homebridge.service` |
+| **Systemd Env File**          | `/etc/default/homebridge`                |
+
+</details>
