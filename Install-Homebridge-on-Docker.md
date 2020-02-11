@@ -18,6 +18,11 @@ Before you get started, make sure you have the following ready:
 * A Linux host with [Docker installed](https://docs.docker.com/install/) or a NAS that supports Docker.
 * Homebridge **does not work** when running in Docker for Mac or Docker for Windows due to [this](https://github.com/docker/for-mac/issues/68) and [this](https://github.com/docker/for-win/issues/543).
 
+If you're running Docker on a Synology or QNAP NAS checkout these guides instead:
+
+* [Homebridge on Synology DSM](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Synology)
+* [Homebridge on QNAP Container Station](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-QNAP)
+
 # Install Homebridge
 
 The [Homebridge Docker image](https://github.com/oznu/docker-homebridge) supports `amd64`, `arm32v6` and `arm64v8` host architectures. The correct image for your system will automatically be downloaded.
