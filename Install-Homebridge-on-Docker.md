@@ -20,7 +20,7 @@ Before you get started, make sure you have the following ready:
 
 If you're running Docker on a Synology or QNAP NAS checkout these guides instead:
 
-* [Homebridge on Synology DSM](https://github.com/oznu/homebridge-syno-spk)
+* [Homebridge on Synology DSM](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Synology)
 * [Homebridge on QNAP Container Station](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-QNAP)
 
 # Install Homebridge
