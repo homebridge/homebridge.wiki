@@ -49,7 +49,7 @@ sudo apt-get update
 sudo apt-get install -y gcc g++ make python git
 
 # install node and npm
-curl -Lf# "https://unofficial-builds.nodejs.org/download/release/v12.15.0/node-v12.15.0-linux-armv6l.tar.gz" | sudo tar xzf - -C /usr/local --strip-components=1 --no-same-owner
+curl -Lf# "https://unofficial-builds.nodejs.org/download/release/v12.16.0/node-v12.16.0-linux-armv6l.tar.gz" | sudo tar xzf - -C /usr/local --strip-components=1 --no-same-owner
 
 # test node is working
 node -v
