@@ -23,5 +23,8 @@
 * [[Cameras|Supporting IP Camera]]
 * [[Projects]]
 
+### Plugins
+* [[Endorsed Homebridge Plugins|Endorsed Plugins]]
+* [[Other Homebridge Plugins|Other Plugins]]
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
