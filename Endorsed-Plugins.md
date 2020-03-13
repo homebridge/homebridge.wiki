@@ -1,1 +1,1 @@
-*Coming Soon*
+### Here is a list of Plugins that are endorsed by the Homebridge Team
