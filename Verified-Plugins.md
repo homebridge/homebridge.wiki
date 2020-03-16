@@ -1,4 +1,4 @@
-### Homebridge plugins endorsed by the Homebridge Team
+### Homebridge plugins verified by the Homebridge Team
 <!-- Please add your plugin after this line in the following format in alphabetical order.  !! -->
 
 * [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa)
