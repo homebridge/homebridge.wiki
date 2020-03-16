@@ -24,7 +24,7 @@
 * [[Projects]]
 
 ### Plugins
-* [[Endorsed Homebridge Plugins|Endorsed Plugins]]
+* [[Endorsed Homebridge Plugins|Verified Plugins]]
 * [[Other Homebridge Plugins|Other Plugins]]
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
