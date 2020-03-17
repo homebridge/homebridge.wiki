@@ -146,4 +146,4 @@ This table contains important information about your setup. You can use the info
 | **Restart Command**   | `hb-service restart`                                       |
 | **Stop Command**      | `hb-service stop`                                          |
 | **Start Command**     | `hb-service start`                                         |
-| **View Logs Command** | `hb-sericce logs`                                          |
+| **View Logs Command** | `hb-service logs`                                          |
