@@ -1,1 +1,1 @@
-See https://github.com/nfarina/homebridge#writing-plugins
+See [Writing Plugins](https://github.com/homebridge/homebridge#writing-plugins) Section of Readme.
