@@ -17,7 +17,7 @@
 * [[Backup and Restore]]
 
 ### Plugin Development
-* [[Writing Plugins|Plugin Docs]]
+* [[Writing Plugins|Writing-Plugins]]
 * [[Sample Plugins|https://github.com/nfarina/homebridge/tree/master/example-plugins]]
 * [[On Programming Dynamic Platforms]]
 * [[Cameras|Supporting IP Camera]]
