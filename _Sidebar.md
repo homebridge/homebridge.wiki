@@ -24,6 +24,6 @@
 * [[Projects]]
 
 ### Plugins
-* [[Verified Homebridge Plugins|Verified Plugins]]
+* [[Verified Plugins|Verified Plugins]]
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
