@@ -17,6 +17,8 @@ Plugins marked as **Verified** have been tested to ensure they meet the followin
 
 ## Verified Plugins
 
+This number of verified plugins is still quite small as the **Verified By Homebridge** program is still in preview.
+
 | Plugin                                                                                  | Description                                                                  |
 |-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
 | [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa)                   | Expose your homebridge controlled devices to Amazon Alexa.                   |
