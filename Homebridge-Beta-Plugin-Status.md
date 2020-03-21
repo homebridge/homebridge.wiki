@@ -8,7 +8,7 @@
 | homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-honeywell-home | donavanbecker | 0.4.54-beta.7 | Working | Tested v4.4.4 |
 | homebridge-hue | ebaauw | 0.4.54-beta.7 | Working | Tested v0.11.58 |
-| homebridge-http-irblaster |NorthernMan54 | 0.4.53 | Working | Tested latest version |
+| homebridge-http-irblaster |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
 | homebridge-otgw | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.34 |
 | homebridge-p1 | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.37 |
