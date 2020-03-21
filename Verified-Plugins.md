@@ -19,7 +19,7 @@ Plugins marked as **Verified** have been tested to ensure they meet the followin
 ## Optional Requirements
 * The Plugin Readme should contain a header image following the Guideline (tbd -> see discord #general).
 * The Plugin Readme should contain a list of all supported product hardwaretypes and modelversions.
-* The Plugin Logoutput shouldn't be Spammy. Only necessary needed output should be displayed.
+* The Plugin Log output shouldn't be Spammy. Only necessary needed output should be displayed.
 * The Plugin should provide an Debug Option to get a detailed Log output in case of an issue.
  
 
