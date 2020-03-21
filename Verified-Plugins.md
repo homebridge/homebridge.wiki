@@ -21,6 +21,7 @@ Plugins marked as **Verified** have been tested to ensure they meet the followin
 * The Plugin Readme should contain a list of all supported product hardwaretypes and modelversions.
 * The Plugin Log output shouldn't be Spammy. Only necessary needed output should be displayed. Throw only errors in Log (consistent description of the error. See more by enabling Debug mode for this Plugin)
 * The Plugin should provide an Debug Option to get a detailed Log output in case of an issue.
+* The Plugin should free up Memory/Cache (RAM) automatically to prevent Host from an Out of Memory failure.
  
 
 ## Verified Plugins
