@@ -10,9 +10,7 @@ To revert back to the latest stable version:
 sudo npm install -g --unsafe-perm homebridge@latest
 ```
 
-Individual Plugin Status is being tracked here
-
-https://github.com/homebridge/homebridge/wiki/Homebridge-Beta-Plugin-Status
+Individual Plugin Status is being tracked here.
 
 Discussion of challenges or concerns are being discussed on Discord in the Homebridge Beta Testing #Issues channel
 
