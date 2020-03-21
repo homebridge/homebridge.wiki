@@ -3,6 +3,7 @@
 | Plugin | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Update homebridge-alexa to version 0.4.56 or higher |
+| homebridge-config-ui-x | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
 | homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-denon-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-ecoplug |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
@@ -10,6 +11,7 @@
 | homebridge-honeywell-home | donavanbecker | 0.4.54-beta.7 | Working | Tested v4.4.4 |
 | homebridge-hue | ebaauw | 0.4.54-beta.7 | Working | Tested v0.11.58 |
 | homebridge-http-irblaster |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-gsh | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
 | homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
 | homebridge-openwebif-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
