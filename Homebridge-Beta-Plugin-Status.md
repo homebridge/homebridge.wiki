@@ -1,14 +1,21 @@
 
 
-| Plugin | Validated By/Homebridge Beta Version | Status | Comments |
-| --- | --- | --- | --- |
-| homebridge-alexa | NorthernMan54 / 0.4.53 | Working | Update homebridge-alexa to version 0.4.56 or higher |
-| homebridge-bme280 |NorthernMan54 / 0.4.53 | Working | Tested latest version |
-| homebridge-ecoplug |NorthernMan54 / 0.4.53 | Working | Tested latest version |
-| homebridge-hampton-bay |NorthernMan54 / 0.4.53 | Working | Tested latest version |
-| homebridge-http-irblaster |NorthernMan54 / 0.4.53 | Working | Tested latest version |
-| homebridge-tcc |NorthernMan54 / 0.4.53 | Working | Tested latest version |
+| Plugin | Validated By | Homebridge Beta Version | Status | Comments |
+| --- | --- | --- | --- | ---
+| homebridge-alexa | NorthernMan54 | 0.4.53 | Working | Update homebridge-alexa to version 0.4.56 or higher |
+| homebridge-bme280 |NorthernMan54 | 0.4.53 | Working | Tested latest version |
+| homebridge-ecoplug |NorthernMan54 | 0.4.53 | Working | Tested latest version |
+| homebridge-hampton-bay |NorthernMan54 | 0.4.53 | Working | Tested latest version |
+| homebridge-hue | ebaauw | 0.4.54-beta.7 | Working | Tested v0.11.58 |
+| homebridge-http-irblaster |NorthernMan54 | 0.4.53 | Working | Tested latest version |
+| homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
+| homebridge-otgw | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.34 |
+| homebridge-p1 | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.37 |
+| homebridge-rpi | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.8 |
+| homebridge-tcc |NorthernMan54 | 0.4.53 | Working | Tested latest version |
+| homebridge-ws | ebaauw | 0.4.54-beta.7 | Working | Tested v2.2.24 |
+| homebridge-zp | ebaauw | 0.4.54-beta.7 | Working | Tested v1.0.24 |
 
-| Other Packages | Validated By/Homebridge Beta Version | Status | Comments |
-| --- | --- | --- | --- |
-|node-red-contribution-homebridge-automation |NorthernMan54 / 0.4.53 | Working | Update homebridge-automation to version 0.0.59 or higher |
+| Other Packages | Validated By | Homebridge Beta Version | Status | Comments |
+| --- | --- | --- | --- | --- |
+|node-red-contribution-homebridge-automation |NorthernMan54 | 0.4.53 | Working | Update homebridge-automation to version 0.0.59 or higher |
