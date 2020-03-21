@@ -1,4 +1,4 @@
-
+#Plugins
 
 | Plugin | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
@@ -16,6 +16,9 @@
 | homebridge-tcc |NorthernMan54 | 0.4.53 | Working | Tested latest version |
 | homebridge-ws | ebaauw | 0.4.54-beta.7 | Working | Tested v2.2.24 |
 | homebridge-zp | ebaauw | 0.4.54-beta.7 | Working | Tested v1.0.24 |
+
+# Other Packages
+
 
 | Other Packages | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | --- |
