@@ -4,12 +4,14 @@
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Update homebridge-alexa to version 0.4.56 or higher |
 | homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-ecoplug |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-denon-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version || homebridge-ecoplug |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-honeywell-home | donavanbecker | 0.4.54-beta.7 | Working | Tested v4.4.4 |
 | homebridge-hue | ebaauw | 0.4.54-beta.7 | Working | Tested v0.11.58 |
 | homebridge-http-irblaster |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
+| homebridge-openwebif-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-otgw | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.34 |
 | homebridge-p1 | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.37 |
 | homebridge-rpi | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.8 |
