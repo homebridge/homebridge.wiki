@@ -33,8 +33,8 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-openwebif-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-otgw | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.34 |
 | homebridge-p1 | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.37 |
-| homebridge-platform-wemo | oznu | 0.4.54-beta.7 | Working | Tested v0.2.37 |
-| homebridge-rpi | ebaauw | 0.4.54-beta.7 | Working | Tested v1.3.8 |
+| homebridge-platform-wemo | oznu | 0.4.54-beta.7 | Working | Tested v1.3.8 |
+| homebridge-rpi | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.8 |
 | homebridge-tcc |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-ws | ebaauw | 0.4.54-beta.7 | Working | Tested v2.2.24 |
 | homebridge-zp | ebaauw | 0.4.54-beta.7 | Working | Tested v1.0.24 |
