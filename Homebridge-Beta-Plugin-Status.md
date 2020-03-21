@@ -4,7 +4,8 @@
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Update homebridge-alexa to version 0.4.56 or higher |
 | homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-denon-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version || homebridge-ecoplug |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-denon-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-ecoplug |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-honeywell-home | donavanbecker | 0.4.54-beta.7 | Working | Tested v4.4.4 |
 | homebridge-hue | ebaauw | 0.4.54-beta.7 | Working | Tested v0.11.58 |
