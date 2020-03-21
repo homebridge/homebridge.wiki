@@ -35,7 +35,7 @@ sudo apt-get install -y nodejs gcc g++ make python
 node -v
 
 # upgrade npm (version 6.13.4 has issues with git dependencies)
-sudo npm i -g npm
+npm i -g npm
 ```
 
 <details>
