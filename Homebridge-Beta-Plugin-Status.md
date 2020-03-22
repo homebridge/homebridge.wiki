@@ -40,6 +40,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-zp | ebaauw | 0.4.54-beta.7 | Working | Tested v1.0.24 |
 | homebridge-nest | EjvindHald | 0.4.54-beta.7 | Working | Tested v4.4.4 termostat |
 | homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.14 |
+| homebridge-mqttthing | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.1 |
 
 # Other Packages
 
