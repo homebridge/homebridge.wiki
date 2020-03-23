@@ -14,6 +14,8 @@ Individual Plugin Status is being tracked here.
 
 Discussion of challenges or concerns are being discussed on Discord in the Homebridge Beta Testing #Issues channel
 
+<!-- Please Keep in alphabetical order and look to make sure you don't duplicate -->
+
 # Plugins
 
 | Plugin | Validated By | Homebridge Beta Version | Status | Comments |
@@ -43,6 +45,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-ws | ebaauw | 0.4.54-beta.7 | Working | Tested v2.2.24 |
 | homebridge-zp | ebaauw | 0.4.54-beta.7 | Working | Tested v1.0.24 |
 
+<!-- ^^^Please Keep in alphabetical order and look to make sure you don't duplicate^^^ -->
 # Other Packages
 
 
