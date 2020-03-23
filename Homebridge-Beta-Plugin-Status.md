@@ -42,6 +42,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.14 |
 | homebridge-mqttthing | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.1 |
 | homebridge-gsh| EjvindHald | 0.4.54-beta.7 | Working | Tested v1.2.2 |
+| homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.0 |
 
 # Other Packages
 
