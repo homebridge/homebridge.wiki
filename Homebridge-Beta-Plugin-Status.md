@@ -19,6 +19,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | Plugin | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Update homebridge-alexa to version 0.4.56 or higher |
+| homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.14 |
 | homebridge-config-ui-x | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
 | homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-denon-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
@@ -30,6 +31,9 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-gsh | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
 | homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
+| homebridge-mqttthing | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.1 |
+| homebridge-nest | EjvindHald | 0.4.54-beta.7 | Working | Tested v4.4.4 termostat |
+| homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.0 |
 | homebridge-openwebif-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-otgw | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.34 |
 | homebridge-p1 | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.37 |
@@ -38,11 +42,6 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-tcc |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-ws | ebaauw | 0.4.54-beta.7 | Working | Tested v2.2.24 |
 | homebridge-zp | ebaauw | 0.4.54-beta.7 | Working | Tested v1.0.24 |
-| homebridge-nest | EjvindHald | 0.4.54-beta.7 | Working | Tested v4.4.4 termostat |
-| homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.14 |
-| homebridge-mqttthing | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.1 |
-| homebridge-gsh| EjvindHald | 0.4.54-beta.7 | Working | Tested v1.2.2 |
-| homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.0 |
 
 # Other Packages
 
