@@ -1,5 +1,5 @@
 [comment]: <> (The requirements listed here should be kept in sync with https://github.com/homebridge/verified)
-[comment]: <> (If you have a suggestion for additional requirments or think a requirement should be removed please start a discussion there.)
+[comment]: <> (If you have a suggestion for additional requirements or think a requirement should be removed please start a discussion there.)
 
 Homebridge plugins that are marked as **Verified** have been reviewed by the Homebridge project team to ensure they meet some basic requirements that encourage best practices and a trouble-free user experience.
 
