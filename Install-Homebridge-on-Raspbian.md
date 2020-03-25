@@ -1,4 +1,4 @@
-[comment]: <> (PLEASE DO NOT UPDATE THE INSTRUCTIONS UNLESS YOU HAVE TESTED THEM FROM START TO FINISH ON A FRESH INSTALL OF RASPBIAN)
+[comment]: <> (PLEASE DO NOT UPDATE THESE INSTRUCTIONS UNLESS YOU HAVE TESTED THE CHANGE THOROUGHLY!)
 
 This guide provides step-by-step instructions to show you how to install Homebridge on Debian, Ubuntu or Raspbian as a service so it will automatically start on boot.
 
