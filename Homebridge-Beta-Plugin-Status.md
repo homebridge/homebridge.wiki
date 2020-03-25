@@ -42,6 +42,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-platform-wemo | oznu | 0.4.54-beta.7 | Working | Tested v1.3.8 |
 | homebridge-rpi | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.8 |
 | homebridge-tcc |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-yamaha-zone-tv |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-ws | ebaauw | 0.4.54-beta.7 | Working | Tested v2.2.24 |
 | homebridge-zp | ebaauw | 0.4.54-beta.7 | Working | Tested v1.0.24 |
 
