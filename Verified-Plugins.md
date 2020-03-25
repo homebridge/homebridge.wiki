@@ -35,4 +35,4 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 
 ## How To Get Your Plugin Verified
 
-Coming soon.
+See https://github.com/homebridge/verified
