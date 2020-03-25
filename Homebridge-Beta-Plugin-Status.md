@@ -20,7 +20,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 
 | Plugin | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
-| homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Update homebridge-alexa to version 0.4.56 or higher |
+| homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Upgrade to version 0.4.56 or higher required |
 | homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.14 |
 | homebridge-config-ui-x | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
 | homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
@@ -52,4 +52,4 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 
 | Other Packages | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | --- |
-|node-red-contribution-homebridge-automation |NorthernMan54 | 0.4.53 | Working | Update homebridge-automation to version 0.0.59 or higher |
+|node-red-contribution-homebridge-automation |NorthernMan54 | 0.4.53 | Working | Upgrade to version 0.0.59 or higher required |
