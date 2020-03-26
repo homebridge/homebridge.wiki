@@ -26,6 +26,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 |-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
 | [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa)                   | Expose your homebridge controlled devices to Amazon Alexa.                   |
 | [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg)          | ffmpeg plugin for homebridge.                                                |
+| [homebridge-chamberlain](https://github.com/iRayanKhan/homebridge-chamberlain)          | A Homebridge plugin for Chamberlain garage door openers with MyQ.              |
 | [homebridge-dummy](https://github.com/nfarina/homebridge-dummy)                         | Dummy switches for Homebridge                                                |
 | [homebridge-hue](https://github.com/ebaauw/homebridge-hue)                              | Homebridge plugin for Philips Hue and/or deCONZ                              |
 | [homebridge-gsh](https://github.com/oznu/homebridge-gsh)                                | Allow Google Assistant to control your Homebridge accessories.                                       |
