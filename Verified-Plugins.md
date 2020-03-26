@@ -30,6 +30,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-dummy](https://github.com/nfarina/homebridge-dummy)                         | Dummy switches for Homebridge                                                |
 | [homebridge-hue](https://github.com/ebaauw/homebridge-hue)                              | Homebridge plugin for Philips Hue and/or deCONZ                              |
 | [homebridge-gsh](https://github.com/oznu/homebridge-gsh)                                | Allow Google Assistant to control your Homebridge accessories.                                       |
+| [homebridge-homeqtt-alarm](https://github.com/nzbullet/homebridge-homeqtt-alarm)                                | Homebridge MQTT Security Alarm Plugin for HomeKit.                                     |
 | [homebridge-honeywell-home](https://github.com/donavanbecker/homebridge-honeywell-home) | A Honeywell Home plugin for Homebridge.                                      |
 | [homebridge-kodi](https://github.com/DeutscheMark/homebridge-kodi) | Homebridge plugin that provides details and controls for Kodi.                                      |
 | [homebridge-ring](https://github.com/dgreif/ring)                                       | Unofficial API for Ring Doorbells, Cameras, Alarm System, and Smart Lighting |
