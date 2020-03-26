@@ -33,6 +33,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-homeqtt-alarm](https://github.com/nzbullet/homebridge-homeqtt-alarm)                                | Homebridge MQTT Security Alarm Plugin for HomeKit.                                     |
 | [homebridge-honeywell-home](https://github.com/donavanbecker/homebridge-honeywell-home) | A Honeywell Home plugin for Homebridge.                                      |
 | [homebridge-kodi](https://github.com/DeutscheMark/homebridge-kodi) | Homebridge plugin that provides details and controls for Kodi.                                      |
+| [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)                                       | Homebridge plugin for Nest Cameras |
 | [homebridge-ring](https://github.com/dgreif/ring)                                       | Unofficial API for Ring Doorbells, Cameras, Alarm System, and Smart Lighting |
 | [homebridge-sonos](https://github.com/nfarina/homebridge-sonos)                         | Sonos plugin for homebridge                                                  |
 | [homebridge-tesla](https://github.com/nfarina/homebridge-tesla)                         | Tesla plugin for homebridge                                                  |
