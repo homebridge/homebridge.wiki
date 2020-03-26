@@ -1,7 +1,6 @@
 <p align="center">
-    <img src="https://user-images.githubusercontent.com/19808920/58770949-bd9c7900-857f-11e9-8558-5dfaffddffda.png" height="200">
+    <img src="https://raw.githubusercontent.com/homebridge/branding/master/logos/homebridge-wordmark-logo-vertical.svg" width="250">
 </p>
-
 
 # Homebridge Setup Instructions
 
