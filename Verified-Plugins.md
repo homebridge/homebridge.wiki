@@ -22,23 +22,26 @@ Plugins marked as **Verified** have been tested to ensure they meet the followin
 
 This number of verified plugins is still quite small as the **Verified By Homebridge** program is still in preview.
 
-| Plugin                                                                                  | Description                                                                  |
-|-----------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
-| [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa)                   | Expose your homebridge controlled devices to Amazon Alexa.                   |
-| [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg)          | ffmpeg plugin for homebridge.                                                |
-| [homebridge-chamberlain](https://github.com/iRayanKhan/homebridge-chamberlain)          | A Homebridge plugin for Chamberlain garage door openers with MyQ.              |
-| [homebridge-dummy](https://github.com/nfarina/homebridge-dummy)                         | Dummy switches for Homebridge                                                |
-| [homebridge-hue](https://github.com/ebaauw/homebridge-hue)                              | Homebridge plugin for Philips Hue and/or deCONZ                              |
-| [homebridge-gsh](https://github.com/oznu/homebridge-gsh)                                | Allow Google Assistant to control your Homebridge accessories.                                       |
-| [homebridge-homeqtt-alarm](https://github.com/nzbullet/homebridge-homeqtt-alarm)                                | Homebridge MQTT Security Alarm Plugin for HomeKit.                                     |
-| [homebridge-honeywell-home](https://github.com/donavanbecker/homebridge-honeywell-home) | A Honeywell Home plugin for Homebridge.                                      |
-| [homebridge-kodi](https://github.com/DeutscheMark/homebridge-kodi) | Homebridge plugin that provides details and controls for Kodi.                                      |
-| [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)                                       | Homebridge plugin for Nest Cameras |
-| [homebridge-ring](https://github.com/dgreif/ring)                                       | Unofficial API for Ring Doorbells, Cameras, Alarm System, and Smart Lighting |
-| [homebridge-sonos](https://github.com/nfarina/homebridge-sonos)                         | Sonos plugin for homebridge                                                  |
-| [homebridge-tesla](https://github.com/nfarina/homebridge-tesla)                         | Tesla plugin for homebridge                                                  |
-| [homebridge-ws](https://github.com/ebaauw/homebridge-ws)                                | Homebridege plugin for virtual weather station                               |
-| [homebridge-zp](https://github.com/ebaauw/homebridge-zp)                                | Homebridge plugin for Sonos ZonePlayer                                       |
+| Plugin                                                                                  |                                                                 
+|-----------------------------------------------------------------------------------------|
+| [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa)                   |
+| [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg)          | 
+| [homebridge-chamberlain](https://github.com/iRayanKhan/homebridge-chamberlain)          |
+| [homebridge-ecoplug](https://github.com/Danimal4326/homebridge-ecoplug)                 |
+| [homebridge-dummy](https://github.com/nfarina/homebridge-dummy)                         | 
+| [homebridge-harmony](https://github.com/nicoduj/homebridge-harmony)                     |
+| [homebridge-hue](https://github.com/ebaauw/homebridge-hue)                              | 
+| [homebridge-gsh](https://github.com/oznu/homebridge-gsh)                                |
+| [homebridge-homeqtt-alarm](https://github.com/nzbullet/homebridge-homeqtt-alarm)        |
+| [homebridge-honeywell-home](https://github.com/donavanbecker/homebridge-honeywell-home) | 
+| [homebridge-kodi](https://github.com/DeutscheMark/homebridge-kodi)                      | 
+| [homebridge-meross](https://github.com/donavanbecker/homebridge-meross)                 |
+| [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)              |
+| [homebridge-ring](https://github.com/dgreif/ring)                                       |
+| [homebridge-sonos](https://github.com/nfarina/homebridge-sonos)                         | 
+| [homebridge-tesla](https://github.com/nfarina/homebridge-tesla)                         | 
+| [homebridge-ws](https://github.com/ebaauw/homebridge-ws)                                | 
+| [homebridge-zp](https://github.com/ebaauw/homebridge-zp)                                | 
 
 ## How To Get Your Plugin Verified
 
