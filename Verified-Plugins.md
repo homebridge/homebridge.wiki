@@ -25,6 +25,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | Plugin                                                                                  |                                                                 
 |-----------------------------------------------------------------------------------------|
 | [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa)                   |
+| [homebridge-button-platform](https://github.com/djelibeybi/homebridge-button-platform)  |
 | [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg)          | 
 | [homebridge-chamberlain](https://github.com/iRayanKhan/homebridge-chamberlain)          |
 | [homebridge-ecoplug](https://github.com/Danimal4326/homebridge-ecoplug)                 |
