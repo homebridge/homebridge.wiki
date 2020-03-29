@@ -38,6 +38,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-kodi](https://github.com/DeutscheMark/homebridge-kodi)                      | 
 | [homebridge-meross](https://github.com/donavanbecker/homebridge-meross)                 |
 | [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)              |
+| [homebridge-openwebif-tv](https://github.com/grzegorz914/homebridge-openwebif-tv)       |
 | [homebridge-ring](https://github.com/dgreif/ring)                                       |
 | [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi)                              |
 | [homebridge-sonos](https://github.com/nfarina/homebridge-sonos)                         | 
