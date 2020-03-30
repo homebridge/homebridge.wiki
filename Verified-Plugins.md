@@ -8,7 +8,7 @@ Homebridge plugins that are marked as **Verified** have been reviewed by the Hom
 Plugins marked as **Verified** have been tested to ensure they meet the following requirements:
 
 * The plugin must successfully install.
-* The plugin must impliment the [Homebridge Plugin Settings GUI](https://github.com/oznu/homebridge-config-ui-x/wiki/Developers:-Plugin-Settings-GUI).
+* The plugin must implement the [Homebridge Plugin Settings GUI](https://github.com/oznu/homebridge-config-ui-x/wiki/Developers:-Plugin-Settings-GUI).
 * The plugin must not start unless it is configured.
 * The plugin must not execute postinstall scripts that modify the users system in any way.
 * The plugin must not contain any analytics or calls that enable the plugin developer to track you.
