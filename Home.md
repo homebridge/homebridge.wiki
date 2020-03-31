@@ -8,6 +8,8 @@
 
 ### Raspberry Pi
 
+<!-- [Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image) | [[Install Homebridge on Raspbian|Install Homebridge on Raspbian]] -->
+
 [[Install Homebridge on Raspbian|Install Homebridge on Raspbian]]
 
 ---
