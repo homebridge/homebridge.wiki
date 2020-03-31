@@ -38,6 +38,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
 | homebridge-mqttthing | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.1 |
 | homebridge-nest | EjvindHald | 0.4.54-beta.7 | Working | Tested v4.4.4 termostat |
+| homebridge-nest-cam2 | Travisco29 | 0.4.54-beta.7 | Working | Tested Latest version with dropcam pro | 
 | homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.0 |
 | homebridge-openwebif-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-otgw | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.34 |
