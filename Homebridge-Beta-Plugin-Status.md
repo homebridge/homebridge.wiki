@@ -49,6 +49,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-sss-platform | joffreyha | 0.4.54-beta.10 | Working | Tested v0.0.3 |
 | homebridge-synology | lemnitram | 0.4.54-beta.10 | Working | Tested v0.3.1 |
 | homebridge-tuya-web | Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-Tplink-smarthome | Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-tcc |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-weather | lemnitram | 0.4.54-beta.10 | Working | Tested v1.12.1 |
 | homebridge-ws | ebaauw | 0.4.54-beta.7 | Working | Tested v2.2.24 |
