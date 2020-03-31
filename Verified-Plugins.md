@@ -44,6 +44,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-openwebif-tv](https://github.com/grzegorz914/homebridge-openwebif-tv)            |
 | [homebridge-ring](https://github.com/dgreif/ring)                                            |
 | [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi)                                   |
+| [homebridge-scout](https://github.com/jordanryanmoore/homebridge-scout)                      |
 | [homebridge-sonos](https://github.com/nfarina/homebridge-sonos)                              | 
 | [homebridge-tesla](https://github.com/nfarina/homebridge-tesla)                              | 
 | [homebridge-ws](https://github.com/ebaauw/homebridge-ws)                                     | 
