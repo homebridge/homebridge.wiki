@@ -22,11 +22,11 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Upgrade to version 0.4.56 or higher required |
 | homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-calendar | lemnitram | 0.4.54-beta.10 | Working | v0.4.0 |
+| homebridge-calendar | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.0 |
 | homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.14 |
 | homebridge-config-ui-x | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
 | homebridge-denon-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-dummy | lemnitram | 0.4.54-beta.10 | Working | v0.4.1 |
+| homebridge-dummy | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.1 |
 | homebridge-ecoplug |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-honeywell-home | donavanbecker | 0.4.54-beta.7 | Working | Tested v4.4.4 |
@@ -45,9 +45,9 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-platform-wemo | oznu | 0.4.54-beta.7 | Working | Tested v1.3.8 |
 | homebridge-rpi | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.8 |
 | homebridge-sss-platform | joffreyha | 0.4.54-beta.10 | Working | Tested v0.0.3 |
-| homebridge-synology | lemnitram | 0.4.54-beta.10 | Working | v0.3.1 |
+| homebridge-synology | lemnitram | 0.4.54-beta.10 | Working | Tested v0.3.1 |
 | homebridge-tcc |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-weather | lemnitram | 0.4.54-beta.10 | Working | v1.12.1 |
+| homebridge-weather | lemnitram | 0.4.54-beta.10 | Working | Tested v1.12.1 |
 | homebridge-ws | ebaauw | 0.4.54-beta.7 | Working | Tested v2.2.24 |
 | homebridge-yamaha-zone-tv |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-zp | ebaauw | 0.4.54-beta.7 | Working | Tested v1.0.24 |
