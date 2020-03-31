@@ -28,8 +28,8 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-denon-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-dummy | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.1 |
 | homebridge-ecoplug |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-eDomoticz |DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
-| homebridge-evohome |DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
+| homebridge-eDomoticz | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
+| homebridge-evohome | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-harmony |Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-honeywell-home | donavanbecker | 0.4.54-beta.7 | Working | Tested v4.4.4 |
@@ -53,6 +53,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-tcc |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-tuya-web | Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-Tplink-smarthome | Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-unifi-occupancy-sensor| DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-weather | lemnitram | 0.4.54-beta.10 | Working | Tested v1.12.1 |
 | homebridge-ws | ebaauw | 0.4.54-beta.7 | Working | Tested v2.2.24 |
 | homebridge-yamaha-zone-tv |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
