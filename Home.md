@@ -8,7 +8,7 @@
 
 ### Raspberry Pi
 
-[Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image#readme) <br> [[Install Homebridge on Raspbian|Install Homebridge on Raspbian]]
+[Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) <br> [[Install Homebridge on Raspbian|Install Homebridge on Raspbian]]
 
 ---
 
