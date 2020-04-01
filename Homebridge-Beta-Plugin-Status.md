@@ -25,7 +25,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-better-http-rgb | setBoolean | 0.4.54-beta.10 | Working | Tested v2.0.0 |
 | homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-Bravia-TVOS | RMCob | 0.4.54-beta.10 | Working | V3.0.6 |
-| homebridge-Broadlink-RM | RMCob | 0.04.54-beta.10 | Working | V3.6.22 |
+| homebridge-Broadlink-RM | RMCob | 0.4.54-beta.10 | Working | V3.6.22 |
 | homebridge-calendar | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.0 |
 | homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.14 |
 | homebridge-cmdswitch2 | setBoolean | 0.4.54-beta.10 | Working | Tested v0.2.10 |
