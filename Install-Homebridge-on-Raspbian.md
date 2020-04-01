@@ -22,7 +22,7 @@ Before you get started, make sure you have the following ready:
 
 # Installing Homebridge
 
-:bulb: **Homebridge also provides a prebuilt [Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image#readme) based on the latest version of Raspbian Lite.**
+:bulb: **Homebridge also provides a prebuilt [Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image#readme) built on Raspbian Lite.**
 
 ## Step 1: Install Node.js
 
