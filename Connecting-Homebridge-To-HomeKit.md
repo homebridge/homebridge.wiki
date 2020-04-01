@@ -10,7 +10,7 @@ Before getting started, make sure you have setup Homebridge using the methods de
 
 If the bridge does not have any accessories yet, you may receive a message saying *Additional Set-up Required*, this is ok, as you add plugins they will show up in the Home app without the need to pair again (except for Cameras and TVs).
 
-## How To Add Cameras / TVs
+## How To Add Homebridge Cameras / TVs
 
 Cameras and most TV devices are exposed as separate accessories and each needs to be manually paired.
 
