@@ -28,6 +28,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.14 |
 | homebridge-cmdswitch2 | setBoolean | 0.4.54-beta.10 | Working | Tested v0.2.10 |
 | homebridge-config-ui-x | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
+| homebridge-delay-switch | zadigre | 0.4.54-beta.10 | Tested v2.1.0 |
 | homebridge-denon-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-dummy | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.1 |
 | homebridge-ecoplug |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
