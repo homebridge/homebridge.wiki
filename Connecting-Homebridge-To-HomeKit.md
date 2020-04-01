@@ -17,6 +17,8 @@ If the bridge does not have any accessories yet, you may receive a message sayin
 3. Scroll down and select *Hubs and Bridges*.
 4. Select the Homebridge instance you wish to remove and click *Remove Bridge from Home*.
 
+After removing a bridge from your Home, it will need to be *Reset* before it can be added again.
+
 ## How To Reset Homebridge
 
 If you're having trouble adding Homebridge using the Home app, or have previously removed the bridge and need to re-add it, you may need to reset the Homebridge instance.
