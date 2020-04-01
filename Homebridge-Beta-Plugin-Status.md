@@ -30,12 +30,13 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-ecoplug |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-eDomoticz | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-evohome | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
+| homebridge-gsh | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
 | homebridge-harmony |Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-honeywell-home | donavanbecker | 0.4.54-beta.7 | Working | Tested v4.4.4 |
 | homebridge-hue | ebaauw | 0.4.54-beta.7 | Working | Tested v0.11.58 |
 | homebridge-http-irblaster |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-gsh | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
+| homebridge-kodi |DeutscheMark | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
 | homebridge-mqttthing | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.1 |
