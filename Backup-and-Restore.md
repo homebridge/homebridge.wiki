@@ -1,30 +1,34 @@
-# Important Note
-NOTE: This document was created from an empirical test of my setup. I do not have a complete understanding of the internals of Homebridge. The instructions below apply to and have been tested on a Raspberry Pi. The information on the persist folder and config.json should be relevant. The specifics of my procedures probably won't apply if you're using something else. You have been warned.
+This article will explain how to backup and restore your Homebridge instance.
 
-Now on to the good stuff.
+Before getting started, make sure you have setup Homebridge using the methods described in the [Homebridge wiki](https://github.com/homebridge/homebridge/wiki). If you have setup Homebridge using another method these steps may not be relevant to you.
 
-# Backing up
-The configuration and identity information for your setup in these two locations.
+## Backup
 
-* ~/.homebridge/config.json (Configuration file. You had to create this to make your system work.)
-* ~/.homebridge/persist (Directory. You need the whole thing and it's contents.)
+1. Login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) an from the drop down menu in the upper-right-corner and select *Backup / Restore*.
+2. Clicking the *Download Backup Archive* button
 
-If you are using init.d, the startup config is stored in /etc/init.d/homebridge. If you're using systemd instead, you're on your own. I tried using that and couldn't figure it out so I just defaulted back to systemd.
+This will generate and download a `.tar.gz` file containing the entire contents of your Homebridge storage folder, including your `config.json`, a list of installed plugins, cached accessories, and HomeKit pairing information.
 
-## Getting the files
-Using FileZilla (or your favorite sftp client), [connect to your Raspberry Pi by sftp](https://www.raspberrypi.org/documentation/remote-access/ssh/sftp.md). Upload the config.json, persist directory, and (if applicable) init.d.
+<p align="center">
+<img alt="homebridge-ui-backup" width="600px" src="https://user-images.githubusercontent.com/3979615/78121921-b96b1180-7457-11ea-9f8a-f20e295e21b1.png">
+</p>
 
-# Restoring
-* Setup your new Raspberry Pi. I set mine up with the same IP address through my router for convenience sake. I do not think, but i do not know if this is necessary.
-* Follow the instructions on setting up [HomeBridge on a Raspberry Pi](https://github.com/nfarina/homebridge/wiki/Running-HomeBridge-on-a-Raspberry-Pi) and stop at running HomeBridge on bootup.
-* Run HomeBridge manually from the command line. This will cause the ~/.homebridge directory to be created. It is not there until after first run. 
-* Install all of your plugins. I think the order of this step and the previous step are unimportant. Either order should work.
-* Connect to your Raspberry Pi with sFTP.
-* Put the config.json and persist folders back in the same location.
-* If you are uploading the init.d script, you cannot directly upload it into the init.d folder. You'll need to upload it somewhere not restricted. I (think) I uploaded it to /etc. 
-* sudo mv /etc/homebridge /etc/init.d
-* Run the init.d setup commands.
-* sudo chmod 755 /etc/init.d/homebridge
-* sudo update-rc.d homebridge defaults
+## Restore
 
-That should be it. I didn't have to reconfigure anything in HomeKit and all of my devices were present after the upgrade!
+You can restore a previously generated backup archive using the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x).
+
+Backup archives are cross-platform compatible, for example, a backup archive generated on Homebridge running on Windows 10 can be restored to Homebridge running on a Raspberry Pi, or vice versa.
+
+1. Ensure you have setup Homebridge using one the methods described in the [Homebridge wiki](https://github.com/homebridge/homebridge/wiki).
+2. Click *Browse* and select the backup archive you previously generated.
+3. Click *Restore Backup*.
+
+Your Homebridge backup will now be restored and any missing plugins will be installed. Once the operation has completed click *Restart Homebridge*.
+
+## Connection Issues After Restoring
+
+In some cases, after doing a restore, you may need to [[Reset Homebridge|Connecting-Homebridge-To-HomeKit#how-to-remove-homebridge]] and re-add the bridge in the Home app. 
+
+## Backup and Restore without the Homebridge UI
+
+To make a backup without the Homebridge UI, you can archive or make a copy of the Homebridge storage directory (the one that contains your `config.json` file). To restore, just extract or copy the contents back to the Homebridge storage directory. You will need to manually reinstall any plugins.
