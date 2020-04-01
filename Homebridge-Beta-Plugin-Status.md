@@ -24,8 +24,8 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-automation-switches | setBoolean | 0.4.54-beta.10 | Working | Tested v3.2.1 |
 | homebridge-better-http-rgb | setBoolean | 0.4.54-beta.10 | Working | Tested v2.0.0 |
 | homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-Bravia-TVOS | RMCob | 0.4.54-beta.10 | Working | V3.0.6 |
-| homebridge-Broadlink-RM | RMCob | 0.4.54-beta.10 | Working | V3.6.22 |
+| homebridge-Bravia-TVOS | RMCob | 0.4.54-beta.10 | Working | Tested V3.0.6 |
+| homebridge-Broadlink-RM | RMCob | 0.4.54-beta.10 | Working | Tested V3.6.22 |
 | homebridge-calendar | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.0 |
 | homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.14 |
 | homebridge-cmdswitch2 | setBoolean | 0.4.54-beta.10 | Working | Tested v0.2.10 |
@@ -45,7 +45,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-http-irblaster |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-kodi |DeutscheMark | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-LG-Airco | RMCob | 0.4.54-beta.10 | Working | V0.0.99 |
+| homebridge-LG-Airco | RMCob | 0.4.54-beta.10 | Working | Tested V0.0.99 |
 | homebridge-marantz-volume | setBoolean | 0.4.54-beta.10 | Working | Tested v1.6.3 |
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
 | homebridge-mqttthing | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.1 |
@@ -58,7 +58,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-philipstv-x | joffreyha | 0.4.54-beta.10 | Working | Tested v0.5.0 |
 | homebridge-pihole | Huelsi | 0.4.54-beta.10 | Working | Tested v0.0.8 |
 | homebridge-platform-wemo | oznu | 0.4.54-beta.7 | Working | Tested v1.3.8 |
-| homebridge-Raspberrypi-Temperature | RMCob | 0.4.54-beta.10 | Working | V0.0.7 |
+| homebridge-Raspberrypi-Temperature | RMCob | 0.4.54-beta.10 | Working | Tested V0.0.7 |
 | homebridge-rpi | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.8 |
 | homebridge-sss-platform | joffreyha | 0.4.54-beta.10 | Working | Tested v0.0.3 |
 | homebridge-synology | lemnitram | 0.4.54-beta.10 | Working | Tested v0.3.1 |
