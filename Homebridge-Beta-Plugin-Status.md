@@ -45,7 +45,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-http-irblaster |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-kodi |DeutscheMark | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-LG-Airco | RMCob | 0.4.54-beta.10 | Working | Tested V0.0.99 |
+| homebridge-LG-Airco | RMCob | 0.4.54-beta.10 | Working | Tested V0.0.999 |
 | homebridge-marantz-volume | setBoolean | 0.4.54-beta.10 | Working | Tested v1.6.3 |
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
 | homebridge-mqttthing | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.1 |
