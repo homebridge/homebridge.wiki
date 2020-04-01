@@ -23,4 +23,4 @@ If you're having trouble adding Homebridge using the Home app, or have previousl
 
 To do this login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner and select *Reset Homebridge*.
 
-Alternatively you can manually delete the `persist` folder in your Homebridge storage directory and then restart Homebridge.
+Alternatively you can manually delete the `persist` and `accessories` folders in your Homebridge storage directory and then restart Homebridge.
