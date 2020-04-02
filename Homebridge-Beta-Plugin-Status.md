@@ -1,4 +1,6 @@
 # Installing the beta
+### Current Beta Version
+[![GitHub Workflow Status](https://img.shields.io/npm/v/homebridge/beta)](https://www.npmjs.com/package/homebridge?activeTab=versions)
 
 To install the beta version:
 ```
@@ -9,6 +11,8 @@ To revert back to the latest stable version:
 ```
 sudo npm install -g --unsafe-perm homebridge@latest
 ```
+
+
 
 Individual Plugin Status is being tracked here.
 
