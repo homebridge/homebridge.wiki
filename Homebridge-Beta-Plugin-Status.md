@@ -27,6 +27,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Upgrade to version 0.4.56 or higher required |
 | homebridge-automation-switches | setBoolean | 0.4.54-beta.10 | Working | Tested v3.2.1 |
 | homebridge-better-http-rgb | setBoolean | 0.4.54-beta.10 | Working | Tested v2.0.0 |
+| homebridge-blinds | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v1.3.17 |
 | homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-Bravia-TVOS | RMCob | 0.4.54-beta.10 | Working | Tested V3.0.6 |
 | homebridge-Broadlink-RM | RMCob | 0.4.54-beta.10 | Working | Tested V3.6.22 |
@@ -40,6 +41,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-ecoplug |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-eDomoticz | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-evohome | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
+| homebridge-fritz-platform | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v4.1.0 |
 | homebridge-gsh | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
 | homebridge-harmony |Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
@@ -51,6 +53,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-LG-Airco | RMCob | 0.4.54-beta.10 | Working | Tested V0.0.999 |
 | homebridge-marantz-volume | setBoolean | 0.4.54-beta.10 | Working | Tested v1.6.3 |
+| homebridge-milighthub-platform | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v0.2.0 |
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
 | homebridge-mqttthing | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.1 |
 | homebridge-nest | EjvindHald | 0.4.54-beta.7 | Working | Tested v4.4.4 termostat |
@@ -64,10 +67,12 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-platform-wemo | oznu | 0.4.54-beta.7 | Working | Tested v1.3.8 |
 | homebridge-Raspberrypi-Temperature | RMCob | 0.4.54-beta.10 | Working | Tested V0.0.7 |
 | homebridge-rpi | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.8 |
+| homebridge-samsung-tizen | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v4.2.2 |
 | homebridge-sss-platform | joffreyha | 0.4.54-beta.10 | Working | Tested v0.0.3 |
 | homebridge-synology | lemnitram | 0.4.54-beta.10 | Working | Tested v0.3.1 |
 | homebridge-tcc |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-telegram | setBoolean | 0.4.54-beta.10 | Working | Tested v0.2.0 |
+| homebridge-tuya-lan | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v1.4.0 |
 | homebridge-tuya-web | Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-Tplink-smarthome | Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-unifi-occupancy-sensor| DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
