@@ -42,6 +42,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-mysmartblinds-bridge](https://github.com/apexad/homebridge-mysmartblinds-bridge) |
 | [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)                   |
 | [homebridge-openwebif-tv](https://github.com/grzegorz914/homebridge-openwebif-tv)            |
+| [homebridge-pihole](https://github.com/arendruni/homebridge-pihole)                          |
 | [homebridge-ring](https://github.com/dgreif/ring)                                            |
 | [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi)                                   |
 | [homebridge-scout](https://github.com/jordanryanmoore/homebridge-scout)                      |
