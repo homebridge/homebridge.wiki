@@ -25,15 +25,15 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | Plugin | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Upgrade to version 0.4.56 or higher required |
-| homebridge-automation-switches | setBoolean | 0.4.54-beta.10 | Working | Tested v3.2.1 |
-| homebridge-better-http-rgb | setBoolean | 0.4.54-beta.10 | Working | Tested v2.0.0 |
+| homebridge-automation-switches | setBoolean | 0.4.54-beta.15 | Working | Tested v3.2.1 |
+| homebridge-better-http-rgb | setBoolean | 0.4.54-beta.15 | Working | Tested v2.0.0 |
 | homebridge-blinds | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v1.3.17 |
 | homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-Bravia-TVOS | RMCob | 0.4.54-beta.10 | Working | Tested V3.0.6 |
 | homebridge-Broadlink-RM | RMCob | 0.4.54-beta.10 | Working | Tested V3.6.22 |
 | homebridge-calendar | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.0 |
 | homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.14 |
-| homebridge-cmdswitch2 | setBoolean | 0.4.54-beta.10 | Working | Tested v0.2.10 |
+| homebridge-cmdswitch2 | setBoolean | 0.4.54-beta.15 | Working | Tested v0.2.10 |
 | homebridge-comelit-platform | madchicken | 0.4.54-beta.10 | Working | Upgrade to latest version required |
 | homebridge-comelit-sb-platform | madchicken | 0.4.54-beta.10 | Working | Tested 1.0.0 |
 | homebridge-config-ui-x | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
@@ -54,7 +54,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-kodi |DeutscheMark | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-LG-Airco | RMCob | 0.4.54-beta.10 | Working | Tested V0.0.999 |
-| homebridge-marantz-volume | setBoolean | 0.4.54-beta.10 | Working | Tested v1.6.3 |
+| homebridge-marantz-volume | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-milighthub-platform | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v0.2.0 |
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
 | homebridge-mqttthing | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.1 |
@@ -73,15 +73,15 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-sss-platform | joffreyha | 0.4.54-beta.10 | Working | Tested v0.0.3 |
 | homebridge-synology | lemnitram | 0.4.54-beta.10 | Working | Tested v0.3.1 |
 | homebridge-tcc |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-telegram | setBoolean | 0.4.54-beta.10 | Working | Tested v0.2.0 |
+| homebridge-telegram | setBoolean | 0.4.54-beta.15 | Working | Tested v0.2.0 |
 | homebridge-tuya-lan | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v1.4.0 |
 | homebridge-tuya-web | Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-Tplink-smarthome | Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-unifi-occupancy-sensor| DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-weather | lemnitram | 0.4.54-beta.10 | Working | Tested v1.12.1 |
-| homebridge-weather-plus | setBoolean | 0.4.54-beta.10 | Working | Tested v3.1.1 |
+| homebridge-weather-plus | setBoolean | 0.4.54-beta.15 | Working | Tested v3.1.1 |
 | homebridge-ws | ebaauw | 0.4.54-beta.7 | Working | Tested v2.2.24 |
-| homebridge-wol | setBoolean | 0.4.54-beta.10 | Working | Tested v1.6.3 |
+| homebridge-wol | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-xiaomi-roborock-vacuum | Huelsi | 0.4.54-beta.10 | Working | Tested v4.1.2 |
 | homebridge-yamaha-zone-tv |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-zp | ebaauw | 0.4.54-beta.7 | Working | Tested v1.0.24 |
