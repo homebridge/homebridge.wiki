@@ -39,6 +39,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-kodi](https://github.com/DeutscheMark/homebridge-kodi)                           | 
 | [homebridge-lgwebos-tv](https://github.com/grzegorz914/homebridge-lgwebos-tv)                |
 | [homebridge-meross](https://github.com/donavanbecker/homebridge-meross)                      |
+| [homebridge-mqttthing](https://github.com/arachnetech/homebridge-mqttthing)                  |
 | [homebridge-mysmartblinds-bridge](https://github.com/apexad/homebridge-mysmartblinds-bridge) |
 | [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)                   |
 | [homebridge-openwebif-tv](https://github.com/grzegorz914/homebridge-openwebif-tv)            |
