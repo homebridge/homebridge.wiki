@@ -38,7 +38,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-comelit-sb-platform | madchicken | 0.4.54-beta.10 | Working | Tested 1.0.0 |
 | homebridge-config-ui-x | oznu | 0.4.54-beta.7 | Working | Upgrade to latest version required |
 | homebridge-delay-switch | zadigre | 0.4.54-beta.10 | Working | Tested v2.1.0 |
-| homebridge-denon-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-denon-tv | grzegorz914 | 0.4.54-beta.15 | Working | Tested latest version |
 | homebridge-dummy | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.1 |
 | homebridge-ecoplug |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-eDomoticz | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
@@ -52,7 +52,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-hue | ebaauw | 0.4.54-beta.7 | Working | Tested v0.11.58 |
 | homebridge-http-irblaster |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-kodi |DeutscheMark | 0.4.54-beta.10 | Working | Tested latest version |
-| homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.15 | Working | Tested latest version |
 | homebridge-LG-Airco | RMCob | 0.4.54-beta.10 | Working | Tested V0.0.999 |
 | homebridge-marantz-volume | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-milighthub-platform | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v0.2.0 |
