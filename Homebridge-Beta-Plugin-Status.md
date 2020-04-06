@@ -49,7 +49,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-honeywell-home | donavanbecker | 0.4.54-beta.7 | Working | Tested v4.4.4 |
 | homebridge-homematic | Huelsi | 0.4.54-beta.10 | Working | Tested v0.0.219 |
-| homebridge-hue | ebaauw | 0.4.54-beta.7 | Working | Tested v0.11.58 |
+| homebridge-hue | ebaauw | 0.4.54-beta.10 | Working | Tested v0.11.61 |
 | homebridge-http-irblaster |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-kodi |DeutscheMark | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.15 | Working | Tested latest version |
@@ -61,13 +61,13 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-nest | EjvindHald | 0.4.54-beta.7 | Working | Tested v4.4.4 termostat |
 | homebridge-nest-cam2 | Travisco29 | 0.4.54-beta.7 | Working | Tested Latest version with dropcam pro | 
 | homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.0 |
-| homebridge-otgw | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.34 |
-| homebridge-p1 | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.37 |
+| homebridge-otgw | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
+| homebridge-p1 | ebaauw | 0.4.54-beta.10 | Working | Tested v0.2.37 |
 | homebridge-philipstv-x | joffreyha | 0.4.54-beta.10 | Working | Tested v0.5.0 |
 | homebridge-pihole | Huelsi | 0.4.54-beta.10 | Working | Tested v0.0.8 |
 | homebridge-platform-wemo | oznu | 0.4.54-beta.7 | Working | Tested v1.3.8 |
 | homebridge-Raspberrypi-Temperature | RMCob | 0.4.54-beta.10 | Working | Tested V0.0.7 |
-| homebridge-rpi | ebaauw | 0.4.54-beta.7 | Working | Tested v0.0.8 |
+| homebridge-rpi | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
 | homebridge-samsung-tizen | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v4.2.2 |
 | homebridge-sss-platform | joffreyha | 0.4.54-beta.10 | Working | Tested v0.0.3 |
 | homebridge-synology | lemnitram | 0.4.54-beta.10 | Working | Tested v0.3.1 |
@@ -79,11 +79,11 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-unifi-occupancy-sensor| DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-weather | lemnitram | 0.4.54-beta.10 | Working | Tested v1.12.1 |
 | homebridge-weather-plus | setBoolean | 0.4.54-beta.15 | Working | Tested v3.1.1 |
-| homebridge-ws | ebaauw | 0.4.54-beta.7 | Working | Tested v2.2.24 |
+| homebridge-ws | ebaauw | 0.4.54-beta.10 | Working | Tested v2.2.24 |
 | homebridge-wol | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-xiaomi-roborock-vacuum | Huelsi | 0.4.54-beta.10 | Working | Tested v4.1.2 |
 | homebridge-yamaha-zone-tv |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-zp | ebaauw | 0.4.54-beta.7 | Working | Tested v1.0.24 |
+| homebridge-zp | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.24 |
 
 <!-- ^^^Please Keep in alphabetical order and look to make sure you don't duplicate^^^ -->
 # Other Packages
