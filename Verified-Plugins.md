@@ -31,6 +31,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-denon-tv](https://github.com/grzegorz914/homebridge-denon-tv)                    |
 | [homebridge-ecoplug](https://github.com/Danimal4326/homebridge-ecoplug)                      |
 | [homebridge-dummy](https://github.com/nfarina/homebridge-dummy)                              | 
+| [homebridge-dyson-pure-cool](https://github.com/lukasroegner/homebridge-dyson-pure-cool)     |
 | [homebridge-harmony](https://github.com/nicoduj/homebridge-harmony)                          |
 | [homebridge-hue](https://github.com/ebaauw/homebridge-hue)                                   | 
 | [homebridge-gsh](https://github.com/oznu/homebridge-gsh)                                     |
@@ -48,6 +49,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi)                                   |
 | [homebridge-scout](https://github.com/jordanryanmoore/homebridge-scout)                      |
 | [homebridge-sonos](https://github.com/nfarina/homebridge-sonos)                              | 
+| [homebridge-sonos-multiroom](https://github.com/lukasroegner/homebridge-sonos-multiroom)     |
 | [homebridge-tesla](https://github.com/nfarina/homebridge-tesla)                              | 
 | [homebridge-ws](https://github.com/ebaauw/homebridge-ws)                                     | 
 | [homebridge-zp](https://github.com/ebaauw/homebridge-zp)                                     | 
