@@ -25,6 +25,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | Plugin                                                                                       |                                                                 
 |----------------------------------------------------------------------------------------------|
 | [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa)                        |
+| [homebridge-apple-tv-remote](https://github.com/lukasroegner/homebridge-apple-tv-remote)     |
 | [homebridge-button-platform](https://github.com/djelibeybi/homebridge-button-platform)       |
 | [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg)               | 
 | [homebridge-chamberlain](https://github.com/iRayanKhan/homebridge-chamberlain)               |
@@ -45,6 +46,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)                   |
 | [homebridge-openwebif-tv](https://github.com/grzegorz914/homebridge-openwebif-tv)            |
 | [homebridge-pihole](https://github.com/arendruni/homebridge-pihole)                          |
+| [homebridge-platform-wemo](https://github.com/donavanbecker/homebridge-platform-wemo)        |
 | [homebridge-ring](https://github.com/dgreif/ring)                                            |
 | [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi)                                   |
 | [homebridge-scout](https://github.com/jordanryanmoore/homebridge-scout)                      |
