@@ -32,7 +32,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-Bravia-TVOS | RMCob | 0.4.54-beta.10 | Working | Tested V3.0.6 |
 | homebridge-Broadlink-RM | RMCob | 0.4.54-beta.10 | Working | Tested V3.6.22 |
 | homebridge-calendar | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.0 |
-| homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.14 |
+| homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.15 | Working | Tested v1.14 |
 | homebridge-cmdswitch2 | setBoolean | 0.4.54-beta.15 | Working | Tested v0.2.10 |
 | homebridge-comelit-platform | madchicken | 0.4.54-beta.10 | Working | Upgrade to latest version required |
 | homebridge-comelit-sb-platform | madchicken | 0.4.54-beta.10 | Working | Tested 1.0.0 |
@@ -57,10 +57,10 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-marantz-volume | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-milighthub-platform | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v0.2.0 |
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
-| homebridge-mqttthing | EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.1 |
-| homebridge-nest | EjvindHald | 0.4.54-beta.7 | Working | Tested v4.4.4 termostat |
+| homebridge-mqttthing | EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.1 |
+| homebridge-nest | EjvindHald | 0.4.54-beta.15 | Working | Tested v4.4.4 termostat |
 | homebridge-nest-cam2 | Travisco29 | 0.4.54-beta.7 | Working | Tested Latest version with dropcam pro | 
-| homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.7 | Working | Tested v1.1.0 |
+| homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.0 |
 | homebridge-otgw | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
 | homebridge-p1 | ebaauw | 0.4.54-beta.10 | Working | Tested v0.2.37 |
 | homebridge-philipstv-x | joffreyha | 0.4.54-beta.10 | Working | Tested v0.5.0 |
