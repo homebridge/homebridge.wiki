@@ -50,6 +50,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-ring](https://github.com/dgreif/ring)                                            |
 | [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi)                                   |
 | [homebridge-scout](https://github.com/jordanryanmoore/homebridge-scout)                      |
+| [homebridge-securitysystem](https://github.com/MiguelRipoll23/homebridge-securitysystem)     |
 | [homebridge-sonos](https://github.com/nfarina/homebridge-sonos)                              | 
 | [homebridge-sonos-multiroom](https://github.com/lukasroegner/homebridge-sonos-multiroom)     |
 | [homebridge-tesla](https://github.com/nfarina/homebridge-tesla)                              | 
