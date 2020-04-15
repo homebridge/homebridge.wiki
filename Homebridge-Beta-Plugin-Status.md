@@ -29,8 +29,8 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-better-http-rgb | setBoolean | 0.4.54-beta.15 | Working | Tested v2.0.0 |
 | homebridge-blinds | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v1.3.17 |
 | homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-Bravia-TVOS | RMCob | 0.4.54-beta.10 | Working | Tested V3.0.6 |
-| homebridge-Broadlink-RM | RMCob | 0.4.54-beta.10 | Working | Tested V3.6.22 |
+| homebridge-Bravia-TVOS | RMCob | 0.4.54-beta.42 | Working | Tested V3.0.6 |
+| homebridge-Broadlink-RM | RMCob | 0.4.54-beta.42 | Working | Tested V3.6.22 |
 | homebridge-calendar | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.0 |
 | homebridge-camera-ffmpeg | EjvindHald | 0.4.54-beta.15 | Working | Tested v1.14 |
 | homebridge-cmdswitch2 | palasinio | 0.4.54-beta.39 | Working | Tested v0.2.10 |
@@ -54,7 +54,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-http-irblaster |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-kodi |DeutscheMark | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.15 | Working | Tested latest version |
-| homebridge-LG-Airco | RMCob | 0.4.54-beta.10 | Working | Tested V0.0.999 |
+| homebridge-LG-Airco | RMCob | 0.4.54-beta.42 | Working | Tested V0.0.999 |
 | homebridge-marantz-volume | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-milighthub-platform | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v0.2.0 |
 | homebridge-music | ebaauw | 0.4.54-beta.7 | Working | Tested v0.2.18 |
@@ -68,7 +68,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-pi | palasinio | 0.4.54-beta.39 | Working | Tested v1.0.0 |
 | homebridge-pihole | palasinio | 0.4.54-beta.39 | Working | Tested v0.1.0 |
 | homebridge-platform-wemo | oznu | 0.4.54-beta.7 | Working | Tested v1.3.8 |
-| homebridge-Raspberrypi-Temperature | RMCob | 0.4.54-beta.10 | Working | Tested V0.0.7 |
+| homebridge-Raspberrypi-Temperature | RMCob | 0.4.54-beta.42 | Working | Tested V0.0.7 |
 | homebridge-rpi | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
 | homebridge-samsung-tizen | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v4.2.2 |
 | homebridge-sss-platform | joffreyha | 0.4.54-beta.10 | Working | Tested v0.0.3 |
@@ -81,7 +81,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-unifi-occupancy-sensor| DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-vorwerk | palasinio | 0.4.54-beta.39 | Working | Tested v0.3.2 |
 | homebridge-weather | lemnitram | 0.4.54-beta.10 | Working | Tested v1.12.1 |
-| homebridge-weather-plus | palasinio | 0.4.54-beta.39 | Working | Tested v3.1.1 |
+| homebridge-weather-plus | RMCob | 0.4.54-beta.42 | Working | Tested v3.1.1 |
 | homebridge-website-to-camera | palasinio | 0.4.54-beta.39 | Working | Tested v1.5.0-SNAPSHOT |
 | homebridge-ws | ebaauw | 0.4.54-beta.10 | Working | Tested v2.2.24 |
 | homebridge-wol | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
