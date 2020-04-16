@@ -68,6 +68,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-pi | palasinio | 0.4.54-beta.43 | Working | Tested v1.0.0 |
 | homebridge-pihole | palasinio | 0.4.54-beta.43 | Working | Tested v0.1.0 |
 | homebridge-platform-wemo | oznu | 0.4.54-beta.7 | Working | Tested v1.3.8 |
+| homebridge-ranger | palasinio | 0.4.54-beta.43 | Working | Tested v0.3.6 |
 | homebridge-Raspberrypi-Temperature | RMCob | 0.4.54-beta.42 | Working | Tested V0.0.7 |
 | homebridge-rpi | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
 | homebridge-samsung-tizen | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v4.2.2 |
