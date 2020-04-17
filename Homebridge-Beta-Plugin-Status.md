@@ -51,6 +51,11 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-honeywell-home | donavanbecker | 0.4.54-beta.44 | Working | Tested v5.0.5 |
 | homebridge-homematic | Huelsi | 0.4.54-beta.10 | Working | Tested v0.0.219 |
+| homebridge-http-humidity-sensor | Supereg | 0.4.54-beta.45 | Working | Tested v1.0.6 |
+| homebridge-http-lightbulb | Supereg | 0.4.54-beta.45 | Working | Tested v1.1.10 |
+| homebridge-http-outlet | Supereg | 0.4.54-beta.45 | Working | Tested v1.0.6 |
+| homebridge-http-switch | Supereg | 0.4.54-beta.45 | Working | Tested v0.5.28 |
+| homebridge-http-temperature-sensor | Supereg | 0.4.54-beta.45 | Working | Tested v1.0.8 |
 | homebridge-hue | ebaauw | 0.4.54-beta.10 | Working | Tested v0.11.61 |
 | homebridge-http-irblaster |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-kodi |DeutscheMark | 0.4.54-beta.10 | Working | Tested latest version |
