@@ -36,20 +36,20 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-cmdswitch2 | palasinio | 0.4.54-beta.44 | Working | Tested v0.2.10 |
 | homebridge-comelit-platform | madchicken | 0.4.54-beta.10 | Working | Upgrade to latest version required |
 | homebridge-comelit-sb-platform | madchicken | 0.4.54-beta.10 | Working | Tested 1.0.0 |
-| homebridge-config-ui-x | oznu | 0.4.54-beta.44 | Working | Tested v4.15.1 |
+| homebridge-config-ui-x | oznu | 0.4.54-beta.45 | Working | Tested v4.15.1 |
 | homebridge-delay-switch | palasinio | 0.4.54-beta.44 | Working | Tested v2.1.0 |
 | homebridge-denon-tv | grzegorz914 | 0.4.54-beta.15 | Working | Tested latest version |
 | homebridge-dummy | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.1 |
-| homebridge-dyson-pure-cool | donavanbecker | 0.4.54-beta.44 | Working | Tested v1.6.1 |
-| homebridge-ecoplug | donavanbecker | 0.4.54-beta.44 | Working | Tested v0.6.0 |
+| homebridge-dyson-pure-cool | donavanbecker | 0.4.54-beta.45 | Working | Tested v1.6.1 |
+| homebridge-ecoplug | donavanbecker | 0.4.54-beta.45 | Working | Tested v0.6.0 |
 | homebridge-eDomoticz | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-eveatmo | palasinio | 0.4.54-beta.43 | Working | Tested v0.5.0 |
 | homebridge-evohome | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-fritz-platform | palasinio | 0.4.54-beta.43 | Working | Tested v4.1.0 |
 | homebridge-gsh | oznu | 0.4.54-beta.44 | Working | Tested v1.3.0 |
-| homebridge-harmony | donavanbecker | 0.4.54-beta.44 | Working | Tested v1.3.4 |
+| homebridge-harmony | donavanbecker | 0.4.54-beta.45 | Working | Tested v1.3.4 |
 | homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-honeywell-home | donavanbecker | 0.4.54-beta.44 | Working | Tested v5.0.5 |
+| homebridge-honeywell-home | donavanbecker | 0.4.54-beta.45 | Working | Tested v5.0.5 |
 | homebridge-homematic | Huelsi | 0.4.54-beta.10 | Working | Tested v0.0.219 |
 | homebridge-http-humidity-sensor | Supereg | 0.4.54-beta.45 | Working | Tested v1.0.6 |
 | homebridge-http-lightbulb | Supereg | 0.4.54-beta.45 | Working | Tested v1.1.10 |
@@ -59,7 +59,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-hue | ebaauw | 0.4.54-beta.10 | Working | Tested v0.11.61 |
 | homebridge-http-irblaster |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-kodi |DeutscheMark | 0.4.54-beta.10 | Working | Tested latest version |
-| homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.44 | Working | Tested v0.2.103 |
+| homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.45 | Working | Tested v0.2.103 |
 | homebridge-LG-Airco | RMCob | 0.4.54-beta.42 | Working | Tested V0.0.999 |
 | homebridge-marantz-volume | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-milighthub-platform | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v0.2.0 |
@@ -73,11 +73,11 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-philipstv-x | joffreyha | 0.4.54-beta.10 | Working | Tested v0.5.0 |
 | homebridge-pi | palasinio | 0.4.54-beta.43 | Working | Tested v1.0.0 |
 | homebridge-pihole | palasinio | 0.4.54-beta.43 | Working | Tested v0.1.0 |
-| homebridge-platform-wemo | donavanbecker | 0.4.54-beta.44 | Working | Tested v1.5.5 |
+| homebridge-platform-wemo | donavanbecker | 0.4.54-beta.45 | Working | Tested v1.5.5 |
 | homebridge-ranger | palasinio | 0.4.54-beta.43 | Working | Tested v0.3.6 |
 | homebridge-Raspberrypi-Temperature | RMCob | 0.4.54-beta.42 | Working | Tested V0.0.7 |
-| homebridge-ring | donavanbecker | 0.4.54-beta.44 | Working | Tested v7.2.2 |
-| homebridge-roomba-stv | donavanbecker | 0.4.54-beta.44 | Working | Tested v1.5.0 |
+| homebridge-ring | donavanbecker | 0.4.54-beta.45 | Working | Tested v7.2.2 |
+| homebridge-roomba-stv | donavanbecker | 0.4.54-beta.45 | Working | Tested v1.5.0 |
 | homebridge-rpi | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
 | homebridge-samsung-tizen | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v4.2.2 |
 | homebridge-sss-platform | joffreyha | 0.4.54-beta.10 | Working | Tested v0.0.3 |
