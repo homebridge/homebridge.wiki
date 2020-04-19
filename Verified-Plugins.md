@@ -22,42 +22,46 @@ Plugins marked as **Verified** have been tested to ensure they meet the followin
 
 This number of verified plugins is still quite small as the **Verified By Homebridge** program is still in preview.
 
-| Plugin                                                                                       |                                                                 
-|----------------------------------------------------------------------------------------------|
-| [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa)                        |
-| [homebridge-apple-tv-remote](https://github.com/lukasroegner/homebridge-apple-tv-remote)     |
-| [homebridge-button-platform](https://github.com/djelibeybi/homebridge-button-platform)       |
-| [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg)               | 
-| [homebridge-chamberlain](https://github.com/iRayanKhan/homebridge-chamberlain)               |
-| [homebridge-denon-tv](https://github.com/grzegorz914/homebridge-denon-tv)                    |
-| [homebridge-ecoplug](https://github.com/Danimal4326/homebridge-ecoplug)                      |
-| [homebridge-dummy](https://github.com/nfarina/homebridge-dummy)                              | 
-| [homebridge-dyson-pure-cool](https://github.com/lukasroegner/homebridge-dyson-pure-cool)     |
-| [homebridge-harmony](https://github.com/nicoduj/homebridge-harmony)                          |
-| [homebridge-hue](https://github.com/ebaauw/homebridge-hue)                                   | 
-| [homebridge-gsh](https://github.com/oznu/homebridge-gsh)                                     |
-| [homebridge-homeqtt-alarm](https://github.com/nzbullet/homebridge-homeqtt-alarm)             |
-| [homebridge-honeywell-home](https://github.com/donavanbecker/homebridge-honeywell-home)      | 
-| [homebridge-kodi](https://github.com/DeutscheMark/homebridge-kodi)                           | 
-| [homebridge-lgwebos-tv](https://github.com/grzegorz914/homebridge-lgwebos-tv)                |
-| [homebridge-meross](https://github.com/donavanbecker/homebridge-meross)                      |
-| [homebridge-milighthub-platform](https://github.com/normen/homebridge-milighthub-platform)   |
-| [homebridge-mqttthing](https://github.com/arachnetech/homebridge-mqttthing)                  |
-| [homebridge-mysmartblinds-bridge](https://github.com/apexad/homebridge-mysmartblinds-bridge) |
-| [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)                   |
-| [homebridge-openwebif-tv](https://github.com/grzegorz914/homebridge-openwebif-tv)            |
-| [homebridge-pihole](https://github.com/arendruni/homebridge-pihole)                          |
-| [homebridge-platform-wemo](https://github.com/donavanbecker/homebridge-platform-wemo)        |
-| [homebridge-ring](https://github.com/dgreif/ring)                                            |
-| [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi)                                   |
-| [homebridge-scout](https://github.com/jordanryanmoore/homebridge-scout)                      |
-| [homebridge-securitysystem](https://github.com/MiguelRipoll23/homebridge-securitysystem)     |
-| [homebridge-sonos](https://github.com/nfarina/homebridge-sonos)                              | 
-| [homebridge-sonos-multiroom](https://github.com/lukasroegner/homebridge-sonos-multiroom)     |
-| [homebridge-tesla](https://github.com/nfarina/homebridge-tesla)                              | 
-| [homebridge-ws](https://github.com/ebaauw/homebridge-ws)                                     | 
-| [homebridge-xbox-tv](https://github.com/grzegorz914/homebridge-xbox-tv)                      | 
-| [homebridge-zp](https://github.com/ebaauw/homebridge-zp)                                     | 
+| Plugin                                                                                              |                                                                 
+|-----------------------------------------------------------------------------------------------------|
+| [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa)                               |
+| [homebridge-apple-tv-remote](https://github.com/lukasroegner/homebridge-apple-tv-remote)            |
+| [homebridge-automower](https://github.com/nicoduj/homebridge-automower)                             |
+| [homebridge-button-platform](https://github.com/djelibeybi/homebridge-button-platform)              |
+| [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg)                      | 
+| [homebridge-chamberlain](https://github.com/iRayanKhan/homebridge-chamberlain)                      |
+| [homebridge-denon-tv](https://github.com/grzegorz914/homebridge-denon-tv)                           |
+| [homebridge-ecoplug](https://github.com/Danimal4326/homebridge-ecoplug)                             |
+| [homebridge-dummy](https://github.com/nfarina/homebridge-dummy)                                     | 
+| [homebridge-dyson-pure-cool](https://github.com/lukasroegner/homebridge-dyson-pure-cool)            |
+| [homebridge-harmony](https://github.com/nicoduj/homebridge-harmony)                                 |
+| [homebridge-hue](https://github.com/ebaauw/homebridge-hue)                                          |
+| [homebridge-gogogate2](https://github.com/nicoduj/homebridge-gogogate2)                             |
+| [homebridge-gsh](https://github.com/oznu/homebridge-gsh)                                            |
+| [homebridge-homeqtt-alarm](https://github.com/nzbullet/homebridge-homeqtt-alarm)                    |
+| [homebridge-honeywell-home](https://github.com/donavanbecker/homebridge-honeywell-home)             | 
+| [homebridge-kodi](https://github.com/DeutscheMark/homebridge-kodi)                                  |
+| [homebridge-landroid](https://github.com/normen/homebridge-landroid)                                |
+| [homebridge-lgwebos-tv](https://github.com/grzegorz914/homebridge-lgwebos-tv)                       |
+| [homebridge-meross](https://github.com/donavanbecker/homebridge-meross)                             |
+| [homebridge-milighthub-platform](https://github.com/normen/homebridge-milighthub-platform)          |
+| [homebridge-mqttthing](https://github.com/arachnetech/homebridge-mqttthing)                         |
+| [homebridge-mysmartblinds-bridge](https://github.com/apexad/homebridge-mysmartblinds-bridge)        |
+| [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)                          |
+| [homebridge-openwebif-tv](https://github.com/grzegorz914/homebridge-openwebif-tv)                   |
+| [homebridge-pihole](https://github.com/arendruni/homebridge-pihole)                                 |
+| [homebridge-platform-wemo](https://github.com/donavanbecker/homebridge-platform-wemo)               |
+| [homebridge-presence-switch-msgraph](https://github.com/estruyf/homebridge-presence-switch-msgraph) |
+| [homebridge-ring](https://github.com/dgreif/ring)                                                   |
+| [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi)                                          |
+| [homebridge-scout](https://github.com/jordanryanmoore/homebridge-scout)                             |
+| [homebridge-securitysystem](https://github.com/MiguelRipoll23/homebridge-securitysystem)            |
+| [homebridge-sonos](https://github.com/nfarina/homebridge-sonos)                                     | 
+| [homebridge-sonos-multiroom](https://github.com/lukasroegner/homebridge-sonos-multiroom)            |
+| [homebridge-tesla](https://github.com/nfarina/homebridge-tesla)                                     | 
+| [homebridge-ws](https://github.com/ebaauw/homebridge-ws)                                            | 
+| [homebridge-xbox-tv](https://github.com/grzegorz914/homebridge-xbox-tv)                             | 
+| [homebridge-zp](https://github.com/ebaauw/homebridge-zp)                                            | 
 
 ## How To Get Your Plugin Verified
 
