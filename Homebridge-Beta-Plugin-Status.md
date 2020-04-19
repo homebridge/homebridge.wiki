@@ -38,7 +38,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-comelit-sb-platform | madchicken | 0.4.54-beta.10 | Working | Tested 1.0.0 |
 | homebridge-config-ui-x | oznu | 0.4.54-beta.45 | Working | Tested v4.15.1 |
 | homebridge-delay-switch | palasinio | 0.4.54-beta.44 | Working | Tested v2.1.0 |
-| homebridge-denon-tv | grzegorz914 | 0.4.54-beta.15 | Working | Tested latest version |
+| homebridge-denon-tv | grzegorz914 | 0.4.54-beta.54 | Working | Tested v1.2.53 |
 | homebridge-dummy | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.1 |
 | homebridge-dyson-pure-cool | donavanbecker | 0.4.54-beta.54 | Working | Tested v1.6.1 |
 | homebridge-ecoplug | donavanbecker | 0.4.54-beta.54 | Working | Tested v0.6.0 |
@@ -67,6 +67,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-mqttthing | EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.1 |
 | homebridge-nest | EjvindHald | 0.4.54-beta.15 | Working | Tested v4.4.4 termostat |
 | homebridge-nest-cam2 | Travisco29 | 0.4.54-beta.7 | Working | Tested Latest version with dropcam pro | 
+| homebridge-openwebif-tv | grzegorz914 | 0.4.54-beta.54 | Working | Tested v2.4.18 |
 | homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.0 |
 | homebridge-otgw | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
 | homebridge-p1 | ebaauw | 0.4.54-beta.10 | Working | Tested v0.2.37 |
