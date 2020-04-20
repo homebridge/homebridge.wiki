@@ -25,6 +25,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | Plugin | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Upgrade to version 0.4.56 or higher required |
+| homebridge-awair | DMBlakeley | 0.4.54-beta.54 | Working | Working | Tested v4.4.0 |
 | homebridge-automation-switches | setBoolean | 0.4.54-beta.15 | Working | Tested v3.2.1 |
 | homebridge-better-http-rgb | setBoolean | 0.4.54-beta.15 | Working | Tested v2.0.0 |
 | homebridge-blinds | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v1.3.17 |
@@ -33,6 +34,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-Broadlink-RM | RMCob | 0.4.54-beta.42 | Working | Tested V3.6.22 |
 | homebridge-calendar | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.0 |
 | homebridge-camera-ffmpeg | donavanbecker | 0.4.54-beta.54 | Working | Tested v0.1.17 |
+| homebridge-chamberlain | DMBlakeley | 0.4.54-beta.54 | Working | Tested v1.6.0
 | homebridge-cmdswitch2 | palasinio | 0.4.54-beta.44 | Working | Tested v0.2.10 |
 | homebridge-comelit-platform | madchicken | 0.4.54-beta.10 | Working | Upgrade to latest version required |
 | homebridge-comelit-sb-platform | madchicken | 0.4.54-beta.10 | Working | Tested 1.0.0 |
@@ -67,6 +69,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-mqttthing | EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.1 |
 | homebridge-nest | EjvindHald | 0.4.54-beta.15 | Working | Tested v4.4.4 termostat |
 | homebridge-nest-cam2 | Travisco29 | 0.4.54-beta.7 | Working | Tested Latest version with dropcam pro | 
+| homebridge-node-alarm-dot-com | DMBlakeley | 0.4.54-beta.54 | Working | Tested v1.4.3 alarms
 | homebridge-openwebif-tv | grzegorz914 | 0.4.54-beta.54 | Working | Tested v2.4.18 |
 | homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.0 |
 | homebridge-otgw | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
