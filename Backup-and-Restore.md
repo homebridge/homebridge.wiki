@@ -4,7 +4,7 @@ Before getting started, make sure you have setup Homebridge using the methods de
 
 ## Backup
 
-1. Login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) an from the drop down menu in the upper-right-corner and select *Backup / Restore*.
+1. Login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner and select *Backup / Restore*.
 2. Clicking the *Download Backup Archive* button
 
 This will generate and download a `.tar.gz` file containing the entire contents of your Homebridge storage folder, including your `config.json`, a list of installed plugins, cached accessories, and HomeKit pairing information.
