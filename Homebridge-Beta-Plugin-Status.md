@@ -25,7 +25,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | Plugin | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Upgrade to version 0.4.56 or higher required |
-| homebridge-arlo | Black01gt | 0.4.54-beta.54 | Working | Testedv 0.0.3 |
+| homebridge-arlo | Black01gt | 0.4.54-beta.54 | Working | Tested v0.0.3 |
 | homebridge-awair | DMBlakeley | 0.4.54-beta.54 | Working | Tested v4.4.0 |
 | homebridge-automation-switches | setBoolean | 0.4.54-beta.15 | Working | Tested v3.2.1 |
 | homebridge-better-http-rgb | setBoolean | 0.4.54-beta.15 | Working | Tested v2.0.0 |
