@@ -34,7 +34,8 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-Broadlink-RM | RMCob | 0.4.54-beta.42 | Working | Tested V3.6.22 |
 | homebridge-calendar | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.0 |
 | homebridge-camera-ffmpeg | donavanbecker | 0.4.54-beta.54 | Working | Tested v0.1.17 |
-| homebridge-chamberlain | DMBlakeley | 0.4.54-beta.54 | Working | Tested v1.6.0
+| homebridge-chamberlain | DMBlakeley | 0.4.54-beta.54 | Working | Tested v1.6.0 |
+| homebridge-cmd | Hanfrey | 0.4.54-beta.52 | Working | Tested v0.0.3 |
 | homebridge-cmdswitch2 | palasinio | 0.4.54-beta.44 | Working | Tested v0.2.10 |
 | homebridge-comelit-platform | madchicken | 0.4.54-beta.10 | Working | Upgrade to latest version required |
 | homebridge-comelit-sb-platform | madchicken | 0.4.54-beta.10 | Working | Tested 1.0.0 |
@@ -47,6 +48,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-eDomoticz | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-eveatmo | palasinio | 0.4.54-beta.43 | Working | Tested v0.5.0 |
 | homebridge-evohome | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
+| homebridge-fhem | hanfrey | 0.4.54-beta.52 | Working | Tested v0.5.16 |
 | homebridge-fritz-platform | palasinio | 0.4.54-beta.43 | Working | Tested v4.1.0 |
 | homebridge-gsh | oznu | 0.4.54-beta.54 | Working | Tested v1.4.0 |
 | homebridge-harmony | donavanbecker | 0.4.54-beta.54 | Working | Tested v1.3.7 |
@@ -84,6 +86,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-roomba-stv | donavanbecker | 0.4.54-beta.54 | Working | Tested v1.5.0 |
 | homebridge-rpi | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
 | homebridge-samsung-tizen | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v4.2.2 |
+| homebridge-sonoff-tasmota-http | Hanfrey | 0.4.54-beta.54 | Working | Tested v1.2.0 |
 | homebridge-sss-platform | joffreyha | 0.4.54-beta.10 | Working | Tested v0.0.3 |
 | homebridge-synology | lemnitram | 0.4.54-beta.10 | Working | Tested v0.3.1 |
 | homebridge-tcc |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
