@@ -61,6 +61,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-http-outlet | Supereg | 0.4.54-beta.54 | Working | Tested v1.0.6 |
 | homebridge-http-switch | Supereg | 0.4.54-beta.54 | Working | Tested v0.5.29 |
 | homebridge-http-temperature-sensor | Supereg | 0.4.54-beta.54 | Working | Tested v1.0.8 |
+| homebridge-hubitat-makerapi | Black01gt | 0.4.54-beta.54 | Working | Tested v0.4.11 |
 | homebridge-hue | ebaauw | 0.4.54-beta.10 | Working | Tested v0.11.61 |
 | homebridge-http-irblaster | NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-kodi | DeutscheMark | 0.4.54-beta.54 | Working | Tested v0.3.3 |
