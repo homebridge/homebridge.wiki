@@ -20,8 +20,9 @@ You can restore a previously generated backup archive using the [Homebridge UI](
 Backup archives are cross-platform compatible, for example, a backup archive generated on Homebridge running on Windows 10 can be restored to Homebridge running on a Raspberry Pi, or vice versa.
 
 1. Ensure you have setup Homebridge using one the methods described in the [Homebridge wiki](https://github.com/homebridge/homebridge/wiki).
-2. Click *Browse* and select the backup archive you previously generated.
-3. Click *Restore Backup*.
+2. Login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner and select *Backup / Restore*.
+3. Click *Browse* and select the backup archive you previously generated.
+4. Click *Restore Backup*.
 
 Your Homebridge backup will now be restored and any missing plugins will be installed. Once the operation has completed click *Restart Homebridge*.
 
