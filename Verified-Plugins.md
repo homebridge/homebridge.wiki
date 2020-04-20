@@ -45,6 +45,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-lgwebos-tv](https://github.com/grzegorz914/homebridge-lgwebos-tv)                       |
 | [homebridge-meross](https://github.com/donavanbecker/homebridge-meross)                             |
 | [homebridge-milighthub-platform](https://github.com/normen/homebridge-milighthub-platform)          |
+| [homebridge-moodo](https://github.com/moodoapplication/homebridge-moodo)                            |
 | [homebridge-mqttthing](https://github.com/arachnetech/homebridge-mqttthing)                         |
 | [homebridge-mysmartblinds-bridge](https://github.com/apexad/homebridge-mysmartblinds-bridge)        |
 | [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)                          |
