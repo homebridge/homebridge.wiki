@@ -35,6 +35,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-Broadlink-RM | RMCob | 0.4.54-beta.42 | Working | Tested V3.6.22 |
 | homebridge-calendar | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.0 |
 | homebridge-camera-ffmpeg | donavanbecker | 0.4.54-beta.54 | Working | Tested v0.1.17 |
+| homebridge-cbus | rbhr | 0.4.54-beta.54 | Working | Tested v0.6.5 |
 | homebridge-chamberlain | DMBlakeley | 0.4.54-beta.54 | Working | Tested v1.6.0 |
 | homebridge-cmd | Hanfrey | 0.4.54-beta.52 | Working | Tested v0.0.3 |
 | homebridge-cmdswitch2 | palasinio | 0.4.54-beta.44 | Working | Tested v0.2.10 |
@@ -76,6 +77,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-node-alarm-dot-com | DMBlakeley | 0.4.54-beta.54 | Working | Tested v1.4.3 alarms
 | homebridge-openwebif-tv | grzegorz914 | 0.4.54-beta.54 | Working | Tested v2.4.18 |
 | homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.0 |
+| homebridge-opensprinkler | rbhr | 0.4.54-beta.54 | Working | Tested v0.2.1 |
 | homebridge-otgw | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
 | homebridge-p1 | ebaauw | 0.4.54-beta.10 | Working | Tested v0.2.37 |
 | homebridge-philipstv-x | joffreyha | 0.4.54-beta.10 | Working | Tested v0.5.0 |
