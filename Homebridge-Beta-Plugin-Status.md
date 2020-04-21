@@ -66,6 +66,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-hue | ebaauw | 0.4.54-beta.10 | Working | Tested v0.11.61 |
 | homebridge-http-irblaster | NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-kodi | DeutscheMark | 0.4.54-beta.54 | Working | Tested v0.3.3 |
+| homebridge-lifx-lan | mikaelf | 0.4.54-beta.54 | Working | Tested v0.2.6 |
 | homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.54 | Working | Tested v0.2.106 |
 | homebridge-LG-Airco | RMCob | 0.4.54-beta.42 | Working | Tested V0.0.999 |
 | homebridge-marantz-volume | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
