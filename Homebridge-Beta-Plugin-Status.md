@@ -38,10 +38,10 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-cbus | rbhr | 0.4.54-beta.54 | Working | Tested v0.6.5 |
 | homebridge-chamberlain | DMBlakeley | 0.4.54-beta.54 | Working | Tested v1.6.0 |
 | homebridge-cmd | Hanfrey | 0.4.54-beta.52 | Working | Tested v0.0.3 |
-| homebridge-cmdswitch2 | palasinio | 0.4.54-beta.44 | Working | Tested v0.2.10 |
+| homebridge-cmdswitch2 | palasinio | 0.4.54-beta.52 | Working | Tested v0.2.10 |
 | homebridge-comelit-platform | madchicken | 0.4.54-beta.10 | Working | Upgrade to latest version required |
 | homebridge-comelit-sb-platform | madchicken | 0.4.54-beta.10 | Working | Tested 1.0.0 |
-| homebridge-config-ui-x | oznu | 0.4.54-beta.45 | Working | Tested v4.15.1 |
+| homebridge-config-ui-x | oznu | 0.4.54-beta.52 | Working | Tested v4.16.0 |
 | homebridge-delay-switch | palasinio | 0.4.54-beta.44 | Working | Tested v2.1.0 |
 | homebridge-denon-tv | grzegorz914 | 0.4.54-beta.54 | Working | Tested v1.2.53 |
 | homebridge-dummy | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.1 |
