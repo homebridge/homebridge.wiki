@@ -8,7 +8,7 @@ If you've found yourself with multiple copies of Node.js installed, or need to u
 
 ### Check Your OS Version
 
-To run modern versions of Node.js you need to by running Ubuntu 16 / Debian Stetch (9) / Raspbian Stretch (9) or later. You can check your OS version by running this command:
+To run modern versions of Node.js you need to by running Ubuntu 16 / Debian Stretch (9) / Raspbian Stretch (9) or later. You can check your OS version by running this command:
 
 ```
 cat /etc/os-release | grep VERSION
