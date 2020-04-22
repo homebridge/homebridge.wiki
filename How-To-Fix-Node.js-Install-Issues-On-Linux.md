@@ -6,6 +6,18 @@ If you've found yourself with multiple copies of Node.js installed, or need to u
 
 ## Step 1: Your Existing Setup
 
+### Check Your OS Version
+
+To run modern versions of Node.js you need to by running Ubuntu 16 / Debian Stetch (9) / Raspbian Stretch (9) or later. You can check your OS version by running this command:
+
+```
+cat /etc/os-release | grep VERSION
+```
+
+You should not proceed with these instructions if you are running an earlier operating system, instead you should upgrade or re-install your operating system with an up-to-date OS.
+
+:bulb: **Homebridge also provides a [Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image#readme) built on Raspbian Lite with the latest LTS version of Node.js included.**
+
 ### Homebridge Storage Folder
 
 Note down where your Homebridge storage folder is, this is the folder than contains your Homebridge `config.json` file.
