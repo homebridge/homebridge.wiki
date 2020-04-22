@@ -14,7 +14,7 @@ This could be in one of a few locations, some possibilities are:
 
 * `/home/pi/.homebridge`
 * `/home/<YOUR USER>/.homebridge`
-* `/var/homebrdige`
+* `/var/homebridge`
 * `/var/lib/homebridge`
 
 ### Existing Plugins
@@ -78,7 +78,7 @@ sudo cp -R <PATH TO EXISTING HOMEBRIDGE> /var/lib/homebridge
 ## EXAMPLES ONLY - RUN ONLY THE COMMAND RELEVANT TO YOU:
 sudo cp -R /home/pi/.homebridge /var/lib/homebridge
 sudo cp -R /home/<YOUR USER>/.homebridge /var/lib/homebridge
-sudo cp -R /var/homebrdige /var/lib/homebridge
+sudo cp -R /var/homebridge /var/lib/homebridge
 ```
 
 ## Step 4: Follow the Wiki Install Guide
