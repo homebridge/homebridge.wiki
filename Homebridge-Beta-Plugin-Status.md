@@ -78,6 +78,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-nest | EjvindHald | 0.4.54-beta.15 | Working | Tested v4.4.4 termostat |
 | homebridge-nest-cam2 | Travisco29 | 0.4.54-beta.7 | Working | Tested Latest version with dropcam pro | 
 | homebridge-node-alarm-dot-com | DMBlakeley | 0.4.54-beta.54 | Working | Tested v1.4.3 alarms
+| homebridge-occupancy-delay | jvandijk | 0.4.54-beta.54 | Working | Tested v1.0.1 |
 | homebridge-openwebif-tv | grzegorz914 | 0.4.54-beta.54 | Working | Tested v2.4.18 |
 | homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.0 |
 | homebridge-opensprinkler | rbhr | 0.4.54-beta.54 | Working | Tested v0.2.1 |
