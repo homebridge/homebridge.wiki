@@ -58,6 +58,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-honeywell-home | donavanbecker | 0.4.54-beta.54 | Working | Tested v5.0.5 |
 | homebridge-homematic | Huelsi | 0.4.54-beta.10 | Working | Tested v0.0.219 |
 | homebridge-http-humidity-sensor | Supereg | 0.4.54-beta.54 | Working | Tested v1.0.6 |
+| homebridge-http-is-it-down | scrytch | 0.4.54-beta.54 | Working | Tested v1.0.0 |
 | homebridge-http-lightbulb | Supereg | 0.4.54-beta.54 | Working | Tested v1.1.10 |
 | homebridge-http-outlet | Supereg | 0.4.54-beta.54 | Working | Tested v1.0.6 |
 | homebridge-http-switch | Supereg | 0.4.54-beta.54 | Working | Tested v0.5.29 |
