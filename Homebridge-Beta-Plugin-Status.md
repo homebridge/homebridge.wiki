@@ -34,12 +34,14 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-bomgovau | scrytch | 0.4.54-beta.54 | Working | Tested v0.1.3 |
 | homebridge-Bravia-TVOS | RMCob | 0.4.54-beta.42 | Working | Tested V3.0.6 |
 | homebridge-Broadlink-RM | RMCob | 0.4.54-beta.42 | Working | Tested V3.6.22 |
+| homebridge-broadlink-rm-tv | mitch7391 | 0.4.54-beta.54 | Working | Tested V4.0.5 |
 | homebridge-calendar | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.0 |
 | homebridge-camera-ffmpeg | donavanbecker | 0.4.54-beta.54 | Working | Tested v0.1.17 |
 | homebridge-cbus | rbhr | 0.4.54-beta.54 | Working | Tested v0.6.5 |
 | homebridge-chamberlain | DMBlakeley | 0.4.54-beta.54 | Working | Tested v1.6.0 |
 | homebridge-cmd | Hanfrey | 0.4.54-beta.52 | Working | Tested v0.0.3 |
 | homebridge-cmdswitch2 | palasinio | 0.4.54-beta.54 | Working | Tested v0.2.10 |
+| homebridge-cmd4 | mitch7391 | 0.4.54-beta.54 | Working | Tested v0.1.17 |
 | homebridge-comelit-platform | madchicken | 0.4.54-beta.10 | Working | Upgrade to latest version required |
 | homebridge-comelit-sb-platform | madchicken | 0.4.54-beta.10 | Working | Tested 1.0.0 |
 | homebridge-config-ui-x | palasinio | 0.4.54-beta.54 | Working | Tested v4.16.0 |
@@ -87,9 +89,10 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-philipstv-x | joffreyha | 0.4.54-beta.10 | Working | Tested v0.5.0 |
 | homebridge-pi | palasinio | 0.4.54-beta.54 | Working | Tested v1.0.0 |
 | homebridge-pihole | palasinio | 0.4.54-beta.54 | Working | Tested v0.1.0 |
+| homebridge-platform-orbit | mitch7391 | 0.4.54-beta.54 | Working | Tested v1.3.2 |
 | homebridge-platform-wemo | donavanbecker | 0.4.54-beta.54 | Working | Tested v1.5.5 |
 | homebridge-ranger | palasinio | 0.4.54-beta.54 | Working | Tested v0.3.6 |
-| homebridge-Raspberrypi-Temperature | RMCob | 0.4.54-beta.42 | Working | Tested V0.0.7 |
+| homebridge-Raspberrypi-Temperature | mitch7391 | 0.4.54-beta.54 | Working | Tested V0.0.7 |
 | homebridge-ring | donavanbecker | 0.4.54-beta.54 | Working | Tested v7.2.2 |
 | homebridge-roomba-stv | donavanbecker | 0.4.54-beta.54 | Working | Tested v1.5.0 |
 | homebridge-rpi | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
@@ -100,7 +103,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-tcc |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-telegram | palasinio | 0.4.54-beta.54 | Working | Tested v0.2.0 |
 | homebridge-tuya-lan | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v1.4.0 |
-| homebridge-tuya-web | Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-tuya-web | mitch7391 | 0.4.54-beta.54 | Working | Tested v0.1.11 |
 | homebridge-Tplink-smarthome | Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-unifi-occupancy-sensor| DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
 | homebridge-vorwerk | palasinio | 0.4.54-beta.54 | Working | Tested v0.3.2 |
@@ -110,7 +113,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-website-to-camera | palasinio | 0.4.54-beta.54 | Working | Tested v1.5.0-SNAPSHOT |
 | homebridge-ws | ebaauw | 0.4.54-beta.10 | Working | Tested v2.2.24 |
 | homebridge-wol | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
-| homebridge-xiaomi-roborock-vacuum | Huelsi | 0.4.54-beta.10 | Working | Tested v4.1.2 |
+| homebridge-xiaomi-roborock-vacuum | mitch7391 | 0.4.54-beta.54 | Working | Tested v0.7.5 |
 | homebridge-yamaha-zone-tv |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
 | homebridge-zp | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.24 |
 | homebridge-zway | palasinio | 0.4.54-beta.54 | Working | Tested v0.6.0-alpha0 |
