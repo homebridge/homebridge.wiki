@@ -84,8 +84,8 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-openwebif-tv | grzegorz914 | 0.4.54-beta.54 | Working | Tested v2.4.18 |
 | homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.0 |
 | homebridge-opensprinkler | rbhr | 0.4.54-beta.54 | Working | Tested v0.2.1 |
-| homebridge-otgw | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.1 |
-| homebridge-p1 | ebaauw | 0.4.54-beta.10 | Working | Tested v0.2.37 |
+| homebridge-otgw | ebaauw | 0.4.54-beta.54 | Working | Tested v1.0.3 |
+| homebridge-p1 | ebaauw | 0.4.54-beta.54 | Working | Tested v0.2.39 |
 | homebridge-philipstv-x | joffreyha | 0.4.54-beta.10 | Working | Tested v0.5.0 |
 | homebridge-pi | palasinio | 0.4.54-beta.54 | Working | Tested v1.0.0 |
 | homebridge-pihole | palasinio | 0.4.54-beta.54 | Working | Tested v0.1.0 |
@@ -111,11 +111,11 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-weather-plus | palasinio | 0.4.54-beta.54 | Working | Tested v3.1.1 |
 | homebridge-webos-tv | palasinio | 0.4.54-beta.54 | Working | Tested v1.6.5 |
 | homebridge-website-to-camera | palasinio | 0.4.54-beta.54 | Working | Tested v1.5.0-SNAPSHOT |
-| homebridge-ws | ebaauw | 0.4.54-beta.10 | Working | Tested v2.2.24 |
+| homebridge-ws | ebaauw | 0.4.54-beta.54 | Working | Tested v2.2.26 |
 | homebridge-wol | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-xiaomi-roborock-vacuum | mitch7391 | 0.4.54-beta.54 | Working | Tested v0.7.5 |
 | homebridge-yamaha-zone-tv |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-zp | ebaauw | 0.4.54-beta.10 | Working | Tested v1.0.24 |
+| homebridge-zp | ebaauw | 0.4.54-beta.54 | Working | Tested v1.0.27 |
 | homebridge-zway | palasinio | 0.4.54-beta.54 | Working | Tested v0.6.0-alpha0 |
 
 <!-- ^^^Please Keep in alphabetical order and look to make sure you don't duplicate^^^ -->
