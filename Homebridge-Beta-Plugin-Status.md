@@ -97,6 +97,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-roomba-stv | donavanbecker | 0.4.54-beta.54 | Working | Tested v1.5.0 |
 | homebridge-rpi | ebaauw | 0.4.54-beta.54 | Working | Tested v1.0.3 |
 | homebridge-samsung-tizen | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v4.2.2 |
+| homebridge-securitysystem | MiguelRipoll23 |v0.4.54-beta.54 | Working | Tested v2.6.0 |
 | homebridge-sonoff-tasmota-http | Hanfrey | 0.4.54-beta.54 | Working | Tested v1.2.0 |
 | homebridge-sss-platform | joffreyha | 0.4.54-beta.10 | Working | Tested v0.0.3 |
 | homebridge-synology | lemnitram | 0.4.54-beta.10 | Working | Tested v0.3.1 |
