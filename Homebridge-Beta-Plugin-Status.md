@@ -24,13 +24,13 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 
 | Plugin | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
-| homebridge-alexa | NorthernMan54 | 0.4.54-beta.7 | Working | Upgrade to version 0.4.56 or higher required |
+| homebridge-alexa | NorthernMan54 | 0.4.54-beta.54 | Working | Upgrade to version 0.4.70 or higher required |
 | homebridge-arlo | Black01gt | 0.4.54-beta.54 | Working | Tested v0.0.3 |
 | homebridge-awair | DMBlakeley | 0.4.54-beta.54 | Working | Tested v4.4.0 |
 | homebridge-automation-switches | setBoolean | 0.4.54-beta.15 | Working | Tested v3.2.1 |
 | homebridge-better-http-rgb | setBoolean | 0.4.54-beta.15 | Working | Tested v2.0.0 |
 | homebridge-blinds | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v1.3.17 |
-| homebridge-bme280 |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-bme280 |NorthernMan54 | 0.4.54-beta.54 | Working | Tested latest version |
 | homebridge-bomgovau | scrytch | 0.4.54-beta.54 | Working | Tested v0.1.3 |
 | homebridge-Bravia-TVOS | RMCob | 0.4.54-beta.42 | Working | Tested V3.0.6 |
 | homebridge-Broadlink-RM | RMCob | 0.4.54-beta.42 | Working | Tested V3.6.22 |
@@ -57,7 +57,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-fritz-platform | palasinio | 0.4.54-beta.54 | Working | Tested v4.1.0 |
 | homebridge-gsh | oznu | 0.4.54-beta.54 | Working | Tested v1.4.0 |
 | homebridge-harmony | donavanbecker | 0.4.54-beta.54 | Working | Tested v1.3.7 |
-| homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-hampton-bay |NorthernMan54 | 0.4.54-beta.54 | Working | Tested latest version |
 | homebridge-honeywell-home | donavanbecker | 0.4.54-beta.54 | Working | Tested v5.0.5 |
 | homebridge-homematic | Huelsi | 0.4.54-beta.10 | Working | Tested v0.0.219 |
 | homebridge-http-humidity-sensor | Supereg | 0.4.54-beta.54 | Working | Tested v1.0.6 |
@@ -68,7 +68,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-http-temperature-sensor | Supereg | 0.4.54-beta.54 | Working | Tested v1.0.8 |
 | homebridge-hubitat-makerapi | Black01gt | 0.4.54-beta.54 | Working | Tested v0.4.11 |
 | homebridge-hue | ebaauw | 0.4.54-beta.54 | Working | Tested v0.11.63 |
-| homebridge-http-irblaster | NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-http-irblaster | NorthernMan54 | 0.4.54-beta.54 | Working | Tested latest version |
 | homebridge-kodi | DeutscheMark | 0.4.54-beta.54 | Working | Tested v0.3.3 |
 | homebridge-lifx-lan | mikaelf | 0.4.54-beta.54 | Working | Tested v0.2.6 |
 | homebridge-lgwebos-tv | grzegorz914 | 0.4.54-beta.54 | Working | Tested v0.2.106 |
@@ -101,7 +101,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-sonoff-tasmota-http | Hanfrey | 0.4.54-beta.54 | Working | Tested v1.2.0 |
 | homebridge-sss-platform | joffreyha | 0.4.54-beta.10 | Working | Tested v0.0.3 |
 | homebridge-synology | lemnitram | 0.4.54-beta.10 | Working | Tested v0.3.1 |
-| homebridge-tcc |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-tcc |NorthernMan54 | 0.4.54-beta.54 | Working | Tested latest version |
 | homebridge-telegram | palasinio | 0.4.54-beta.54 | Working | Tested v0.2.0 |
 | homebridge-tuya-lan | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v1.4.0 |
 | homebridge-tuya-web | mitch7391 | 0.4.54-beta.54 | Working | Tested v0.1.11 |
@@ -115,7 +115,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-ws | ebaauw | 0.4.54-beta.54 | Working | Tested v2.2.26 |
 | homebridge-wol | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-xiaomi-roborock-vacuum | mitch7391 | 0.4.54-beta.54 | Working | Tested v0.7.5 |
-| homebridge-yamaha-zone-tv |NorthernMan54 | 0.4.54-beta.7 | Working | Tested latest version |
+| homebridge-yamaha-zone-tv |NorthernMan54 | 0.4.54-beta.54 | Working | Tested latest version |
 | homebridge-zp | ebaauw | 0.4.54-beta.54 | Working | Tested v1.0.27 |
 | homebridge-zway | palasinio | 0.4.54-beta.54 | Working | Tested v0.6.0-alpha0 |
 
@@ -125,4 +125,5 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 
 | Other Packages | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | --- |
-|node-red-contribution-homebridge-automation |NorthernMan54 | 0.4.53 | Working | Upgrade to version 0.0.59 or higher required |
+|node-red-contribution-homebridge-automation |NorthernMan54 | 0.4.54-beta.54 | Working | Upgrade to version 0.0.60 or higher required |
+| hap-node-client |NorthernMan54 | 0.4.54-beta.54 | Working | Upgrade to version 0.0.35 or higher required |
