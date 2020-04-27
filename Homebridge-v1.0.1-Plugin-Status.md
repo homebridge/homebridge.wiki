@@ -60,7 +60,7 @@ Individual Plugin Status is being tracked here.
 | homebridge-http-switch | Supereg | 0.4.54-beta.54 | Working | Tested v0.5.29 |
 | homebridge-http-temperature-sensor | Supereg | 0.4.54-beta.54 | Working | Tested v1.0.8 |
 | homebridge-hubitat-makerapi | Black01gt | 0.4.54-beta.54 | Working | Tested v0.4.11 |
-| homebridge-hue | ebaauw | 0.4.54-beta.54 | Working | Tested v0.11.63 |
+| homebridge-hue | ebaauw | 1.0.1 | Working | Tested v0.11.64 |
 | homebridge-http-irblaster | NorthernMan54 | 0.4.54-beta.54 | Working | Tested latest version |
 | homebridge-kodi | DeutscheMark | 0.4.54-beta.54 | Working | Tested v0.3.3 |
 | homebridge-lifx-lan | mikaelf | 0.4.54-beta.54 | Working | Tested v0.2.6 |
@@ -68,7 +68,7 @@ Individual Plugin Status is being tracked here.
 | homebridge-LG-Airco | RMCob | 0.4.54-beta.42 | Working | Tested V0.0.999 |
 | homebridge-marantz-volume | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-milighthub-platform | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v0.2.0 |
-| homebridge-music | ebaauw | 0.4.54-beta.54 | Working | Tested v0.2.20 |
+| homebridge-music | ebaauw | 1.0.1 | Working | Tested v0.2.20 |
 | homebridge-mqttthing | EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.1 |
 | homebridge-nest | EjvindHald | 0.4.54-beta.15 | Working | Tested v4.4.4 termostat |
 | homebridge-nest-cam2 | Travisco29 | 0.4.54-beta.7 | Working | Tested Latest version with dropcam pro | 
@@ -77,8 +77,8 @@ Individual Plugin Status is being tracked here.
 | homebridge-openwebif-tv | grzegorz914 | 0.4.54-beta.54 | Working | Tested v2.4.18 |
 | homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.0 |
 | homebridge-opensprinkler | rbhr | 0.4.54-beta.54 | Working | Tested v0.2.1 |
-| homebridge-otgw | ebaauw | 0.4.54-beta.54 | Working | Tested v1.0.3 |
-| homebridge-p1 | ebaauw | 0.4.54-beta.54 | Working | Tested v0.2.39 |
+| homebridge-otgw | ebaauw | 1.0.1 | Working | Tested v1.0.3 |
+| homebridge-p1 | ebaauw | 1.0.1 | Working | Tested v0.2.39 |
 | homebridge-philipstv-x | joffreyha | 0.4.54-beta.10 | Working | Tested v0.5.0 |
 | homebridge-pi | palasinio | 0.4.54-beta.54 | Working | Tested v1.0.0 |
 | homebridge-pihole | palasinio | 0.4.54-beta.54 | Working | Tested v0.1.0 |
@@ -88,7 +88,7 @@ Individual Plugin Status is being tracked here.
 | homebridge-Raspberrypi-Temperature | mitch7391 | 0.4.54-beta.54 | Working | Tested V0.0.7 |
 | homebridge-ring | donavanbecker | v1.0.1 | Working | Tested v7.2.2 |
 | homebridge-roomba-stv | donavanbecker | v1.0.1 | Working | Tested v1.5.0 |
-| homebridge-rpi | ebaauw | 0.4.54-beta.54 | Working | Tested v1.0.3 |
+| homebridge-rpi | ebaauw | 1.0.1 | Working | Tested v1.0.4 |
 | homebridge-samsung-tizen | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v4.2.2 |
 | homebridge-securitysystem | MiguelRipoll23 |v0.4.54-beta.54 | Working | Tested v2.6.0 |
 | homebridge-sonoff-tasmota-http | Hanfrey | 0.4.54-beta.54 | Working | Tested v1.2.0 |
@@ -105,11 +105,11 @@ Individual Plugin Status is being tracked here.
 | homebridge-weather-plus | palasinio | 0.4.54-beta.54 | Working | Tested v3.1.1 |
 | homebridge-webos-tv | palasinio | 0.4.54-beta.54 | Working | Tested v1.6.5 |
 | homebridge-website-to-camera | palasinio | 0.4.54-beta.54 | Working | Tested v1.5.0-SNAPSHOT |
-| homebridge-ws | ebaauw | 0.4.54-beta.54 | Working | Tested v2.2.26 |
+| homebridge-ws | ebaauw | 1.0.1 | Working | Tested v2.2.26 |
 | homebridge-wol | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-xiaomi-roborock-vacuum | mitch7391 | 0.4.54-beta.54 | Working | Tested v0.7.5 |
 | homebridge-yamaha-zone-tv | NorthernMan54 | 0.4.54-beta.54 | Working | Tested latest version |
-| homebridge-zp | ebaauw | 0.4.54-beta.54 | Working | Tested v1.0.27 |
+| homebridge-zp | ebaauw | 1.0.1 | Working | Tested v1.0.27 |
 | homebridge-zway | palasinio | 0.4.54-beta.54 | Working | Tested v0.6.0-alpha0 |
 
 <!-- ^^^Please Keep in alphabetical order and look to make sure you don't duplicate^^^ -->
