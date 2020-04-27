@@ -1,4 +1,4 @@
-# Installing v1.0.0
+# Installing v1.0.1
 
 To install the latest version:
 ```
