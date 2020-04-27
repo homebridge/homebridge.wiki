@@ -15,7 +15,7 @@ Individual Plugin Status is being tracked here.
 
 # Plugins
 
-| Plugin | Validated By | Homebridge Beta Version | Status | Comments |
+| Plugin | Validated By | Homebridge Version | Status | Comments |
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | 0.4.54-beta.54 | Working | Upgrade to version 0.4.70 or higher required |
 | homebridge-arlo | Black01gt | 0.4.54-beta.54 | Working | Tested v0.0.3 |
