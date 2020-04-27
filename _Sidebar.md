@@ -26,5 +26,7 @@
 
 ### Plugins
 * [[Verified Plugins|Verified Plugins]]
+* [[v1.0.1 Plugin Status|Homebridge-v1.0.1-Plugin-Status]]
+* [[Beta Plugin Status|Homebridge-Beta-Plugin-Status]]
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
