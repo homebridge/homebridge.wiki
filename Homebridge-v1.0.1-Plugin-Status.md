@@ -62,6 +62,7 @@ Individual Plugin Status is being tracked here.
 | homebridge-hubitat-makerapi | Black01gt | 0.4.54-beta.54 | Working | Tested v0.4.11 |
 | homebridge-hue | ebaauw | v1.0.1 | Working | Tested v0.11.64 |
 | homebridge-http-irblaster | NorthernMan54 | 0.4.54-beta.54 | Working | Tested latest version |
+| homebridge-isy-js |  rodtoll  | v1.01 | Working | Tested latest version |
 | homebridge-kodi | DeutscheMark | 0.4.54-beta.54 | Working | Tested v0.3.3 |
 | homebridge-lifx-lan | mikaelf | 0.4.54-beta.54 | Working | Tested v0.2.6 |
 | homebridge-lgwebos-tv | grzegorz914 | v1.0.0 | Working | Tested v0.3.3 |
