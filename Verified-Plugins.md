@@ -24,12 +24,15 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 
 | Plugin                                                                                              |                                                                 
 |-----------------------------------------------------------------------------------------------------|
+| [homebridge-adt-pulse](https://github.com/mrjackyliang/homebridge-adt-pulse)                        |
 | [homebridge-alexa](https://github.com/NorthernMan54/homebridge-alexa)                               |
 | [homebridge-apple-tv-remote](https://github.com/lukasroegner/homebridge-apple-tv-remote)            |
 | [homebridge-automower](https://github.com/nicoduj/homebridge-automower)                             |
+| [homebridge-blinds](https://github.com/dxdc/homebridge-blinds)                                      |
 | [homebridge-button-platform](https://github.com/djelibeybi/homebridge-button-platform)              |
 | [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg)                      | 
 | [homebridge-chamberlain](https://github.com/iRayanKhan/homebridge-chamberlain)                      |
+| [omebridge-denon-heos](https://github.com/Martvvliet/homebridge-denon-heos)                         |
 | [homebridge-denon-tv](https://github.com/grzegorz914/homebridge-denon-tv)                           |
 | [homebridge-ecoplug](https://github.com/Danimal4326/homebridge-ecoplug)                             |
 | [homebridge-dummy](https://github.com/nfarina/homebridge-dummy)                                     | 
@@ -43,12 +46,15 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-kodi](https://github.com/DeutscheMark/homebridge-kodi)                                  |
 | [homebridge-landroid](https://github.com/normen/homebridge-landroid)                                |
 | [homebridge-lgwebos-tv](https://github.com/grzegorz914/homebridge-lgwebos-tv)                       |
+| [homebridge-litter-robot-connect](https://github.com/ryanleesmith/homebridge-litter-robot-connect)  |
 | [homebridge-meross](https://github.com/donavanbecker/homebridge-meross)                             |
+| [homebridge-messenger](https://github.com/potrudeau/homebridge-messenger)                           |
 | [homebridge-milighthub-platform](https://github.com/normen/homebridge-milighthub-platform)          |
 | [homebridge-moodo](https://github.com/moodoapplication/homebridge-moodo)                            |
 | [homebridge-mqttthing](https://github.com/arachnetech/homebridge-mqttthing)                         |
 | [homebridge-mysmartblinds-bridge](https://github.com/apexad/homebridge-mysmartblinds-bridge)        |
 | [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)                          |
+| [homebridge-nest](https://github.com/chrisjshull/homebridge-nest)                                   |
 | [homebridge-openwebif-tv](https://github.com/grzegorz914/homebridge-openwebif-tv)                   |
 | [homebridge-pihole](https://github.com/arendruni/homebridge-pihole)                                 |
 | [homebridge-platform-wemo](https://github.com/donavanbecker/homebridge-platform-wemo)               |
@@ -60,6 +66,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-sonos](https://github.com/nfarina/homebridge-sonos)                                     | 
 | [homebridge-sonos-multiroom](https://github.com/lukasroegner/homebridge-sonos-multiroom)            |
 | [homebridge-tesla](https://github.com/nfarina/homebridge-tesla)                                     | 
+| [homebridge-weather-plus](https://github.com/naofireblade/homebridge-weather-plus)                  | 
 | [homebridge-ws](https://github.com/ebaauw/homebridge-ws)                                            | 
 | [homebridge-xbox-tv](https://github.com/grzegorz914/homebridge-xbox-tv)                             | 
 | [homebridge-zp](https://github.com/ebaauw/homebridge-zp)                                            | 
