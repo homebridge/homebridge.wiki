@@ -56,6 +56,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-nest-cam2](https://github.com/Brandawg93/homebridge-nest-cam2)                          |
 | [homebridge-nest](https://github.com/chrisjshull/homebridge-nest)                                   |
 | [homebridge-openwebif-tv](https://github.com/grzegorz914/homebridge-openwebif-tv)                   |
+| [homebridge-pc-volume](https://github.com/JosephDuffy/homebridge-pc-volume)                         |
 | [homebridge-pihole](https://github.com/arendruni/homebridge-pihole)                                 |
 | [homebridge-platform-wemo](https://github.com/donavanbecker/homebridge-platform-wemo)               |
 | [homebridge-presence-switch-msgraph](https://github.com/estruyf/homebridge-presence-switch-msgraph) |
