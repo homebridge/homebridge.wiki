@@ -33,7 +33,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-button-platform](https://github.com/djelibeybi/homebridge-button-platform)              |
 | [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg)                      | 
 | [homebridge-chamberlain](https://github.com/iRayanKhan/homebridge-chamberlain)                      |
-| [omebridge-denon-heos](https://github.com/Martvvliet/homebridge-denon-heos)                         |
+| [homebridge-denon-heos](https://github.com/Martvvliet/homebridge-denon-heos)                         |
 | [homebridge-denon-tv](https://github.com/grzegorz914/homebridge-denon-tv)                           |
 | [homebridge-ecoplug](https://github.com/Danimal4326/homebridge-ecoplug)                             |
 | [homebridge-dummy](https://github.com/nfarina/homebridge-dummy)                                     | 
