@@ -29,6 +29,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-apple-tv-remote](https://github.com/lukasroegner/homebridge-apple-tv-remote)            |
 | [homebridge-automower](https://github.com/nicoduj/homebridge-automower)                             |
 | [homebridge-blinds](https://github.com/dxdc/homebridge-blinds)                                      |
+| [homebridge-bravia](https://github.com/normen/homebridge-bravia)                                    |
 | [homebridge-button-platform](https://github.com/djelibeybi/homebridge-button-platform)              |
 | [homebridge-camera-ffmpeg](https://github.com/KhaosT/homebridge-camera-ffmpeg)                      | 
 | [homebridge-chamberlain](https://github.com/iRayanKhan/homebridge-chamberlain)                      |
@@ -37,7 +38,9 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-ecoplug](https://github.com/Danimal4326/homebridge-ecoplug)                             |
 | [homebridge-dummy](https://github.com/nfarina/homebridge-dummy)                                     | 
 | [homebridge-dyson-pure-cool](https://github.com/lukasroegner/homebridge-dyson-pure-cool)            |
+| [homebridge-evohome](https://github.com/luc-ass/homebridge-evohome)                                 |
 | [homebridge-harmony](https://github.com/nicoduj/homebridge-harmony)                                 |
+| [homebridge-homeconnect](https://github.com/thoukydides/homebridge-homeconnect)                     |
 | [homebridge-hue](https://github.com/ebaauw/homebridge-hue)                                          |
 | [homebridge-gogogate2](https://github.com/nicoduj/homebridge-gogogate2)                             |
 | [homebridge-gsh](https://github.com/oznu/homebridge-gsh)                                            |
@@ -64,6 +67,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-rpi](https://github.com/ebaauw/homebridge-rpi)                                          |
 | [homebridge-scout](https://github.com/jordanryanmoore/homebridge-scout)                             |
 | [homebridge-securitysystem](https://github.com/MiguelRipoll23/homebridge-securitysystem)            |
+| [homebridge-skybell](https://github.com/thoukydides/homebridge-skybell)                             |
 | [homebridge-sonos](https://github.com/nfarina/homebridge-sonos)                                     | 
 | [homebridge-sonos-multiroom](https://github.com/lukasroegner/homebridge-sonos-multiroom)            |
 | [homebridge-tesla](https://github.com/nfarina/homebridge-tesla)                                     | 
