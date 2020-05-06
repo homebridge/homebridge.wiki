@@ -39,7 +39,7 @@ Individual Plugin Status is being tracked here.
 | homebridge-comelit-sb-platform | madchicken | 0.4.54-beta.10 | Working | Tested 1.0.0 |
 | homebridge-config-ui-x | palasinio | 0.4.54-beta.54 | Working | Tested v4.16.0 |
 | homebridge-delay-switch | palasinio | 0.4.54-beta.54 | Working | Tested v2.1.0 |
-| homebridge-denon-tv | grzegorz914 | 1.0.1 | Working | Tested latest version |
+| homebridge-denon-tv | grzegorz914 | 1.0.4 | Working | Tested latest version |
 | homebridge-dummy | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.1 |
 | homebridge-dyson-pure-cool | donavanbecker | v1.0.1 | Working | Tested v1.6.1 |
 | homebridge-ecoplug | donavanbecker | v1.0.1 | Working | Tested v0.6.0 |
@@ -65,7 +65,7 @@ Individual Plugin Status is being tracked here.
 | homebridge-isy-js |  rodtoll  | v1.01 | Working | Tested latest version |
 | homebridge-kodi | DeutscheMark | 0.4.54-beta.54 | Working | Tested v0.3.3 |
 | homebridge-lifx-lan | mikaelf | 0.4.54-beta.54 | Working | Tested v0.2.6 |
-| homebridge-lgwebos-tv | grzegorz914 | 1.0.1 | Working | Tested latest version |
+| homebridge-lgwebos-tv | grzegorz914 | 1.0.4 | Working | Tested latest version |
 | homebridge-LG-Airco | RMCob | 0.4.54-beta.42 | Working | Tested V0.0.999 |
 | homebridge-marantz-volume | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-milighthub-platform | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v0.2.0 |
@@ -75,7 +75,7 @@ Individual Plugin Status is being tracked here.
 | homebridge-nest-cam2 | Travisco29 | 0.4.54-beta.7 | Working | Tested Latest version with dropcam pro | 
 | homebridge-node-alarm-dot-com | DMBlakeley | 0.4.54-beta.54 | Working | Tested v1.4.3 alarms
 | homebridge-occupancy-delay | jvandijk | 0.4.54-beta.54 | Working | Tested v1.0.1 |
-| homebridge-openwebif-tv | grzegorz914 | 1.0.1 | Working | Tested latest version |
+| homebridge-openwebif-tv | grzegorz914 | 1.0.4 | Working | Tested latest version |
 | homebridge-openhab2-complete| EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.0 |
 | homebridge-opensprinkler | rbhr | 0.4.54-beta.54 | Working | Tested v0.2.1 |
 | homebridge-otgw | ebaauw | v1.0.1 | Working | Tested v1.0.3 |
@@ -108,7 +108,7 @@ Individual Plugin Status is being tracked here.
 | homebridge-website-to-camera | palasinio | 0.4.54-beta.54 | Working | Tested v1.5.0-SNAPSHOT |
 | homebridge-ws | ebaauw | v1.0.1 | Working | Tested v2.2.26 |
 | homebridge-wol | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
-| homebridge-xbox-tv | grzegorz914 | 1.0.1 | Working | Tested latest version |
+| homebridge-xbox-tv | grzegorz914 | 1.0.4 | Working | Tested latest version |
 | homebridge-xiaomi-roborock-vacuum | mitch7391 | 0.4.54-beta.54 | Working | Tested v0.7.5 |
 | homebridge-yamaha-zone-tv | NorthernMan54 | 0.4.54-beta.54 | Working | Tested latest version |
 | homebridge-zp | ebaauw | v1.0.1 | Working | Tested v1.0.27 |
