@@ -20,7 +20,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 
 <!-- Please Keep in alphabetical order and look to make sure you don't duplicate -->
 
-# Plugins
+# Plugins Tested for 1.0.0
 
 | Plugin | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
