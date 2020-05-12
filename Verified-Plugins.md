@@ -76,6 +76,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
+| [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
 | [homebridge-weather-plus](https://www.npmjs.com/package/homebridge-weather-plus) |
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
