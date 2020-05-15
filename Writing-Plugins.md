@@ -1,1 +1,0 @@
-See [Writing Plugins](https://github.com/homebridge/homebridge#writing-plugins) Section of Readme.
