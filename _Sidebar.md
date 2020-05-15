@@ -18,8 +18,8 @@
 * [[Backup and Restore]]
 
 ### Plugin Development
-* [[Writing Plugins|Writing-Plugins]]
-* [[Sample Plugins|https://github.com/homebridge/homebridge-examples]]
+* [Developer Documentation](https://developers.homebridge.io)
+* [[Example Plugins|https://github.com/homebridge/homebridge-examples]]
 * [[On Programming Dynamic Platforms]]
 * [[Cameras|Supporting IP Camera]]
 * [[Projects]]
