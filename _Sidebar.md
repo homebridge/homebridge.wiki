@@ -20,13 +20,9 @@
 ### Plugin Development
 * [Developer Documentation](https://developers.homebridge.io)
 * [[Example Plugins|https://github.com/homebridge/homebridge-examples]]
-* [[On Programming Dynamic Platforms]]
-* [[Cameras|Supporting IP Camera]]
-* [[Projects]]
+* [[Plugin Template|https://github.com/homebridge/homebridge-plugin-template]]
 
 ### Plugins
 * [[Verified Plugins|Verified Plugins]]
-* [[@latest Plugin Status|Homebridge-Plugin-Status]]
-* [[@beta Plugin Status|Homebridge-Beta-Plugin-Status]]
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
