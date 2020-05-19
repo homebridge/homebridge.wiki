@@ -12,6 +12,7 @@
 ### Troubleshooting
 * [[FAQ|Basic Troubleshooting]]
 * [[Adding To HomeKit|Connecting Homebridge To HomeKit]]
+* [[Remote Access]]
 * [[Config.json Explained|Homebridge Config JSON Explained]]
 * [[Basic Troubleshooting]]
 * [[HomeKit Glossary of Terms]]
