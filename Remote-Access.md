@@ -2,4 +2,7 @@ To enable remote access to your Homebridge connected accessories you need to set
 
 With a home hub, you can control your HomeKit accessories remotely, grant access to people that you trust and automate your accessories to do what you want, when you want.
 
-See https://support.apple.com/en-au/HT207057
+The process for enabling remote access to Homebridge is the same as any "native" HomeKit accessory.
+
+See https://support.apple.com/en-au/HT207057 for instructions.
+
