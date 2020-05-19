@@ -9,7 +9,5 @@ The following devices can act as a home hub:
 
 The device that you set up as a home hub must remain in your home, connected to your home Wi-Fi network and turned on.
 
-The process for enabling remote access to Homebridge is the same as any "native" HomeKit accessory.
-
-See https://support.apple.com/en-au/HT207057 for instructions.
+The process for enabling remote access to Homebridge is the same as any "native" HomeKit accessory. See https://support.apple.com/en-au/HT207057 for instructions.
 
