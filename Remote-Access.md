@@ -1,6 +1,11 @@
-To enable remote access to your Homebridge connected accessories you need to setup a device act as a home hub.
+To enable remote access to your Homebridge connected accessories you need to setup a device act as a home hub. With a home hub, you can control your HomeKit accessories remotely, grant access to people that you trust and automate your accessories to do what you want, when you want.
 
-With a home hub, you can control your HomeKit accessories remotely, grant access to people that you trust and automate your accessories to do what you want, when you want.
+The following devices can act as a home hub:
+
+* HomePod
+* Apple TV 4K
+* Apple TV HD with the latest version of tvOS
+* iPad with the latest version of iOS.
 
 The process for enabling remote access to Homebridge is the same as any "native" HomeKit accessory.
 
