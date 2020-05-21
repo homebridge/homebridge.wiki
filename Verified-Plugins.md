@@ -72,6 +72,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-rpi](https://www.npmjs.com/package/homebridge-rpi) |
 | [homebridge-scout](https://www.npmjs.com/package/homebridge-scout) |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem) |
+| [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom) |
