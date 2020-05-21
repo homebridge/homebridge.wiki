@@ -33,6 +33,6 @@ After removing a bridge from your Home, it will need to be *Reset* before it can
 
 If you're having trouble adding Homebridge using the Home app, or have previously removed the bridge and need to re-add it, you may need to reset the Homebridge instance.
 
-To do this login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner and select *Reset Homebridge*.
+To do this login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner and select *Homebridge Settings* then choose *Reset Homebridge Accessory*.
 
 Alternatively you can manually delete the `persist` and `accessories` folders in your Homebridge storage directory and then restart Homebridge.
