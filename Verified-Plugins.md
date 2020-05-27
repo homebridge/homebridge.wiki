@@ -68,7 +68,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-myq2](https://www.npmjs.com/package/homebridge-myq2) |
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
-| [homebridge-nest-cam2](https://www.npmjs.com/package/homebridge-nest-cam2) |
+| [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv) |
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume) |
 | [homebridge-pihole](https://www.npmjs.com/package/homebridge-pihole) |
@@ -81,6 +81,8 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem) |
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
+| [homebridge-smartcielo](https://www.npmjs.com/package/homebridge-smartcielo) |
+| [homebridge-smartthings](https://www.npmjs.com/package/homebridge-smartthings) |
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired) |
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom) |
@@ -88,6 +90,7 @@ This number of verified plugins is still quite small as the **Verified By Homebr
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
 | [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell) |
 | [homebridge-weather-plus](https://www.npmjs.com/package/homebridge-weather-plus) |
+| [homebridge-webos-tv](https://www.npmjs.com/package/homebridge-webos-tv) |
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
 | [homebridge-zp](https://www.npmjs.com/package/homebridge-zp) |
