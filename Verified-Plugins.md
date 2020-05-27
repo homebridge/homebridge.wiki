@@ -18,6 +18,10 @@ Plugins marked as **Verified** have been tested to ensure they meet the followin
 * The plugin must not require the user to run Homebridge in a TTY or with non-standard startup parameters, even for initial configuration.
 * If the plugin needs to write files to disk (cache, keys, etc.), it must store them inside the Homebridge storage directory.
 
+## How To Get Your Plugin Verified
+
+See https://github.com/homebridge/verified
+
 ## Verified Plugins
 
 These plugins have been verified by the Homebridge team:
@@ -94,7 +98,3 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
 | [homebridge-zp](https://www.npmjs.com/package/homebridge-zp) |
-
-## How To Get Your Plugin Verified
-
-See https://github.com/homebridge/verified
