@@ -20,7 +20,7 @@ Plugins marked as **Verified** have been tested to ensure they meet the followin
 
 ## Verified Plugins
 
-This number of verified plugins is still quite small as the **Verified By Homebridge** program is still in preview.
+These plugins have been verified by the Homebridge team:
 
 | Plugin  |                                                                 
 |---------|
