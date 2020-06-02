@@ -40,13 +40,13 @@ Run this script to remove all copies of Node.js, Homebridge, and plugins and oth
 curl -fL https://gist.githubusercontent.com/oznu/312b54364616082c3c1e0b6b02351f0e/raw/remove-node.sh | bash
 ```
 
-## Step 5: Follow the Wiki Install Guide
+## Step 3: Follow the Wiki Install Guide
 
 You can now safely follow the wiki install guides that explain how to install Node.js and  setup Homebridge as a service again. 
 
 * [[Install Homebridge on macOS]]
 
-## Step 5: Re-install plugins.
+## Step 4: Re-install plugins.
 
 You can now use the Homebridge UI to re-install any plugins you previously had installed.
 
