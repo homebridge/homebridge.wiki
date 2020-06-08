@@ -42,17 +42,20 @@ This _appears_ to result from some cache issue in the Home app as resetting home
 ## Examine logs for errors
 Homebridge logs to two places:
 
-1. /var/log/homebridge.log
+1. /home/pi/.homebridge/homebridge.log
 2. /var/log/homebridge.err
+
 
 **PROTIP**: unix has the `tail` command, it makes it really nice to see logs in real time.
 
 Assuming you have homebridge running, from that server run one of the following commands to see what is getting logged live.
 
 ```
-tail -f /var/log/homebridge.log
+tail -f /home/pi/.homebridge/homebridge.log
 tail -f /var/log/homebridge.err
 ```
+
+**PROTIP**: homebridge.err is no longer automatically created under Homebridge v1.1.0
 
 ## Error - Not a valid username
 This error results from a problem in the config.json file and may look something like this:
