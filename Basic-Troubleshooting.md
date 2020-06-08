@@ -42,7 +42,7 @@ This _appears_ to result from some cache issue in the Home app as resetting home
 ## Examine logs for errors
 Homebridge logs to two places:
 
-1. /home/pi/.homebridge/homebridge.log
+1. /var/lib/homebridge/homebridge.log
 2. /var/log/homebridge.err
 
 
@@ -51,7 +51,7 @@ Homebridge logs to two places:
 Assuming you have homebridge running, from that server run one of the following commands to see what is getting logged live.
 
 ```
-tail -f /home/pi/.homebridge/homebridge.log
+tail -f /var/lib/homebridge/homebridge.log
 tail -f /var/log/homebridge.err
 ```
 
