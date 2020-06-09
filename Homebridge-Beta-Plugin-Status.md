@@ -76,7 +76,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-marantz-volume | setBoolean | 0.4.54-beta.15 | Working | Tested v1.6.3 |
 | homebridge-milighthub-platform | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v0.2.0 |
 | homebridge-music | ebaauw | 0.4.54-beta.54 | Working | Tested v0.2.20 |
-| homebridge-mqttthing | EjvindHald | 0.4.54-beta.15 | Working | Tested v1.1.1 |
+| homebridge-mqttthing | arachnetech| 1.1.1-beta.4 | Working | Tested v1.1.16 |
 | homebridge-nest | EjvindHald | 0.4.54-beta.15 | Working | Tested v4.4.4 termostat |
 | homebridge-nest-cam2 | Travisco29 | 0.4.54-beta.7 | Working | Tested Latest version with dropcam pro | 
 | homebridge-node-alarm-dot-com | DMBlakeley | 0.4.54-beta.54 | Working | Tested v1.4.3 alarms
