@@ -75,10 +75,8 @@ sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
 To setup Homebridge as a service that will start on boot you can use the provided `hb-service` command.
 
 ```
-sudo hb-service install --user pi
+sudo hb-service install --user homebridge
 ```
-
-> You can optionally replace `--user pi` with `--user homebridge` if you don't want to run Homebridge as the `pi` user. The `homebridge` user will be created if it does not exist.
 
 <p align="center">
   <img width="600px" src="https://user-images.githubusercontent.com/3979615/71888439-4291e580-3194-11ea-8687-a3d58f94ba47.gif">
