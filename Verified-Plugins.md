@@ -49,6 +49,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-dummy](https://www.npmjs.com/package/homebridge-dummy) |
 | [homebridge-dyson-pure-cool](https://www.npmjs.com/package/homebridge-dyson-pure-cool) |
 | [homebridge-ecoplug](https://www.npmjs.com/package/homebridge-ecoplug) |
+| [homebridge-enphase-envoy](https://www.npmjs.com/package/homebridge-enphase-envoy) |
 | [homebridge-evohome](https://www.npmjs.com/package/homebridge-evohome) |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
@@ -65,6 +66,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-litter-robot-connect](https://www.npmjs.com/package/homebridge-litter-robot-connect) |
 | [homebridge-meross](https://www.npmjs.com/package/homebridge-meross) |
 | [homebridge-messenger](https://www.npmjs.com/package/homebridge-messenger) |
+| [homebridge-mihome4u](https://www.npmjs.com/package/homebridge-mihome4u) |
 | [homebridge-mihomegateway](https://www.npmjs.com/package/homebridge-mihomegateway) |
 | [homebridge-milighthub-platform](https://www.npmjs.com/package/homebridge-milighthub-platform) |
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo) |
@@ -83,6 +85,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-rpi](https://www.npmjs.com/package/homebridge-rpi) |
 | [homebridge-scout](https://www.npmjs.com/package/homebridge-scout) |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem) |
+| [homebridge-sensibo-ac](https://www.npmjs.com/package/homebridge-sensibo-ac) |
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
 | [homebridge-smartcielo](https://www.npmjs.com/package/homebridge-smartcielo) |
@@ -90,6 +93,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired) |
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom) |
+| [homebridge-switcher-boiler](https://www.npmjs.com/package/homebridge-switcher-boiler) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
 | [homebridge-unifi-protect2](https://www.npmjs.com/package/homebridge-unifi-protect2) |
