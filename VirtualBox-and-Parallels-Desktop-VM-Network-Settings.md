@@ -7,7 +7,13 @@ This mode will ensure the VM is running on the same, "real" network as your othe
 * **Attached to:** Bridged Adapter
 * **Name:** *Select your main network adapter, Ethernet or WiFi*
 
-![homebridge-virtual-box-network-settings](https://user-images.githubusercontent.com/3979615/85188699-07234780-b2ec-11ea-9b81-089023f7ff08.png)
+#### macOS:
+
+![homebridge-virtual-box-network-settings-macos](https://user-images.githubusercontent.com/3979615/85188699-07234780-b2ec-11ea-9b81-089023f7ff08.png)
+
+#### Windows:
+
+![homebridge-virtual-box-network-settings-windows](https://user-images.githubusercontent.com/3979615/85189043-9df10380-b2ee-11ea-9893-fa3a62d38e21.png)
 
 ## Parallels Desktop
 
