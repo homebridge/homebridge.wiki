@@ -27,3 +27,7 @@ Homebridge can run on a Synology NAS devices that support Docker (typically thos
 Homebridge can run on a QNAP NAS devices that support Docker / Container Station.
 
 * [How to install Homebridge on QNAP with Docker](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-QNAP)
+
+## VirtualBox
+
+* [[VirtualBox and Parallels Desktop VM Network Settings]]
