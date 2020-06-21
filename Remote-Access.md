@@ -5,7 +5,7 @@ The following devices can act as a home hub:
 * HomePod
 * Apple TV 4K
 * Apple TV HD with the latest version of tvOS
-* iPad with the latest version of iOS.
+* iPad with the latest version of iPadOS.
 
 The device that you set up as a home hub must remain in your home, connected to your home Wi-Fi network and turned on.
 
