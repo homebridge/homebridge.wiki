@@ -44,6 +44,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-chamberlain](https://www.npmjs.com/package/homebridge-chamberlain) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
+| [homebridge-delay-switch](https://www.npmjs.com/package/homebridge-delay-switch) |
 | [homebridge-denon-heos](https://www.npmjs.com/package/homebridge-denon-heos) |
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
 | [homebridge-dummy](https://www.npmjs.com/package/homebridge-dummy) |
