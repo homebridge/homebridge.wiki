@@ -17,13 +17,14 @@ Individual Plugin Status is being tracked here.
 
 | Plugin | Validated By | Homebridge Version | Status | Comments |
 | --- | --- | --- | --- | ---
+| homebridge-airport | samuelthomas2774 | 1.1.1 | Working | Tested v0.1.1 |
 | homebridge-alexa | NorthernMan54 | 0.4.54-beta.54 | Working | Upgrade to version 0.4.70 or higher required |
 | homebridge-arlo | Black01gt | 0.4.54-beta.54 | Working | Tested v0.0.3 |
 | homebridge-awair | DMBlakeley | 0.4.54-beta.54 | Working | Tested v4.4.0 |
 | homebridge-automation-switches | setBoolean | 0.4.54-beta.15 | Working | Tested v3.2.1 |
 | homebridge-better-http-rgb | setBoolean | 0.4.54-beta.15 | Working | Tested v2.0.0 |
 | homebridge-blinds | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v1.3.17 |
-| homebridge-bme280 |NorthernMan54 | 0.4.54-beta.54 | Working | Tested latest version |
+| homebridge-bme280 | NorthernMan54 | 0.4.54-beta.54 | Working | Tested latest version |
 | homebridge-bomgovau | scrytch | 0.4.54-beta.54 | Working | Tested v0.1.3 |
 | homebridge-Bravia-TVOS | RMCob | 0.4.54-beta.42 | Working | Tested V3.0.6 |
 | homebridge-Broadlink-RM | RMCob | 0.4.54-beta.42 | Working | Tested V3.6.22 |
