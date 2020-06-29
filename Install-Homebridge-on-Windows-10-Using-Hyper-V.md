@@ -46,7 +46,7 @@ You will need to create a new virtual switch that will allow the Homebridge virt
 3. In Hyper-V Manager, select **Virtual Switch Manager...** from the 'Actions' menu on the right.
 4. Under the 'Virtual Switches' section, select **New virtual network switch**.
 5. Under 'What type of virtual switch do you want to create?', select **External**.
-6. Select the **Create Virtual Switch* button.
+6. Select the **Create Virtual Switch** button.
 7. Under 'Virtual Switch Properties', give the new switch a name such as **External VM Switch**.
 8. Under 'Connection Type', ensure that "External Network" and "Allow management operating system to share this network addapter" has been selected.
 9. Select the physical network card to be paired with the new virtual switch. This is the network card that is physically connected to the network, such as your ethernet or WiFi adapter.
