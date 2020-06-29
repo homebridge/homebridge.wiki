@@ -31,7 +31,9 @@ Before you get started, make sure you have the following ready:
 3. Select **Turn Windows Features on or off**.
 4. Select **Hyper-V** and click **OK**.
 
-![homebridge-win-10-enable-hyper-v](https://user-images.githubusercontent.com/3979615/85977323-c039fe00-ba1f-11ea-9adb-f939b02d2476.png)
+<p align="center">
+  <img alt="homebridge-win-10-enable-hyper-v" src="https://user-images.githubusercontent.com/3979615/85977323-c039fe00-ba1f-11ea-9adb-f939b02d2476.png">
+</p>
 
 When the installation has completed you are prompted to restart your computer.
 
@@ -49,11 +51,15 @@ You will need to create a new virtual switch that will allow the Homebridge virt
 8. Under 'Connection Type', ensure that "External Network" and "Allow management operating system to share this network addapter" has been selected.
 9. Select the physical network card to be paired with the new virtual switch. This is the network card that is physically connected to the network, such as your ethernet or WiFi adapter.
 
-![homebridge-win-10-hyper-v-create-virtual-switch](https://user-images.githubusercontent.com/3979615/85977876-cc728b00-ba20-11ea-8ca1-c03f76c69ede.png)
+<p align="center">
+  <img alt="homebridge-win-10-hyper-v-create-virtual-switch" src="https://user-images.githubusercontent.com/3979615/85977876-cc728b00-ba20-11ea-8ca1-c03f76c69ede.png">
+</p>
 
 10. Select **Apply** to create the virtual switch. At this point you will most likely see the following message. Click **Yes** to continue.
 
-![homebridge-win-10-hyper-v-create-virtual-switch-apply-changes](https://user-images.githubusercontent.com/3979615/85977953-f7f57580-ba20-11ea-9a7a-f44476eac58c.png)
+<p align="center">
+  <img alt="homebridge-win-10-hyper-v-create-virtual-switch-apply-changes" src="https://user-images.githubusercontent.com/3979615/85977953-f7f57580-ba20-11ea-9a7a-f44476eac58c.png">
+</p>
 
 11. Select **OK** to close the Virtual Switch Manager Window.
 
@@ -66,11 +72,15 @@ You will need to create a new virtual switch that will allow the Homebridge virt
 5. Set the "Network" to **External VM Switch** (created in the previous step).
 6. Click **Create Virtual Machine**
 
-![homebridge-win-10-hyper-v-quick-create](https://user-images.githubusercontent.com/3979615/85978973-0a70ae80-ba23-11ea-8675-651f8170481b.png)
+<p align="center">
+  <img width="600px alt="homebridge-win-10-hyper-v-quick-create" src="https://user-images.githubusercontent.com/3979615/85978973-0a70ae80-ba23-11ea-8675-651f8170481b.png">
+</p>
 
 The virtual machine image will now download and install. Once the virtual machine is ready, you will see this window:
 
-![homebridge-win-10-hyper-v-vm-created](https://user-images.githubusercontent.com/3979615/85979352-a7cbe280-ba23-11ea-8e6b-93c4f0c89975.png)
+<p align="center">
+  <img width="600px alt="homebridge-win-10-hyper-v-vm-created" src="https://user-images.githubusercontent.com/3979615/85979352-a7cbe280-ba23-11ea-8e6b-93c4f0c89975.png">
+</p>
 
 1. Click on **Edit Settings**.
 2. Click **Memory** under the hardware section on the left.
@@ -81,13 +91,17 @@ The virtual machine image will now download and install. Once the virtual machin
 
 Once Ubuntu starts, follow the wizard to setup your VM, when prompted for a username, use `homebridge`:
 
-![homebridge-win-10-hyper-v-create-user](https://user-images.githubusercontent.com/3979615/85979836-959e7400-ba24-11ea-9c34-25788defd2d2.png)
+<p align="center">
+  <img width="600px alt="homebridge-win-10-hyper-v-create-user" src="https://user-images.githubusercontent.com/3979615/85979836-959e7400-ba24-11ea-9c34-25788defd2d2.png">
+</p>
 
 # Install Homebridge
 
 Open the "Terminal" app in Ubuntu. You may also want to open this wiki guide in the Ubuntu VM so you can copy and paste the commands below.
 
-![homebridge-win-10-hyper-v-ubuntu-terminal](https://user-images.githubusercontent.com/3979615/85980090-0fcef880-ba25-11ea-99b6-89986900f808.png)
+<p align="center">
+  <img alt="homebridge-win-10-hyper-v-ubuntu-terminal" src="https://user-images.githubusercontent.com/3979615/85980090-0fcef880-ba25-11ea-99b6-89986900f808.png">
+</p>
 
 ## Step 1: Install Node.js
 
