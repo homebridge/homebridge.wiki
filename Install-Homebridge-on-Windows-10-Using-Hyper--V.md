@@ -85,7 +85,7 @@ Once Ubuntu starts, follow the wizard to setup your VM, when prompted for a user
 
 # Install Homebridge
 
-Open the "Terminal" app in Ubuntu.
+Open the "Terminal" app in Ubuntu. You may also want to open this wiki guide in the Ubuntu VM so you can copy and paste the commands below.
 
 ![homebridge-win-10-hyper-v-ubuntu-terminal](https://user-images.githubusercontent.com/3979615/85980090-0fcef880-ba25-11ea-99b6-89986900f808.png)
 
