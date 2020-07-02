@@ -19,6 +19,7 @@ Before you get started, make sure you have the following ready:
 * A computer running an update-to-date version of Windows 10 Enterprise, Pro, or Education 64 bit (Windows 10 Home edition is **NOT** supported as it cannot run Hyper-V).
 * VT-x / AMD-V capability enabled in your system BIOS.
 * An account with Administrator Privileges.
+* A DHCP-enabled network.
 
 # Enable the Hyper-V Role
 
