@@ -5,14 +5,10 @@ This guide provides step-by-step instructions to show you how to install Homebri
 - [Prerequisites](#prerequisites)
 - [Enable the Hyper-V Role](#enable-the-hyper-v-role)
 - [Create External Virtual Switch](#create-external-virtual-switch)
-- [Create Ubuntu Virtual Machine](#create-ubuntu-virtual-machine)
-- [Install Homebridge](#install-homebridge)
-  * [Step 1: Install Node.js](#step-1-install-nodejs)
-  * [Step 2: Install Homebridge and Homebridge Config UI X](#step-2-install-homebridge-and-homebridge-config-ui-x)
-  * [Step 3: Login to Homebridge Config UI X](#step-3-login-to-homebridge-config-ui-x)
-  * [Step 4: Close Hyper-V Manager](#step-4-close-hyper-v-manager)
+- [Create Homebridge Virtual Machine](#create-homebridge-virtual-machine)
+- [Manage Homebridge](#manage-homebridge)
+- [Hyper-V Manager](#hyper-v-manager)
 - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
-- [Multiple Instances](#multiple-instances)
 - [Major Node.js Version Updates](#major-nodejs-version-updates)
 - [Configuration Reference](#configuration-reference)
 
@@ -63,87 +59,39 @@ You will need to create a new virtual switch that will allow the Homebridge virt
 
 11. Select **OK** to close the Virtual Switch Manager Window.
 
-# Create Ubuntu Virtual Machine
+# Create Homebridge Virtual Machine
 
-1. In Hyper-V Manager, select **Quick Create...** from the 'Actions' menu on the right.
-2. Under "Select an operating system" choose **Ubuntu 20.04**.
-3. Click **More Options**.
-4. Change the "Name" to **Homebridge**.
-5. Set the "Network" to **External VM Switch** (created in the previous step).
-6. Click **Create Virtual Machine**
+Download the latest Homebridge VM ISO file here:
 
-<p align="center">
-  <img width="600px alt="homebridge-win-10-hyper-v-quick-create" src="https://user-images.githubusercontent.com/3979615/85978973-0a70ae80-ba23-11ea-8675-651f8170481b.png">
-</p>
+<span align="center">
 
-The virtual machine image will now download and install. Once the virtual machine is ready, you will see this window:
+### [homebridge-vm-image.iso (70 MB)](https://github.com/oznu/homebridge-vm-image/releases/latest/download/homebridge-vm-image.iso)
 
-<p align="center">
-  <img width="600px alt="homebridge-win-10-hyper-v-vm-created" src="https://user-images.githubusercontent.com/3979615/85979352-a7cbe280-ba23-11ea-8e6b-93c4f0c89975.png">
-</p>
+</span>
 
-1. Click on **Edit Settings**.
-2. Click **Memory** under the hardware section on the left.
-3. Lower the "Maximum RAM" value to **2048** (or whatever is suitable for your system, you can edit this value again later if required).
-5. Click **OK**. 
-4. Click **Connect**.
-6. Click **Start**.
+Save the ISO to a safe location, this will need to stay attached to your virtual machine.
 
-Once Ubuntu starts, follow the wizard to setup your VM, when prompted for a username, use `homebridge`:
+Then follow the following steps to create your virtual machine:
 
-<p align="center">
-  <img width="600px alt="homebridge-win-10-hyper-v-create-user" src="https://user-images.githubusercontent.com/3979615/85979836-959e7400-ba24-11ea-9c34-25788defd2d2.png">
-</p>
+1. In Hyper-V Manager, select **New** then **Virtual Machine...** from the 'Actions' menu on the right.
+2. On the *Before You Begin* tab, click **Next**.
+3. On the *Specify Name and Location* tab, give your virtual machine a name, such as **Homebrridge**.
+4. On the *Specify Generation* tab, choose **Generation 1**.
+5. On the *Assign Memory* tab, give the virtual machine at least 1024MB of RAM, and UNCHECK the "Use Dynamic Memory" checkbox.
+6. On the *Configure Networking* tab, set the Connection to **External VM Switch** (created in the previous step).
+7. On the *Connect Virtual Hard Disk* tab, set the hard disk size to 8GB or larger.
+8. On the *Installation Options* tab, select "Install an operating system from a bootable CD/DVD-ROM", then select "Image File" and choose the **homebridge-vm-image.iso** ISO file you downloaded earlier.
+9. On the *Summary* tab, click **Finish**.
 
-# Install Homebridge
+Once created, click double click on the virtual machine in Hyper-V Manager, then click **Start**.
 
-Open the "Terminal" app in Ubuntu. You may also want to open this wiki guide in the Ubuntu VM so you can copy and paste the commands below.
+The VM will now boot and start Homebridge. You can manage Homebridge by going to the address displayed in the console.
 
 <p align="center">
-  <img alt="homebridge-win-10-hyper-v-ubuntu-terminal" src="https://user-images.githubusercontent.com/3979615/85980090-0fcef880-ba25-11ea-99b6-89986900f808.png">
+  <img src="https://user-images.githubusercontent.com/3979615/86241831-fb3a5e00-bbe6-11ea-8070-f3e6c2bf5ec6.png">
 </p>
 
-## Step 1: Install Node.js
-
-Install the LTS version of Node.js from the official repository, as well as additional dependencies.
-
-```bash
-# install curl
-sudo apt-get install -y curl 
-
-# setup repo
-curl -sL https://deb.nodesource.com/setup_12.x | sudo bash -
-
-# install Node.js
-sudo apt-get install -y nodejs gcc g++ make python
-
-# test node is working
-node -v
-```
-
-## Step 2: Install Homebridge and Homebridge Config UI X
-
-Install Homebridge and Homebridge Config UI X using the following command:
-
-```
-sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
-```
-
-To setup Homebridge as a service that will start on boot you can use the provided `hb-service` command.
-
-```
-sudo hb-service install --user homebridge
-```
-
-<p align="center">
-  <img width="600px" src="https://user-images.githubusercontent.com/3979615/71888439-4291e580-3194-11ea-8687-a3d58f94ba47.gif">
-</p>
-
-This command will do everything that is required to setup Homebridge and the Homebridge UI as a service on your system, it will create the `homebridge` user if it does not already exist, and create the default Homebridge `config.json` under `/var/lib/homebridge` if it does not already exist.
-
-When setting up Homebridge as a service using this command, the UI will stay online even if Homebridge is crashing due to a bad plugin or configuration error.
-
-## Step 3: Login to Homebridge Config UI X
+# Manage Homebridge
 
 The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
@@ -163,27 +111,19 @@ hostname -I
 
 Review the [Configuration Reference](#configuration-reference) at the bottom of this guide.
 
-## Step 4: Close Hyper-V Manager
+# Hyper-V Manager
 
 You can safely close the Hyper-V Manager and Virtual Machine windows. The Homebridge virtual machine will continue to run in the background, and will automatically start when your computer restarts.
 
-You can access the Ubuntu Desktop again at any time by opening the Hyper-V Manager app and double clicking on the Homebridge virtual machine.
+You can access the console again at any time by opening the Hyper-V Manager app and double clicking on the Homebridge virtual machine.
 
 # How To Uninstall Homebridge
 
 You can remove the Homebridge Hyper-V Virtual Machine using the Hyper-V Manager program. You will need to stop the VM before you are able to delete it.
 
-# Multiple Instances
-
-Some users like to run multiple instances of Homebridge. You can use a single Hyper-V Virtual Machine to run as many instances of Homebridge as you like.
-
-The `hb-service` command makes this easy to do via the `--service-name` flag.
-
-[See the `hb-service` documentation for instructions.](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
-
 # Major Node.js Version Updates
 
-To update Node.js to the latest LTS version of Node.js run the following command in the Ubuntu Terminal app:
+To update Node.js to the latest LTS version of Node.js run the following command in the Homebridge terminal:
 
 ```
 sudo hb-service update-node
@@ -193,13 +133,11 @@ sudo hb-service update-node
 
 This table contains important information about your setup. You can use the information provided here as a reference when configuring or troubleshooting your environment after setting up Homebridge using the instructions below.
 
-|                               | File Location / Command                  |
-|-------------------------------|------------------------------------------|
-| **Config File Path**          | `/var/lib/homebridge/config.json`        |
-| **Storage Path**              | `/var/lib/homebridge`                    |
-| **Restart Command**           | `sudo hb-service restart`                |
-| **Stop Command**              | `sudo hb-service stop`                   |
-| **Start Command**             | `sudo hb-service start`                  |
-| **View Logs Command**         | `sudo hb-service logs`                   |
-| **Systemd Service File**      | `/etc/systemd/system/homebridge.service` |
-| **Systemd Env File**          | `/etc/default/homebridge`                |
+|                                          | File Location / Command    |
+|------------------------------------------|----------------------------|
+| **Config File Path**  (inside container) | `/homebridge/config.json`  |
+| **Storage Path**  (inside container)     | `/homebridge`              |
+| **Restart Command**                      | `docker restart homebridge`|
+| **Stop Command**                         | `docker stop homebridge`   |
+| **Start Command**                        | `docker start homebridge`  |
+| **View Logs Command**                    | `docker logs -f homebridge`|
