@@ -79,6 +79,8 @@ Run this script to remove all copies of Node.js, Homebridge, and plugins and oth
 sudo curl -fL https://gist.githubusercontent.com/oznu/312b54364616082c3c1e0b6b02351f0e/raw/remove-node.sh | sudo bash
 ```
 
+**You should now exit your current terminal session and start a fresh one.**
+
 ## Step 3: Copy Homebridge Config To `/var/lib/homebridge`
 
 If your Homebridge storage folder is not already set to `/var/lib/homebridge`, you will need to move it to this location to avoid loosing any Homebridge settings.
