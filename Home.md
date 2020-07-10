@@ -32,7 +32,7 @@
 
 ### Windows 10
 
-[[Install Homebridge on Windows 10|Install Homebridge on Windows 10]]
+[[Install Homebridge on Windows 10|Install Homebridge on Windows 10]] <br> [[Install Homebridge on Windows 10 Using Hyper V]]
 
 ---
 
