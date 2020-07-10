@@ -50,9 +50,9 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-dummy | lemnitram | 0.4.54-beta.10 | Working | Tested v0.4.1 |
 | homebridge-dyson-pure-cool | donavanbecker | 0.4.54-beta.54 | Working | Tested v1.6.1 |
 | homebridge-ecoplug | donavanbecker | 0.4.54-beta.54 | Working | Tested v0.6.0 |
-| homebridge-eDomoticz | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
+| homebridge-eDomoticz | DJBenson | 1.2.0-beta.29 | Working | Tested latest version |
 | homebridge-eveatmo | palasinio | 0.4.54-beta.54 | Working | Tested v0.5.0 |
-| homebridge-evohome | DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
+| homebridge-evohome | DJBenson | 1.2.0-beta.29 | Working | Tested latest version |
 | homebridge-fhem | hanfrey | 0.4.54-beta.52 | Working | Tested v0.5.16 |
 | homebridge-fritz-platform | palasinio | 0.4.54-beta.54 | Working | Tested v4.1.0 |
 | homebridge-gsh | oznu | 0.4.54-beta.54 | Working | Tested v1.4.0 |
@@ -106,7 +106,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-tuya-lan | buenyamin-olgun | 0.4.54-beta.11 | Working | Tested v1.4.0 |
 | homebridge-tuya-web | mitch7391 | 0.4.54-beta.54 | Working | Tested v0.1.11 |
 | homebridge-Tplink-smarthome | Travisco29 | 0.4.54-beta.7 | Working | Tested latest version |
-| homebridge-unifi-occupancy-sensor| DJBenson | 0.4.54-beta.10 | Working | Tested latest version |
+| homebridge-unifi-occupancy-sensor| DJBenson | 1.2.0-beta.29 | Working | Tested latest version |
 | homebridge-vorwerk | palasinio | 0.4.54-beta.54 | Working | Tested v0.3.2 |
 | homebridge-weather | lemnitram | 0.4.54-beta.10 | Working | Tested v1.12.1 |
 | homebridge-weather-plus | palasinio | 0.4.54-beta.54 | Working | Tested v3.1.1 |
