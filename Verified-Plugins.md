@@ -50,8 +50,10 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-dummy](https://www.npmjs.com/package/homebridge-dummy) |
 | [homebridge-dyson-pure-cool](https://www.npmjs.com/package/homebridge-dyson-pure-cool) |
 | [homebridge-ecoplug](https://www.npmjs.com/package/homebridge-ecoplug) |
+| [homebridge-edomoticz](https://www.npmjs.com/package/homebridge-edomoticz) |
 | [homebridge-enphase-envoy](https://www.npmjs.com/package/homebridge-enphase-envoy) |
 | [homebridge-evohome](https://www.npmjs.com/package/homebridge-evohome) |
+| [homebridge-ewelink-sonoff](https://www.npmjs.com/package/homebridge-ewelink-sonoff) |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
 | [homebridge-gsh](https://www.npmjs.com/package/homebridge-gsh) |
@@ -84,9 +86,11 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph) |
 | [homebridge-ring](https://www.npmjs.com/package/homebridge-ring) |
 | [homebridge-rpi](https://www.npmjs.com/package/homebridge-rpi) |
+| [homebridge-schedule](https://www.npmjs.com/package/homebridge-schedule) |
 | [homebridge-scout](https://www.npmjs.com/package/homebridge-scout) |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem) |
 | [homebridge-sensibo-ac](https://www.npmjs.com/package/homebridge-sensibo-ac) |
+| [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x) |
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
 | [homebridge-smartcielo](https://www.npmjs.com/package/homebridge-smartcielo) |
@@ -101,6 +105,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell) |
 | [homebridge-weather-plus](https://www.npmjs.com/package/homebridge-weather-plus) |
 | [homebridge-webos-tv](https://www.npmjs.com/package/homebridge-webos-tv) |
+| [homebridge-wol](https://www.npmjs.com/package/homebridge-wol) |
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
 | [homebridge-zp](https://www.npmjs.com/package/homebridge-zp) |
