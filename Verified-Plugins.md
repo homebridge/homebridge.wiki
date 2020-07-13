@@ -57,6 +57,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
 | [homebridge-gsh](https://www.npmjs.com/package/homebridge-gsh) |
+| [homebridge-haieracbridge-platform](https://www.npmjs.com/package/homebridge-haieracbridge-platform) |
 | [homebridge-harmony](https://www.npmjs.com/package/homebridge-harmony) |
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect) |
 | [homebridge-homeqtt-alarm](https://www.npmjs.com/package/homebridge-homeqtt-alarm) |
@@ -78,6 +79,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
 | [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
+| [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio) |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv) |
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume) |
 | [homebridge-pihole](https://www.npmjs.com/package/homebridge-pihole) |
@@ -108,4 +110,5 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-wol](https://www.npmjs.com/package/homebridge-wol) |
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
+| [homebridge-xiaomi-fan](https://www.npmjs.com/package/homebridge-xiaomi-fan) |
 | [homebridge-zp](https://www.npmjs.com/package/homebridge-zp) |
