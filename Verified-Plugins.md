@@ -58,6 +58,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-evohome](https://www.npmjs.com/package/homebridge-evohome) |
 | [homebridge-ewelink-sonoff](https://www.npmjs.com/package/homebridge-ewelink-sonoff) |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
+| [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
 | [homebridge-gsh](https://www.npmjs.com/package/homebridge-gsh) |
 | [homebridge-haieracbridge-platform](https://www.npmjs.com/package/homebridge-haieracbridge-platform) |
@@ -70,10 +71,12 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
 | [homebridge-kiwigrid](https://www.npmjs.com/package/homebridge-kiwigrid) |
 | [homebridge-kodi](https://www.npmjs.com/package/homebridge-kodi) |
+| [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo) |
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid) |
 | [homebridge-lgwebos-tv](https://www.npmjs.com/package/homebridge-lgwebos-tv) |
 | [homebridge-litter-robot-connect](https://www.npmjs.com/package/homebridge-litter-robot-connect) |
 | [homebridge-magichome-dynamic-platform](https://www.npmjs.com/package/homebridge-magichome-dynamic-platform) |
+| [homebridge-meraki-control](https://www.npmjs.com/package/homebridge-meraki-control) |
 | [homebridge-meross](https://www.npmjs.com/package/homebridge-meross) |
 | [homebridge-messenger](https://www.npmjs.com/package/homebridge-messenger) |
 | [homebridge-mihome4u](https://www.npmjs.com/package/homebridge-mihome4u) |
@@ -81,13 +84,17 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-milighthub-platform](https://www.npmjs.com/package/homebridge-milighthub-platform) |
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo) |
 | [homebridge-mqttthing](https://www.npmjs.com/package/homebridge-mqttthing) |
+| [homebridge-music](https://www.npmjs.com/package/homebridge-music) |
 | [homebridge-myq2](https://www.npmjs.com/package/homebridge-myq2) |
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge) |
+| [homebridge-nello](https://www.npmjs.com/package/homebridge-nello) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
 | [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
 | [homebridge-node-alarm-dot-com](https://www.npmjs.com/package/homebridge-node-alarm-dot-com) |
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio) |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv) |
+| [homebridge-otgw](https://www.npmjs.com/package/homebridge-otgw) |
+| [homebridge-p1](https://www.npmjs.com/package/homebridge-p1) |
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume) |
 | [homebridge-pihole](https://www.npmjs.com/package/homebridge-pihole) |
 | [homebridge-platform-maxcube](https://www.npmjs.com/package/homebridge-platform-maxcube) |
@@ -122,4 +129,5 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
 | [homebridge-xiaomi-fan](https://www.npmjs.com/package/homebridge-xiaomi-fan) |
+| [homebridge-xiaomi-roborock-vacuum](https://www.npmjs.com/package/homebridge-xiaomi-roborock-vacuum) |
 | [homebridge-zp](https://www.npmjs.com/package/homebridge-zp) |
