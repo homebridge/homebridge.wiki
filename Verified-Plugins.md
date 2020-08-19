@@ -56,7 +56,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-envisalink](https://www.npmjs.com/package/homebridge-envisalink) |
 | [homebridge-envisalink-ademco](https://www.npmjs.com/package/homebridge-envisalink-ademco) |
 | [homebridge-evohome](https://www.npmjs.com/package/homebridge-evohome) |
-| [homebridge-ewelink-sonoff](https://www.npmjs.com/package/homebridge-ewelink-sonoff) |
+| [homebridge-ewelink-sonoff](https://www.npmjs.com/package/homebridge-ewelink) |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
@@ -69,6 +69,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-honeywell-home-roomsensors](https://www.npmjs.com/package/homebridge-honeywell-home-roomsensors) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
+| [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights) |
 | [homebridge-kiwigrid](https://www.npmjs.com/package/homebridge-kiwigrid) |
 | [homebridge-kodi](https://www.npmjs.com/package/homebridge-kodi) |
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo) |
@@ -92,6 +93,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
 | [homebridge-node-alarm-dot-com](https://www.npmjs.com/package/homebridge-node-alarm-dot-com) |
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio) |
+| [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo) |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv) |
 | [homebridge-otgw](https://www.npmjs.com/package/homebridge-otgw) |
 | [homebridge-p1](https://www.npmjs.com/package/homebridge-p1) |
@@ -102,6 +104,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-platform-wemo](https://www.npmjs.com/package/homebridge-platform-wemo) |
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph) |
 | [homebridge-ring](https://www.npmjs.com/package/homebridge-ring) |
+| [homebridge-roomme](https://www.npmjs.com/package/homebridge-roomme) |
 | [homebridge-rpi](https://www.npmjs.com/package/homebridge-rpi) |
 | [homebridge-samsungtv-2014](https://www.npmjs.com/package/homebridge-samsungtv-2014) |
 | [homebridge-schedule](https://www.npmjs.com/package/homebridge-schedule) |
