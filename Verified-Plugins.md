@@ -56,7 +56,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-envisalink](https://www.npmjs.com/package/homebridge-envisalink) |
 | [homebridge-envisalink-ademco](https://www.npmjs.com/package/homebridge-envisalink-ademco) |
 | [homebridge-evohome](https://www.npmjs.com/package/homebridge-evohome) |
-| [homebridge-ewelink-sonoff](https://www.npmjs.com/package/homebridge-ewelink) |
+| [homebridge-ewelink](https://www.npmjs.com/package/homebridge-ewelink) |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
@@ -67,6 +67,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-homeqtt-alarm](https://www.npmjs.com/package/homebridge-homeqtt-alarm) |
 | [homebridge-honeywell-home](https://www.npmjs.com/package/homebridge-honeywell-home) |
 | [homebridge-honeywell-home-roomsensors](https://www.npmjs.com/package/homebridge-honeywell-home-roomsensors) |
+| [homebridge-honeywell-leak](https://www.npmjs.com/package/homebridge-honeywell-leak) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights) |
