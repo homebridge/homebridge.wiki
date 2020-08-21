@@ -60,6 +60,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
+| [homebridge-grohe-sense](https://www.npmjs.com/package/homebridge-grohe-sense) |
 | [homebridge-gsh](https://www.npmjs.com/package/homebridge-gsh) |
 | [homebridge-haieracbridge-platform](https://www.npmjs.com/package/homebridge-haieracbridge-platform) |
 | [homebridge-harmony](https://www.npmjs.com/package/homebridge-harmony) |
