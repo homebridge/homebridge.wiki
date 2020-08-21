@@ -80,6 +80,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-litter-robot-connect](https://www.npmjs.com/package/homebridge-litter-robot-connect) |
 | [homebridge-magichome-dynamic-platform](https://www.npmjs.com/package/homebridge-magichome-dynamic-platform) |
 | [homebridge-meraki-control](https://www.npmjs.com/package/homebridge-meraki-control) |
+| [homebridge-mercedesme](https://www.npmjs.com/package/homebridge-mercedesme) |
 | [homebridge-meross](https://www.npmjs.com/package/homebridge-meross) |
 | [homebridge-messenger](https://www.npmjs.com/package/homebridge-messenger) |
 | [homebridge-mihome4u](https://www.npmjs.com/package/homebridge-mihome4u) |
