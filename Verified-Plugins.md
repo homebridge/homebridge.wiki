@@ -46,6 +46,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-button-platform](https://www.npmjs.com/package/homebridge-button-platform) |
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-chamberlain](https://www.npmjs.com/package/homebridge-chamberlain) |
+| [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
+| [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
 | [homebridge-delay-switch](https://www.npmjs.com/package/homebridge-delay-switch) |
@@ -152,4 +154,5 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
 | [homebridge-xiaomi-fan](https://www.npmjs.com/package/homebridge-xiaomi-fan) |
 | [homebridge-xiaomi-roborock-vacuum](https://www.npmjs.com/package/homebridge-xiaomi-roborock-vacuum) |
+| [homebridge-zigbee-nt](https://www.npmjs.com/package/homebridge-zigbee-nt) |
 | [homebridge-zp](https://www.npmjs.com/package/homebridge-zp) |
