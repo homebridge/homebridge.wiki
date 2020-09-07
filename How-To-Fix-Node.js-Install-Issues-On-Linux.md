@@ -76,7 +76,7 @@ Check that Homebridge is no longer running before proceeding to the next step.
 Run this script to remove all copies of Node.js, Homebridge, and plugins and other npm modules installed on your system:
 
 ```
-sudo curl -fL https://gist.githubusercontent.com/oznu/312b54364616082c3c1e0b6b02351f0e/raw/remove-node.sh | sudo bash
+sudo curl -fL https://git.io/JfFFM | sudo bash
 ```
 
 **You should now exit your current terminal session and start a fresh one.**
