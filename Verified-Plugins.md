@@ -96,10 +96,11 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-mihome4u](https://www.npmjs.com/package/homebridge-mihome4u) |
 | [homebridge-mihomegateway](https://www.npmjs.com/package/homebridge-mihomegateway) |
 | [homebridge-milighthub-platform](https://www.npmjs.com/package/homebridge-milighthub-platform) |
+| [homebridge-mobilelink](https://www.npmjs.com/package/homebridge-mobilelink) |
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo) |
 | [homebridge-mqttthing](https://www.npmjs.com/package/homebridge-mqttthing) |
 | [homebridge-music](https://www.npmjs.com/package/homebridge-music) |
-| [homebridge-myq2](https://www.npmjs.com/package/homebridge-myq2) |
+| [homebridge-myq](https://www.npmjs.com/package/homebridge-myq2) |
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge) |
 | [homebridge-nello](https://www.npmjs.com/package/homebridge-nello) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
@@ -144,7 +145,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-switcher-boiler](https://www.npmjs.com/package/homebridge-switcher-boiler) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
-| [homebridge-unifi-protect2](https://www.npmjs.com/package/homebridge-unifi-protect2) |
+| [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
 | [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell) |
 | [homebridge-volvo](https://www.npmjs.com/package/homebridge-volvo) |
 | [homebridge-weather-plus](https://www.npmjs.com/package/homebridge-weather-plus) |
