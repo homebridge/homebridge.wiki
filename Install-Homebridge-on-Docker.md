@@ -118,7 +118,7 @@ For example, `http://192.168.1.20:8080`.
 To find the IP address of your machine you can run:
 
 ```
-hostname -I
+hostname -i
 ```
 
 The default username is **admin** with password **admin**.
