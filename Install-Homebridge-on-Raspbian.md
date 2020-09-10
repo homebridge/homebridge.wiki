@@ -130,12 +130,10 @@ The `hb-service` command makes this easy to do via the `--service-name` flag.
 
 # Major Node.js Version Updates
 
-This guide provides instructions on how to install the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. Should you need to upgrade to the next LTS in the future repeat the commands in [Step 1](#step-1-install-nodejs) (this guide will be updated for each LTS).
-
-After doing a major update to Node.js you may need to rebuild certain plugins:
+It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can update Node.js to the current LTS version of Node.js by running: 
 
 ```shell
-sudo hb-service rebuild
+sudo hb-service update-node 
 ```
 
 # Configuration Reference
