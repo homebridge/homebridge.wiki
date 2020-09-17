@@ -134,6 +134,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x) |
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
+| [homebridge-sleepiq](https://www.npmjs.com/package/homebridge-sleepiq) |
 | [homebridge-smartcielo](https://www.npmjs.com/package/homebridge-smartcielo) |
 | [homebridge-smartthings](https://www.npmjs.com/package/homebridge-smartthings) |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion) |
