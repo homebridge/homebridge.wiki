@@ -33,7 +33,7 @@ Install the LTS version of Node.js from the official repository, as well as addi
 curl -sL https://deb.nodesource.com/setup_12.x | sudo bash -
 
 # install Node.js
-sudo apt-get install -y nodejs gcc g++ make python net-tools
+sudo apt install -y nodejs gcc g++ make python net-tools
 
 # test node is working
 node -v
@@ -50,10 +50,10 @@ sudo npm install -g npm
 
 ```shell
 # update repos
-sudo apt-get update
+sudo apt update
 
 # install deps
-sudo apt-get install -y gcc g++ make python git
+sudo apt install -y gcc g++ make python git
 
 # install node and npm
 sudo curl -Lf# "https://unofficial-builds.nodejs.org/download/release/v12.18.3/node-v12.18.3-linux-armv6l.tar.gz" | sudo tar xzf - -C /usr/local --strip-components=1 --no-same-owner
