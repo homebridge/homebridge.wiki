@@ -94,6 +94,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-mercedesme](https://www.npmjs.com/package/homebridge-mercedesme) |
 | [homebridge-meross](https://www.npmjs.com/package/homebridge-meross) |
 | [homebridge-messenger](https://www.npmjs.com/package/homebridge-messenger) |
+| [homebridge-mi-hygrothermograph](https://www.npmjs.com/package/homebridge-mi-hygrothermograph) |
 | [homebridge-mihome4u](https://www.npmjs.com/package/homebridge-mihome4u) |
 | [homebridge-mihomegateway](https://www.npmjs.com/package/homebridge-mihomegateway) |
 | [homebridge-milighthub-platform](https://www.npmjs.com/package/homebridge-milighthub-platform) |
