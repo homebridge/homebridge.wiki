@@ -68,6 +68,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
+| [homebridge-govee](https://www.npmjs.com/package/homebridge-govee) |
 | [homebridge-gpio-rgbw-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgbw-ledstrip) |
 | [homebridge-grohe-sense](https://www.npmjs.com/package/homebridge-grohe-sense) |
 | [homebridge-gsh](https://www.npmjs.com/package/homebridge-gsh) |
