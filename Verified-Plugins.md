@@ -28,6 +28,7 @@ These plugins have been verified by the Homebridge team:
 
 | Plugin  |                                                                 
 |---------|
+| [@balansse/homebridge-vivint](https://www.npmjs.com/package/@balansse/homebridge-vivint) |
 | [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web) |
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser) |
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino) |
