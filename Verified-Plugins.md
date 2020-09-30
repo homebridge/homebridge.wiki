@@ -120,6 +120,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-p1](https://www.npmjs.com/package/homebridge-p1) |
 | [homebridge-panasonic-air-conditioner](https://www.npmjs.com/package/homebridge-panasonic-air-conditioner) |
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume) |
+| [homebridge-petkit-feeder-mini](https://www.npmjs.com/package/homebridge-petkit-feeder-mini) |
 | [homebridge-petsafe-smart-feed](https://www.npmjs.com/package/homebridge-petsafe-smart-feed) |
 | [homebridge-philips-air](https://www.npmjs.com/package/homebridge-philips-air) |
 | [homebridge-pihole](https://www.npmjs.com/package/homebridge-pihole) |
