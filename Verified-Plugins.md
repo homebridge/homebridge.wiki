@@ -44,6 +44,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-blinds-cmd](https://www.npmjs.com/package/homebridge-blinds-cmd) |
 | [homebridge-bond](https://www.npmjs.com/package/homebridge-bond) |
 | [homebridge-bravia](https://www.npmjs.com/package/homebridge-bravia) |
+| [homebridge-broadlink-heater-cooler](https://www.npmjs.com/package/homebridge-broadlink-heater-cooler) |
 | [homebridge-button-platform](https://www.npmjs.com/package/homebridge-button-platform) |
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-chamberlain](https://www.npmjs.com/package/homebridge-chamberlain) |
@@ -113,6 +114,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio) |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo) |
 | [homebridge-octoprint-motion](https://www.npmjs.com/package/homebridge-octoprint-motion) |
+| [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv) |
 | [homebridge-otgw](https://www.npmjs.com/package/homebridge-otgw) |
 | [homebridge-p1](https://www.npmjs.com/package/homebridge-p1) |
