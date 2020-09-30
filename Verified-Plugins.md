@@ -128,6 +128,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-platform-orbit](https://www.npmjs.com/package/homebridge-platform-orbit) |
 | [homebridge-platform-wemo](https://www.npmjs.com/package/homebridge-platform-wemo) |
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph) |
+| [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
 | [homebridge-ring](https://www.npmjs.com/package/homebridge-ring) |
 | [homebridge-rinnai-touch-platform](https://www.npmjs.com/package/homebridge-rinnai-touch-platform) |
 | [homebridge-roomme](https://www.npmjs.com/package/homebridge-roomme) |
