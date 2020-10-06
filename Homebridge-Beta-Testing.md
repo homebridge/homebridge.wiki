@@ -1,6 +1,6 @@
 # How To Test Upcoming Changes
 
-This page provides general instructions on how to install the beta / test version of Homebridge.
+This page provides general instructions on how to install the beta version of Homebridge.
 
 ### Current Versions
 
@@ -25,7 +25,7 @@ Restart the service to take affect.
 
 ### Updates
 
-If you are currently running a beta version of Homebridge you will receive an update notification in the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) when a stable build is released with the changes from test. You can safely update from beta back to stable from within the UI.
+If you are currently running a beta version of Homebridge you will receive an update notification in the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) when a stable build is released with the changes from beta. You can safely update from beta back to stable from within the UI.
 
 If you are currently running on a betaversion and need to update to the latest beta version, you will need to do so via the command line using the command above.
 
