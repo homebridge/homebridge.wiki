@@ -38,7 +38,7 @@ npm -v
 
 ## Step 2: Install Homebridge and Homebridge UI
 
-Install Homebridge and the Homebridge UI using the following command:
+Install [Homebridge](https://github.com/homebridge/homebridge) and the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) using the following command:
 
 ```
 sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
