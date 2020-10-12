@@ -5,8 +5,8 @@ This guide provides step-by-step instructions to show you how to install Homebri
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
   * [Step 1: Install Node.js](#step-1-install-nodejs)
-  * [Step 2: Install Homebridge and Homebridge Config UI X](#step-2-install-homebridge-and-homebridge-config-ui-x)
-  * [Step 3: Login to Homebridge Config UI X](#step-3-login-to-homebridge-config-ui-x)
+  * [Step 2: Install Homebridge and Homebridge UI](#step-2-install-homebridge-and-homebridge-config-ui-x)
+  * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
 - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
 - [Multiple Instances](#multiple-instances)
 - [Major Node.js Version Updates](#major-nodejs-version-updates)
@@ -36,9 +36,9 @@ node -v
 npm -v
 ```
 
-## Step 2: Install Homebridge and Homebridge Config UI X
+## Step 2: Install Homebridge and Homebridge UI
 
-Install Homebridge and Homebridge Config UI X using the following command:
+Install Homebridge and the Homebridge UI using the following command:
 
 ```
 sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
@@ -56,13 +56,13 @@ The Homebridge service will be setup using the user account you are currently lo
 
 The Homebridge `config.json` can be found under `~/.homebridge` and will be created automatically if it does not already exist.
 
-## Step 3: Login to Homebridge Config UI X
-
-The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
+## Complete: Login to the Homebridge UI
 
 Login to the web interface by going to `http://localhost:8581`.
 
 The default user is `admin` with password `admin`.
+
+The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
 <p align="center">
   <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
