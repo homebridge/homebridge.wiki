@@ -53,6 +53,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish) |
+| [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
 | [homebridge-delay-switch](https://www.npmjs.com/package/homebridge-delay-switch) |
 | [homebridge-denon-heos](https://www.npmjs.com/package/homebridge-denon-heos) |
@@ -76,9 +77,11 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-grohe-sense](https://www.npmjs.com/package/homebridge-grohe-sense) |
 | [homebridge-gsh](https://www.npmjs.com/package/homebridge-gsh) |
 | [homebridge-haieracbridge-platform](https://www.npmjs.com/package/homebridge-haieracbridge-platform) |
+| [homebridge-haiku-senseme](https://www.npmjs.com/package/homebridge-haiku-senseme) |
 | [homebridge-harmony](https://www.npmjs.com/package/homebridge-harmony) |
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect) |
 | [homebridge-homeqtt-alarm](https://www.npmjs.com/package/homebridge-homeqtt-alarm) |
+| [homebridge-homeworks](https://www.npmjs.com/package/homebridge-homeworks) |
 | [homebridge-honeywell-home](https://www.npmjs.com/package/homebridge-honeywell-home) |
 | [homebridge-honeywell-home-thermostat](https://www.npmjs.com/package/homebridge-honeywell-home-thermostat) |
 | [homebridge-honeywell-home-roomsensors](https://www.npmjs.com/package/homebridge-honeywell-home-roomsensors) |
@@ -151,9 +154,11 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom) |
 | [homebridge-stagekit](https://www.npmjs.com/package/homebridge-stagekit) |
+| [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus) |
 | [homebridge-switchbot-for-mac](https://www.npmjs.com/package/homebridge-switchbot-for-mac) |
 | [homebridge-switcher-boiler](https://www.npmjs.com/package/homebridge-switcher-boiler) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
+| [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
 | [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell) |
