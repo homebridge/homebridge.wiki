@@ -23,6 +23,12 @@ sudo npm install -g --unsafe-perm homebridge@latest
 
 Restart the service to take affect.
 
+### Change Version Using Homebridge UI:
+
+You can change the Homebridge version from the Homebridge UI (v4.29.0 or later):
+
+![change-homebridge-version](https://user-images.githubusercontent.com/3979615/96521915-15936700-12be-11eb-9826-f19b201d20db.gif)
+
 ### Updates
 
 If you are currently running a beta version of Homebridge you will receive an update notification in the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) when a stable build is released with the changes from beta. You can safely update from beta back to stable from within the UI.
