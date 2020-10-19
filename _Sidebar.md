@@ -17,6 +17,7 @@
 * [[Basic Troubleshooting]]
 * [[HomeKit Glossary of Terms]]
 * [[Backup and Restore]]
+* [[Beta Testing|Homebridge-Beta-Testing]]
 
 ### Plugin Development
 * [Developer Documentation](https://developers.homebridge.io)
