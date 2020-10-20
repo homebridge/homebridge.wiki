@@ -17,3 +17,8 @@ To install an alternate plugin version using the command line run, just append `
 ```
 sudo npm install -g homebridge-dummy@0.11.77
 ```
+
+
+## Homebridge
+
+See [[Homebridge Beta Testing]] for instructions on how to install alternate versions of Homebridge.
