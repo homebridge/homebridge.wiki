@@ -118,7 +118,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio) |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo) |
 | [homebridge-octoprint-motion](https://www.npmjs.com/package/homebridge-octoprint-motion) |
-| [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform |
+| [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform) |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv) |
 | [homebridge-otgw](https://www.npmjs.com/package/homebridge-otgw) |
 | [homebridge-p1](https://www.npmjs.com/package/homebridge-p1) |
