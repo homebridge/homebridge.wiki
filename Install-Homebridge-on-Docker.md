@@ -24,6 +24,7 @@ If you're running Docker on a Synology or QNAP NAS checkout these guides instead
 
 * [Homebridge on Synology DSM](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Synology)
 * [Homebridge on QNAP Container Station](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-QNAP)
+* [Homebridge on Unraid](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Unraid)
 
 If your’re running Docker on a [Firewalla Gold Router](https://firewalla.com/products/firewalla-gold), checkout [this guide](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold) instead.
 
