@@ -35,5 +35,7 @@ If you are currently running a beta version of Homebridge you will receive an up
 
 If you are currently running on a beta version and need to update to the latest beta version, you will need to do so via the command line using the command above.
 
+### Plugins
 
+See [[How to Install Alternate Plugin Versions]] for instructions on installing the beta versions of Homebridge plugins.
 
