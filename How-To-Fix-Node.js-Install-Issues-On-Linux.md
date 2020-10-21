@@ -4,6 +4,8 @@ If you've found yourself with multiple copies of Node.js installed, or need to u
 
 **:warning: If you run any other tools that require Node.js, you may need to reconfigure/reinstall those tools after completing these steps.**
 
+**:warning: If you have access to the Homebridge UI, [[do a backup first|Backup and Restore]]!**
+
 ## Step 1: Your Existing Setup
 
 ### Check Your OS Version
