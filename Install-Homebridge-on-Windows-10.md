@@ -13,6 +13,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
 - [Multiple Instances](#multiple-instances)
 - [Additional Utilities](#additional-utilities)
+- [Major Node.js Version Updates](#major-nodejs-version-updates)
 - [Configuration Reference](#configuration-reference)
 
 # Prerequisites
@@ -133,6 +134,16 @@ The [`windows-build-tools`](https://www.npmjs.com/package/windows-build-tools) a
 
 ```
 npm install --global windows-build-tools
+```
+
+# Major Node.js Version Updates
+
+It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can download the new releases from the [Node.js website](https://nodejs.org/).
+
+After updating Node.js, run this command to rebuild the modules:
+
+```shell
+hb-service rebuild
 ```
 
 This command can take a very long time to run. Be patient.
