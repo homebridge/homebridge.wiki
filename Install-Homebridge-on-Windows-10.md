@@ -27,7 +27,7 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Download the LTS version of Node.js (**v12.19.0**) from https://nodejs.org/ and run the installer with all the default options selected.
+Download the LTS version of Node.js (**v12.19.0**) from https://nodejs.org/en/download/ and run the installer with all the default options selected.
 
 **:warning: Do not download Node.js v15.x.x!**
 
@@ -140,7 +140,7 @@ npm install --global windows-build-tools
 
 # Major Node.js Version Updates
 
-It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can download the new releases from the [Node.js website](https://nodejs.org/).
+It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can download the new releases from the [Node.js website](https://nodejs.org/en/download/).
 
 After updating Node.js, run this command to rebuild the modules:
 
