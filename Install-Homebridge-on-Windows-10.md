@@ -29,7 +29,7 @@ Before you get started, make sure you have the following ready:
 
 Download the LTS version of Node.js (**v12.19.0**) from https://nodejs.org/ and run the installer with all the default options selected.
 
-Do not download Node.js v15.x.x!
+**:warning: Do not download Node.js v15.x.x!**
 
 Open a new **Node.js Command Prompt** window as administrator, then check that Node.js and NPM have installed correctly by running the following commands:
 
