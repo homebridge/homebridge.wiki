@@ -32,7 +32,7 @@ Install the LTS version of Node.js from the official repository, as well as addi
 curl -sL https://rpm.nodesource.com/setup_12.x | sudo bash -
 
 # install Node.js
-sudo yum install -y nodejs gcc-c++ make net-tools python
+sudo yum install -y nodejs gcc-c++ make net-tools python2 python3
 
 # install build tools
 sudo yum groupinstall -y 'Development Tools'
