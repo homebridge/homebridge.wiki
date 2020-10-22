@@ -66,7 +66,7 @@ You should also add the Homebridge port, available from the Config tab once you 
 
 ## Complete: Login to the Homebridge UI
 
-The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
+The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
 Login to the web interface by going to `http://<ip address of your server>:8581`.
 
@@ -92,7 +92,7 @@ To remove the Homebridge service run:
 sudo hb-service uninstall
 ```
 
-To remove Homebridge and Homebridge Config UI X run:
+To remove Homebridge and the Homebridge UI run:
 
 ```
 sudo npm uninstall -g homebridge homebridge-config-ui-x
