@@ -4,7 +4,7 @@
 * [[Home]]
 * [[Raspberry Pi|Install Homebridge on Raspbian]]
 * [[Debian, Ubuntu Linux|Install Homebridge on Debian or Ubuntu Linux]]
-* [[CentOS, Fedora Linux|Install Homebridge on Red Hat, CentOS or Fedora Linux]]
+* [[CentOS, Fedora, Red Hat|Install Homebridge on Red Hat, CentOS or Fedora Linux]]
 * [[macOS|Install Homebridge on macOS]]
 * [[Windows 10|Install Homebridge on Windows 10]]
 * [[Docker|Install Homebridge on Docker]]
