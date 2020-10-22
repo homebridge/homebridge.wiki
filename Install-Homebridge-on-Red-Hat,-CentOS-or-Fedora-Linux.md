@@ -6,7 +6,6 @@ This guide provides step-by-step instructions to show you how to install Homebri
 - [Installing Homebridge](#installing-homebridge)
   * [Step 1: Install Node.js](#step-1-install-nodejs)
   * [Step 2: Install Homebridge and Homebridge UI](#step-2-install-homebridge-and-homebridge-ui)
-  * [Step 3: Open Firewall Ports](#step-3-open-firewall-ports)
   * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
 - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
 - [Multiple Instances](#multiple-instances)
@@ -62,15 +61,6 @@ sudo hb-service install --user homebridge
 This command will do everything that is required to setup Homebridge and the Homebridge UI as a service on your system, it will create the `homebridge` user if it does not already exist, and create the default Homebridge `config.json` under `/var/lib/homebridge` if it does not already exist.
 
 When setting up Homebridge as a service using this command, the UI will stay online even if Homebridge is crashing due to a bad plugin or configuration error.
-
-## Step 3: Open Firewall Ports
-
-Enterprise linux ships with a firewall enabled by default. To allow access to the UI run:
-
-```
-sudo firewall-cmd --permanent --add-port=8581/tcp
-sudo firewall-cmd --reload
-```
 
 You should also add the Homebridge port, available from the Config tab once you login to the Homebridge UI.
 
