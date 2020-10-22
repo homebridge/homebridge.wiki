@@ -17,7 +17,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 Before you get started, make sure you have the following ready:
 
-* A Debian, Ubuntu or Raspbian Linux machine.
+* An enterprise-linux based machine, such as Red Hat, CentOS or Fedora.
 * Access to the Terminal. This can be via a desktop Terminal app, or remotely via SSH. You will need the ability to copy and paste commands from this guide into the terminal.
 * This guide is intended for a fresh install of Enterprise-based Linux, at the very least you should ensure you do not already have Homebridge or Node.js installed on your system before getting started.
 
