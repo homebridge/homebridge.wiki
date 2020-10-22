@@ -16,7 +16,8 @@
 
 ### Linux - Debian / Ubuntu
 
-[[Install Homebridge on Debian or Ubuntu Linux|Install Homebridge on Debian or Ubuntu Linux]]
+[[Install Homebridge on Debian or Ubuntu Linux|Install Homebridge on Debian or Ubuntu Linux]] <br>
+[[Install Homebridge on Red Hat, CentOS or Fedora Linux]]
 
 ---
 
