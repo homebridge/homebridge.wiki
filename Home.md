@@ -14,7 +14,7 @@
 
 <img align="left" src="https://user-images.githubusercontent.com/3979615/59595664-93c78280-9139-11e9-83dc-4d6f9405e788.png" alt="linux" height="75" width="75"/>
 
-### Linux - Debian / Ubuntu
+### Linux
 
 [[Install Homebridge on Debian or Ubuntu Linux|Install Homebridge on Debian or Ubuntu Linux]] <br>
 [[Install Homebridge on Red Hat, CentOS or Fedora Linux]]
