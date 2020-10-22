@@ -60,7 +60,7 @@ The Homebridge `config.json` can be found under `~/.homebridge` and will be crea
 
 Login to the web interface by going to `http://localhost:8581`.
 
-The default user is `admin` with password `admin`.
+The default user is **`admin`** with password **`admin`**.
 
 The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
