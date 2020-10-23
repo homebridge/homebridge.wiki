@@ -27,9 +27,13 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Download the LTS version of Node.js (**v12.19.0**) from https://nodejs.org/en/download/ and run the installer with all the default options selected.
+Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) install on your system to run. Download the LTS version of Node.js (**v12.19.0**) and run the installer with all the default options selected:
 
-**:warning: Do not download Node.js v15.x.x!**
+<span align="center">
+
+#### [Node.js v12.19.0 64-bit](https://nodejs.org/dist/v12.19.0/node-v12.19.0-x64.msi) - [Node.js v12.19.0 32-bit](https://nodejs.org/dist/v12.19.0/node-v12.19.0-x86.msi)
+
+</span>
 
 Open a new **Node.js Command Prompt** window as administrator, then check that Node.js and NPM have installed correctly by running the following commands:
 
