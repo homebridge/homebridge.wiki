@@ -2,7 +2,7 @@ This page provides a list of third party guides showing show to install Homebrid
 
 ## Firewalla Gold
 
-[Homebridge on Firewalla Gold Router Installation Guide](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
+* [Homebridge on Firewalla Gold Router Installation Guide](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
 
 ## FreeNAS
 
