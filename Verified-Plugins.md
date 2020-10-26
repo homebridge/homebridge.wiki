@@ -49,13 +49,13 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-button-platform](https://www.npmjs.com/package/homebridge-button-platform) |
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-camera-ui](https://www.npmjs.com/package/homebridge-camera-ui) |
-| [homebridge-chamberlain](https://www.npmjs.com/package/homebridge-chamberlain) |
 | [homebridge-comelit-platform](https://www.npmjs.com/package/homebridge-comelit-platform) |
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish) |
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
+| [homebridge-deebotecovacs](https://www.npmjs.com/package/homebridge-deebotecovacs) |
 | [homebridge-delay-switch](https://www.npmjs.com/package/homebridge-delay-switch) |
 | [homebridge-denon-heos](https://www.npmjs.com/package/homebridge-denon-heos) |
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
@@ -84,8 +84,9 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-homeqtt-alarm](https://www.npmjs.com/package/homebridge-homeqtt-alarm) |
 | [homebridge-homeworks](https://www.npmjs.com/package/homebridge-homeworks) |
 | [homebridge-honeywell-home](https://www.npmjs.com/package/homebridge-honeywell-home) |
+| [homebridge-honeywell-home-roomsensor](https://www.npmjs.com/package/homebridge-honeywell-home-roomsensor) |
+| [homebridge-honeywell-home-roomsensor-thermostat](https://www.npmjs.com/package/homebridge-honeywell-home-roomsensor-thermostat) |
 | [homebridge-honeywell-home-thermostat](https://www.npmjs.com/package/homebridge-honeywell-home-thermostat) |
-| [homebridge-honeywell-home-roomsensors](https://www.npmjs.com/package/homebridge-honeywell-home-roomsensors) |
 | [homebridge-honeywell-leak](https://www.npmjs.com/package/homebridge-honeywell-leak) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
@@ -110,7 +111,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo) |
 | [homebridge-mqttthing](https://www.npmjs.com/package/homebridge-mqttthing) |
 | [homebridge-music](https://www.npmjs.com/package/homebridge-music) |
-| [homebridge-myq](https://www.npmjs.com/package/homebridge-myq2) |
+| [homebridge-myq](https://www.npmjs.com/package/homebridge-myq) |
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge) |
 | [homebridge-nello](https://www.npmjs.com/package/homebridge-nello) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
@@ -119,6 +120,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio) |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo) |
 | [homebridge-octoprint-motion](https://www.npmjs.com/package/homebridge-octoprint-motion) |
+| [homebridge-octoprint-temp](https://www.npmjs.com/package/homebridge-octoprint-temp) |
 | [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform) |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv) |
 | [homebridge-otgw](https://www.npmjs.com/package/homebridge-otgw) |
@@ -144,6 +146,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-scout](https://www.npmjs.com/package/homebridge-scout) |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem) |
 | [homebridge-sensibo-ac](https://www.npmjs.com/package/homebridge-sensibo-ac) |
+| [homebridge-sepsadsecurity](https://www.npmjs.com/package/homebridge-sepsadsecurity) |
+| [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly) |
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x) |
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
@@ -163,8 +167,9 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
-| [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
+| [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
 | [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell) |
+| [homebridge-vieramatic](https://www.npmjs.com/package/homebridge-vieramatic) |
 | [homebridge-volvo](https://www.npmjs.com/package/homebridge-volvo) |
 | [homebridge-weather-plus](https://www.npmjs.com/package/homebridge-weather-plus) |
 | [homebridge-webos-tv](https://www.npmjs.com/package/homebridge-webos-tv) |
