@@ -18,7 +18,7 @@ Updating Node.js is not a risk-free exercise, so it is recommended users only do
 
 ## How To Update Node.js
 
-If you have followed the [Homebridge Install Guides](https://github.com/homebridge/homebridge/wiki), you can refer back to the guide for your platform to see how to update Node.js.
+If you have followed one of the [Homebridge Install Guides](https://github.com/homebridge/homebridge/wiki), you can refer back to the guide for your platform to see how to update Node.js.
 
 ### macOS and Linux
 
