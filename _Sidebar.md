@@ -17,8 +17,8 @@
 * [[Config.json Explained|Homebridge Config JSON Explained]]
 * [[Basic Troubleshooting]]
 * [[HomeKit Glossary of Terms]]
-* [[Backup and Restore]]
 * [[How To Update Node.js]]
+* [[Backup and Restore]]
 * [[Beta Testing|Homebridge-Beta-Testing]]
 
 ### Plugin Development
