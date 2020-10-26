@@ -18,6 +18,7 @@
 * [[Basic Troubleshooting]]
 * [[HomeKit Glossary of Terms]]
 * [[Backup and Restore]]
+* [[How To Update Node.js]]
 * [[Beta Testing|Homebridge-Beta-Testing]]
 
 ### Plugin Development
