@@ -20,6 +20,8 @@ Updating Node.js is not a risk-free exercise, so it is recommended users only do
 
 If you have followed the [Homebridge Install Guides](https://github.com/homebridge/homebridge/wiki), you can refer back to the guide for instructions on how to update Node.js.
 
+### macOS and Linux
+
 For **Linux** and **macOS** users, we have created a tool to help you update Node.js in a safe way using `hb-service` (even if you aren't using `hb-service` to manage the process):
 
 ```shell
@@ -34,7 +36,15 @@ You can roll back to a previous version by appending the version number to the c
 sudo hb-service update-node 12.19.0
 ```
 
+### Windows 10
+
 **Windows 10** users can view update instructions [here](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10#major-nodejs-version-updates).
+
+### Docker
+
+Users running in Docker should update Node.js by pulling down the latest version of the [Homebridge Docker Image](https://github.com/oznu/docker-homebridge).
+
+While not recommended, if you are using the "Ubuntu" or "Debian" variant of the image, you can also update inside the container using `hb-service update-node` and then restarting manually. Users running the "Alpine Linux" variant cannot use `hb-service update-node`.
 
 ## What To Avoid
 
