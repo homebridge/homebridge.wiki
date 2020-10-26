@@ -20,7 +20,7 @@ Updating Node.js is not a risk-free exercise, so it is recommended users only do
 
 If you have followed the [Homebridge Install Guides](https://github.com/homebridge/homebridge/wiki), you can refer back to the guide for instructions on how to update Node.js.
 
-For **Linux** and **macOS** users, we have created a tool to help you update Node.js in a safe way using `hb-service`:
+For **Linux** and **macOS** users, we have created a tool to help you update Node.js in a safe way using `hb-service` (even if you aren't using `hb-service` to manage the process):
 
 ```shell
 sudo hb-service update-node
