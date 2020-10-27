@@ -1,6 +1,8 @@
 This article will explain how to backup and restore your Homebridge instance.
 
-Before getting started, make sure you have setup Homebridge using the methods described in the [Homebridge wiki](https://github.com/homebridge/homebridge/wiki). If you have setup Homebridge using another method these steps may not be relevant to you.
+A Homebridge backup contains the entire contents of your Homebridge storage directory, this includes your Homebridge config, cached accessories, HomeKit pairings and [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) user accounts.
+
+The backups can be used to rollback your existing system, or migrate to a new server.
 
 ## Backup
 
