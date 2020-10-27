@@ -4,6 +4,8 @@ A Homebridge backup generated using the [Homebridge UI](https://github.com/oznu/
 
 The backups can be used to rollback your existing system, or migrate to a new server.
 
+Backup archives are cross-platform compatible, for example, a backup archive generated on Homebridge running on Windows 10 can be restored to Homebridge running on a Raspberry Pi, or vice versa.
+
 ## Backup
 
 1. Login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner select *Backup / Restore*.
@@ -18,8 +20,6 @@ This will generate and download a `.tar.gz` file containing the entire contents 
 ## Restore
 
 You can restore a previously generated backup archive using the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x).
-
-Backup archives are cross-platform compatible, for example, a backup archive generated on Homebridge running on Windows 10 can be restored to Homebridge running on a Raspberry Pi, or vice versa.
 
 1. Ensure you have setup Homebridge using one the methods described in the [Homebridge wiki](https://github.com/homebridge/homebridge/wiki).
 2. Login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner select *Backup / Restore*.
