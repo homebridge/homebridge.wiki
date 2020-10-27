@@ -1,6 +1,6 @@
 This article will explain how to backup and restore your Homebridge instance.
 
-A Homebridge backup generated using the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) contains the entire contents of your Homebridge storage directory, which includes your Homebridge config, cached accessories, HomeKit pairings and Homebridge UI user accounts.
+A Homebridge backup generated using the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) contains the entire contents of your Homebridge storage directory, which includes your Homebridge config, cached accessories, HomeKit pairings, plugin information, and Homebridge UI user accounts.
 
 The backups can be used to rollback your existing system, or migrate to a new server.
 
