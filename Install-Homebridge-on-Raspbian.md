@@ -30,7 +30,7 @@ Install the LTS version of Node.js from the official repository, as well as addi
 
 ```shell
 # setup repo
-curl -sL https://deb.nodesource.com/setup_12.x | sudo bash -
+curl -sL https://deb.nodesource.com/setup_14.x | sudo bash -
 
 # install Node.js
 sudo apt install -y nodejs gcc g++ make python net-tools
@@ -56,7 +56,7 @@ sudo apt update
 sudo apt install -y gcc g++ make python git
 
 # install node and npm
-sudo curl -Lf# "https://unofficial-builds.nodejs.org/download/release/v12.19.0/node-v12.19.0-linux-armv6l.tar.gz" | sudo tar xzf - -C /usr/local --strip-components=1 --no-same-owner
+sudo curl -Lf# "https://unofficial-builds.nodejs.org/download/release/v14.15.0/node-v14.15.0-linux-armv6l.tar.gz" | sudo tar xzf - -C /usr/local --strip-components=1 --no-same-owner
 
 # test node is working
 node -v
