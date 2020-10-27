@@ -146,13 +146,28 @@ npm install --global windows-build-tools
 
 It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can download the new releases from the [Node.js website](https://nodejs.org/en/download/).
 
-After updating Node.js, run this command to rebuild the modules:
+Before updating Node.js, stop Homebridge:
 
 ```shell
+hb-service stop
+```
+
+Run the Node.js installer with the default options.
+
+Once installed, run this command to rebuild the modules:
+
+```shell
+# This command can take a very long time to run. Be patient.
 hb-service rebuild
 ```
 
-This command can take a very long time to run. Be patient.
+Then start Homebridge again:
+
+```
+hb-service start
+```
+
+
 
 # Configuration Reference
 
