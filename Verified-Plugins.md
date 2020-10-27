@@ -88,6 +88,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-honeywell-home-roomsensor-thermostat](https://www.npmjs.com/package/homebridge-honeywell-home-roomsensor-thermostat) |
 | [homebridge-honeywell-home-thermostat](https://www.npmjs.com/package/homebridge-honeywell-home-thermostat) |
 | [homebridge-honeywell-leak](https://www.npmjs.com/package/homebridge-honeywell-leak) |
+| [homebridge-http-curtain](https://www.npmjs.com/package/homebridge-http-curtain) |
+| [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights) |
