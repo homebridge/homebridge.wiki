@@ -10,7 +10,7 @@
 * [[Docker|Install Homebridge on Docker]]
 * [[Other Platforms]]
 
-### Troubleshooting
+### Help & How To
 * [[FAQ|Basic Troubleshooting]]
 * [[Adding To HomeKit|Connecting Homebridge To HomeKit]]
 * [[Remote Access]]
