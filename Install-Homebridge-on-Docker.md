@@ -20,13 +20,19 @@ Before you get started, make sure you have the following ready:
 * A Linux host with [Docker installed](https://docs.docker.com/install/) or a NAS that supports Docker.
 * Homebridge **does not work** when running in Docker for Mac or Docker for Windows due to [this](https://github.com/docker/for-mac/issues/68) and [this](https://github.com/docker/for-win/issues/543).
 
-If you're running Docker on a Synology, Unraid, or QNAP NAS checkout these guides instead:
+### Synology, Unraid, or QNAP NAS Users:
 
-* [Homebridge on Synology DSM](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Synology)
-* [Homebridge on QNAP Container Station](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-QNAP)
-* [Homebridge on Unraid](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Unraid)
+* [Homebridge with Docker on Synology DSM](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Synology)
+* [Homebridge with Docker on QNAP Container Station](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-QNAP)
+* [Homebridge with Docker on Unraid](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Unraid)
 
-If your’re running Docker on a [Firewalla Gold Router](https://firewalla.com/products/firewalla-gold), checkout [this guide](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold) instead.
+### Portainer Users:
+
+* [Homebridge with Docker using Portainer](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Portainer)
+
+### Firewalla Gold Users:
+
+* [Running Homebridge on Firewalla Gold](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
 
 # Install Homebridge
 
