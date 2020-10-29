@@ -32,7 +32,7 @@ Before you get started, make sure you have the following ready:
 
 ### Firewalla Gold Users:
 
-* [Running Homebridge on Firewalla Gold](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
+* [Running Homebridge on Firewalla Gold with Docker](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
 
 # Install Homebridge
 
