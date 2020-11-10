@@ -43,8 +43,10 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-balboa-spa](https://www.npmjs.com/package/homebridge-balboa-spa) |
 | [homebridge-blinds](https://www.npmjs.com/package/homebridge-blinds) |
 | [homebridge-blinds-cmd](https://www.npmjs.com/package/homebridge-blinds-cmd) |
+| [homebridge-blink-for-home](https://www.npmjs.com/package/homebridge-blink-for-home) |
 | [homebridge-bond](https://www.npmjs.com/package/homebridge-bond) |
 | [homebridge-bravia](https://www.npmjs.com/package/homebridge-bravia) |
+| [homebridge-bravia-tvos](https://www.npmjs.com/package/homebridge-bravia-tvos) |
 | [homebridge-broadlink-heater-cooler](https://www.npmjs.com/package/homebridge-broadlink-heater-cooler) |
 | [homebridge-button-platform](https://www.npmjs.com/package/homebridge-button-platform) |
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
@@ -64,6 +66,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-dyson-pure-cool](https://www.npmjs.com/package/homebridge-dyson-pure-cool) |
 | [homebridge-ecoplug](https://www.npmjs.com/package/homebridge-ecoplug) |
 | [homebridge-edomoticz](https://www.npmjs.com/package/homebridge-edomoticz) |
+| [homebridge-electra-smart](https://www.npmjs.com/package/homebridge-electra-smart) |
 | [homebridge-enphase-envoy](https://www.npmjs.com/package/homebridge-enphase-envoy) |
 | [homebridge-envisalink](https://www.npmjs.com/package/homebridge-envisalink) |
 | [homebridge-envisalink-ademco](https://www.npmjs.com/package/homebridge-envisalink-ademco) |
@@ -71,6 +74,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-ewelink](https://www.npmjs.com/package/homebridge-ewelink) |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
+| [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform) |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
 | [homebridge-govee](https://www.npmjs.com/package/homebridge-govee) |
@@ -115,6 +119,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-music](https://www.npmjs.com/package/homebridge-music) |
 | [homebridge-myq](https://www.npmjs.com/package/homebridge-myq) |
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge) |
+| [homebridge-nb](https://www.npmjs.com/package/homebridge-nb) |
 | [homebridge-nello](https://www.npmjs.com/package/homebridge-nello) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
 | [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
@@ -166,6 +171,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-switchbot-for-mac](https://www.npmjs.com/package/homebridge-switchbot-for-mac) |
 | [homebridge-switcher-boiler](https://www.npmjs.com/package/homebridge-switcher-boiler) |
 | [homebridge-tado-ac](https://www.npmjs.com/package/homebridge-tado-ac) |
+| [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
@@ -174,6 +180,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell) |
 | [homebridge-vieramatic](https://www.npmjs.com/package/homebridge-vieramatic) |
 | [homebridge-volvo](https://www.npmjs.com/package/homebridge-volvo) |
+| [homebridge-washingmachine-pow](https://www.npmjs.com/package/homebridge-washingmachine-pow) |
 | [homebridge-weather-plus](https://www.npmjs.com/package/homebridge-weather-plus) |
 | [homebridge-webos-tv](https://www.npmjs.com/package/homebridge-webos-tv) |
 | [homebridge-wol](https://www.npmjs.com/package/homebridge-wol) |
