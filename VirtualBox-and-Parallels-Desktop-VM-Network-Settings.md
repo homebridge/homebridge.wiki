@@ -21,8 +21,18 @@ This mode will ensure the VM is running on the same, "real" network as your othe
 
 ![image](https://user-images.githubusercontent.com/3979615/85188867-29699500-b2ed-11ea-929b-7c6905a2cece.png)
 
+## VMware Workstation Player
+
+* **Network Adapter:** Bridged
+* **Configure Adapter:** *Select your main network adapter, Ethernet or WiFi*
+
+![image](https://user-images.githubusercontent.com/3979615/99161489-1e554c80-2747-11eb-8b77-60f509b51190.png)
+
 ## Installing Homebridge
 
 You can then install the Linux distribution of your choice and follow the instructions on the Wiki to install Homebridge as a service:
 
 * [[Install Homebridge on Debian or Ubuntu Linux]]
+
+
+
