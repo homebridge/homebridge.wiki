@@ -76,7 +76,7 @@ Then follow the following steps to create your virtual machine:
 
 1. In Hyper-V Manager, select **New** then **Virtual Machine...** from the 'Actions' menu on the right.
 2. On the *Before You Begin* tab, click **Next**.
-3. On the *Specify Name and Location* tab, give your virtual machine a name, such as **Homebrridge**.
+3. On the *Specify Name and Location* tab, give your virtual machine a name, such as **Homebridge**.
 4. On the *Specify Generation* tab, choose **Generation 1**.
 5. On the *Assign Memory* tab, give the virtual machine at least 1024MB of RAM, and UNCHECK the "Use Dynamic Memory" checkbox.
 6. On the *Configure Networking* tab, set the Connection to **External VM Switch** (created in the previous step).
