@@ -39,6 +39,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-apple-tv-remote](https://www.npmjs.com/package/homebridge-apple-tv-remote) |
 | [homebridge-aqicn](https://www.npmjs.com/package/homebridge-aqicn) |
 | [homebridge-automower](https://www.npmjs.com/package/homebridge-automower) |
+| [homebridge-awair2](https://www.npmjs.com/package/homebridge-awair2) |
 | [homebridge-away-mode](https://www.npmjs.com/package/homebridge-away-mode) |
 | [homebridge-balboa-spa](https://www.npmjs.com/package/homebridge-balboa-spa) |
 | [homebridge-blinds](https://www.npmjs.com/package/homebridge-blinds) |
@@ -76,6 +77,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform) |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion) |
+| [homebridge-glances](https://www.npmjs.com/package/homebridge-glances) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
 | [homebridge-govee](https://www.npmjs.com/package/homebridge-govee) |
 | [homebridge-gpio-rgbw-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgbw-ledstrip) |
@@ -96,6 +98,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
+| [homebridge-jewish-calendar](https://www.npmjs.com/package/homebridge-jewish-calendar) |
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights) |
 | [homebridge-kiwigrid](https://www.npmjs.com/package/homebridge-kiwigrid) |
 | [homebridge-kodi](https://www.npmjs.com/package/homebridge-kodi) |
@@ -123,6 +126,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-nello](https://www.npmjs.com/package/homebridge-nello) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
 | [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
+| [homebridge-network-presence](https://www.npmjs.com/package/homebridge-network-presence) |
 | [homebridge-node-alarm-dot-com](https://www.npmjs.com/package/homebridge-node-alarm-dot-com) |
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio) |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo) |
@@ -173,6 +177,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tado-ac](https://www.npmjs.com/package/homebridge-tado-ac) |
 | [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
+| [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
