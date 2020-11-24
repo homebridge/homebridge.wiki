@@ -122,10 +122,10 @@ If you chose to enable [Homebridge Config UI X](https://github.com/oznu/homebrid
 
 For example, `http://192.168.1.20:8080`.
 
-To find the IP address of your machine you can run:
+To find the IP address of your machine you can also run the following from the machine you ssh’d into firewalla from:
 
 ```
-hostname -i
+ping fire.walla
 ```
 
 The default username is **admin** with password **admin**.
