@@ -3,6 +3,7 @@ To enable remote access to your Homebridge connected accessories you need to set
 The following devices can act as a home hub:
 
 * HomePod
+* HomePod Mini
 * Apple TV 4K
 * Apple TV HD with the latest version of tvOS
 * iPad with the latest version of iPadOS.
