@@ -4,7 +4,7 @@ Homebridge (and [verified plugins](https://github.com/homebridge/homebridge/wiki
 
 * Node.js 10.x until April 2021
 * Node.js 12.x until April 2022
-* Node.js 14.x from October 2020 until April 2023
+* Node.js 14.x until April 2023
 * Node.js 16.x from October 2021 until April 2024
 
 Homebridge does not support odd-numbered releases of Node.js, such as 11.x, 13.x or 15.x.
