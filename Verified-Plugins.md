@@ -55,6 +55,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-comelit-platform](https://www.npmjs.com/package/homebridge-comelit-platform) |
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
+| [homebridge-coviva-hager](https://www.npmjs.com/package/homebridge-coviva-hager) |
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish) |
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
@@ -80,6 +81,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-glances](https://www.npmjs.com/package/homebridge-glances) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
 | [homebridge-govee](https://www.npmjs.com/package/homebridge-govee) |
+| [homebridge-gpio-rgb-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgb-ledstrip) |
 | [homebridge-gpio-rgbw-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgbw-ledstrip) |
 | [homebridge-grohe-sense](https://www.npmjs.com/package/homebridge-grohe-sense) |
 | [homebridge-gsh](https://www.npmjs.com/package/homebridge-gsh) |
@@ -193,5 +195,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
 | [homebridge-xiaomi-fan](https://www.npmjs.com/package/homebridge-xiaomi-fan) |
 | [homebridge-xiaomi-roborock-vacuum](https://www.npmjs.com/package/homebridge-xiaomi-roborock-vacuum) |
+| [homebridge-yeelighter](https://www.npmjs.com/package/homebridge-yeelighter) |
 | [homebridge-zigbee-nt](https://www.npmjs.com/package/homebridge-zigbee-nt) |
 | [homebridge-zp](https://www.npmjs.com/package/homebridge-zp) |
