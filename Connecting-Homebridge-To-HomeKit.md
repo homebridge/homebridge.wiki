@@ -23,7 +23,7 @@ Cameras and most TV devices are exposed as separate accessories and each needs t
 ## How To Remove Homebridge
 
 1. Open the Home <img src="https://user-images.githubusercontent.com/3979615/78010622-4ea1d380-738e-11ea-8a17-e6a465eeec35.png" height="16.42px"> app on your device.
-2. Tap the Home tab, then tap <img src="https://user-images.githubusercontent.com/3979615/78120215-4365ab00-7455-11ea-8191-f6ca7f1833dd.png" height="16.42px"> in the upper-left-corner.
+2. Tap the Home tab, then tap <img src="https://user-images.githubusercontent.com/3979615/78120215-4365ab00-7455-11ea-8191-f6ca7f1833dd.png" height="16.42px"> in the upper-left-corner and select *Home Settings*.
 3. Scroll down and select *Hubs and Bridges*.
 4. Select the Homebridge instance you wish to remove and click *Remove Bridge from Home*.
 
