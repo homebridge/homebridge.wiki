@@ -58,7 +58,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
 | [homebridge-coviva-hager](https://www.npmjs.com/package/homebridge-coviva-hager) |
-| [homebridge-crestron](https://www.npmjs.com/package/homebridge-crestron) |
+| [homebridge-creskit2](https://www.npmjs.com/package/homebridge-creskit2) |
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish) |
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
