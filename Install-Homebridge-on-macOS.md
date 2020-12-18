@@ -24,11 +24,11 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (**v14.15.2**) and run the installer with all the default options selected:
+Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (**v14.15.3**) and run the installer with all the default options selected:
 
 <span align="center">
 
-#### [Download Node.js v14.15.2 x64 macOS Installer](https://nodejs.org/dist/v14.15.2/node-v14.15.2.pkg)
+#### [Download Node.js v14.15.3 x64 macOS Installer](https://nodejs.org/dist/v14.15.3/node-v14.15.3.pkg)
 
 </span>
 
