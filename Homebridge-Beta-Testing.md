@@ -4,7 +4,7 @@ This page provides general instructions on how to install the beta version of Ho
 
 ### Current Versions
 
-<a href="https://www.npmjs.com/package/homebridge"><img title="current version" src="https://badgen.net/npm/v/homebridge?label=npm version"></a>
+<a href="https://www.npmjs.com/package/homebridge"><img title="current version" src="https://badgen.net/npm/v/homebridge?label=current version"></a>
 <a href="https://github.com/homebridge/homebridge/wiki/Homebridge-Beta-Plugin-Status"><img title="npm version" src="https://badgen.net/npm/v/homebridge/beta?label=beta"></a>
 
 ### To install the beta version:
