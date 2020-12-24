@@ -58,7 +58,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
 | [homebridge-coviva-hager](https://www.npmjs.com/package/homebridge-coviva-hager) |
-| [homebridge-creskit2](https://www.npmjs.com/package/homebridge-creskit2) |
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish) |
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
@@ -185,7 +184,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
-| [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
+| [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome)|
+| [homebridge-twinkly](https://www.npmjs.com/package/homebridge-twinkly)|
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
