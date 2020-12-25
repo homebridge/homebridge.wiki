@@ -151,6 +151,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-platform-maxcube](https://www.npmjs.com/package/homebridge-platform-maxcube) |
 | [homebridge-platform-orbit](https://www.npmjs.com/package/homebridge-platform-orbit) |
 | [homebridge-platform-wemo](https://www.npmjs.com/package/homebridge-platform-wemo) |
+| [homebridge-plex-webhooks](https://www.npmjs.com/package/homebridge-plex-webhooks) |
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
 | [homebridge-ring](https://www.npmjs.com/package/homebridge-ring) |
@@ -179,6 +180,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-stagekit](https://www.npmjs.com/package/homebridge-stagekit) |
 | [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus) |
 | [homebridge-switchbot-for-mac](https://www.npmjs.com/package/homebridge-switchbot-for-mac) |
+| [homebridge-switchbot-openapi](https://www.npmjs.com/package/homebridge-switchbot-openapi) |
 | [homebridge-switcher-boiler](https://www.npmjs.com/package/homebridge-switcher-boiler) |
 | [homebridge-tado-ac](https://www.npmjs.com/package/homebridge-tado-ac) |
 | [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control) |
