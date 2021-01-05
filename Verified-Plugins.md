@@ -201,6 +201,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
 | [homebridge-xiaomi-fan](https://www.npmjs.com/package/homebridge-xiaomi-fan) |
+| [homebridge-xiaomi-mi-air-purifier](https://www.npmjs.com/package/homebridge-xiaomi-mi-air-purifier) |
 | [homebridge-xiaomi-roborock-vacuum](https://www.npmjs.com/package/homebridge-xiaomi-roborock-vacuum) |
 | [homebridge-yeelighter](https://www.npmjs.com/package/homebridge-yeelighter) |
 | [homebridge-zigbee-nt](https://www.npmjs.com/package/homebridge-zigbee-nt) |
