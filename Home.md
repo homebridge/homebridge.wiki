@@ -26,7 +26,7 @@
 ### macOS
 
 [[Install Homebridge on macOS|Install Homebridge on macOS]]
-
+**Not valid for M1 (ARM) Macs**
 ---
 
 <img align="left" src="https://user-images.githubusercontent.com/3979615/59593218-e0f52580-9134-11e9-8b77-585755af5d99.png" alt="windows" height="75" width="75"/>
