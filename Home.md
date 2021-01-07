@@ -25,7 +25,8 @@
 
 ### macOS
 
-[[Install Homebridge on macOS|Install Homebridge on macOS]]
+[[Install Homebridge on macOS|Install Homebridge on macOS]]<br>
+_(Excludes M1 (ARM) Macs)_
 
 ---
 
