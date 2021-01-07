@@ -4,6 +4,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
+
   * [Step 1: Install Node.js](#step-1-install-nodejs)
   * [Step 2: Install Homebridge and Homebridge UI](#step-2-install-homebridge-and-homebridge-ui)
   * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
@@ -16,7 +17,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 Before you get started, make sure you have the following ready:
 
-* A computer running a recent version of macOS.
+* A computer running a recent version of macOS. (**Note: M1 Devices are not supported by these instructions**) .
 * Access to the terminal. You can find the **[Terminal](https://support.apple.com/en-au/guide/terminal/apd5265185d-f365-44cb-8b09-71a064a42125/mac)** app using launch pad. You will need the ability to copy and paste commands from this guide into the terminal.
 * This guide is intended to be used on machines that do not yet have Homebridge installed. Please make sure you remove any existing installations of Homebridge before you get started.
 
