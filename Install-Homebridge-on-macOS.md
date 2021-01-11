@@ -4,7 +4,6 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
-
   * [Step 1: Install Node.js](#step-1-install-nodejs)
   * [Step 2: Install Homebridge and Homebridge UI](#step-2-install-homebridge-and-homebridge-ui)
   * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
