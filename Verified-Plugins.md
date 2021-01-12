@@ -34,6 +34,7 @@ These plugins have been verified by the Homebridge team:
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser) |
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino) |
 | [homebridge-adt-pulse](https://www.npmjs.com/package/homebridge-adt-pulse) |
+| [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
 | [homebridge-airport-express-playing](https://www.npmjs.com/package/homebridge-airport-express-playing) |
 | [homebridge-aladdin-connect-garage-door](https://www.npmjs.com/package/homebridge-aladdin-connect-garage-door) |
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
@@ -44,6 +45,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-awair2](https://www.npmjs.com/package/homebridge-awair2) |
 | [homebridge-away-mode](https://www.npmjs.com/package/homebridge-away-mode) |
 | [homebridge-balboa-spa](https://www.npmjs.com/package/homebridge-balboa-spa) |
+| [homebridge-beoplay](https://www.npmjs.com/package/homebridge-beoplay) |
 | [homebridge-blinds](https://www.npmjs.com/package/homebridge-blinds) |
 | [homebridge-blinds-cmd](https://www.npmjs.com/package/homebridge-blinds-cmd) |
 | [homebridge-blink-for-home](https://www.npmjs.com/package/homebridge-blink-for-home) |
@@ -54,6 +56,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-button-platform](https://www.npmjs.com/package/homebridge-button-platform) |
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-camera-ui](https://www.npmjs.com/package/homebridge-camera-ui) |
+| [homebridge-caseta-lutron-leap](https://www.npmjs.com/package/homebridge-caseta-lutron-leap) |
 | [homebridge-comelit-platform](https://www.npmjs.com/package/homebridge-comelit-platform) |
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
@@ -61,6 +64,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish) |
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
+| [homebridge-daikin-tempsensor-nocloud](https://www.npmjs.com/package/homebridge-daikin-tempsensor-nocloud) |
 | [homebridge-deebotecovacs](https://www.npmjs.com/package/homebridge-deebotecovacs) |
 | [homebridge-delay-switch](https://www.npmjs.com/package/homebridge-delay-switch) |
 | [homebridge-denon-heos](https://www.npmjs.com/package/homebridge-denon-heos) |
