@@ -143,6 +143,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-octoprint-temp](https://www.npmjs.com/package/homebridge-octoprint-temp) |
 | [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform) |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv) |
+| [homebridge-oppo-udp](https://www.npmjs.com/package/homebridge-oppo-udp) |
 | [homebridge-otgw](https://www.npmjs.com/package/homebridge-otgw) |
 | [homebridge-p1](https://www.npmjs.com/package/homebridge-p1) |
 | [homebridge-panasonic-air-conditioner](https://www.npmjs.com/package/homebridge-panasonic-air-conditioner) |
