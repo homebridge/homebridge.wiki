@@ -1,4 +1,4 @@
-In preparation for the upcoming 1.3.0 release of Homebridge ensure that majority of the plugins have been validated, and any critical issues identified and remediated.  
+In preparation for the upcoming 1.3.0 release of Homebridge ensure that the majority of plugins have been validated, and any critical issues identified and remediated.  
 
 For details on how to install the beta, please see this [page](https://github.com/homebridge/homebridge/wiki/Homebridge-Beta-Testing).
 
