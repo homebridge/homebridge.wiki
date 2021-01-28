@@ -1,4 +1,6 @@
-In preparation for the upcoming 1.3.0 release of Homebridge ensure that the majority of plugins have been validated, and any critical issues identified and remediated.  
+Everyone, as we get closer to releasing 1.3.0 we have created a wiki page here to track the readiness of each plugin. We would appreciate each developer to update the readiness of their plugin for the upgrade over the next week.
+
+We are looking for each developer to validate that their plugin works with latest beta, resolve any critical issues, and update this wiki page with the status.  Want to ensure that the highly used / majority of plugins are working without issue before we do the general release of version 1.3.  We are applying some of the lessons from the previous major update and applying them to this release. 
 
 For details on how to install the beta, please see this [page](https://github.com/homebridge/homebridge/wiki/Homebridge-Beta-Testing).
 
