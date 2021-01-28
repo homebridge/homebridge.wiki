@@ -1,4 +1,4 @@
-Individual Plugin Status is being tracked here.  
+In preparation for the upcoming 1.3.0 release of Homebridge ensure that majority of the plugins have been validated, and any critical issues identified and remediated.  
 
 For details on how to install the beta, please see this [page](https://github.com/homebridge/homebridge/wiki/Homebridge-Beta-Testing).
 
@@ -7,7 +7,6 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 <!-- Please try to keep the list in alphabetical order and look to make sure you don't duplicate and existing entry -->
 
 # Plugin
-
 
 | Plugin | Validated By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
