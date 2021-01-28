@@ -1,4 +1,8 @@
-Individual Plugin Status is being tracked here.  For details on how to install the beta, please see this [page](https://github.com/homebridge/homebridge/wiki/Homebridge-Beta-Testing).
+Individual Plugin Status is being tracked here.  
+
+For details on how to install the beta, please see this [page](https://github.com/homebridge/homebridge/wiki/Homebridge-Beta-Testing).
+
+Discussion of challenges or concerns are being discussed on Discord in the Homebridge Beta Testing #Issues channel
 
 <!-- Please try to keep the list in alphabetical order and look to make sure you don't duplicate and existing entry -->
 
