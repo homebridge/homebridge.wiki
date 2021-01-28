@@ -8,13 +8,13 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 
 # Plugin
 
-| Plugin | Validated By | Homebridge Beta Version | Status | Comments |
+| Plugin | Reviewed By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 |  | Needs validation |  |
 
 <!-- ^^^Please Keep in alphabetical order and look to make sure you don't duplicate^^^ -->
 # Other Packages
 
-| Other Packages | Validated By | Homebridge Beta Version | Status | Comments |
+| Other Packages | Reviewed By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | --- |
 |node-red-contribution-homebridge-automation |NorthernMan54 |  | Needs validation |  |
