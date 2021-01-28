@@ -11,6 +11,10 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | Plugin | Reviewed By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 |  | Needs validation |  |
+| homebridge-deebot | bwp91 | v1.3.0-47 | Needs validation |  |
+| homebridge-ewelink | bwp91 | v1.3.0-47 | Needs validation |  |
+| homebridge-govee | bwp91 | v1.3.0-47 | Needs validation |  |
+| homebridge-platform-wemo | bwp91 | v1.3.0-47 | Needs validation |  |
 
 <!-- ^^^Please Keep in alphabetical order and look to make sure you don't duplicate^^^ -->
 # Other Packages
