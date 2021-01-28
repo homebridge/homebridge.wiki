@@ -1,0 +1,17 @@
+Individual Plugin Status is being tracked here.  For details on how to install the beta, please see this [page](https://github.com/homebridge/homebridge/wiki/Homebridge-Beta-Testing).
+
+<!-- Please try to keep the list in alphabetical order and look to make sure you don't duplicate and existing entry -->
+
+# Plugin
+
+
+| Plugin | Validated By | Homebridge Beta Version | Status | Comments |
+| --- | --- | --- | --- | ---
+| homebridge-alexa | NorthernMan54 |  | Needs validation |  |
+
+<!-- ^^^Please Keep in alphabetical order and look to make sure you don't duplicate^^^ -->
+# Other Packages
+
+| Other Packages | Validated By | Homebridge Beta Version | Status | Comments |
+| --- | --- | --- | --- | --- |
+|node-red-contribution-homebridge-automation |NorthernMan54 |  | Needs validation |  |
