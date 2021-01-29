@@ -22,6 +22,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-music | ebaauw | v1.3.0-beta.47 | Works | Tested v0.3.4
 | homebridge-p1 | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.5
 | homebridge-platform-wemo | bwp91 | v1.3.0-47 | Needs validation |  |
+| homebridge-tasmota | NorthernMan54 |  | Build failed | Issue [tracked here](https://github.com/homebridge/HAP-NodeJS/issues/873) |
 | homebridge-ws | ebaauw | v1.3.0-beta.47 | Works | Tested v2.4.4
 | homebridge-zp | ebaauw | v1.3.0-beta.47 | Works | v1.1.5 works, but log shows a `TypeError`, see [#160](https://github.com/ebaauw/homebridge-zp/issues/160).
 
