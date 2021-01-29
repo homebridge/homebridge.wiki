@@ -13,15 +13,15 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | Plugin | Reviewed By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 |  | Needs validation |  |
-| homebridge-deebot | bwp91 | v1.3.0-47 | Needs validation |  |
-| homebridge-ewelink | bwp91 | v1.3.0-47 | Needs validation |  |
-| homebridge-govee | bwp91 | v1.3.0-47 | Needs validation |  |
+| homebridge-deebot | bwp91 | v1.3.0-beta.47 | Works | Tested v2.7.0 |
+| homebridge-ewelink | bwp91 | v1.3.0-beta.47 | Works | Tested v4.5.1 |
+| homebridge-govee | bwp91 | v1.3.0-beta.47 | Works | Tested v2.8.3 |
 | homebridge-hue | ebaauw | v1.3.0-beta.47 | Works | Tested v0.12.20
 | homebridge-nb | ebaauw | v1.3.0-beta.47 | Works | Tested v1.0.5
 | homebridge-otgw | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.6
 | homebridge-music | ebaauw | v1.3.0-beta.47 | Works | Tested v0.3.4
 | homebridge-p1 | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.5
-| homebridge-platform-wemo | bwp91 | v1.3.0-47 | Needs validation |  |
+| homebridge-platform-wemo | bwp91 | v1.3.0-beta.47 | Works | Tested v2.9.1 |
 | homebridge-tasmota | NorthernMan54 |  | Build failed | Issue [tracked here](https://github.com/homebridge/HAP-NodeJS/issues/873) |
 | homebridge-ws | ebaauw | v1.3.0-beta.47 | Works | Tested v2.4.4
 | homebridge-zp | ebaauw | v1.3.0-beta.47 | Works | v1.1.5 works, but log shows a `TypeError`, see [#160](https://github.com/ebaauw/homebridge-zp/issues/160).
