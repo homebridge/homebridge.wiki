@@ -23,7 +23,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-p1 | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.5
 | homebridge-platform-wemo | bwp91 | v1.3.0-47 | Needs validation |  |
 | homebridge-ws | ebaauw | v1.3.0-beta.47 | Works | Tested v2.4.4
-| homebridge-zp | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.5 works, but log shows a `TypeError`, see https://github.com/ebaauw/homebridge-zp/issues/160.
+| homebridge-zp | ebaauw | v1.3.0-beta.47 | Works | v1.1.5 works, but log shows a `TypeError`, see https://github.com/ebaauw/homebridge-zp/issues/160.
 
 
 <!-- ^^^Please Keep in alphabetical order and look to make sure you don't duplicate^^^ -->
