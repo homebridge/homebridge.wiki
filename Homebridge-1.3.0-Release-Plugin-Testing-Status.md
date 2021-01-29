@@ -16,7 +16,15 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-deebot | bwp91 | v1.3.0-47 | Needs validation |  |
 | homebridge-ewelink | bwp91 | v1.3.0-47 | Needs validation |  |
 | homebridge-govee | bwp91 | v1.3.0-47 | Needs validation |  |
+| homebridge-hue | ebaauw | v1.3.0-beta.47 | Works | Tested v0.12.20
+| homebridge-nb | ebaauw | v1.3.0-beta.47 | Works | Tested v1.0.5
+| homebridge-otgw | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.6
+| homebridge-music | ebaauw | v1.3.0-beta.47 | Needs validation | Not yet tested
+| homebridge-p1 | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.5
 | homebridge-platform-wemo | bwp91 | v1.3.0-47 | Needs validation |  |
+| homebridge-ws | ebaauw | v1.3.0-beta.47 | Works | Tested v2.4.4
+| homebridge-zp | ebaauw | v1.3.0-beta.47 | Under investigation | v1.1.5 seems to work, but throws a `TypeError` per zone player.
+
 
 <!-- ^^^Please Keep in alphabetical order and look to make sure you don't duplicate^^^ -->
 # Other Packages
