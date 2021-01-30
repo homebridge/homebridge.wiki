@@ -31,7 +31,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-ws | ebaauw | v1.3.0-beta.47 | Works | Tested v2.4.4 |
 | homebridge-yamaha-home | NorthernMan54 | v1.3.0-beta.47 | Works | Minor warnings, resolved in v0.1.23 |
 | homebridge-yamaha-zone-tv | NorthernMan54 | v1.3.0-beta.47 | Works | Minor warnings, resolved in v0.1.11 |
-| homebridge-zp | ebaauw | v1.3.0-beta.47 | Works | v1.1.5 works, but log shows a `TypeError`, see [#160](https://github.com/ebaauw/homebridge-zp/issues/160).
+| homebridge-zp | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.6
 
 
 <!-- ^^^Please Keep in alphabetical order and look to make sure you don't duplicate^^^ -->
