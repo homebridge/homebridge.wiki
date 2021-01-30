@@ -38,7 +38,7 @@ node -v
 ```
 
 <details>
-<summary>Raspberry Pi 1 and Zero users click here for alternative Node.js installation instructions.</summary>
+<summary>:warning: Raspberry Pi 1 and Zero users click here for alternative Node.js installation instructions.</summary>
 <br>
 
 > The installation of Node.js on arm32v6 devices such as the Raspberry Pi 1 and Raspberry Pi Zero is not supported by the official repository using the steps above. Instead use the following commands to install Node.js.
