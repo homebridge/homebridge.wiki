@@ -18,6 +18,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-ewelink | bwp91 | v1.3.0-beta.47 | Works | Tested v4.5.1 |
 | homebridge-govee | bwp91 | v1.3.0-beta.47 | Works | Tested v2.8.3 |
 | homebridge-hampton-bay | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.1.2 |
+| homebridge-honeywell-home | donavanbecker | v1.3.0-beta.47 | Works | Tested v8.3.2 |
 | homebridge-hue | ebaauw | v1.3.0-beta.47 | Works | Tested v0.12.20
 | homebridge-nb | ebaauw | v1.3.0-beta.47 | Works | Tested v1.0.5
 | homebridge-otgw | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.6
@@ -26,6 +27,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-platform-wemo | bwp91 | v1.3.0-beta.47 | Works | Tested v2.9.1 |
 | homebridge-rf-fan-remote | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.1.28 |
 | homebridge-signalk | Krillle | v1.3.0-beta.47 | Works | Tested v1.2.3 |
+| homebridge-switchbot-openapi | donavanbecker | v1.3.0-beta.47 | Works | Tested v2.1.0 |
 | homebridge-tasmota | NorthernMan54 | v1.3.0-beta.47 | Build failed | Issue [tracked here](https://github.com/homebridge/HAP-NodeJS/issues/873) |
 | homebridge-tcc | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.2.17 |
 | homebridge-ws | ebaauw | v1.3.0-beta.47 | Works | Tested v2.4.4 |
