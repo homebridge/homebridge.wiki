@@ -32,7 +32,7 @@ Once installed you can use the Homebridge UI to enable the feature:
 ![image](https://user-images.githubusercontent.com/3979615/106237586-38d19900-6253-11eb-8fd7-92728644c0b9.png)
 
 
-You can also manually add the require config to each platform/accessory config block you want to be exposed as a seperate bridge:
+If you don't use the Homebridge UI, you can also manually add the require config to each platform/accessory config block you want to be exposed as a seperate bridge:
 
 > Make sure the username is unique! It must not be the same as the main bridge or another other bridged plugin!
 
