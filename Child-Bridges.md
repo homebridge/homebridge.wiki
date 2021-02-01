@@ -21,7 +21,7 @@ Install `@beta` Homebridge v1.3.0-beta.48 or later (can be done via UI):
 sudo npm install -g --unsafe-perm homebridge@beta
 ```
 
-If using the UI, install the v4.37.1-test.5 or later (you can install the test version via the UI):
+If using the UI, install `@test` - v4.37.1-test.5 or later (you can install the test version via the UI):
 
 ```
 sudo npm install -g --unsafe-perm homebridge-config-ui-x@test
