@@ -13,6 +13,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | Plugin | Reviewed By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | v1.3.0-beta.47 | Needs validation | Issue identified with [colour bulbs](https://github.com/NorthernMan54/homebridge-alexa/issues/416) |
+| homebridge-bme280 | NorthernMan54 | v1.3.0-beta.47 | Works | Update required to v1.2.6 |
 | homebridge-connex | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.0.19 |
 | homebridge-deebot | bwp91 | v1.3.0-beta.47 | Works | Tested v2.7.0 |
 | homebridge-ewelink | bwp91 | v1.3.0-beta.47 | Works | Tested v4.5.1 |
