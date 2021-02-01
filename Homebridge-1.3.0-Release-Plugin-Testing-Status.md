@@ -27,6 +27,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-p1 | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.5
 | homebridge-platform-wemo | bwp91 | v1.3.0-beta.47 | Works | Tested v2.9.1 |
 | homebridge-rf-fan-remote | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.1.28 |
+| homebridge-rtl | NorthernMan54 | v1.3.0-beta.47 | Works | Update required to v0.0.25 |
 | homebridge-signalk | Krillle | v1.3.0-beta.47 | Works | Tested v1.2.3 |
 | homebridge-switchbot-openapi | donavanbecker | v1.3.0-beta.47 | Works | Tested v2.1.0 |
 | homebridge-tasmota | NorthernMan54 | v1.3.0-beta.47 | Build failed | Issue [tracked here](https://github.com/homebridge/HAP-NodeJS/issues/873) |
