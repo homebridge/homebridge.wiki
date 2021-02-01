@@ -16,6 +16,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-bme280 | NorthernMan54 | v1.3.0-beta.47 | Works | Update required to v1.2.6 |
 | homebridge-connex | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.0.19 |
 | homebridge-deebot | bwp91 | v1.3.0-beta.47 | Works | Tested v2.7.0 |
+| homebridge-dht | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.1.33 |
 | homebridge-ewelink | bwp91 | v1.3.0-beta.47 | Works | Tested v4.5.1 |
 | homebridge-govee | bwp91 | v1.3.0-beta.47 | Works | Tested v2.8.3 |
 | homebridge-hampton-bay | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.1.2 |
@@ -33,6 +34,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-switchbot-openapi | donavanbecker | v1.3.0-beta.47 | Works | Tested v2.1.0 |
 | homebridge-tasmota | NorthernMan54 | v1.3.0-beta.47 | Build failed | Issue [tracked here](https://github.com/homebridge/HAP-NodeJS/issues/873) |
 | homebridge-tcc | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.2.17 |
+| homebridge-warmup4ie | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.0.8 |
 | homebridge-ws | ebaauw | v1.3.0-beta.47 | Works | Tested v2.4.4 |
 | homebridge-wssensor | NorthernMan54 | v1.3.0-beta.47 | Works | Update required to v0.1.45 |
 | homebridge-yamaha-home | NorthernMan54 | v1.3.0-beta.47 | Works | Minor warnings, resolved in v0.1.23 |
