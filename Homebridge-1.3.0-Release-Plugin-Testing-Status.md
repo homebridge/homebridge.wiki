@@ -20,6 +20,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-govee | bwp91 | v1.3.0-beta.47 | Works | Tested v2.8.3 |
 | homebridge-hampton-bay | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.1.2 |
 | homebridge-honeywell-home | donavanbecker | v1.3.0-beta.47 | Works | Tested v8.3.2 |
+| homebridge-HTTP-IRBlaster | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.1.39 |
 | homebridge-hue | ebaauw | v1.3.0-beta.47 | Works | Tested v0.12.20
 | homebridge-nb | ebaauw | v1.3.0-beta.47 | Works | Tested v1.0.5
 | homebridge-otgw | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.6
