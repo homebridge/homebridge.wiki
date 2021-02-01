@@ -34,6 +34,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-tasmota | NorthernMan54 | v1.3.0-beta.47 | Build failed | Issue [tracked here](https://github.com/homebridge/HAP-NodeJS/issues/873) |
 | homebridge-tcc | NorthernMan54 | v1.3.0-beta.47 | Works | Tested v0.2.17 |
 | homebridge-ws | ebaauw | v1.3.0-beta.47 | Works | Tested v2.4.4 |
+| homebridge-wssensor | NorthernMan54 | v1.3.0-beta.47 | Works | Update required to v0.1.45 |
 | homebridge-yamaha-home | NorthernMan54 | v1.3.0-beta.47 | Works | Minor warnings, resolved in v0.1.23 |
 | homebridge-yamaha-zone-tv | NorthernMan54 | v1.3.0-beta.47 | Works | Minor warnings, resolved in v0.1.11 |
 | homebridge-zp | ebaauw | v1.3.0-beta.47 | Works | TypeError, resolved in v1.1.6 |
