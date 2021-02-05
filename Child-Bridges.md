@@ -65,7 +65,13 @@ After restarting Homebridge, you will need to pair the child bridge separately, 
 
 ## Homebridge UI Integration
 
-The Homebridge UI provides users with a simple way to toggle this feature on or off per platform / accessory (generating a unique username etc). It also displays a QR code and the current paired status of each bridge.
+The Homebridge UI provides users with a simple way to toggle this feature on or off per platform / accessory (generating a unique username etc). 
+
+It also displays a QR code and the current paired status of each bridge.
+
+<p align="center">
+<img alt="homebridge child bridge pairing" src="https://user-images.githubusercontent.com/3979615/106985952-7f2c7800-67be-11eb-8b90-0a81d3cb8aba.png" width="600px">
+</p>
 
 ### hb-service features
 
@@ -74,4 +80,6 @@ When running Homebridge with `hb-service` users can also:
 * Users can also restart individual platforms/accessories.
 * Add an optional child bridge status widget to Homebridge UI dashboard (click the add widget button). This will show the current status of each child bridge, and allow users to restart a single bridge right from the dashboard.
 
-![image](https://user-images.githubusercontent.com/3979615/106985707-07f6e400-67be-11eb-9bd3-145a9956c764.png)
+<p align="center">
+<img alt="homebridge child bridge widget" src="https://user-images.githubusercontent.com/3979615/106985707-07f6e400-67be-11eb-9bd3-145a9956c764.png">
+</p>
