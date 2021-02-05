@@ -1,3 +1,5 @@
+## This feature is currently only available in the [beta](https://github.com/homebridge/homebridge/wiki/Homebridge-Beta-Testing) builds.
+
 ## Overview
 
 This preview feature allows any Homebridge platform or accessory to optionally run as it's own independent accessory, seperate from the main bridge, and in an isolated process. There are several reasons / benefits from doing this:
