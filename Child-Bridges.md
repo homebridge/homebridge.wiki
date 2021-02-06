@@ -4,12 +4,12 @@ If you would like to try out this feature, or help test it, please see the [[Hom
 
 ## Overview
 
-This preview feature allows any Homebridge platform or accessory to optionally run as it's own independent accessory, seperate from the main bridge, and in an isolated process. There are several reasons / benefits from doing this:
+This preview feature allows any Homebridge platform or accessory to optionally run as its own independent accessory, separate from the main bridge, and in an isolated process. There are several reasons / benefits from doing this:
 
-* Isolate plugin code from the main bridge - in this mode the plugin will run in it's own child process, preventing it from ever crashing the main bridge if a fatal exception occurs. 
+* Isolate plugin code from the main bridge - in this mode the plugin will run in its own child process, preventing it from ever crashing the main bridge if a fatal exception occurs. 
 * If the plugin process does crash, Homebridge will automatically restart it, without impacting the main bridge or other plugins.
 * The plugin is protected from dependency polution caused by other plugins (rarely happens).
-* Isolate slow plugins, preventing them from slowing down the main bridge or other plugins - HomeKit requests the status of all the accessories on a single bridge  when the Home app is opened, as a result the response time is only as fast as your slowest plugin. Loading your accessory / platform as a seperate bridge will allow HomeKit to make concurrent requests.
+* Isolate slow plugins, preventing them from slowing down the main bridge or other plugins - HomeKit requests the status of all the accessories on a single bridge  when the Home app is opened, as a result the response time is only as fast as your slowest plugin. Loading your accessory / platform as a separate bridge will allow HomeKit to make concurrent requests.
 * Easily work around the 149 accessory limitation of a bridge without having to run multiple instances.
 * Run multiple instances of platform-based plugins (for example, connecting two different Ring accounts using the `homebridge-ring` plugin).
 * Prevent static platform plugins from blocking the main bridge or other plugins while it initialises (for example, `homebridge-hue` while it is trying to discover the Hue/Deconz bridge) 
@@ -36,7 +36,7 @@ Once installed you can use the Homebridge UI to enable the feature:
 ![image](https://user-images.githubusercontent.com/3979615/106237586-38d19900-6253-11eb-8fd7-92728644c0b9.png)
 
 
-If you don't use the Homebridge UI, you can also manually add the require config to each platform/accessory config block you want to be exposed as a seperate bridge:
+If you don't use the Homebridge UI, you can also manually add the require config to each platform/accessory config block you want to be exposed as a separate bridge:
 
 > Make sure the username is unique! It must not be the same as the main bridge or another other bridged plugin!
 
