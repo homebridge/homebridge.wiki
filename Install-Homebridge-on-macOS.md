@@ -1,6 +1,6 @@
 [comment]: <> (PLEASE DO NOT UPDATE THESE INSTRUCTIONS UNLESS YOU HAVE TESTED THE CHANGE THOROUGHLY!)
 
-This guide provides step-by-step instructions to show you how to install Homebridge on macOS (excluding M1 / ARM Macs) as a service so it will automatically start on boot.
+This guide provides step-by-step instructions to show you how to install Homebridge on macOS as a service so it will automatically start on boot.
 
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
@@ -16,9 +16,10 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 Before you get started, make sure you have the following ready:
 
-* A computer running a recent version of macOS. (**Note: M1 Devices are not supported by these instructions**) .
+* A computer running a recent version of macOS.
 * Access to the terminal. You can find the **[Terminal](https://support.apple.com/en-au/guide/terminal/apd5265185d-f365-44cb-8b09-71a064a42125/mac)** app using launch pad. You will need the ability to copy and paste commands from this guide into the terminal.
 * This guide is intended to be used on machines that do not yet have Homebridge installed. Please make sure you remove any existing installations of Homebridge before you get started.
+* Apple Silicon / M1 devices are supported when running Node.js under Rosetta 2.
 
 # Installing Homebridge
 
