@@ -215,5 +215,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-xiaomi-mi-air-purifier](https://www.npmjs.com/package/homebridge-xiaomi-mi-air-purifier) |
 | [homebridge-xiaomi-roborock-vacuum](https://www.npmjs.com/package/homebridge-xiaomi-roborock-vacuum) |
 | [homebridge-yeelighter](https://www.npmjs.com/package/homebridge-yeelighter) |
+| [homebridge-z2m](https://www.npmjs.com/package/homebridge-z2m) |
 | [homebridge-zigbee-nt](https://www.npmjs.com/package/homebridge-zigbee-nt) |
 | [homebridge-zp](https://www.npmjs.com/package/homebridge-zp) |
