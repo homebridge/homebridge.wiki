@@ -37,9 +37,6 @@ sudo apt install -y nodejs gcc g++ make python net-tools
 
 # test node is working
 node -v
-
-# upgrade npm (version 6.13.4 has issues with git dependencies)
-sudo npm install -g npm
 ```
 
 <details>
