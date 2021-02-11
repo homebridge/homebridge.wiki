@@ -136,6 +136,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge) |
 | [homebridge-nb](https://www.npmjs.com/package/homebridge-nb) |
 | [homebridge-nello](https://www.npmjs.com/package/homebridge-nello) |
+| [homebridge-ness-d16x](https://www.npmjs.com/package/homebridge-ness-d16x) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
 | [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
 | [homebridge-network-presence](https://www.npmjs.com/package/homebridge-network-presence) |
@@ -188,6 +189,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired) |
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom) |
+| [homebridge-sony-audio](https://www.npmjs.com/package/homebridge-sony-audio) |
 | [homebridge-stagekit](https://www.npmjs.com/package/homebridge-stagekit) |
 | [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus) |
 | [homebridge-switchbot-for-mac](https://www.npmjs.com/package/homebridge-switchbot-for-mac) |
