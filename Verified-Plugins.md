@@ -37,6 +37,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-adt-pulse](https://www.npmjs.com/package/homebridge-adt-pulse) |
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
 | [homebridge-airport-express-playing](https://www.npmjs.com/package/homebridge-airport-express-playing) |
+| [homebridge-airzone-cloud](https://www.npmjs.com/package/homebridge-airzone-cloud) |
 | [homebridge-aladdin-connect-garage-door](https://www.npmjs.com/package/homebridge-aladdin-connect-garage-door) |
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
 | [homebridge-alexa-player](https://www.npmjs.com/package/homebridge-alexa-player) |
@@ -57,10 +58,10 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-button-platform](https://www.npmjs.com/package/homebridge-button-platform) |
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-camera-ui](https://www.npmjs.com/package/homebridge-camera-ui) |
-| [homebridge-caseta-lutron-leap](https://www.npmjs.com/package/homebridge-caseta-lutron-leap) |
 | [homebridge-comelit-platform](https://www.npmjs.com/package/homebridge-comelit-platform) |
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
+| [homebridge-config-ui-x](https://www.npmjs.com/package/homebridge-config-ui-x) |
 | [homebridge-coviva-hager](https://www.npmjs.com/package/homebridge-coviva-hager) |
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish) |
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
@@ -81,6 +82,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-envisalink-ademco](https://www.npmjs.com/package/homebridge-envisalink-ademco) |
 | [homebridge-evohome](https://www.npmjs.com/package/homebridge-evohome) |
 | [homebridge-ewelink](https://www.npmjs.com/package/homebridge-ewelink) |
+| [homebridge-ezviz](https://www.npmjs.com/package/homebridge-ezviz) |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform) |
@@ -117,6 +119,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-lgwebos-tv](https://www.npmjs.com/package/homebridge-lgwebos-tv) |
 | [homebridge-lighthouse](https://www.npmjs.com/package/homebridge-lighthouse) |
 | [homebridge-litter-robot-connect](https://www.npmjs.com/package/homebridge-litter-robot-connect) |
+| [homebridge-lutron-caseta-leap](https://www.npmjs.com/package/homebridge-lutron-caseta-leap) |
 | [homebridge-luxtronik2](https://www.npmjs.com/package/homebridge-luxtronik2) |
 | [homebridge-magichome-dynamic-platform](https://www.npmjs.com/package/homebridge-magichome-dynamic-platform) |
 | [homebridge-meraki-control](https://www.npmjs.com/package/homebridge-meraki-control) |
@@ -171,8 +174,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-rpi](https://www.npmjs.com/package/homebridge-rpi) |
 | [homebridge-rpi-rf-switch](https://www.npmjs.com/package/homebridge-rpi-rf-switch) |
 | [homebridge-samsungtv-2014](https://www.npmjs.com/package/homebridge-samsungtv-2014) |
-| [homebridge-schedule](https://www.npmjs.com/package/homebridge-schedule) |
 | [homebridge-saphi-tv](https://www.npmjs.com/package/homebridge-saphi-tv) |
+| [homebridge-schedule](https://www.npmjs.com/package/homebridge-schedule) |
 | [homebridge-scout](https://www.npmjs.com/package/homebridge-scout) |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem) |
 | [homebridge-sensibo-ac](https://www.npmjs.com/package/homebridge-sensibo-ac) |
@@ -199,8 +202,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
-| [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome)|
-| [homebridge-twinkly](https://www.npmjs.com/package/homebridge-twinkly)|
+| [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
+| [homebridge-twinkly](https://www.npmjs.com/package/homebridge-twinkly) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
