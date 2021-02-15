@@ -33,7 +33,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-rtl | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v0.0.25 |
 | homebridge-signalk | Krillle | v1.3.0-beta.47 | Works | Tested v1.2.3 |
 | homebridge-switchbot-openapi | donavanbecker | v1.3.0-beta.47 | Works | Tested v2.1.0 |
-| homebridge-tasmota | NorthernMan54 | v1.3.0-beta.49 | Build failed | Issue [tracked here](https://github.com/homebridge/HAP-NodeJS/issues/873) |
+| homebridge-tasmota | NorthernMan54 | v1.3.0-beta.57 | Works | Update required to v0.0.104+ |
 | homebridge-tcc | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.2.17 |
 | homebridge-warmup4ie | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.0.8 |
 | homebridge-ws | ebaauw | v1.3.0-beta.47 | Works | Tested v2.4.4 |
