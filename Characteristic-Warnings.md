@@ -7,7 +7,7 @@ This page contains the possible characteristic warnings and errors you may see i
 If you see this message in the logs it means the plugin was very slow to respond from a request to get the current status or update the state of an accessory. Plugins that respond slowly can impact the responsiveness of the entire bridge.
 
 👤 **If you're an end user, you should report this issue to the plugin developer.**
-* Moving slow plugins to a [[Child Bridges]] can prevent from impacting other plugins.
+* Moving slow plugins to a [[Child Bridge|Child Bridges]] can prevent from impacting other plugins.
 
 🧑‍💻 **If you're the plugin developer:**
 
