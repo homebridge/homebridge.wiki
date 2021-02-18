@@ -72,6 +72,6 @@ When running Homebridge with `hb-service` users can also:
 <img alt="homebridge child bridge widget" src="https://user-images.githubusercontent.com/3979615/106985707-07f6e400-67be-11eb-9bd3-145a9956c764.png">
 </p>
 
-## Things to be aware of
+## System Resource Usage
 
-Each child bridge spawns it's own Node.js process, this takes a certain amount of RAM (usually 20-30 M) and CPU resources. You should keep track of the available resources on your system before spawning too many child bridges.
+Each child bridge spawns it's own Node.js process, this takes a certain amount of system RAM (usually 20-30 M) and CPU resources. You should keep track of the available resources on your system before spawning too many child bridges.
