@@ -14,7 +14,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | v1.3.0-beta.57 | Works | Tested with v0.5.26 |
 | homebridge-bme280 | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v1.2.6 |
-| homebridge-camera-ffmpeg | Sunoo | Needs validation | | Comments made in regards to audio support |
+| homebridge-camera-ffmpeg | Sunoo | v1.3.0-beta.61 | | Works |
 | homebridge-connex | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.0.19 |
 | homebridge-deebot | bwp91 | v1.3.0-beta.47 | Works | Tested v2.7.0 |
 | homebridge-dht | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.33 |
