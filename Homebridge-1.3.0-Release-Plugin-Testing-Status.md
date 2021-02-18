@@ -49,4 +49,5 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 
 | Other Packages | Reviewed By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | --- |
-|node-red-contribution-homebridge-automation |NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.0.78 |
+| node-red-contribution-homebridge-automation |NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.0.78 |
+| fakegato-history | NorthernMan54 | v1.3.0-beta.57 | Works | Tested v0.6.1 |
