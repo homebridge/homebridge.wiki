@@ -13,25 +13,34 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | Plugin | Reviewed By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | v1.3.0-beta.57 | Works | Tested with v0.5.26 |
+| homebridge-aqicn | Sunoo | v1.3.0-beta.61 | Works | Update required to v1.1.2 |
 | homebridge-bme280 | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v1.2.6 |
-| homebridge-camera-ffmpeg | Sunoo | v1.3.0-beta.61 | Works | |
+| homebridge-camera-ffmpeg | Sunoo | v1.3.0-beta.61 | Works | Tested with v3.0.4 |
 | homebridge-connex | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.0.19 |
+| homebridge-dafang-mqtt-republish | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.2.0 |
 | homebridge-deebot | bwp91 | v1.3.0-beta.47 | Works | Tested v2.7.0 |
 | homebridge-dht | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.33 |
 | homebridge-ewelink | bwp91 | v1.3.0-beta.47 | Works | Tested v4.5.1 |
+| homebridge-ftp-motion | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.1.0 |
 | homebridge-govee | bwp91 | v1.3.0-beta.47 | Works | Tested v2.8.3 |
 | homebridge-hampton-bay | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.2 |
 | homebridge-honeywell-home | donavanbecker | v1.3.0-beta.57 | Works | Tested v8.3.2 |
 | homebridge-HTTP-IRBlaster | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.39 |
 | homebridge-hue | ebaauw | v1.3.0-beta.47 | Works | Tested v0.12.20
-| homebridge-nb | ebaauw | v1.3.0-beta.47 | Works | Tested v1.0.5
-| homebridge-otgw | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.6
+| homebridge-gpio-rgbw-ledstrip | Sunoo | v1.3.0-beta.61 | Works | Tested v1.3.5 |
+| homebridge-lighthouse | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.1.4 |
 | homebridge-music | ebaauw | v1.3.0-beta.47 | Works | Tested v0.3.4
+| homebridge-nb | ebaauw | v1.3.0-beta.47 | Works | Tested v1.0.5
+| homebridge-octoprint-motion | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.3.4 |
+| homebridge-otgw | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.6
 | homebridge-p1 | ebaauw | v1.3.0-beta.47 | Works | Tested v1.1.5
 | homebridge-platform-wemo | bwp91 | v1.3.0-beta.47 | Works | Tested v2.9.1 |
 | homebridge-rf-fan-remote | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.28 |
 | homebridge-rtl | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v0.0.25 |
+| homebridge-rpi-rf-switch | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.2.3 |
 | homebridge-signalk | Krillle | v1.3.0-beta.47 | Works | Tested v1.2.3 |
+| homebridge-smtp-motion | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.2.0 |
+| homebridge-stagekit | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.2.3 |
 | homebridge-switchbot-openapi | donavanbecker | v1.3.0-beta.57 | Works | Tested v3.0.0 |
 | homebridge-tasmota | NorthernMan54 | v1.3.0-beta.57 | Works | Update required to v0.0.104+ |
 | homebridge-tcc | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.2.17 |
