@@ -74,4 +74,4 @@ When running Homebridge with `hb-service` users can also:
 
 ## System Resource Usage
 
-Each child bridge spawns it's own Node.js process, this takes a certain amount of system RAM (usually 20-30 M) and CPU resources. You should keep track of the available resources on your system before spawning too many child bridges.
+Each child bridge spawns it's own Node.js process, this takes a certain amount of system RAM (usually 20-30 MB) and CPU resources. You should keep track of the available resources on your system before spawning too many child bridges.
