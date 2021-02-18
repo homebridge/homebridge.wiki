@@ -11,7 +11,8 @@ If you see this message in the logs it means the plugin was very slow to respond
 
 🧑‍💻 **If you're the plugin developer:**
 
-* Make sure the `callback()` is called. Make sure you are catching any possible exceptions and still calling the `callback()` even if an error occurred.
+* Make sure the `callback()` is called. 
+* Make sure you are catching any possible exceptions and still calling the `callback()` even if an error occurred.
 * If the action does take some time to complete, adjust your plugin code to return the `callback()` instantly, and call [characteristic.updateValue](https://developers.homebridge.io/HAP-NodeJS/classes/characteristic.html#updatevalue) once the action has completed.
 
 ## This plugin generated a warning from the characteristic...
