@@ -29,7 +29,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-hue | ebaauw | v1.3.0-beta.70 | Works | Tested v0.12.22
 | homebridge-gpio-rgbw-ledstrip | Sunoo | v1.3.0-beta.61 | Works | Tested v1.3.5 |
 | homebridge-lighthouse | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.1.4 |
-| homebridge-music | ebaauw | v1.3.0-beta.47 | Works | Tested v0.3.4
+| homebridge-music | ebaauw | v1.3.0-beta.70 | Works | Tested v0.3.5
 | homebridge-nb | ebaauw | v1.3.0-beta.70 | Works | Tested v1.0.7
 | homebridge-octoprint-motion | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.3.4 |
 | homebridge-otgw | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.8
