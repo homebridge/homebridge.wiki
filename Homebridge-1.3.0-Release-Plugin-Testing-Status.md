@@ -21,19 +21,22 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-deebot | bwp91 | v1.3.0-beta.47 | Works | Tested v2.7.0 |
 | homebridge-dht | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.33 |
 | homebridge-ewelink | bwp91 | v1.3.0-beta.47 | Works | Tested v4.5.1 |
+| homebridge-ezviz | brandawg93 | v1.3.0-beta.70 | Works | Tested v1.0.2 |
+| homebridge-fordpass | brandawg93 | v1.3.0-beta.70 | Works | Tested v1.2.1 |
 | homebridge-ftp-motion | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.1.0 |
 | homebridge-govee | bwp91 | v1.3.0-beta.47 | Works | Tested v2.8.3 |
 | homebridge-hampton-bay | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.2 |
 | homebridge-honeywell-home | donavanbecker | v1.3.0-beta.67 | Works | Tested v9.1.0 |
 | homebridge-HTTP-IRBlaster | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.39 |
-| homebridge-hue | ebaauw | v1.3.0-beta.70 | Works | Tested v0.12.22
+| homebridge-hue | ebaauw | v1.3.0-beta.70 | Works | Tested v0.12.22 |
 | homebridge-gpio-rgbw-ledstrip | Sunoo | v1.3.0-beta.61 | Works | Tested v1.3.5 |
 | homebridge-lighthouse | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.1.4 |
-| homebridge-music | ebaauw | v1.3.0-beta.70 | Works | Tested v0.3.5
-| homebridge-nb | ebaauw | v1.3.0-beta.70 | Works | Tested v1.0.7
+| homebridge-music | ebaauw | v1.3.0-beta.70 | Works | Tested v0.3.5 |
+| homebridge-nb | ebaauw | v1.3.0-beta.70 | Works | Tested v1.0.7 |
+| homebridge-nest-cam | brandawg93 | v1.3.0-beta.70 | Works | Tested v7.1.0 |
 | homebridge-octoprint-motion | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.3.4 |
-| homebridge-otgw | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.8
-| homebridge-p1 | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.6
+| homebridge-otgw | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.8 |
+| homebridge-p1 | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.6 |
 | homebridge-platform-wemo | bwp91 | v1.3.0-beta.47 | Works | Tested v2.9.1 |
 | homebridge-rf-fan-remote | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.28 |
 | homebridge-rtl | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v0.0.25 |
