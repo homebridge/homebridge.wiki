@@ -1,1 +1,0 @@
-This page has moved here: https://github.com/homebridge/homebridge/wiki/Homebridge-Beta-Testing
