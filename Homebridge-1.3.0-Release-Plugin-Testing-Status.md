@@ -14,6 +14,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | --- | --- | --- | --- | ---
 | homebridge-alexa | NorthernMan54 | v1.3.0-beta.57 | Works | Tested with v0.5.26 |
 | homebridge-aqicn | Sunoo | v1.3.0-beta.61 | Works | Update required to v1.1.2 |
+| homebridge-beoplay | connectjunkie | v1.3.0-beta.70 | Works | Update required to v1.3.11 |
 | homebridge-bme280 | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v1.2.6 |
 | homebridge-camera-ffmpeg | Sunoo | v1.3.0-beta.61 | Works | Tested with v3.0.4 |
 | homebridge-connex | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.0.19 |
