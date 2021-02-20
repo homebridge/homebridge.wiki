@@ -1,6 +1,4 @@
-## This feature is currently only available in the [Homebridge v1.3.0 Beta](https://github.com/homebridge/homebridge/wiki/Homebridge-Beta-Testing) builds.
-
-If you would like to try out this feature, or help test it, please see the [[Homebridge Beta Testing]] page for instructions on how to install the latest beta build.
+This feature is currently only available in Homebridge v1.3.0 or later.
 
 ## Overview
 
