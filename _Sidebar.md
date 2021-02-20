@@ -14,6 +14,7 @@
 * [[FAQ|Basic Troubleshooting]]
 * [[Adding To HomeKit|Connecting Homebridge To HomeKit]]
 * [[Change Homebridge Version|How To Change Homebridge Version]]
+* [[mDNS Options]]
 * [[Remote Access]]
 * [[Config.json Explained|Homebridge Config JSON Explained]]
 * [[Basic Troubleshooting]]
