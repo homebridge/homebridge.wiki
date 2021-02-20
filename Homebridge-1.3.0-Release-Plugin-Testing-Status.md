@@ -20,7 +20,9 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-connex | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.0.19 |
 | homebridge-dafang-mqtt-republish | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.2.0 |
 | homebridge-deebot | bwp91 | v1.3.0-beta.47 | Works | Tested v2.7.0 |
+| homebridge-denon-tv | grzegorz914 | v1.3.0| Works | Tested v3.6.9 |
 | homebridge-dht | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.33 |
+| homebridge-enphase-envoy | grzegorz914 | v1.3.0| Works | Tested v4.4.18 |
 | homebridge-ewelink | bwp91 | v1.3.0-beta.47 | Works | Tested v4.5.1 |
 | homebridge-ezviz | brandawg93 | v1.3.0-beta.70 | Works | Tested v1.0.2 |
 | homebridge-fordpass | brandawg93 | v1.3.0-beta.70 | Works | Tested v1.2.1 |
@@ -33,10 +35,12 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-gpio-rgbw-ledstrip | Sunoo | v1.3.0-beta.61 | Works | Tested v1.3.5 |
 | homebridge-lighthouse | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.1.4 |
 | homebridge-music | ebaauw | v1.3.0-beta.70 | Works | Tested v0.3.5 |
+| homebridge-meraki-control | grzegorz914 | v1.3.0| Works | Tested v0.5.15 |
 | homebridge-nb | ebaauw | v1.3.0-beta.70 | Works | Tested v1.0.7 |
 | homebridge-nest | stevehoek | v1.3.0 | Works | Tested v4.5.1 |
 | homebridge-nest-cam | brandawg93 | v1.3.0-beta.70 | Works | Tested v7.1.0 |
 | homebridge-octoprint-motion | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.3.4 |
+| homebridge-openwebif-tv | grzegorz914 | v1.3.0| Works | Tested v3.6.11 |
 | homebridge-otgw | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.8 |
 | homebridge-p1 | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.6 |
 | homebridge-platform-wemo | bwp91 | v1.3.0-beta.47 | Works | Tested v2.9.1 |
@@ -58,6 +62,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-warmup4ie | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.0.8 |
 | homebridge-ws | ebaauw | v1.3.0-beta.70 | Works | Tested v2.4.7 |
 | homebridge-wssensor | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v0.1.45 |
+| homebridge-xbox-tv | grzegorz914 | v1.3.0| Works | Tested v1.4.0|
 | homebridge-yamaha-home | NorthernMan54 | v1.3.0-beta.49 | Works | Minor warnings, resolved in v0.1.23 |
 | homebridge-yamaha-zone-tv | NorthernMan54 | v1.3.0-beta.49 | Works | Minor warnings, resolved in v0.1.11 |
 | homebridge-zp | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.6 |
