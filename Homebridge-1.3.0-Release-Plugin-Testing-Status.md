@@ -39,6 +39,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-otgw | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.8 |
 | homebridge-p1 | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.6 |
 | homebridge-platform-wemo | bwp91 | v1.3.0-beta.47 | Works | Tested v2.9.1 |
+| homebridge-rachio-platform | stevehoek | v1.3.0 | FAILS| Tested v1.0.0-beta.0 |
 | homebridge-rf-fan-remote | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.28 |
 | homebridge-roomba2 | iRayanKhan | v1.3.0-beta.70 | Works | Tested v1.2.0 |
 | homebridge-rtl | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v0.0.25 |
