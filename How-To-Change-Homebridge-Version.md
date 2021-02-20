@@ -23,6 +23,12 @@ To install Homebridge v1.2.x release:
 sudo npm install -g --unsafe-perm homebridge@release-1.2.x
 ```
 
+To install Homebridge v1.3.x release:
+
+```
+sudo npm install -g --unsafe-perm homebridge@release-1.3.x
+```
+
 To install the latest Homebridge:
 
 ```
