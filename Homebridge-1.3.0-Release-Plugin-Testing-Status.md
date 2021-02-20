@@ -46,6 +46,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-roomba2 | iRayanKhan | v1.3.0-beta.70 | Works | Tested v1.2.0 |
 | homebridge-rtl | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v0.0.25 |
 | homebridge-rpi-rf-switch | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.2.3 |
+| homebridge-sensibo-ac | stevehoek | v1.3.0 | Works | Tested v2.0.23 |
 | homebridge-signalk | Krillle | v1.3.0-beta.47 | Works | Tested v1.2.3 |
 | homebridge-smtp-motion | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.2.0 |
 | homebridge-stagekit | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.2.3 |
