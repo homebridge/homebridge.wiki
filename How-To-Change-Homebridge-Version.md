@@ -2,6 +2,10 @@
 
 You can rollback the Homebridge version from the Homebridge UI (v4.29.0 or later):
 
+1. Click the current Homebridge version
+2. Select desired Homebridge version
+3. Click Install.
+
 ![change-homebridge-version](https://user-images.githubusercontent.com/3979615/96521915-15936700-12be-11eb-9826-f19b201d20db.gif)
 
 
