@@ -24,7 +24,7 @@ If you see this message in the log, the plugin attempted to set an invalid value
 
 🧑‍💻 **If you're the plugin developer:**
 
-* Ensure you are only setting value values.
+* Ensure you are only setting valid values.
 * Valid values for each characteristic type are available here: https://developers.homebridge.io/
 * Check that you don't set `null` or `undefined` values when they are not supported. 
 * You can get a full stack trace to see where this exception was thrown by starting Homebridge in debug mode (`-D`).
