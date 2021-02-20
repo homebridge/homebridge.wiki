@@ -35,7 +35,7 @@ If you don't use the Homebridge UI, you can also manually add the require config
 You can also optionally set the following:
 
 * `pin` - optional - defaults to the same as the main bridge
-* `port` - optional - defaults to a random unused port assigned
+* `port` - optional - defaults to a random unused port
 * `name` - optional - defaults to accessory/platform name
 * `model` - optional - defaults to same as main bridge
 * `manufacturer` - optional - defaults to same as main bridge
