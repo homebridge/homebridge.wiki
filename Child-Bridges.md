@@ -1,4 +1,4 @@
-This feature is currently only available in Homebridge v1.3.0 or later.
+This feature is only available in Homebridge v1.3.0 or later.
 
 ## Overview
 
