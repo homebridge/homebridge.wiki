@@ -35,8 +35,9 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-hue | ebaauw | v1.3.0-beta.70 | Works | Tested v0.12.22 |
 | homebridge-gpio-rgbw-ledstrip | Sunoo | v1.3.0-beta.61 | Works | Tested v1.3.5 |
 | homebridge-lighthouse | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.1.4 |
-| homebridge-music | ebaauw | v1.3.0-beta.70 | Works | Tested v0.3.5 |
 | homebridge-meraki-control | grzegorz914 | v1.3.0| Works | Tested v0.5.15 |
+| homebridge-music | ebaauw | v1.3.0-beta.70 | Works | Tested v0.3.5 |
+| homebridge-myq | dppeak | 1.3.0 | Works | Tested v2.6.2 |
 | homebridge-nb | ebaauw | v1.3.0-beta.70 | Works | Tested v1.0.7 |
 | homebridge-nest | stevehoek | v1.3.0 | Works | Tested v4.5.1 |
 | homebridge-nest-cam | brandawg93 | v1.3.0-beta.70 | Works | Tested v7.1.0 |
