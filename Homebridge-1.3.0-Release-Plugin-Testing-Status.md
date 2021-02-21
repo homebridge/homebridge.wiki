@@ -21,7 +21,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-control4 | dppeak | v1.3.0 | Works | Tested v1.1.21 |
 | homebridge-dafang-mqtt-republish | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.2.0 |
 | homebridge-deebot | bwp91 | v1.3.0-beta.47 | Works | Tested v2.7.0 |
-| homebridge-denon-heos | dppeak | v1.3.0 | Works | v2.9.7 |
+| homebridge-denon-heos | dppeak | v1.3.0 | Works | Tested v2.9.7 |
 | homebridge-denon-tv | grzegorz914 | v1.3.0 | Works | Tested v3.6.9 |
 | homebridge-dht | NorthernMan54 | v1.3.0 | Works | Tested v0.1.33 |
 | homebridge-enphase-envoy | grzegorz914 | v1.3.0| Works | Tested v4.4.18 |
