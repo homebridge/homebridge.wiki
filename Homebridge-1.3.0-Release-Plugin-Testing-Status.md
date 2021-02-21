@@ -44,7 +44,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-otgw | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.8 |
 | homebridge-p1 | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.6 |
 | homebridge-platform-wemo | bwp91 | v1.3.0-beta.47 | Works | Tested v2.9.1 |
-| homebridge-rachio-platform | stevehoek | v1.3.0 | FAILS| Tested v1.0.0-beta.0 |
+| homebridge-rachio-platform | stevehoek | v1.3.0 | FAILS| Tested v1.0.0-beta.0 [Issue is tracked here](https://github.com/kcharwood/homebridge-rachio-platform/issues/15) |
 | homebridge-ring | stevehoek | v1.3.0 | Works | Tested v9.15.2 |
 | homebridge-rf-fan-remote | NorthernMan54 | 1.3.0 | Works | Tested v0.1.28 |
 | homebridge-roomba2 | iRayanKhan | v1.3.0-beta.70 | Works | Tested v1.2.0 |
