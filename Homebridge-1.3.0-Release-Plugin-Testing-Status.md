@@ -18,7 +18,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-bme280 | NorthernMan54 | 1.3.0 | Works | Update required to v1.2.6 |
 | homebridge-camera-ffmpeg | Sunoo | v1.3.0-beta.61 | Works | Tested with v3.0.4 |
 | homebridge-connex | NorthernMan54 | 1.3.0 | Works | Tested v0.0.19 |
-| homebridge-control4 | dppeak | 1.3.0 | Works | v1.1.21
+| homebridge-control4 | dppeak | 1.3.0 | Works | Tested v1.1.21
 | homebridge-dafang-mqtt-republish | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.2.0 |
 | homebridge-deebot | bwp91 | v1.3.0-beta.47 | Works | Tested v2.7.0 |
 | homebridge-denon-tv | grzegorz914 | v1.3.0| Works | Tested v3.6.9 |
