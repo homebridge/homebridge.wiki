@@ -18,7 +18,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-bme280 | NorthernMan54 | 1.3.0 | Works | Update required to v1.2.6 |
 | homebridge-camera-ffmpeg | Sunoo | v1.3.0-beta.61 | Works | Tested with v3.0.4 |
 | homebridge-connex | NorthernMan54 | 1.3.0 | Works | Tested v0.0.19 |
-| homebridge-control4 | dppeak | 1.3.0 | Works | Tested v1.1.21
+| homebridge-control4 | dppeak | 1.3.0 | Works | Tested v1.1.21 |
 | homebridge-dafang-mqtt-republish | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.2.0 |
 | homebridge-deebot | bwp91 | v1.3.0-beta.47 | Works | Tested v2.7.0 |
 | homebridge-denon-tv | grzegorz914 | v1.3.0| Works | Tested v3.6.9 |
@@ -44,6 +44,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-openwebif-tv | grzegorz914 | v1.3.0| Works | Tested v3.6.11 |
 | homebridge-otgw | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.8 |
 | homebridge-p1 | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.6 |
+| homebridge-people-pro | dppeak | 1.3.0 | Works | Tested v0.9.2 |
 | homebridge-platform-wemo | bwp91 | v1.3.0-beta.47 | Works | Tested v2.9.1 |
 | homebridge-rachio-platform | stevehoek | v1.3.0 | FAILS| Tested v1.0.0-beta.0 [Issue is tracked here](https://github.com/kcharwood/homebridge-rachio-platform/issues/15) |
 | homebridge-ring | stevehoek | v1.3.0 | Works | Tested v9.15.2 |
