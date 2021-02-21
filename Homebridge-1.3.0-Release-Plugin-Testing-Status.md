@@ -31,6 +31,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-ftp-motion | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.1.0 |
 | homebridge-govee | bwp91 | v1.3.0-beta.47 | Works | Tested v2.8.3 |
 | homebridge-gpio-rgbw-ledstrip | Sunoo | v1.3.0-beta.61 | Works | Tested v1.3.5 |
+| homebridge-harmony | DeutscheMark | v1.3.0 | Works | Tested v1.5.1 |
 | homebridge-homematic | thkl | v1.3.0 | Issues | Do not upgrade to 1.3.0 until issues are [resolved](https://github.com/thkl/homebridge-homematic/issues/658) |
 | homebridge-honeywell-home | donavanbecker | v1.3.0 | Works | Tested v9.1.0 |
 | homebridge-HTTP-IRBlaster | NorthernMan54 | v1.3.0 | Works | Tested v0.1.39 |
