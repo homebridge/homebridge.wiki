@@ -33,6 +33,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-gpio-rgbw-ledstrip | Sunoo | v1.3.0-beta.61 | Works | Tested v1.3.5 |
 | homebridge-harmony | DeutscheMark | v1.3.0 | Works | Tested v1.5.1 |
 | homebridge-homematic | thkl | v1.3.0 | Issues | Do not upgrade to 1.3.0 until issues are [resolved](https://github.com/thkl/homebridge-homematic/issues/658) |
+| homebridge-homeconnect | djbenson | v1.3.1-beta.3 | Works | Tested v0.19.2 |
 | homebridge-honeywell-home | donavanbecker | v1.3.1-beta.3 | Works | Tested v9.1.0 |
 | homebridge-HTTP-IRBlaster | NorthernMan54 | v1.3.0 | Works | Tested v0.1.39 |
 | homebridge-hue | ebaauw | v1.3.0-beta.70 | Works | Tested v0.12.22 |
