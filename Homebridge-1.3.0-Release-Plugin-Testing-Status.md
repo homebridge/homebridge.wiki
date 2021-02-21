@@ -60,6 +60,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-tcc | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.2.17 |
 | homebridge-tuya | iRayanKhan | v1.3.0-beta.70 | Works | Tested v1.4.0 | 
 | homebridge-warmup4ie | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.0.8 |
+| homebridge-weather-plus | numerous | beta.66 | Issues | Do not upgrade to 1.3.0 until issues are resolved |
 | homebridge-ws | ebaauw | v1.3.0-beta.70 | Works | Tested v2.4.7 |
 | homebridge-wssensor | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v0.1.45 |
 | homebridge-xbox-tv | grzegorz914 | v1.3.0| Works | Tested v1.4.0|
