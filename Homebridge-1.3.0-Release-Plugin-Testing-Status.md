@@ -12,16 +12,16 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 
 | Plugin | Reviewed By | Homebridge Beta Version | Status | Comments |
 | --- | --- | --- | --- | ---
-| homebridge-alexa | NorthernMan54 | v1.3.0-beta.57 | Works | Tested with v0.5.26 |
+| homebridge-alexa | NorthernMan54 | 1.3.0 | Works | Tested with v0.5.26 |
 | homebridge-aqicn | Sunoo | v1.3.0-beta.61 | Works | Update required to v1.1.2 |
 | homebridge-beoplay | connectjunkie | v1.3.0-beta.70 | Works | Update required to v1.3.11 |
-| homebridge-bme280 | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v1.2.6 |
+| homebridge-bme280 | NorthernMan54 | 1.3.0 | Works | Update required to v1.2.6 |
 | homebridge-camera-ffmpeg | Sunoo | v1.3.0-beta.61 | Works | Tested with v3.0.4 |
-| homebridge-connex | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.0.19 |
+| homebridge-connex | NorthernMan54 | 1.3.0 | Works | Tested v0.0.19 |
 | homebridge-dafang-mqtt-republish | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.2.0 |
 | homebridge-deebot | bwp91 | v1.3.0-beta.47 | Works | Tested v2.7.0 |
 | homebridge-denon-tv | grzegorz914 | v1.3.0| Works | Tested v3.6.9 |
-| homebridge-dht | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.33 |
+| homebridge-dht | NorthernMan54 | 1.3.0 | Works | Tested v0.1.33 |
 | homebridge-enphase-envoy | grzegorz914 | v1.3.0| Works | Tested v4.4.18 |
 | homebridge-ewelink | bwp91 | v1.3.0-beta.47 | Works | Tested v4.5.1 |
 | homebridge-ezviz | brandawg93 | v1.3.0-beta.70 | Works | Tested v1.0.2 |
@@ -48,7 +48,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-ring | stevehoek | v1.3.0 | Works | Tested v9.15.2 |
 | homebridge-rf-fan-remote | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.1.28 |
 | homebridge-roomba2 | iRayanKhan | v1.3.0-beta.70 | Works | Tested v1.2.0 |
-| homebridge-rtl | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v0.0.25 |
+| homebridge-rtl | NorthernMan54 | 1.3.0 | Works | Update required to v0.0.25 |
 | homebridge-rpi-rf-switch | Sunoo | v1.3.0-beta.61 | Works | Tested with v2.2.3 |
 | homebridge-sensibo-ac | stevehoek | v1.3.0 | Works | Tested v2.0.23 |
 | homebridge-signalk | Krillle | v1.3.0-beta.47 | Works | Tested v1.2.3 |
@@ -56,16 +56,16 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-stagekit | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.2.3 |
 | homebridge-switchbot-openapi | donavanbecker | v1.3.0 | Works | Tested v3.1.0 |
 | homebridge-switchbot-ble | donavanbecker | v1.3.0 | Works | Tested v1.2.10 |
-| homebridge-tasmota | NorthernMan54 | v1.3.0-beta.57 | Works | Update required to v0.0.104+ |
-| homebridge-tcc | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.2.17 |
+| homebridge-tasmota | NorthernMan54 | 1.3.0 | Works | Update required to v0.0.104+ |
+| homebridge-tcc | NorthernMan54 | 1.3.0 | Works | Tested v0.2.17 |
 | homebridge-tuya | iRayanKhan | v1.3.0-beta.70 | Works | Tested v1.4.0 | 
-| homebridge-warmup4ie | NorthernMan54 | v1.3.0-beta.49 | Works | Tested v0.0.8 |
+| homebridge-warmup4ie | NorthernMan54 | 1.3.0 | Works | Tested v0.0.8 |
 | homebridge-weather-plus | numerous | beta.66 | Issues | Do not upgrade to 1.3.0 until issues are resolved |
 | homebridge-ws | ebaauw | v1.3.0-beta.70 | Works | Tested v2.4.7 |
-| homebridge-wssensor | NorthernMan54 | v1.3.0-beta.49 | Works | Update required to v0.1.45 |
+| homebridge-wssensor | NorthernMan54 | 1.3.0 | Works | Update required to v0.1.45 |
 | homebridge-xbox-tv | grzegorz914 | v1.3.0| Works | Tested v1.4.0|
-| homebridge-yamaha-home | NorthernMan54 | v1.3.0-beta.49 | Works | Minor warnings, resolved in v0.1.23 |
-| homebridge-yamaha-zone-tv | NorthernMan54 | v1.3.0-beta.49 | Works | Minor warnings, resolved in v0.1.11 |
+| homebridge-yamaha-home | NorthernMan54 | 1.3.0 | Works | Minor warnings, resolved in v0.1.23 |
+| homebridge-yamaha-zone-tv | NorthernMan54 | 1.3.0 | Works | Minor warnings, resolved in v0.1.11 |
 | homebridge-zp | ebaauw | v1.3.0-beta.70 | Works | Tested v1.1.6 |
 | homebridge-z2m | itavero | v1.3.0-beta.47 | Works | Tested v1.1.0-beta.3 |
 
