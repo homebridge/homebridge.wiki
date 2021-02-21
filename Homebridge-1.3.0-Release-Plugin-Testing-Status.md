@@ -33,7 +33,7 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-gpio-rgbw-ledstrip | Sunoo | v1.3.0-beta.61 | Works | Tested v1.3.5 |
 | homebridge-harmony | DeutscheMark | v1.3.0 | Works | Tested v1.5.1 |
 | homebridge-homematic | thkl | v1.3.0 | Issues | Do not upgrade to 1.3.0 until issues are [resolved](https://github.com/thkl/homebridge-homematic/issues/658) |
-| homebridge-honeywell-home | donavanbecker | v1.3.0 | Works | Tested v9.1.0 |
+| homebridge-honeywell-home | donavanbecker | v1.3.1-beta.3 | Works | Tested v9.1.0 |
 | homebridge-HTTP-IRBlaster | NorthernMan54 | v1.3.0 | Works | Tested v0.1.39 |
 | homebridge-hue | ebaauw | v1.3.0-beta.70 | Works | Tested v0.12.22 |
 | homebridge-kodi | DeutscheMark | v1.3.0 | Works | Tested v1.0.1 |
@@ -61,8 +61,8 @@ Discussion of challenges or concerns are being discussed on Discord in the Homeb
 | homebridge-signalk | Krillle | v1.3.0-beta.47 | Works | Tested v1.2.3 |
 | homebridge-smtp-motion | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.2.0 |
 | homebridge-stagekit | Sunoo | v1.3.0-beta.61 | Works | Tested with v1.2.3 |
-| homebridge-switchbot-openapi | donavanbecker | v1.3.0 | Works | Tested v3.1.0 |
-| homebridge-switchbot-ble | donavanbecker | v1.3.0 | Works | Tested v1.2.10 |
+| homebridge-switchbot-openapi | donavanbecker | v1.3.1-beta.3 | Works | Tested v3.1.0 |
+| homebridge-switchbot-ble | donavanbecker | v1.3.1-beta.3 | Works | Tested v1.2.10 |
 | homebridge-tasmota | NorthernMan54 | v1.3.0 | Works | Update required to v0.0.104+ |
 | homebridge-tcc | NorthernMan54 | v1.3.0 | Works | Tested v0.2.17 |
 | homebridge-tuya | iRayanKhan | v1.3.0-beta.70 | Works | Tested v1.4.0 | 
