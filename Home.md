@@ -6,10 +6,6 @@
 
 <img align="left" src="https://user-images.githubusercontent.com/3979615/59594350-07b45b80-9137-11e9-85fd-e75093ba91a4.png" alt="raspbian" height="75" width="75"/>
 
-### Raspberry Pi
-
-[Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) <br> [[Install Homebridge on Raspbian|Install Homebridge on Raspbian]]
-
 ---
 
 <img align="left" src="https://user-images.githubusercontent.com/3979615/59595664-93c78280-9139-11e9-83dc-4d6f9405e788.png" alt="linux" height="75" width="75"/>
@@ -18,6 +14,7 @@
 
 [[Install Homebridge on Debian or Ubuntu Linux|Install Homebridge on Debian or Ubuntu Linux]] <br>
 [[Install Homebridge on Red Hat, CentOS or Fedora Linux]]
+[Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) <br> [[Install Homebridge on Raspbian|Install Homebridge on Raspbian]]
 
 ---
 
