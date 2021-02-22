@@ -5,13 +5,16 @@
 # Homebridge Setup Instructions
 
 
-<img align="left" src="https://user-images.githubusercontent.com/3979615/59595664-93c78280-9139-11e9-83dc-4d6f9405e788.png" alt="linux" height="75" width="75"/>
-
 ### Linux
+
+<img align="left" src="https://user-images.githubusercontent.com/3979615/59595664-93c78280-9139-11e9-83dc-4d6f9405e788.png" alt="linux" height="75" width="75"/>
 
 [[Install Homebridge on Debian or Ubuntu Linux|Install Homebridge on Debian or Ubuntu Linux]] <br>
 [[Install Homebridge on Red Hat, CentOS or Fedora Linux]] <br>
-[Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) <br> [[Install Homebridge on Raspbian|Install Homebridge on Raspbian]]
+[Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) <br>
+[[Install Homebridge on Raspbian|Install Homebridge on Raspbian]]
+
+
 
 ---
 
