@@ -10,7 +10,7 @@
 ### Linux
 
 [[Install Homebridge on Debian or Ubuntu Linux|Install Homebridge on Debian or Ubuntu Linux]] <br>
-[[Install Homebridge on Red Hat, CentOS or Fedora Linux]]
+[[Install Homebridge on Red Hat, CentOS or Fedora Linux]] <br>
 [Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) <br> [[Install Homebridge on Raspbian|Install Homebridge on Raspbian]]
 
 ---
