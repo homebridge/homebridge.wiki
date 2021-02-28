@@ -39,6 +39,17 @@ sudo apt install -y nodejs gcc g++ make python net-tools
 node -v
 ```
 
+Note: On I386 machines running Debian 10 the above will not have installed the npm and will have the node as version 10.24.0, to install the npm please now do the following.
+
+```
+# update repos
+$ sudo apt update
+
+# install nodes and npm
+$ sudo apt install nodejs npm
+```
+Note: This will install npm with warnings about using it with nodes v10.24.0 but it will work with Homebridge.
+
 <details>
 <summary>:warning: Raspberry Pi 1 and Zero users click here for alternative Node.js installation instructions.</summary>
 <br>
