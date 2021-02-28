@@ -43,10 +43,10 @@ Note: On I386 machines running Debian 10 the above will not have installed the n
 
 ```
 # update repos
-$ sudo apt update
+sudo apt update
 
 # install nodes and npm
-$ sudo apt install nodejs npm
+sudo apt install nodejs npm
 ```
 Note: This will install npm with warnings about using it with nodes v10.24.0 but it will work with Homebridge.
 
