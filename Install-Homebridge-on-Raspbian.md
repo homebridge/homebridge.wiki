@@ -39,7 +39,7 @@ sudo apt install -y nodejs gcc g++ make python net-tools
 node -v
 ```
 
-Note: On 32bit machines running Debian 10 the above will not have installed the npm and will have the node as version 10.24.0, to install the npm please now do the following.
+Note: On 32-bit machines running Debian 10 the above will not have installed the npm and will have the node as version 10.24.0, to install the npm please now do the following.
 
 ```
 # update repos
