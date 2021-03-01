@@ -41,11 +41,11 @@ The Homebridge service what makes Homebridge automatically start on boot. As par
 
 There are several tools you might be using to run Homebridge as a service:
 
-* `systemd` / `systemctl`
+* `systemd` / `systemctl` / `hb-service`
 * `init.d`
 * `pm2`
 
-If you are using `systemd` you can run these commands to remove the service (adjust for your Homebridge service name):
+If you are using `systemd` or `hb-service` you can run these commands to remove the service (adjust for your Homebridge service name):
 
 ```
 sudo systemctl stop homebridge
