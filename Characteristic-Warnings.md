@@ -40,3 +40,14 @@ If you see this message in the log, the plugin threw an unhandled exception whil
 * Make sure you catch and handle any potential exception that may be thrown while processing your plugin's GET or SET handlers.
 * You can get a full stack trace to see where this exception was thrown by starting Homebridge in debug mode (`-D`).
 
+## This plugin is taking long time to load...
+
+If you see this message, the plugin is preventing Homebridge from starting up while, this could be because it's waiting for additional configuration, or a bug in the plugin code.
+
+👤 **If you're an end user:**
+* Check the plugin logs to see if it's waiting for configuration, for example the `homebridge-hue` plugin might be waiting for you to press the "Link" button on your Hue hub.
+* If you are sure the plugin is configured correctly and the logs give no indication of what the problem is, then you should report this issue to the plugin developer. 
+
+🧑‍💻 **If you're the plugin developer:**
+* This message will only appear if you are using the legacy "Static Platform" type, consider moving to a "Dynamic Platform". Dynamic platforms allow you to add and remove accessories at anytime and don't prevent Homebridge from loading other plugins while your plugin discovers accessories.
+* Make sure you catch any errors that could possibly occur during startup that might prevent your code from reaching the `callback()` function.
