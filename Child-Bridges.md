@@ -104,6 +104,7 @@ There is no UI for this, to enable this functionality you will need to edit the 
 
 ```json5
 // this example show how to have multiple accessories (of the same type) on a single child bridge
+// see example above for a standard child bridge setup
 "accessories": [
   {
     "accessory": "DummySwitch"
