@@ -75,7 +75,7 @@ After restarting Homebridge, you will need to pair the child bridge separately, 
 
 ## Multiple accessories on the same child bridge
 
-With Homebridge v1.3.2 you can assign multiple accessories from of the same type and same plugin to a single child bridge.
+With Homebridge v1.3.2 you can assign multiple accessories of the same type and same plugin to a single child bridge.
 
 * Only `accessory` type plugins can have multiple accessories on the same child bridge.
 * You cannot have multiple `platforms` on a single child bridge. 
