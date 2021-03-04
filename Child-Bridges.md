@@ -22,7 +22,7 @@ You can use the Homebridge UI to enable the feature by selecting the `Bridge Set
 ![image](https://user-images.githubusercontent.com/3979615/106237586-38d19900-6253-11eb-8fd7-92728644c0b9.png)
 
 
-If you don't use the Homebridge UI, you can also manually add the require config to each platform/accessory config block you want to be exposed as a separate bridge:
+If you don't use the Homebridge UI, you can also manually add the required config to each platform/accessory config block you want to be exposed as a separate bridge:
 
 > Make sure the username and port are unique! They must not be the same as the main bridge or another other bridged plugin!
 
