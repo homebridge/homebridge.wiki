@@ -33,6 +33,8 @@ If you don't use the Homebridge UI, you can also manually add the required confi
 }
 ```
 
+Example:
+
 ```json5
 "accessories": [
   {
