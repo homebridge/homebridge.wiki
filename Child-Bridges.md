@@ -26,11 +26,25 @@ If you don't use the Homebridge UI, you can also manually add the required confi
 
 > Make sure the username and port are unique! They must not be the same as the main bridge or another other child bridge!
 
-```json
-"_bridge": {
-    "username": "0E:B8:2B:20:76:36",
-    "port": 54321
-}
+```json5
+"accessories": [
+        {
+            "accessory": "DummySwitch"
+            "name": "dummy switch one",
+            "_bridge": {
+                "username": "0E:83:FD:29:58:C9", // make sure this is unique
+                "port": 55197                    // make sure this is unique
+            }
+        },
+        {
+            "accessory": "DummySwitch",
+            "name": "dummy switch two",
+            "_bridge": {
+                "username": "0E:83:DD:27:58:C9", // make sure this is unique
+                "port": 55198                    // make sure this is unique
+            }
+        }
+]
 ```
 
 You can also optionally set the following:
@@ -73,12 +87,34 @@ When running Homebridge with `hb-service` users can also:
 
 ## Multiple accessories on the same child bridge
 
-With Homebridge v1.3.2 you can assign multiple accessories from the same plugin and same type to a single child bridge.
+With Homebridge v1.3.2 you can assign multiple accessories from of the same type and same plugin to a single child bridge.
 
 * Only `accessory` type plugins can have multiple accessories on the same child bridge.
+* You cannot have multiple `platforms` on a single child bridge. 
 * All accessories on a single child bridge must be from the same plugin and using the same alias.
 
 There is no UI for this, to enable this functionality you will need to edit the config.json manually and set the "_bridge"."username" for each accessory you want on the same bridge to be the same value. The bridge settings, such as port and name will be set from the first child bridge in the list for that username.
+
+```json5
+// this example show how to have multiple accessories (of the same type) on a single child bridge
+"accessories": [
+        {
+            "accessory": "DummySwitch"
+            "name": "dummy switch one",
+            "_bridge": {
+                "username": "0E:83:FD:29:58:C9",
+                "port": 55197
+            }
+        },
+        {
+            "accessory": "DummySwitch",
+            "name": "dummy switch two",
+            "_bridge": {
+                "username": "0E:83:FD:29:58:C9"  // same username as first one
+            }
+        }
+]
+```
 
 ## System Resource Usage
 
