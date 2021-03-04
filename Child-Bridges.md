@@ -71,6 +71,15 @@ When running Homebridge with `hb-service` users can also:
 <img alt="homebridge child bridge widget" src="https://user-images.githubusercontent.com/3979615/106985707-07f6e400-67be-11eb-9bd3-145a9956c764.png">
 </p>
 
+## Multiple accessories on the same child bridge
+
+With Homebridge v1.3.2 you can assign multiple accessories from the same plugin and same type to a single child bridge.
+
+* Only `accessory` type plugins can have multiple accessories on the same child bridge.
+* All accessories on a single child bridge must be from the same plugin and using the same alias.
+
+There is no UI for this, to enable this functionality you will need to edit the config.json manually and set the "_bridge"."username" for each accessory you want on the same bridge to be the same value. The bridge settings, such as port and name will be set from the first child bridge in the list for that username.
+
 ## System Resource Usage
 
 Each child bridge spawns it's own Node.js process, this takes a certain amount of system RAM (usually 20-30 MB) and CPU resources. You should keep track of the available resources on your system before spawning too many child bridges.
