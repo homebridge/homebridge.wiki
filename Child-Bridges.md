@@ -28,8 +28,8 @@ If you don't use the Homebridge UI, you can also manually add the required confi
 
 ```json5
 "_bridge": {
-    "username": "0E:83:FD:29:58:C9",
-    "port": 55197
+    "username": "0E:83:FD:29:58:C9", // make sure this is unique
+    "port": 55197                    // make sure this is unique
 }
 ```
 
