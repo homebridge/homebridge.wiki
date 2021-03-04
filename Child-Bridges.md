@@ -24,11 +24,12 @@ You can use the Homebridge UI to enable the feature by selecting the `Bridge Set
 
 If you don't use the Homebridge UI, you can also manually add the require config to each platform/accessory config block you want to be exposed as a separate bridge:
 
-> Make sure the username is unique! It must not be the same as the main bridge or another other bridged plugin!
+> Make sure the username and port are unique! They must not be the same as the main bridge or another other bridged plugin!
 
 ```json
 "_bridge": {
-    "username": "0E:B8:2B:20:76:36"
+    "username": "0E:B8:2B:20:76:36",
+    "port": 54321
 }
 ```
 
