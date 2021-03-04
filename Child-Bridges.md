@@ -83,6 +83,8 @@ With Homebridge v1.3.2 you can assign multiple accessories from of the same type
 
 There is no UI for this, to enable this functionality you will need to edit the config.json manually and set the `"_bridge"."username"` for each accessory you want on the same bridge to be the same value. The bridge settings, such as port and name will be set from the first child bridge in the list for that username.
 
+Example:
+
 ```json5
 // this example show how to have multiple accessories (of the same type) on a single child bridge
 // see example above for a standard child bridge setup
