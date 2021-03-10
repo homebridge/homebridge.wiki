@@ -51,7 +51,7 @@ sudo apt-get update
 sudo apt-get install -y gcc g++ make python git
 
 # install node and npm
-sudo curl -Lf# "https://unofficial-builds.nodejs.org/download/release/v14.15.5/node-v14.15.5-linux-armv6l.tar.gz" | sudo tar xzf - -C /usr/local --strip-components=1 --no-same-owner
+sudo curl -Lf# "https://unofficial-builds.nodejs.org/download/release/v14.16.0/node-v14.16.0-linux-armv6l.tar.gz" | sudo tar xzf - -C /usr/local --strip-components=1 --no-same-owner
 
 # test node is working
 node -v
@@ -117,7 +117,7 @@ sudo npm uninstall -g homebridge homebridge-config-ui-x
 
 # Multiple Instances
 
-**:bulb: Homebridge now supports [[Child Bridges]] which are a better, easier to manage alternative to running multiple instances.**
+**:bulb: Homebridge now supports [[Child Bridges]] which are an easier to manage alternative to running multiple instances.**
 
 Some users like to run multiple instances of Homebridge.
 
