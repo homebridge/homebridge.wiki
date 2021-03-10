@@ -7,7 +7,7 @@
 * [[CentOS, Fedora, Red Hat|Install Homebridge on Red Hat, CentOS or Fedora Linux]]
 * [[macOS|Install Homebridge on macOS]]
 * [[Windows 10|Install Homebridge on Windows 10]]
-* [[Windows 10 (Hyper-V)|https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10-Using-Hyper-V]]
+* [[Windows 10 (Hyper-V)|Install Homebridge on Windows 10 Using Hyper V]]
 * [[Docker|Install Homebridge on Docker]]
 * [[Other Platforms]]
 
