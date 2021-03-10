@@ -119,6 +119,8 @@ sudo npm uninstall -g homebridge homebridge-config-ui-x
 
 # Multiple Instances
 
+**:bulb: Homebridge now supports [[Child Bridges]] which are a better, easier to manage alternative to running multiple instances.**
+
 Some users like to run multiple instances of Homebridge.
 
 The `hb-service` command makes this easy to do via the `--service-name` flag.
