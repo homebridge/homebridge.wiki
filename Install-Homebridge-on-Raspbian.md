@@ -5,7 +5,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
   * [Step 1: Install Node.js](#step-1-install-nodejs)
-  * [Step 2: Install Homebridge and Homebridge Config UI X](#step-2-install-homebridge-and-homebridge-config-ui-x)
+  * [Step 2: Install Homebridge and Homebridge UI](#step-2-install-homebridge-and-homebridge-ui)
   * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
 - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
 - [Multiple Instances](#multiple-instances)
@@ -61,9 +61,9 @@ node -v
 
 </details>
 
-## Step 2: Install Homebridge and Homebridge Config UI X
+## Step 2: Install Homebridge and Homebridge UI
 
-Install Homebridge and Homebridge Config UI X using the following command:
+Install [Homebridge](https://github.com/homebridge/homebridge) and the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) using the following command:
 
 ```
 sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
