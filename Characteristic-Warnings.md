@@ -19,7 +19,8 @@ If you see this message in the logs it means the plugin was very slow to respond
 
 If you see this message in the log, the plugin attempted to set an invalid value for a certain characteristic. This is just an informative warning message, Homebridge will automatically correct the value to a valid one.
 
-👤 **If you're an end user, you should report this issue to the plugin developer if it is impacting the plugin from operating correctly.**
+👤 **If you're an end user, you should report this issue to the plugin developer.**
+* If the plugin is still functioning correctly, you can ignore these warnings.
 * Run Homebridge in debug mode `(-D)` to provide the developer with the full stack trace.
 
 🧑‍💻 **If you're the plugin developer:**
