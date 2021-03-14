@@ -160,7 +160,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-p1](https://www.npmjs.com/package/homebridge-p1) |
 | [homebridge-panasonic-air-conditioner](https://www.npmjs.com/package/homebridge-panasonic-air-conditioner) |
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume) |
-| [homebridge-people-pro](https://www.npmjs.com/package/homebridge-people-Pro |
+| [homebridge-people-pro](https://www.npmjs.com/package/homebridge-people-Pro) |
 | [homebridge-petkit-feeder-mini](https://www.npmjs.com/package/homebridge-petkit-feeder-mini) |
 | [homebridge-petsafe-smart-feed](https://www.npmjs.com/package/homebridge-petsafe-smart-feed) |
 | [homebridge-philips-air](https://www.npmjs.com/package/homebridge-philips-air) |
@@ -171,7 +171,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-platform-wemo](https://www.npmjs.com/package/homebridge-platform-wemo) |
 | [homebridge-plex-webhooks](https://www.npmjs.com/package/homebridge-plex-webhooks) |
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph) |
-| [homebridge-printer](https://www.npmjs.com/package/homebridge-printer |
+| [homebridge-printer](https://www.npmjs.com/package/homebridge-printer) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
 | [homebridge-ring](https://www.npmjs.com/package/homebridge-ring) |
 | [homebridge-rinnai-touch-platform](https://www.npmjs.com/package/homebridge-rinnai-touch-platform) |
