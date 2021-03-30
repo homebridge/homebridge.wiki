@@ -85,7 +85,9 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-ewelink](https://www.npmjs.com/package/homebridge-ewelink) |
 | [homebridge-exivo](https://www.npmjs.com/package/homebridge-exivo) |
 | [homebridge-ezviz](https://www.npmjs.com/package/homebridge-ezviz) |
+| [homebridge-fhem](https://www.npmjs.com/package/homebridge-fhem) |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
+| [homebridge-flair](https://www.npmjs.com/package/homebridge-flair) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform) |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion) |
