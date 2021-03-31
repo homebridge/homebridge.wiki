@@ -73,6 +73,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
 | [homebridge-doorbird](https://www.npmjs.com/package/homebridge-doorbird) |
 | [homebridge-dummy](https://www.npmjs.com/package/homebridge-dummy) |
+| [homebridge-dynamicapi](https://www.npmjs.com/package/homebridge-dynamicapi) |
 | [homebridge-dyson-pure-cool](https://www.npmjs.com/package/homebridge-dyson-pure-cool) |
 | [homebridge-ecoplug](https://www.npmjs.com/package/homebridge-ecoplug) |
 | [homebridge-edomoticz](https://www.npmjs.com/package/homebridge-edomoticz) |
@@ -196,6 +197,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
 | [homebridge-sleepiq](https://www.npmjs.com/package/homebridge-sleepiq) |
 | [homebridge-smartcielo](https://www.npmjs.com/package/homebridge-smartcielo) |
+| [homebridge-smartglass](https://www.npmjs.com/package/homebridge-smartglass) |
 | [homebridge-smartthings](https://www.npmjs.com/package/homebridge-smartthings) |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion) |
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired) |
