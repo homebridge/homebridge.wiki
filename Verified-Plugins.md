@@ -208,6 +208,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
 | [homebridge-sleepiq](https://www.npmjs.com/package/homebridge-sleepiq) |
+| [homebridge-slide-shutter](https://www.npmjs.com/package/homebridge-slide-shutter) |
 | [homebridge-smart-irrigation](https://www.npmjs.com/package/homebridge-smart-irrigation) |
 | [homebridge-smartcielo](https://www.npmjs.com/package/homebridge-smartcielo) |
 | [homebridge-smartdry](https://www.npmjs.com/package/homebridge-smartdry) |
