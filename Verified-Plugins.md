@@ -10,12 +10,12 @@ Plugins marked as **Verified** have been tested to ensure they meet the followin
 * The plugin must successfully install.
 * The plugin must implement the [Homebridge Plugin Settings GUI](https://github.com/oznu/homebridge-config-ui-x/wiki/Developers:-Plugin-Settings-GUI).
 * The plugin must not start unless it is configured.
-* The plugin must not execute postinstall scripts that modify the users system in any way.
+* The plugin must not execute post-install scripts that modify the users' system in any way.
 * The plugin must not contain any analytics or calls that enable the plugin developer to track you.
-* The plugin must not throw unhandled exceptions, the plugin must catch and log it's own errors.
+* The plugin must not throw unhandled exceptions, the plugin must catch and log its own errors.
 * The plugin must be published to npm and the source code available on GitHub.
   * A GitHub release - with patch notes - should be created for every new version of your plugin.
-* The plugin must run on all [supported LTS versions of Node.js](https://nodejs.org/en/about/releases/), at the time of writing this is Node.js v10, v12 and v14.
+* The plugin must run on all [supported LTS versions of Node.js](https://nodejs.org/en/about/releases/), at the time of writing this is Node.js v10, v12, and v14.
 * The plugin must not require the user to run Homebridge in a TTY or with non-standard startup parameters, even for initial configuration.
 * If the plugin needs to write files to disk (cache, keys, etc.), it must store them inside the Homebridge storage directory.
 
@@ -73,10 +73,12 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
 | [homebridge-doorbird](https://www.npmjs.com/package/homebridge-doorbird) |
 | [homebridge-dummy](https://www.npmjs.com/package/homebridge-dummy) |
+| [homebridge-dynamicapi](https://www.npmjs.com/package/homebridge-dynamicapi) |
 | [homebridge-dyson-pure-cool](https://www.npmjs.com/package/homebridge-dyson-pure-cool) |
 | [homebridge-ecoplug](https://www.npmjs.com/package/homebridge-ecoplug) |
 | [homebridge-edomoticz](https://www.npmjs.com/package/homebridge-edomoticz) |
 | [homebridge-electra-smart](https://www.npmjs.com/package/homebridge-electra-smart) |
+| [homebridge-elkm1](https://www.npmjs.com/package/homebridge-elkm1) |
 | [homebridge-enphase-envoy](https://www.npmjs.com/package/homebridge-enphase-envoy) |
 | [homebridge-envisalink](https://www.npmjs.com/package/homebridge-envisalink) |
 | [homebridge-envisalink-ademco](https://www.npmjs.com/package/homebridge-envisalink-ademco) |
@@ -84,7 +86,9 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-ewelink](https://www.npmjs.com/package/homebridge-ewelink) |
 | [homebridge-exivo](https://www.npmjs.com/package/homebridge-exivo) |
 | [homebridge-ezviz](https://www.npmjs.com/package/homebridge-ezviz) |
+| [homebridge-fhem](https://www.npmjs.com/package/homebridge-fhem) |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
+| [homebridge-flair](https://www.npmjs.com/package/homebridge-flair) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform) |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion) |
@@ -159,6 +163,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-p1](https://www.npmjs.com/package/homebridge-p1) |
 | [homebridge-panasonic-air-conditioner](https://www.npmjs.com/package/homebridge-panasonic-air-conditioner) |
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume) |
+| [homebridge-people-pro](https://www.npmjs.com/package/homebridge-people-pro) |
 | [homebridge-petkit-feeder-mini](https://www.npmjs.com/package/homebridge-petkit-feeder-mini) |
 | [homebridge-petsafe-smart-feed](https://www.npmjs.com/package/homebridge-petsafe-smart-feed) |
 | [homebridge-philips-air](https://www.npmjs.com/package/homebridge-philips-air) |
@@ -169,6 +174,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-platform-wemo](https://www.npmjs.com/package/homebridge-platform-wemo) |
 | [homebridge-plex-webhooks](https://www.npmjs.com/package/homebridge-plex-webhooks) |
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph) |
+| [homebridge-printer](https://www.npmjs.com/package/homebridge-printer) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
 | [homebridge-ring](https://www.npmjs.com/package/homebridge-ring) |
 | [homebridge-rinnai-touch-platform](https://www.npmjs.com/package/homebridge-rinnai-touch-platform) |
@@ -191,6 +197,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
 | [homebridge-sleepiq](https://www.npmjs.com/package/homebridge-sleepiq) |
 | [homebridge-smartcielo](https://www.npmjs.com/package/homebridge-smartcielo) |
+| [homebridge-smartglass](https://www.npmjs.com/package/homebridge-smartglass) |
 | [homebridge-smartthings](https://www.npmjs.com/package/homebridge-smartthings) |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion) |
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired) |
@@ -208,6 +215,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
+| [homebridge-tuya](https://www.npmjs.com/package/homebridge-tuya) |
 | [homebridge-twinkly](https://www.npmjs.com/package/homebridge-twinkly) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |

@@ -6,10 +6,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 - [Install Homebridge](#install-homebridge)
   * [Step 1: Ensure Docker Compose is installed](#step-1-ensure-docker-compose-is-installed)
   * [Step 2: Create Docker Compose Manifest](#step-2-create-docker-compose-manifest)
-  * [Step 3: Start Homebridge](#step-3-start-homebridge)
-- [Manage and Configure Homebridge](#manage-and-configure-homebridge)
-  * [Using the command line](#using-the-command-line)
-  * [With the Homebridge Config UI X plugin](#with-the-homebridge-config-ui-x-plugin)
+  * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
 - [Major Node.js Version Updates](#major-nodejs-version-updates)
 - [Configuration Reference](#configuration-reference)
 
@@ -61,7 +58,7 @@ services:
       - PGID=1000
       - PUID=1000
       - HOMEBRIDGE_CONFIG_UI=1
-      - HOMEBRIDGE_CONFIG_UI_PORT=8080
+      - HOMEBRIDGE_CONFIG_UI_PORT=8581
     volumes:
       - ./homebridge:/homebridge
 ```
@@ -76,59 +73,19 @@ Run the following command to start the Homebridge Docker container:
 docker-compose up -d
 ```
 
-# Manage and Configure Homebridge
+## Complete: Login to the Homebridge UI
 
-## Using the command line
+The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
-To view your pairing QR code, you'll need to view the logs. To do this run this command:
+Login to the web interface by going to `http://<ip address of your server>:8581`.
 
-```shell
-docker logs -f homebridge
-```
+The default user is **`admin`** with password **`admin`**.
 
-To edit your `config.json` file you can use the `nano` text editor:
-
-```shell
-# run this command from the same directory you created the docker-compose.yml file in
-sudo nano homebridge/config.json
-```
-
-After making any changes to your `config.json` you need to restart Homebridge:
-
-```shell
-sudo docker restart homebridge
-```
-
-To install plugins:
-
-```shell
-# ** IMPORTANT **
-# Do not use the -g or --global flags when installing plugins for Homebridge Docker!
-
-docker exec homebridge npm install homebridge-dummy
-```
-
-To remove plugins:
-
-```
-docker exec homebridge npm uninstall homebridge-dummy
-```
-
-## With the Homebridge Config UI X plugin
-
-The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) will allow you to install, remove and update plugins, modify the Homebridge `config.json` and restart Homebridge, and view the logs right from your web browser.
-
-If you chose to enable [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x), go to `http://<ip of machine>:8080` in your browser.
-
-For example, `http://192.168.1.20:8080`.
-
-To find the IP address of your machine you can run:
+To find the IP address of your server you can run:
 
 ```
 hostname -I
 ```
-
-The default username is **admin** with password **admin**.
 
 <p align="center">
   <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">

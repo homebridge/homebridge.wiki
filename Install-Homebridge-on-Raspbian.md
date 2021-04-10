@@ -5,8 +5,8 @@ This guide provides step-by-step instructions to show you how to install Homebri
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
   * [Step 1: Install Node.js](#step-1-install-nodejs)
-  * [Step 2: Install Homebridge and Homebridge Config UI X](#step-2-install-homebridge-and-homebridge-config-ui-x)
-  * [Step 3: Login to Homebridge Config UI X](#step-3-login-to-homebridge-config-ui-x)
+  * [Step 2: Install Homebridge and Homebridge UI](#step-2-install-homebridge-and-homebridge-ui)
+  * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
 - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
 - [Multiple Instances](#multiple-instances)
 - [Major Node.js Version Updates](#major-nodejs-version-updates)
@@ -61,9 +61,9 @@ node -v
 
 </details>
 
-## Step 2: Install Homebridge and Homebridge Config UI X
+## Step 2: Install Homebridge and Homebridge UI
 
-Install Homebridge and Homebridge Config UI X using the following command:
+Install [Homebridge](https://github.com/homebridge/homebridge) and the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) using the following command:
 
 ```
 sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
@@ -83,13 +83,13 @@ This command will do everything that is required to setup Homebridge and the Hom
 
 When setting up Homebridge as a service using this command, the UI will stay online even if Homebridge is crashing due to a bad plugin or configuration error.
 
-## Step 3: Login to Homebridge Config UI X
+## Complete: Login to the Homebridge UI
 
-The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
+The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
 Login to the web interface by going to `http://<ip address of your server>:8581`.
 
-The default user is `admin` with password `admin`.
+The default user is **`admin`** with password **`admin`**.
 
 To find the IP address of your server you can run:
 
