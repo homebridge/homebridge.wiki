@@ -33,6 +33,7 @@ These plugins have been verified by the Homebridge team:
 | [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web) |
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser) |
 | [@switchbot/homebridge-switchbot-ble](https://www.npmjs.com/package/@switchbot/homebridge-switchbot-ble) |
+| [homebridge-3em-energy-meter](https://www.npmjs.com/package/homebridge-3em-energy-meter) |
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino) |
 | [homebridge-adt-pulse](https://www.npmjs.com/package/homebridge-adt-pulse) |
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
@@ -41,6 +42,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-aladdin-connect-garage-door](https://www.npmjs.com/package/homebridge-aladdin-connect-garage-door) |
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
 | [homebridge-alexa-player](https://www.npmjs.com/package/homebridge-alexa-player) |
+| [homebridge-amazondash-mac](https://www.npmjs.com/package/homebridge-amazondash-mac) |
+| [homebridge-apc-back-ups-hs500](https://www.npmjs.com/package/homebridge-apc-back-ups-hs500) |
 | [homebridge-apple-tv-remote](https://www.npmjs.com/package/homebridge-apple-tv-remote) |
 | [homebridge-aqicn](https://www.npmjs.com/package/homebridge-aqicn) |
 | [homebridge-automower](https://www.npmjs.com/package/homebridge-automower) |
@@ -71,6 +74,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-delay-switch](https://www.npmjs.com/package/homebridge-delay-switch) |
 | [homebridge-denon-heos](https://www.npmjs.com/package/homebridge-denon-heos) |
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
+| [homebridge-device-alive](https://www.npmjs.com/package/homebridge-device-alive) |
 | [homebridge-doorbird](https://www.npmjs.com/package/homebridge-doorbird) |
 | [homebridge-dummy](https://www.npmjs.com/package/homebridge-dummy) |
 | [homebridge-dynamicapi](https://www.npmjs.com/package/homebridge-dynamicapi) |
@@ -88,8 +92,10 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-ezviz](https://www.npmjs.com/package/homebridge-ezviz) |
 | [homebridge-fhem](https://www.npmjs.com/package/homebridge-fhem) |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
+| [homebridge-fibaro-home-center](https://www.npmjs.com/package/homebridge-fibaro-home-center) |
 | [homebridge-flair](https://www.npmjs.com/package/homebridge-flair) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
+| [homebridge-freebox-player-delta](https://www.npmjs.com/package/homebridge-freebox-player-delta) |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform) |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion) |
 | [homebridge-glances](https://www.npmjs.com/package/homebridge-glances) |
@@ -114,6 +120,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
 | [homebridge-hyundai-bluelink](https://www.npmjs.com/package/homebridge-hyundai-bluelink) |
+| [homebridge-intercom-automation-hat](https://www.npmjs.com/package/homebridge-intercom-automation-hat) |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
 | [homebridge-jewish-calendar](https://www.npmjs.com/package/homebridge-jewish-calendar) |
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights) |
@@ -132,12 +139,15 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-meross](https://www.npmjs.com/package/homebridge-meross) |
 | [homebridge-meross-cloud](https://www.npmjs.com/package/homebridge-meross-cloud) |
 | [homebridge-messenger](https://www.npmjs.com/package/homebridge-messenger) |
+| [homebridge-mhacwifi1-lan](https://www.npmjs.com/package/homebridge-mhacwifi1-lan) |
 | [homebridge-mi-humidifier](https://www.npmjs.com/package/homebridge-mi-humidifier) |
 | [homebridge-mi-hygrothermograph](https://www.npmjs.com/package/homebridge-mi-hygrothermograph) |
+| [homebridge-micronova-agua-iot-stove](https://www.npmjs.com/package/homebridge-micronova-agua-iot-stove) |
 | [homebridge-mieleathome](https://www.npmjs.com/package/homebridge-mieleathome) |
 | [homebridge-mihome4u](https://www.npmjs.com/package/homebridge-mihome4u) |
 | [homebridge-mihomegateway](https://www.npmjs.com/package/homebridge-mihomegateway) |
 | [homebridge-milighthub-platform](https://www.npmjs.com/package/homebridge-milighthub-platform) |
+| [homebridge-miot](https://www.npmjs.com/package/homebridge-miot) |
 | [homebridge-mobilelink](https://www.npmjs.com/package/homebridge-mobilelink) |
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo) |
 | [homebridge-mqttthing](https://www.npmjs.com/package/homebridge-mqttthing) |
@@ -173,6 +183,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-platform-orbit](https://www.npmjs.com/package/homebridge-platform-orbit) |
 | [homebridge-platform-wemo](https://www.npmjs.com/package/homebridge-platform-wemo) |
 | [homebridge-plex-webhooks](https://www.npmjs.com/package/homebridge-plex-webhooks) |
+| [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) |
+| [homebridge-plugin-update-check](https://www.npmjs.com/package/homebridge-plugin-update-check) |
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph) |
 | [homebridge-printer](https://www.npmjs.com/package/homebridge-printer) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
@@ -196,7 +208,9 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
 | [homebridge-sleepiq](https://www.npmjs.com/package/homebridge-sleepiq) |
+| [homebridge-smart-irrigation](https://www.npmjs.com/package/homebridge-smart-irrigation) |
 | [homebridge-smartcielo](https://www.npmjs.com/package/homebridge-smartcielo) |
+| [homebridge-smartdry](https://www.npmjs.com/package/homebridge-smartdry) |
 | [homebridge-smartglass](https://www.npmjs.com/package/homebridge-smartglass) |
 | [homebridge-smartthings](https://www.npmjs.com/package/homebridge-smartthings) |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion) |
@@ -208,12 +222,14 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus) |
 | [homebridge-switchbot-for-mac](https://www.npmjs.com/package/homebridge-switchbot-for-mac) |
 | [homebridge-switchbot-openapi](https://www.npmjs.com/package/homebridge-switchbot-openapi) |
-| [homebridge-switcher-boiler](https://www.npmjs.com/package/homebridge-switcher-boiler) |
+| [homebridge-switcher-platform](https://www.npmjs.com/package/homebridge-switcher-platform) |
 | [homebridge-tadiran-ac](https://www.npmjs.com/package/homebridge-tadiran-ac) |
 | [homebridge-tado-ac](https://www.npmjs.com/package/homebridge-tado-ac) |
+| [homebridge-tado-platform](https://www.npmjs.com/package/homebridge-tado-platform) |
 | [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
+| [homebridge-tp-link-powerline](https://www.npmjs.com/package/homebridge-tp-link-powerline) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-tuya](https://www.npmjs.com/package/homebridge-tuya) |
 | [homebridge-twinkly](https://www.npmjs.com/package/homebridge-twinkly) |
@@ -227,6 +243,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-weather-plus](https://www.npmjs.com/package/homebridge-weather-plus) |
 | [homebridge-webos-tv](https://www.npmjs.com/package/homebridge-webos-tv) |
 | [homebridge-website-change-check](https://www.npmjs.com/package/homebridge-website-change-check) |
+| [homebridge-wiser](https://www.npmjs.com/package/homebridge-wiser) |
 | [homebridge-wol](https://www.npmjs.com/package/homebridge-wol) |
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
