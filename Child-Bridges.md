@@ -2,7 +2,7 @@ This feature is only available in Homebridge v1.3.0 or later.
 
 ## Overview
 
-This preview feature allows any Homebridge platform or accessory to optionally run as its own independent accessory, separate from the main bridge, and in an isolated process. There are several reasons / benefits from doing this:
+This feature allows any Homebridge platform or accessory to optionally run as its own independent accessory, separate from the main bridge, and in an isolated process. There are several reasons / benefits from doing this:
 
 * Isolate plugin code from the main bridge - in this mode the plugin will run in its own child process, preventing it from ever crashing the main bridge if a fatal exception occurs. 
 * If the plugin process does crash, Homebridge will automatically restart it, without impacting the main bridge or other plugins.
