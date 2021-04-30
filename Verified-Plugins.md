@@ -57,6 +57,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-bond](https://www.npmjs.com/package/homebridge-bond) |
 | [homebridge-bravia](https://www.npmjs.com/package/homebridge-bravia) |
 | [homebridge-bravia-tvos](https://www.npmjs.com/package/homebridge-bravia-tvos) |
+| [homebridge-brewer](https://www.npmjs.com/package/homebridge-brewer) |
 | [homebridge-broadlink-heater-cooler](https://www.npmjs.com/package/homebridge-broadlink-heater-cooler) |
 | [homebridge-button-platform](https://www.npmjs.com/package/homebridge-button-platform) |
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
@@ -86,6 +87,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-enphase-envoy](https://www.npmjs.com/package/homebridge-enphase-envoy) |
 | [homebridge-envisalink](https://www.npmjs.com/package/homebridge-envisalink) |
 | [homebridge-envisalink-ademco](https://www.npmjs.com/package/homebridge-envisalink-ademco) |
+| [homebridge-eosstb](https://www.npmjs.com/package/homebridge-eosstb) |
 | [homebridge-evohome](https://www.npmjs.com/package/homebridge-evohome) |
 | [homebridge-ewelink](https://www.npmjs.com/package/homebridge-ewelink) |
 | [homebridge-exivo](https://www.npmjs.com/package/homebridge-exivo) |
@@ -186,6 +188,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) |
 | [homebridge-plugin-update-check](https://www.npmjs.com/package/homebridge-plugin-update-check) |
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph) |
+| [homebridge-presence-switch-slack](https://www.npmjs.com/package/homebridge-presence-switch-slack) |
 | [homebridge-printer](https://www.npmjs.com/package/homebridge-printer) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
 | [homebridge-ring](https://www.npmjs.com/package/homebridge-ring) |
@@ -216,6 +219,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-smartthings](https://www.npmjs.com/package/homebridge-smartthings) |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion) |
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired) |
+| [homebridge-somneo](https://www.npmjs.com/package/homebridge-somneo) |
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom) |
 | [homebridge-sony-audio](https://www.npmjs.com/package/homebridge-sony-audio) |
@@ -229,6 +233,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tado-platform](https://www.npmjs.com/package/homebridge-tado-platform) |
 | [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
+| [homebridge-tesy-heater-v2](https://www.npmjs.com/package/homebridge-tesy-heater-v2) |
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
 | [homebridge-tp-link-powerline](https://www.npmjs.com/package/homebridge-tp-link-powerline) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
@@ -237,6 +242,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
+| [homebridge-vesync-v2](https://www.npmjs.com/package/homebridge-vesync-v2) |
 | [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell) |
 | [homebridge-vieramatic](https://www.npmjs.com/package/homebridge-vieramatic) |
 | [homebridge-volvo](https://www.npmjs.com/package/homebridge-volvo) |
