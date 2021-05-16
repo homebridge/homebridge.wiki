@@ -132,6 +132,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid) |
 | [homebridge-lgwebos-tv](https://www.npmjs.com/package/homebridge-lgwebos-tv) |
 | [homebridge-lighthouse](https://www.npmjs.com/package/homebridge-lighthouse) |
+| [homebridge-lightwaverf](https://www.npmjs.com/package/homebridge-lightwaverf) |
 | [homebridge-litter-robot-connect](https://www.npmjs.com/package/homebridge-litter-robot-connect) |
 | [homebridge-lutron-caseta-leap](https://www.npmjs.com/package/homebridge-lutron-caseta-leap) |
 | [homebridge-luxtronik2](https://www.npmjs.com/package/homebridge-luxtronik2) |
