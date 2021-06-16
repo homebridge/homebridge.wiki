@@ -238,6 +238,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-sp108e-platform](https://www.npmjs.com/package/homebridge-sp108e-platform) |
 | [homebridge-stagekit](https://www.npmjs.com/package/homebridge-stagekit) |
 | [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus) |
+| [homebridge-star-projector](https://www.npmjs.com/package/homebridge-star-projector) |
 | [homebridge-switchbot-for-mac](https://www.npmjs.com/package/homebridge-switchbot-for-mac) |
 | [homebridge-switchbot-openapi](https://www.npmjs.com/package/homebridge-switchbot-openapi) |
 | [homebridge-switcher-platform](https://www.npmjs.com/package/homebridge-switcher-platform) |
