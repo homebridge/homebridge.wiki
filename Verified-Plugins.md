@@ -205,6 +205,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
 | [homebridge-ring](https://www.npmjs.com/package/homebridge-ring) |
 | [homebridge-rinnai-touch-platform](https://www.npmjs.com/package/homebridge-rinnai-touch-platform) |
+| [homebridge-robonect](https://www.npmjs.com/package/homebridge-robonect) |
 | [homebridge-roomba2](https://www.npmjs.com/package/homebridge-roomba2) |
 | [homebridge-roomme](https://www.npmjs.com/package/homebridge-roomme) |
 | [homebridge-rpi](https://www.npmjs.com/package/homebridge-rpi) |
