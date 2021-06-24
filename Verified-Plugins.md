@@ -253,6 +253,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tp-link-powerline](https://www.npmjs.com/package/homebridge-tp-link-powerline) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-tuya](https://www.npmjs.com/package/homebridge-tuya) |
+| [homebridge-tuya-platform](https://www.npmjs.com/package/homebridge-tuya-platform) |
 | [homebridge-twinkly](https://www.npmjs.com/package/homebridge-twinkly) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
