@@ -134,7 +134,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-kodi](https://www.npmjs.com/package/homebridge-kodi) |
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo) |
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid) |
-| [homebridge-lg-thinq-ac](https://www.npmjs.com/package/homebridge-lg-thinq-ac |
+| [homebridge-lg-thinq-ac](https://www.npmjs.com/package/homebridge-lg-thinq-ac) |
 | [homebridge-lgwebos-tv](https://www.npmjs.com/package/homebridge-lgwebos-tv) |
 | [homebridge-lighthouse](https://www.npmjs.com/package/homebridge-lighthouse) |
 | [homebridge-lightwaverf](https://www.npmjs.com/package/homebridge-lightwaverf) |
