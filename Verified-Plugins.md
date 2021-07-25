@@ -196,7 +196,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-pihole](https://www.npmjs.com/package/homebridge-pihole) |
 | [homebridge-platform-maxcube](https://www.npmjs.com/package/homebridge-platform-maxcube) |
 | [homebridge-platform-orbit](https://www.npmjs.com/package/homebridge-platform-orbit) |
-| [homebridge-platform-wemo](https://www.npmjs.com/package/homebridge-platform-wemo) |
 | [homebridge-plex-webhooks](https://www.npmjs.com/package/homebridge-plex-webhooks) |
 | [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) |
 | [homebridge-plugin-update-check](https://www.npmjs.com/package/homebridge-plugin-update-check) |
@@ -267,6 +266,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-weather-plus](https://www.npmjs.com/package/homebridge-weather-plus) |
 | [homebridge-webos-tv](https://www.npmjs.com/package/homebridge-webos-tv) |
 | [homebridge-website-change-check](https://www.npmjs.com/package/homebridge-website-change-check) |
+| [homebridge-wemo](https://www.npmjs.com/package/homebridge-wemo) |
 | [homebridge-wiser](https://www.npmjs.com/package/homebridge-wiser) |
 | [homebridge-wol](https://www.npmjs.com/package/homebridge-wol) |
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
