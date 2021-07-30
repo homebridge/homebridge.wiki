@@ -28,7 +28,7 @@ Install the LTS version of Node.js from the official repository, as well as addi
 
 ```shell
 # install Node.js
-sudo curl -Lf# "https://nodejs.org/dist/v14.17.0/node-v14.17.0-linux-x64.tar.gz" | sudo tar xzf - -C /usr --strip-components=1 --no-same-owner
+sudo curl -Lf# "https://nodejs.org/dist/v14.17.4/node-v14.17.4-linux-x64.tar.gz" | sudo tar xzf - -C /usr --strip-components=1 --no-same-owner
 
 # install other deps
 sudo pacman -S make gcc python net-tools
