@@ -39,6 +39,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-adt-pulse](https://www.npmjs.com/package/homebridge-adt-pulse) |
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
 | [homebridge-airport-express-playing](https://www.npmjs.com/package/homebridge-airport-express-playing) |
+| [homebridge-airconditioner-mitsubishi-au-nz](https://www.npmjs.com/package/homebridge-airconditioner-mitsubishi-au-nz) |
 | [homebridge-airzone-cloud](https://www.npmjs.com/package/homebridge-airzone-cloud) |
 | [homebridge-aladdin-connect-garage-door](https://www.npmjs.com/package/homebridge-aladdin-connect-garage-door) |
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
@@ -132,8 +133,10 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights) |
 | [homebridge-kiwigrid](https://www.npmjs.com/package/homebridge-kiwigrid) |
 | [homebridge-kodi](https://www.npmjs.com/package/homebridge-kodi) |
+| [homebridge-konnected](https://www.npmjs.com/package/homebridge-konnected) |
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo) |
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid) |
+| [homebridge-lg-thinq](https://www.npmjs.com/package/homebridge-lg-thinq) |
 | [homebridge-lg-thinq-ac](https://www.npmjs.com/package/homebridge-lg-thinq-ac) |
 | [homebridge-lgwebos-tv](https://www.npmjs.com/package/homebridge-lgwebos-tv) |
 | [homebridge-lighthouse](https://www.npmjs.com/package/homebridge-lighthouse) |
@@ -179,6 +182,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-octoprint-temp](https://www.npmjs.com/package/homebridge-octoprint-temp) |
 | [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform) |
 | [homebridge-onstar](https://www.npmjs.com/package/homebridge-onstar) |
+| [homebridge-openrgb](https://www.npmjs.com/package/homebridge-openrgb) |
+| [homebridge-opensprinkler-api](https://www.npmjs.com/package/homebridge-opensprinkler-api) |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv) |
 | [homebridge-oppo-udp](https://www.npmjs.com/package/homebridge-oppo-udp) |
 | [homebridge-otgw](https://www.npmjs.com/package/homebridge-otgw) |
