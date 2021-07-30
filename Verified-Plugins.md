@@ -185,6 +185,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-openrgb](https://www.npmjs.com/package/homebridge-openrgb) |
 | [homebridge-opensprinkler-api](https://www.npmjs.com/package/homebridge-opensprinkler-api) |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv) |
+| [homebridge-open-sesame](https://www.npmjs.com/package/homebridge-open-sesame) |
 | [homebridge-oppo-udp](https://www.npmjs.com/package/homebridge-oppo-udp) |
 | [homebridge-otgw](https://www.npmjs.com/package/homebridge-otgw) |
 | [homebridge-overda-uranus](https://www.npmjs.com/package/homebridge-overda-uranus) |
