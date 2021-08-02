@@ -219,6 +219,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-samsung-tizen](https://www.npmjs.com/package/homebridge-samsung-tizen) |
 | [homebridge-samsungtv-2014](https://www.npmjs.com/package/homebridge-samsungtv-2014) |
 | [homebridge-saphi-tv](https://www.npmjs.com/package/homebridge-saphi-tv) |
+| [homebridge-sc](https://www.npmjs.com/package/homebridge-sc) |
 | [homebridge-schedule](https://www.npmjs.com/package/homebridge-schedule) |
 | [homebridge-scout](https://www.npmjs.com/package/homebridge-scout) |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem) |
