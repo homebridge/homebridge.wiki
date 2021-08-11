@@ -74,8 +74,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
 | [homebridge-daikin-tempsensor-nocloud](https://www.npmjs.com/package/homebridge-daikin-tempsensor-nocloud) |
-| [homebridge-deebotecovacs](https://www.npmjs.com/package/homebridge-deebotecovacs) |
 | [homebridge-deebot](https://www.npmjs.com/package/homebridge-deebot) |
+| [homebridge-deebotecovacs](https://www.npmjs.com/package/homebridge-deebotecovacs) |
 | [homebridge-delay-switch](https://www.npmjs.com/package/homebridge-delay-switch) |
 | [homebridge-denon-heos](https://www.npmjs.com/package/homebridge-denon-heos) |
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
@@ -119,10 +119,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-homeqtt-alarm](https://www.npmjs.com/package/homebridge-homeqtt-alarm) |
 | [homebridge-homeworks](https://www.npmjs.com/package/homebridge-homeworks) |
 | [homebridge-honeywell-home](https://www.npmjs.com/package/homebridge-honeywell-home) |
-| [homebridge-honeywell-home-roomsensor](https://www.npmjs.com/package/homebridge-honeywell-home-roomsensor) |
-| [homebridge-honeywell-home-roomsensor-thermostat](https://www.npmjs.com/package/homebridge-honeywell-home-roomsensor-thermostat) |
-| [homebridge-honeywell-home-thermostat](https://www.npmjs.com/package/homebridge-honeywell-home-thermostat) |
-| [homebridge-honeywell-leak](https://www.npmjs.com/package/homebridge-honeywell-leak) |
 | [homebridge-http-curtain](https://www.npmjs.com/package/homebridge-http-curtain) |
 | [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
@@ -251,6 +247,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus) |
 | [homebridge-star-projector](https://www.npmjs.com/package/homebridge-star-projector) |
 | [homebridge-switchbot-for-mac](https://www.npmjs.com/package/homebridge-switchbot-for-mac) |
+| [homebridge-switchbot-ble](https://www.npmjs.com/package/homebridge-switchbot-ble) |
 | [homebridge-switchbot-openapi](https://www.npmjs.com/package/homebridge-switchbot-openapi) |
 | [homebridge-switcher-platform](https://www.npmjs.com/package/homebridge-switcher-platform) |
 | [homebridge-tadiran-ac](https://www.npmjs.com/package/homebridge-tadiran-ac) |
