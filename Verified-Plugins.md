@@ -163,6 +163,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-mqtt](https://www.npmjs.com/package/homebridge-mqtt) |
 | [homebridge-mqttthing](https://www.npmjs.com/package/homebridge-mqttthing) |
 | [homebridge-music](https://www.npmjs.com/package/homebridge-music) |
+| [homebridge-mylink](https://www.npmjs.com/package/homebridge-mylink) |
 | [homebridge-myq](https://www.npmjs.com/package/homebridge-myq) |
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge) |
 | [homebridge-naim-audio](https://www.npmjs.com/package/homebridge-naim-audio) |
