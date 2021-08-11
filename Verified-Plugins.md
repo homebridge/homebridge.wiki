@@ -75,6 +75,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
 | [homebridge-daikin-tempsensor-nocloud](https://www.npmjs.com/package/homebridge-daikin-tempsensor-nocloud) |
 | [homebridge-deebotecovacs](https://www.npmjs.com/package/homebridge-deebotecovacs) |
+| [homebridge-deebot](https://www.npmjs.com/package/homebridge-deebot) |
 | [homebridge-delay-switch](https://www.npmjs.com/package/homebridge-delay-switch) |
 | [homebridge-denon-heos](https://www.npmjs.com/package/homebridge-denon-heos) |
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
@@ -176,6 +177,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
 | [homebridge-network-presence](https://www.npmjs.com/package/homebridge-network-presence) |
 | [homebridge-node-alarm-dot-com](https://www.npmjs.com/package/homebridge-node-alarm-dot-com) |
+| [homebridge-noip](https://www.npmjs.com/package/homebridge-noip) |
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio) |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo) |
 | [homebridge-octoprint-motion](https://www.npmjs.com/package/homebridge-octoprint-motion) |
@@ -208,6 +210,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph) |
 | [homebridge-presence-switch-slack](https://www.npmjs.com/package/homebridge-presence-switch-slack) |
 | [homebridge-printer](https://www.npmjs.com/package/homebridge-printer) |
+| [homebridge-rachio-irrigation](https://www.npmjs.com/package/homebridge-rachio-irrigation) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
 | [homebridge-ring](https://www.npmjs.com/package/homebridge-ring) |
 | [homebridge-rinnai-touch-platform](https://www.npmjs.com/package/homebridge-rinnai-touch-platform) |
