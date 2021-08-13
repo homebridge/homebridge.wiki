@@ -242,6 +242,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-somneo](https://www.npmjs.com/package/homebridge-somneo) |
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
 | [homebridge-sonos-multiroom](https://www.npmjs.com/package/homebridge-sonos-multiroom) |
+| [homebridge-sonos-starter-track](https://www.npmjs.com/package/homebridge-sonos-starter-track) |
 | [homebridge-sony-audio](https://www.npmjs.com/package/homebridge-sony-audio) |
 | [homebridge-sp108e-platform](https://www.npmjs.com/package/homebridge-sp108e-platform) |
 | [homebridge-stagekit](https://www.npmjs.com/package/homebridge-stagekit) |
