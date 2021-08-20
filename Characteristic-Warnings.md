@@ -1,6 +1,6 @@
 This page contains the possible characteristic warnings and errors you may see in the Homebridge log.
 
-> :warning: **These warnings / errors do not indicate a problem with Homebridge, but with offending plugin. Any issues should be directed to the plugin's project page, not the Homebridge project.**
+> :warning: **These warnings / errors do not indicate a problem with Homebridge, but with the offending plugin. Any issues should be directed to the plugin's project page, not the Homebridge project.**
 
 ## This plugin slows down Homebridge...
 
