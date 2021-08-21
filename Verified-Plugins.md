@@ -116,6 +116,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-haieracbridge-platform](https://www.npmjs.com/package/homebridge-haieracbridge-platform) |
 | [homebridge-haiku-senseme](https://www.npmjs.com/package/homebridge-haiku-senseme) |
 | [homebridge-harmony](https://www.npmjs.com/package/homebridge-harmony) |
+| [homebridge-hatch-baby-rest](https://www.npmjs.com/package/homebridge-hatch-baby-rest) |
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect) |
 | [homebridge-homeqtt-alarm](https://www.npmjs.com/package/homebridge-homeqtt-alarm) |
 | [homebridge-homeworks](https://www.npmjs.com/package/homebridge-homeworks) |
