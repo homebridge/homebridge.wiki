@@ -94,6 +94,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-envisalink-ademco](https://www.npmjs.com/package/homebridge-envisalink-ademco) |
 | [homebridge-eosstb](https://www.npmjs.com/package/homebridge-eosstb) |
 | [homebridge-evohome](https://www.npmjs.com/package/homebridge-evohome) |
+| [homebridge-eufy-security](https://www.npmjs.com/package/homebridge-eufy-security) |
 | [homebridge-ewelink](https://www.npmjs.com/package/homebridge-ewelink) |
 | [homebridge-exivo](https://www.npmjs.com/package/homebridge-exivo) |
 | [homebridge-ezviz](https://www.npmjs.com/package/homebridge-ezviz) |
