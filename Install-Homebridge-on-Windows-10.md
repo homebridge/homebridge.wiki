@@ -35,7 +35,7 @@ Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed o
 
 <span align="center">
 
-#### [Node.js v14.17.4 64-bit](https://nodejs.org/dist/v14.17.4/node-v14.17.4-x64.msi) - [Node.js v14.17.4 32-bit](https://nodejs.org/dist/v14.17.4/node-v14.17.4-x86.msi)
+#### [Node.js v14.17.6 64-bit](https://nodejs.org/dist/v14.17.6/node-v14.17.6-x64.msi) - [Node.js v14.17.6 32-bit](https://nodejs.org/dist/v14.17.6/node-v14.17.6-x86.msi)
 
 </span>
 
