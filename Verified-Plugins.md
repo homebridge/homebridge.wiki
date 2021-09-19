@@ -241,6 +241,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-smartglass](https://www.npmjs.com/package/homebridge-smartglass) |
 | [homebridge-smartthings](https://www.npmjs.com/package/homebridge-smartthings) |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion) |
+| [homebridge-soma](https://www.npmjs.com/package/homebridge-soma) |
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired) |
 | [homebridge-somneo](https://www.npmjs.com/package/homebridge-somneo) |
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
