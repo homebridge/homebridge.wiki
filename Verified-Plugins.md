@@ -81,7 +81,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
 | [homebridge-device-alive](https://www.npmjs.com/package/homebridge-device-alive) |
 | [homebridge-doorbird](https://www.npmjs.com/package/homebridge-doorbird) |
-| [homebridge-dreamscreen-plus](https://www.npmjs.com/package/homebridge-dreamscreen-plus) |
 | [homebridge-dummy](https://www.npmjs.com/package/homebridge-dummy) |
 | [homebridge-dynamicapi](https://www.npmjs.com/package/homebridge-dynamicapi) |
 | [homebridge-dyson-pure-cool](https://www.npmjs.com/package/homebridge-dyson-pure-cool) |
