@@ -42,7 +42,7 @@ sudo su
 Install the LTS version of Node.js from the official repository, as well as additional dependencies:
 
 ```shell
-curl -sL https://deb.nodesource.com/setup_14.x | bash -
+curl -sL https://deb.nodesource.com/setup_16.x | bash -
 apt-get install -y nodejs gcc g++ make python
 
 # test node is working

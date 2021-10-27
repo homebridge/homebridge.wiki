@@ -28,7 +28,7 @@ Install the LTS version of Node.js from the official repository, as well as addi
 
 ```shell
 # setup repo
-curl -sL https://rpm.nodesource.com/setup_14.x | sudo bash -
+curl -sL https://rpm.nodesource.com/setup_16.x | sudo bash -
 
 # install Node.js
 sudo yum install -y nodejs gcc-c++ make net-tools python2 python3
