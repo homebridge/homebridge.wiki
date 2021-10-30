@@ -1,8 +1,8 @@
 This page provides a list of third party guides showing show to install Homebridge on other platforms.
 
-## Firewalla Gold
+## Firewalla Gold and Purple
 
-* [Homebridge on Firewalla Gold Router Installation Guide](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
+* [Homebridge on Firewalla Gold and Purple Router Installation Guide](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
 
 ## FreeNAS
 
