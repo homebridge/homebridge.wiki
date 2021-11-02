@@ -30,6 +30,7 @@ These plugins have been verified by the Homebridge team:
 | Plugin  |                                                                 
 |---------|
 | [@balansse/homebridge-vivint](https://www.npmjs.com/package/@balansse/homebridge-vivint) |
+| [@jdes/homebridge-tost-corp-somfy-rts-web](https://www.npmjs.com/package/@jdes/homebridge-tost-corp-somfy-rts-web) |
 | [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web) |
 | [@puchupala/homebridge-nature-remo-multi-toggle-light](https://www.npmjs.com/package/@puchupala/homebridge-nature-remo-multi-toggle-light) |
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser) |
@@ -57,6 +58,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-blinds-cmd](https://www.npmjs.com/package/homebridge-blinds-cmd) |
 | [homebridge-blink-for-home](https://www.npmjs.com/package/homebridge-blink-for-home) |
 | [homebridge-bond](https://www.npmjs.com/package/homebridge-bond) |
+| [homebridge-bold](https://www.npmjs.com/package/homebridge-bold) |
 | [homebridge-bravia](https://www.npmjs.com/package/homebridge-bravia) |
 | [homebridge-bravia-tvos](https://www.npmjs.com/package/homebridge-bravia-tvos) |
 | [homebridge-brewer](https://www.npmjs.com/package/homebridge-brewer) |
@@ -209,6 +211,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph) |
 | [homebridge-presence-switch-slack](https://www.npmjs.com/package/homebridge-presence-switch-slack) |
 | [homebridge-printer](https://www.npmjs.com/package/homebridge-printer) |
+| [homebridge-programmable-http-switch](https://www.npmjs.com/package/homebridge-programmable-http-switch) |
 | [homebridge-rachio-irrigation](https://www.npmjs.com/package/homebridge-rachio-irrigation) |
 | [homebridge-rainbird](https://www.npmjs.com/package/homebridge-rainbird) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
@@ -221,6 +224,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-rpi-rf-switch](https://www.npmjs.com/package/homebridge-rpi-rf-switch) |
 | [homebridge-samsung-tizen](https://www.npmjs.com/package/homebridge-samsung-tizen) |
 | [homebridge-samsungtv-2014](https://www.npmjs.com/package/homebridge-samsungtv-2014) |
+| [homebridge-samsungtvht](https://www.npmjs.com/package/homebridge-samsungtvht) |
 | [homebridge-saphi-tv](https://www.npmjs.com/package/homebridge-saphi-tv) |
 | [homebridge-sc](https://www.npmjs.com/package/homebridge-sc) |
 | [homebridge-schedule](https://www.npmjs.com/package/homebridge-schedule) |
@@ -253,8 +257,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus) |
 | [homebridge-star-projector](https://www.npmjs.com/package/homebridge-star-projector) |
 | [homebridge-switchbot-for-mac](https://www.npmjs.com/package/homebridge-switchbot-for-mac) |
-| [homebridge-switchbot-ble](https://www.npmjs.com/package/homebridge-switchbot-ble) |
-| [homebridge-switchbot-openapi](https://www.npmjs.com/package/homebridge-switchbot-openapi) |
+| [homebridge-switchbot](https://www.npmjs.com/package/homebridge-switchbot-openapi) |
 | [homebridge-switcher-platform](https://www.npmjs.com/package/homebridge-switcher-platform) |
 | [homebridge-tadiran-ac](https://www.npmjs.com/package/homebridge-tadiran-ac) |
 | [homebridge-tado-ac](https://www.npmjs.com/package/homebridge-tado-ac) |
@@ -263,6 +266,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
 | [homebridge-tesy-heater-v2](https://www.npmjs.com/package/homebridge-tesy-heater-v2) |
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
+| [homebridge-thermobit](https://www.npmjs.com/package/homebridge-thermobit) |
 | [homebridge-tp-link-powerline](https://www.npmjs.com/package/homebridge-tp-link-powerline) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-tuya](https://www.npmjs.com/package/homebridge-tuya) |
