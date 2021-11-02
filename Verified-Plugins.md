@@ -186,6 +186,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-omnilink-platform](https://www.npmjs.com/package/homebridge-omnilink-platform) |
 | [homebridge-onstar](https://www.npmjs.com/package/homebridge-onstar) |
 | [homebridge-openrgb](https://www.npmjs.com/package/homebridge-openrgb) |
+| [homebridge-orbit-irrigation](https://www.npmjs.com/package/homebridge-orbit-irrigation) |
 | [homebridge-opensprinkler-api](https://www.npmjs.com/package/homebridge-opensprinkler-api) |
 | [homebridge-openwebif-tv](https://www.npmjs.com/package/homebridge-openwebif-tv) |
 | [homebridge-open-sesame](https://www.npmjs.com/package/homebridge-open-sesame) |
