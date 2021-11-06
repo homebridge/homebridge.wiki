@@ -201,6 +201,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-people-pro](https://www.npmjs.com/package/homebridge-people-pro) |
 | [homebridge-petkit-feeder-mini](https://www.npmjs.com/package/homebridge-petkit-feeder-mini) |
 | [homebridge-petsafe-smart-feed](https://www.npmjs.com/package/homebridge-petsafe-smart-feed) |
+| [homebridge-philipsair-platform](https://www.npmjs.com/package/homebridge-philipsair-platform) |
 | [homebridge-philips-air](https://www.npmjs.com/package/homebridge-philips-air) |
 | [homebridge-philips-android-tv](https://www.npmjs.com/package/homebridge-philips-android-tv) |
 | [homebridge-pico](https://www.npmjs.com/package/homebridge-pico) |
