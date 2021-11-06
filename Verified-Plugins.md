@@ -104,6 +104,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-fibaro-home-center](https://www.npmjs.com/package/homebridge-fibaro-home-center) |
 | [homebridge-flair](https://www.npmjs.com/package/homebridge-flair) |
+| [homebridge-flobymoen](https://www.npmjs.com/package/homebridge-flobymoen) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
 | [homebridge-freebox-player-delta](https://www.npmjs.com/package/homebridge-freebox-player-delta) |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform) |
@@ -217,6 +218,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-rainbird](https://www.npmjs.com/package/homebridge-rainbird) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
 | [homebridge-ring](https://www.npmjs.com/package/homebridge-ring) |
+| [homebridge-rinnai-controlr](https://www.npmjs.com/package/homebridge-rinnai-controlr) |
 | [homebridge-rinnai-touch-platform](https://www.npmjs.com/package/homebridge-rinnai-touch-platform) |
 | [homebridge-robonect](https://www.npmjs.com/package/homebridge-robonect) |
 | [homebridge-roomba2](https://www.npmjs.com/package/homebridge-roomba2) |
