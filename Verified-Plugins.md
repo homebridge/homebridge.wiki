@@ -173,7 +173,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-mysmartblinds-bridge](https://www.npmjs.com/package/homebridge-mysmartblinds-bridge) |
 | [homebridge-naim-audio](https://www.npmjs.com/package/homebridge-naim-audio) |
 | [homebridge-nb](https://www.npmjs.com/package/homebridge-nb) |
-| [homebridge-nello](https://www.npmjs.com/package/homebridge-nello) |
 | [homebridge-ness-d16x](https://www.npmjs.com/package/homebridge-ness-d16x) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
 | [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
