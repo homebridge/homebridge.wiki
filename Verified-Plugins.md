@@ -41,6 +41,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
 | [homebridge-airport-express-playing](https://www.npmjs.com/package/homebridge-airport-express-playing) |
 | [homebridge-airconditioner-mitsubishi-au-nz](https://www.npmjs.com/package/homebridge-airconditioner-mitsubishi-au-nz) |
+| [homebridge-airthings](https://www.npmjs.com/package/homebridge-airthings) |
 | [homebridge-airzone-cloud](https://www.npmjs.com/package/homebridge-airzone-cloud) |
 | [homebridge-aladdin-connect-garage-door](https://www.npmjs.com/package/homebridge-aladdin-connect-garage-door) |
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
