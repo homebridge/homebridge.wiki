@@ -114,6 +114,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-glances](https://www.npmjs.com/package/homebridge-glances) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
 | [homebridge-govee](https://www.npmjs.com/package/homebridge-govee) |
+| [homebridge-gpio-doorbell](https://www.npmjs.com/package/homebridge-gpio-doorbell) |
 | [homebridge-gpio-rgb-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgb-ledstrip) |
 | [homebridge-gpio-rgbw-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgbw-ledstrip) |
 | [homebridge-grohe-sense](https://www.npmjs.com/package/homebridge-grohe-sense) |
