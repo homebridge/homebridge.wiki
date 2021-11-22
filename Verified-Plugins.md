@@ -113,6 +113,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion) |
 | [homebridge-glances](https://www.npmjs.com/package/homebridge-glances) |
 | [homebridge-gogogate2](https://www.npmjs.com/package/homebridge-gogogate2) |
+| [homebridge-google-nest-sdm](https://www.npmjs.com/package/homebridge-google-nest-sdm) |
 | [homebridge-govee](https://www.npmjs.com/package/homebridge-govee) |
 | [homebridge-gpio-doorbell](https://www.npmjs.com/package/homebridge-gpio-doorbell) |
 | [homebridge-gpio-rgb-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgb-ledstrip) |
@@ -141,6 +142,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-konnected](https://www.npmjs.com/package/homebridge-konnected) |
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo) |
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid) |
+| [homebridge-levoit-air-purifier](https://www.npmjs.com/package/homebridge-levoit-air-purifier) |
 | [homebridge-lg-thinq](https://www.npmjs.com/package/homebridge-lg-thinq) |
 | [homebridge-lg-thinq-ac](https://www.npmjs.com/package/homebridge-lg-thinq-ac) |
 | [homebridge-lgwebos-tv](https://www.npmjs.com/package/homebridge-lgwebos-tv) |
