@@ -107,6 +107,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-fibaro-home-center](https://www.npmjs.com/package/homebridge-fibaro-home-center) |
 | [homebridge-flair](https://www.npmjs.com/package/homebridge-flair) |
 | [homebridge-flobymoen](https://www.npmjs.com/package/homebridge-flobymoen) |
+| [homebridge-flume](https://www.npmjs.com/package/homebridge-flume) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
 | [homebridge-freebox-player-delta](https://www.npmjs.com/package/homebridge-freebox-player-delta) |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform) |
