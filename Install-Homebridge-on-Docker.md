@@ -27,9 +27,9 @@ Before you get started, make sure you have the following ready:
 
 * [Homebridge with Docker using Portainer](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Portainer)
 
-### Firewalla Gold Users:
+### Firewalla Gold and Purple Users:
 
-* [Running Homebridge on Firewalla Gold with Docker](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
+* [Running Homebridge on Firewalla Gold & Purple with Docker](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
 
 # Install Homebridge
 
