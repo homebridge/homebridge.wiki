@@ -150,6 +150,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-lighthouse](https://www.npmjs.com/package/homebridge-lighthouse) |
 | [homebridge-lightwaverf](https://www.npmjs.com/package/homebridge-lightwaverf) |
 | [homebridge-litter-robot-connect](https://www.npmjs.com/package/homebridge-litter-robot-connect) |
+| [homebridge-logo-platform](https://www.npmjs.com/package/homebridge-logo-platform) |
 | [homebridge-lutron-caseta-leap](https://www.npmjs.com/package/homebridge-lutron-caseta-leap) |
 | [homebridge-luxtronik2](https://www.npmjs.com/package/homebridge-luxtronik2) |
 | [homebridge-magic-occupancy](https://www.npmjs.com/package/homebridge-magic-occupancy) |
@@ -201,8 +202,10 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-overda-uranus](https://www.npmjs.com/package/homebridge-overda-uranus) |
 | [homebridge-owfs](https://www.npmjs.com/package/homebridge-owfs) |
 | [homebridge-p1](https://www.npmjs.com/package/homebridge-p1) |
+| [homebridge-panasonic-ac-platform](https://www.npmjs.com/package/homebridge-panasonic-ac-platform) |
 | [homebridge-panasonic-air-conditioner](https://www.npmjs.com/package/homebridge-panasonic-air-conditioner) |
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume) |
+| [homebridge-pentair-intellicenter](https://www.npmjs.com/package/homebridge-pentair-intellicenter) |
 | [homebridge-people-pro](https://www.npmjs.com/package/homebridge-people-pro) |
 | [homebridge-petkit-feeder-mini](https://www.npmjs.com/package/homebridge-petkit-feeder-mini) |
 | [homebridge-petsafe-smart-feed](https://www.npmjs.com/package/homebridge-petsafe-smart-feed) |
@@ -271,6 +274,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tadiran-ac](https://www.npmjs.com/package/homebridge-tadiran-ac) |
 | [homebridge-tado-ac](https://www.npmjs.com/package/homebridge-tado-ac) |
 | [homebridge-tado-platform](https://www.npmjs.com/package/homebridge-tado-platform) |
+| [homebridge-tasmota-control](https://www.npmjs.com/package/homebridge-tasmota-control) |
 | [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
 | [homebridge-tesy-heater-v2](https://www.npmjs.com/package/homebridge-tesy-heater-v2) |
