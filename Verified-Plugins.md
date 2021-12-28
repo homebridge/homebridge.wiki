@@ -85,6 +85,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
 | [homebridge-device-alive](https://www.npmjs.com/package/homebridge-device-alive) |
 | [homebridge-doorbird](https://www.npmjs.com/package/homebridge-doorbird) |
+| [homebridge-dreamscreen-rm](https://www.npmjs.com/package/homebridge-dreamscreen-rm) |
 | [homebridge-dummy](https://www.npmjs.com/package/homebridge-dummy) |
 | [homebridge-dynamicapi](https://www.npmjs.com/package/homebridge-dynamicapi) |
 | [homebridge-dyson-pure-cool](https://www.npmjs.com/package/homebridge-dyson-pure-cool) |
@@ -130,6 +131,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-homeworks](https://www.npmjs.com/package/homebridge-homeworks) |
 | [homebridge-honeywell-home](https://www.npmjs.com/package/homebridge-honeywell-home) |
 | [homebridge-http-curtain](https://www.npmjs.com/package/homebridge-http-curtain) |
+| [homebridge-http-iot](https://www.npmjs.com/package/homebridge-http-iot) |
 | [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
 | [homebridge-hyundai-bluelink](https://www.npmjs.com/package/homebridge-hyundai-bluelink) |
@@ -147,6 +149,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-lg-thinq](https://www.npmjs.com/package/homebridge-lg-thinq) |
 | [homebridge-lg-thinq-ac](https://www.npmjs.com/package/homebridge-lg-thinq-ac) |
 | [homebridge-lgwebos-tv](https://www.npmjs.com/package/homebridge-lgwebos-tv) |
+| [homebridge-lifx-plugin](https://www.npmjs.com/package/homebridge-lifx-plugin) |
 | [homebridge-lighthouse](https://www.npmjs.com/package/homebridge-lighthouse) |
 | [homebridge-lightwaverf](https://www.npmjs.com/package/homebridge-lightwaverf) |
 | [homebridge-litter-robot-connect](https://www.npmjs.com/package/homebridge-litter-robot-connect) |
