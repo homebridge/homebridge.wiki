@@ -48,6 +48,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
 | [homebridge-alexa-player](https://www.npmjs.com/package/homebridge-alexa-player) |
 | [homebridge-amazondash-mac](https://www.npmjs.com/package/homebridge-amazondash-mac) |
+| [homebridge-ambiback](https://www.npmjs.com/package/homebridge-ambiback) |
+| [homebridge-anthemreceiver](https://www.npmjs.com/package/homebridge-anthemreceiver) |
 | [homebridge-apc-back-ups-hs500](https://www.npmjs.com/package/homebridge-apc-back-ups-hs500) |
 | [homebridge-apple-tv-remote](https://www.npmjs.com/package/homebridge-apple-tv-remote) |
 | [homebridge-aqicn](https://www.npmjs.com/package/homebridge-aqicn) |
@@ -69,6 +71,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-camera-ui](https://www.npmjs.com/package/homebridge-camera-ui) |
 | [homebridge-carrier-infinity](https://www.npmjs.com/package/homebridge-carrier-infinity) |
+| [homebridge-cmd4-advantageair](https://www.npmjs.com/package/homebridge-cmd4-advantageair) |
 | [homebridge-comelit-platform](https://www.npmjs.com/package/homebridge-comelit-platform) |
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
 | [homebridge-comelit-vedo-platform](https://www.npmjs.com/package/homebridge-comelit-vedo-platform) |
@@ -176,6 +179,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-mobilelink](https://www.npmjs.com/package/homebridge-mobilelink) |
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo) |
 | [homebridge-mqtt](https://www.npmjs.com/package/homebridge-mqtt) |
+| [homebridge-mqtt-tamota](https://www.npmjs.com/package/homebridge-mqtt-tamota) |
 | [homebridge-mqttthing](https://www.npmjs.com/package/homebridge-mqttthing) |
 | [homebridge-music](https://www.npmjs.com/package/homebridge-music) |
 | [homebridge-mylink](https://www.npmjs.com/package/homebridge-mylink) |
@@ -260,6 +264,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-smartglass](https://www.npmjs.com/package/homebridge-smartglass) |
 | [homebridge-smartthings](https://www.npmjs.com/package/homebridge-smartthings) |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion) |
+| [homebridge-solaxcloud-api](https://www.npmjs.com/package/homebridge-solaxcloud-api) |
 | [homebridge-soma](https://www.npmjs.com/package/homebridge-soma) |
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired) |
 | [homebridge-somneo](https://www.npmjs.com/package/homebridge-somneo) |
@@ -304,6 +309,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-wol](https://www.npmjs.com/package/homebridge-wol) |
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
+| [homebridge-xiaomi-aqara-ac-cooler](https://www.npmjs.com/package/homebridge-xiaomi-aqara-ac-cooler) |
 | [homebridge-xiaomi-fan](https://www.npmjs.com/package/homebridge-xiaomi-fan) |
 | [homebridge-xiaomi-mi-air-purifier](https://www.npmjs.com/package/homebridge-xiaomi-mi-air-purifier) |
 | [homebridge-xiaomi-roborock-vacuum](https://www.npmjs.com/package/homebridge-xiaomi-roborock-vacuum) |
