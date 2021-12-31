@@ -140,6 +140,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-hyundai-bluelink](https://www.npmjs.com/package/homebridge-hyundai-bluelink) |
 | [homebridge-i6-bigassfans](https://www.npmjs.com/package/homebridge-i6-bigassfans) |
 | [homebridge-intercom-automation-hat](https://www.npmjs.com/package/homebridge-intercom-automation-hat) |
+| [homebridge-irobot(https://www.npmjs.com/package/homebridge-irobot) |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
 | [homebridge-jewish-calendar](https://www.npmjs.com/package/homebridge-jewish-calendar) |
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights) |
