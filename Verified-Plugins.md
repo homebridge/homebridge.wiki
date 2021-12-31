@@ -179,7 +179,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-mobilelink](https://www.npmjs.com/package/homebridge-mobilelink) |
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo) |
 | [homebridge-mqtt](https://www.npmjs.com/package/homebridge-mqtt) |
-| [homebridge-mqtt-tamota](https://www.npmjs.com/package/homebridge-mqtt-tamota) |
+| [homebridge-mqtt-tasmota](https://www.npmjs.com/package/homebridge-mqtt-tasmota) |
 | [homebridge-mqttthing](https://www.npmjs.com/package/homebridge-mqttthing) |
 | [homebridge-music](https://www.npmjs.com/package/homebridge-music) |
 | [homebridge-mylink](https://www.npmjs.com/package/homebridge-mylink) |
