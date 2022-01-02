@@ -34,6 +34,7 @@ These plugins have been verified by the Homebridge team:
 | [@jdes/homebridge-tost-corp-somfy-rts-web](https://www.npmjs.com/package/@jdes/homebridge-tost-corp-somfy-rts-web) |
 | [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web) |
 | [@puchupala/homebridge-nature-remo-multi-toggle-light](https://www.npmjs.com/package/@puchupala/homebridge-nature-remo-multi-toggle-light) |
+| [@rsauget/homebridge-flexom](https://www.npmjs.com/package/@rsauget/homebridge-flexom) |
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser) |
 | [@switchbot/homebridge-switchbot-ble](https://www.npmjs.com/package/@switchbot/homebridge-switchbot-ble) |
 | [homebridge-3em-energy-meter](https://www.npmjs.com/package/homebridge-3em-energy-meter) |
@@ -110,7 +111,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-fibaro-home-center](https://www.npmjs.com/package/homebridge-fibaro-home-center) |
 | [homebridge-flair](https://www.npmjs.com/package/homebridge-flair) |
-| [homebridge-flexom](https://www.npmjs.com/package/homebridge-flexom) |
 | [homebridge-flobymoen](https://www.npmjs.com/package/homebridge-flobymoen) |
 | [homebridge-flume](https://www.npmjs.com/package/homebridge-flume) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
