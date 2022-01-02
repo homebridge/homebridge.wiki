@@ -110,6 +110,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-fibaro-home-center](https://www.npmjs.com/package/homebridge-fibaro-home-center) |
 | [homebridge-flair](https://www.npmjs.com/package/homebridge-flair) |
+| [homebridge-flexom](https://www.npmjs.com/package/homebridge-flexom) |
 | [homebridge-flobymoen](https://www.npmjs.com/package/homebridge-flobymoen) |
 | [homebridge-flume](https://www.npmjs.com/package/homebridge-flume) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
