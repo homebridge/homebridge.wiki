@@ -50,6 +50,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-alexa-player](https://www.npmjs.com/package/homebridge-alexa-player) |
 | [homebridge-amazondash-mac](https://www.npmjs.com/package/homebridge-amazondash-mac) |
 | [homebridge-ambiback](https://www.npmjs.com/package/homebridge-ambiback) |
+| [homebridge-androidtv](https://www.npmjs.com/package/homebridge-androidtv) |
 | [homebridge-anthemreceiver](https://www.npmjs.com/package/homebridge-anthemreceiver) |
 | [homebridge-apc-back-ups-hs500](https://www.npmjs.com/package/homebridge-apc-back-ups-hs500) |
 | [homebridge-apple-tv-remote](https://www.npmjs.com/package/homebridge-apple-tv-remote) |
