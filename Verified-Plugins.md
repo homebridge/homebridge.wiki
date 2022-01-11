@@ -291,6 +291,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tesy-heater-v2](https://www.npmjs.com/package/homebridge-tesy-heater-v2) |
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
 | [homebridge-thermobit](https://www.npmjs.com/package/homebridge-thermobit) |
+| [homebridge-tidbyt](https://www.npmjs.com/package/homebridge-tidbyt) |
 | [homebridge-tp-link-powerline](https://www.npmjs.com/package/homebridge-tp-link-powerline) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-tuya](https://www.npmjs.com/package/homebridge-tuya) |
