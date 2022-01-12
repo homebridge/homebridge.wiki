@@ -302,6 +302,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
 | [homebridge-vesync-v2](https://www.npmjs.com/package/homebridge-vesync-v2) |
+| [homebridge-verisure](https://www.npmjs.com/package/homebridge-verisure) |
 | [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell) |
 | [homebridge-vieramatic](https://www.npmjs.com/package/homebridge-vieramatic) |
 | [homebridge-volvo](https://www.npmjs.com/package/homebridge-volvo) |
