@@ -10,7 +10,7 @@ Ciao is a [RFC 6763](https://tools.ietf.org/html/rfc6763) compliant `dns-sd` and
 
 For non-Linux of users, `Ciao` should provide the best experience, however in some network setups it does not work and `Bonjour HAP` should be used instead.
 
-### Avahi
+### Avahi - Linux Only
 
 As of Homebridge 1.4.0 users running Linux can also choose the Avahi advertiser which uses the existing Avahi / dBus services.
 
