@@ -158,6 +158,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-lifx-plugin](https://www.npmjs.com/package/homebridge-lifx-plugin) |
 | [homebridge-lighthouse](https://www.npmjs.com/package/homebridge-lighthouse) |
 | [homebridge-lightwaverf](https://www.npmjs.com/package/homebridge-lightwaverf) |
+| [homebridge-linak](https://www.npmjs.com/package/homebridge-linak) |
 | [homebridge-litter-robot-connect](https://www.npmjs.com/package/homebridge-litter-robot-connect) |
 | [homebridge-logo-platform](https://www.npmjs.com/package/homebridge-logo-platform) |
 | [homebridge-lutron-caseta-leap](https://www.npmjs.com/package/homebridge-lutron-caseta-leap) |
