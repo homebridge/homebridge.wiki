@@ -1,4 +1,4 @@
-Homebridge v1.3.0 ships with two mDNS Advertisers users can choose from.
+Homebridge ships with three mDNS Advertisers users can choose from.
 
 ### Bonjour HAP
 
