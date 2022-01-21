@@ -8,7 +8,15 @@ Bonjour HAP is the default and legacy advertiser, it is not as efficient in term
 
 Ciao is a [RFC 6763](https://tools.ietf.org/html/rfc6763) compliant `dns-sd` and advertising on multicast dns ([RFC 6762](https://tools.ietf.org/html/rfc6762)) library developed by Homebridge.
 
-For the majority of users, `Ciao` should provide the best experience, however in some network setups it does not work and `Bonjour HAP` should be used instead.
+For non-Linux of users, `Ciao` should provide the best experience, however in some network setups it does not work and `Bonjour HAP` should be used instead.
+
+### Avahi
+
+As of Homebridge 1.4.0 users running Linux can also choose the Avahi advertiser which uses the existing Avahi / dBus services.
+
+For Linux users, `Avahi` should provide the best experience.
+
+Note that your system must have the `avahi` and `dbus` services installed and enabled for this option to work.
 
 ## How To Set mDNS Advertiser
 
@@ -24,7 +32,7 @@ Alternatively, you can manually add this to the `config.json`:
 {
   "bridge": {
     // ...
-    "advertiser": "ciao"  // accepts "ciao" or "bonjour-hap"
+    "advertiser": "ciao"  // accepts "ciao" or "bonjour-hap" or "avahi"
   }
 }
 ```
