@@ -197,6 +197,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-network-presence](https://www.npmjs.com/package/homebridge-network-presence) |
 | [homebridge-node-alarm-dot-com](https://www.npmjs.com/package/homebridge-node-alarm-dot-com) |
 | [homebridge-noip](https://www.npmjs.com/package/homebridge-noip) |
+| [homebridge-notifyevents](https://www.npmjs.com/package/homebridge-notifyevents) |
 | [homebridge-nukiio](https://www.npmjs.com/package/homebridge-nukiio) |
 | [homebridge-nuvo](https://www.npmjs.com/package/homebridge-nuvo) |
 | [homebridge-octoprint-motion](https://www.npmjs.com/package/homebridge-octoprint-motion) |
