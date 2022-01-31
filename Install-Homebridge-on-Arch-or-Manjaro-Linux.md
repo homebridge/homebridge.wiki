@@ -16,7 +16,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 Before you get started, make sure you have the following ready:
 
-* A **x86_64** Arch Linux machine
+* An Arch or Manjaro Linux machine
 * Access to the Terminal. This can be via a desktop Terminal app, or remotely via SSH. You will need the ability to copy and paste commands from this guide into the terminal.
 * This guide is intended for a fresh install of Arch Linux, at the very least you should ensure you do not already have Homebridge or Node.js installed on your system before getting started.
 
@@ -24,19 +24,15 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Install the LTS version of Node.js from the official repository, as well as additional dependencies:
+Install the LTS version of Node.js as well as additional dependencies:
 
 ```shell
-# install Node.js
-sudo curl -Lf# "https://nodejs.org/dist/v16.13.2/node-v16.13.2-linux-x64.tar.gz" | sudo tar xzf - -C /usr --strip-components=1 --no-same-owner
+# Install Node.js and other deps
+sudo pacman -Sy nodejs-lts-gallium npm make gcc net-tools
 
-# install other deps
-sudo pacman -S make gcc python net-tools
-
-# test node is working
+# confirm node is working
 node -v
 ```
-</details>
 
 ## Step 2: Install Homebridge and Homebridge UI
 
