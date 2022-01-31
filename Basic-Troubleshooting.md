@@ -39,6 +39,8 @@ This _appears_ to result from some cache issue in the Home app as resetting home
 3. Rejoin your WiFi network.
 4. Attempt to add the homebridge platforms/accessories as you normally would.
 
+This error can also occur when [mDNS](mDNS Options) needs to be configured, e.g. when Avanti needs to be setup on Linux.
+
 ## Examine logs for errors
 Homebridge logs to two places:
 
