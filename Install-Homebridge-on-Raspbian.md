@@ -30,7 +30,7 @@ Install the LTS version of Node.js from the official repository, as well as addi
 
 ```shell
 # setup repo
-curl -sL https://deb.nodesource.com/setup_16.x | sudo bash -
+curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -
 
 # install Node.js
 sudo apt install -y nodejs gcc g++ make python net-tools
