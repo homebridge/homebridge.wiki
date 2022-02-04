@@ -17,7 +17,7 @@
 ### Linux
 
 [[Debian or Ubuntu Linux|Install Homebridge on Debian or Ubuntu Linux]] |
-[[Red Hat, CentOS or Fedora Linux|Install Homebridge on Red Hat, CentOS or Fedora Linux]] | [[Arch Linux|Install Homebridge on Arch Linux]] <br>
+[[Red Hat, CentOS or Fedora Linux|Install Homebridge on Red Hat, CentOS or Fedora Linux]] | [[Arch / Manjaro Linux|Install Homebridge on Arch Linux]] <br>
 
 
 ---
