@@ -261,6 +261,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-scout](https://www.npmjs.com/package/homebridge-scout) |
 | [homebridge-securitysystem](https://www.npmjs.com/package/homebridge-securitysystem) |
 | [homebridge-sensibo-ac](https://www.npmjs.com/package/homebridge-sensibo-ac) |
+| [homebridge-sensit-tank-monitor](https://www.npmjs.com/package/homebridge-sensit-tank-monitor) |
 | [homebridge-sepsadsecurity](https://www.npmjs.com/package/homebridge-sepsadsecurity) |
 | [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly) |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng) |
