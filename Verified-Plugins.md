@@ -33,6 +33,7 @@ These plugins have been verified by the Homebridge team:
 | [@fjs21/homebridge-blueair](https://www.npmjs.com/package/@fjs21/homebridge-blueair) |
 | [@jdes/homebridge-tost-corp-somfy-rts-web](https://www.npmjs.com/package/@jdes/homebridge-tost-corp-somfy-rts-web) |
 | [@milo526/homebridge-tuya-web](https://www.npmjs.com/package/@milo526/homebridge-tuya-web) |
+| [@poblouin/homebridge-spotify-speaker](https://www.npmjs.com/package/@poblouin/homebridge-spotify-speaker) |
 | [@puchupala/homebridge-nature-remo-multi-toggle-light](https://www.npmjs.com/package/@puchupala/homebridge-nature-remo-multi-toggle-light) |
 | [@rsauget/homebridge-flexom](https://www.npmjs.com/package/@rsauget/homebridge-flexom) |
 | [@string-bean/homebridge-drayton-wiser](https://www.npmjs.com/package/@string-bean/homebridge-drayton-wiser) |
@@ -286,7 +287,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-sonos-starter-track](https://www.npmjs.com/package/homebridge-sonos-starter-track) |
 | [homebridge-sony-audio](https://www.npmjs.com/package/homebridge-sony-audio) |
 | [homebridge-sp108e-platform](https://www.npmjs.com/package/homebridge-sp108e-platform) |
-| [homebridge-spotify-speaker](https://www.npmjs.com/package/homebridge-spotify-speaker) |
 | [homebridge-stagekit](https://www.npmjs.com/package/homebridge-stagekit) |
 | [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus) |
 | [homebridge-star-projector](https://www.npmjs.com/package/homebridge-star-projector) |
