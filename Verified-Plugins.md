@@ -70,6 +70,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-bravia-tvos](https://www.npmjs.com/package/homebridge-bravia-tvos) |
 | [homebridge-brewer](https://www.npmjs.com/package/homebridge-brewer) |
 | [homebridge-broadlink-heater-cooler](https://www.npmjs.com/package/homebridge-broadlink-heater-cooler) |
+| [homebridge-browsercam](https://www.npmjs.com/package/homebridge-browsercam) |
 | [homebridge-button-platform](https://www.npmjs.com/package/homebridge-button-platform) |
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-camera-ui](https://www.npmjs.com/package/homebridge-camera-ui) |
@@ -91,6 +92,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-denon-heos](https://www.npmjs.com/package/homebridge-denon-heos) |
 | [homebridge-denon-tv](https://www.npmjs.com/package/homebridge-denon-tv) |
 | [homebridge-device-alive](https://www.npmjs.com/package/homebridge-device-alive) |
+| [homebridge-deye](https://www.npmjs.com/package/homebridge-deye) |
 | [homebridge-doorbird](https://www.npmjs.com/package/homebridge-doorbird) |
 | [homebridge-dreamscreen-rm](https://www.npmjs.com/package/homebridge-dreamscreen-rm) |
 | [homebridge-dummy](https://www.npmjs.com/package/homebridge-dummy) |
@@ -305,6 +307,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-thermobit](https://www.npmjs.com/package/homebridge-thermobit) |
 | [homebridge-tidbyt](https://www.npmjs.com/package/homebridge-tidbyt) |
 | [homebridge-tp-link-powerline](https://www.npmjs.com/package/homebridge-tp-link-powerline) |
+| [homebridge-tp-link-tapo](https://www.npmjs.com/package/homebridge-tp-link-tapo) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-tuya](https://www.npmjs.com/package/homebridge-tuya) |
 | [homebridge-tuya-platform](https://www.npmjs.com/package/homebridge-tuya-platform) |
