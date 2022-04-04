@@ -13,8 +13,8 @@ Homebridge does not support odd-numbered releases of Node.js, such as 11.x, 13.x
 
 Updating Node.js is not a risk-free exercise, so it is recommended users only do so when required.
 
-* If you are running Node.js **v10.x** now is a good time to update.
-* If you are running Node.js **v12.x** there is no urgent need to update, as we will still be supporting this version until April 2022, however you can still do so if you like.
+* If you are running Node.js **v12.x** now is a good time to update.
+* If you are running Node.js **v14.x** there is no urgent need to update, as we will still be supporting this version until April 2023, however you can still do so if you like.
 
 ## How To Update Node.js
 
