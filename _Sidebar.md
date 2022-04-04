@@ -21,6 +21,7 @@
 * [[Remote Access]]
 * [[Config.json Explained|Homebridge Config JSON Explained]]
 * [[Basic Troubleshooting]]
+* [[iOS App]]
 * [[HomeKit Glossary of Terms]]
 * [[How To Update Node.js]]
 * [[Backup and Restore]]
