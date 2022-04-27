@@ -37,7 +37,7 @@ Check that Homebridge is no longer running before proceeding to the next step.
 Run [this script](https://gist.githubusercontent.com/oznu/312b54364616082c3c1e0b6b02351f0e/raw/remove-node.sh) to remove all copies of Node.js, Homebridge, and plugins and other npm modules installed on your system:
 
 ```
-curl -fL https://git.io/JfFFM | bash
+curl -fL https://gist.githubusercontent.com/oznu/312b54364616082c3c1e0b6b02351f0e/raw/remove-node.sh | bash
 ```
 
 ## Step 3: Follow the Wiki Install Guide
