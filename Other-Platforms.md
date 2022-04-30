@@ -23,7 +23,7 @@ This page provides a list of third party guides showing show to install Homebrid
 
 Homebridge can run on a Synology NAS devices that support Docker (typically those with x86_64 CPUs).
 
-* [Synology Homebridge Package Center Installer](https://github.com/oznu/homebridge-syno-spk#readme) (DSM 6.x only)
+* [[Install Homebridge on Synology DSM 7|Install Homebridge on Synology DSM]]
 * [How to install Homebridge on Synology with Docker](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Synology)
 
 ## QNAP NAS
