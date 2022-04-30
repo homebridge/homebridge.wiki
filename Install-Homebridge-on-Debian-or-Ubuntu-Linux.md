@@ -39,7 +39,7 @@ sudo apt-get update && sudo apt-get install -y curl gpg
 Add the Homebridge Repository GPG key:
 
 ```bash
-curl -sfL https://repo.homebridge.io/KEY.gpg | sudo gpg --dearmor | sudo tee /usr/share/keyrings/homebridge.gpg  > /dev/null
+curl -sSfL https://repo.homebridge.io/KEY.gpg | sudo gpg --dearmor | sudo tee /usr/share/keyrings/homebridge.gpg  > /dev/null
 ```
 
 Add the Homebridge Repository to the system sources:
