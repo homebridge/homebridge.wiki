@@ -10,6 +10,7 @@
 * [[Windows 10|Install Homebridge on Windows 10]]
 * [[Windows 10 (Hyper-V)|Install Homebridge on Windows 10 Using Hyper V]]
 * [[Docker|Install Homebridge on Docker]]
+* [[Synology DSM 7|Install Homebridge on Synology DSM]]
 * [[Other Platforms]]
 
 ### Help & How To
