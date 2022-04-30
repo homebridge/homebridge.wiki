@@ -43,3 +43,12 @@
 ### Docker
 
 [[Install Homebridge on Docker|Install Homebridge on Docker]]  <br> [Synology](https://github.com/oznu/homebridge-syno-spk#how-to-install) | [Unraid](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Unraid) | [QNAP](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-QNAP)
+
+---
+
+<img align="left" src="https://user-images.githubusercontent.com/3979615/78118531-dc46f700-7452-11ea-95e5-977f79d1904f.png" alt="docker" height="75" width="75"/>
+
+### Synology DSM
+
+[[Install Homebridge on Synology DSM 7|Install Homebridge on Synology DSM]]
+
