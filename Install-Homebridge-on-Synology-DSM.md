@@ -1,0 +1,95 @@
+[comment]: <> (PLEASE DO NOT UPDATE THESE INSTRUCTIONS UNLESS YOU HAVE TESTED THE CHANGE THOROUGHLY!)
+
+This guide provides step-by-step instructions to show you how to install Homebridge Synology DSM 7.
+
+- [Prerequisites](#prerequisites)
+- [Installing Homebridge](#installing-homebridge)
+    + [Step 1: Add the Homebridge Synology Package Source](#step-1-add-the-homebridge-synology-package-source)
+    + [Step 2: Install Homebridge Package](#step-2-install-homebridge-package)
+  * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
+- [Multiple Instances](#multiple-instances)
+- [Updating](#updating)
+- [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
+- [Configuration Reference](#configuration-reference)
+
+# Prerequisites
+
+Before you get started, make sure you have the following ready:
+
+* A supported Synology NAS running DSM 7
+
+Supported models:
+
+* **x86_64** - All Intel / AMD 64 bit CPU Models
+* **armv8** -  DS420j, DS220j, RS819, DS418, DS218, DS218play, DS118
+* **armada37xx** (armv8) - DS120j, DS119j
+* **armada38x** (armv7) - DS419slim, DS218j, RS217, RS816, DS416j, DS416slim, DS216, DS216j, DS116
+* **armv7** - DS1817, DS1517, DS416, DS2015xs, DS1515, DS715, DS215+
+
+# Installing Homebridge
+
+This package will deploy Homebridge and the Homebridge UI natively on your Synology NAS. It will create a new shared named `homebridge` to store the Homebridge configuration and user data.
+
+### Step 1: Add the Homebridge Synology Package Source
+
+1. Open Package Center in DSM and select the `Settings` option.
+2. Select the `Package Sources` tab.
+3. Click `Add`
+4. In the `Name` section enter `Homebridge`
+5. In the `Location` section enter `https://synology.homebridge.io`
+6. Click `OK`
+
+### Step 2: Install Homebridge Package
+
+1. Go back to Package Center and search for `Homebridge`
+2. Click on the `Homebridge` package then select `Install`
+3. Click `Agree` when warned about using a package from an unknown publisher.
+4. Click `Done` to confirm installation.
+
+*Please note low power device make take 10-15 minutes to install the package.*
+
+## Complete: Login to the Homebridge UI
+
+The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
+
+Once the install has completed, a new Homebridge menu item will be shown in DSM which will open the Homebridge UI or you can navigate to:
+
+```
+http://<ip address of your synology nas>:8581
+```
+
+The default user is **`admin`** with password **`admin`**.
+
+# Multiple Instances
+
+This installation method does not support multiple instances. Use [[Child Bridges]] instead.
+
+# Updating
+
+You can update Homebridge and the bundled Node.js runtime by installing the latest version of the Homebridge package from Package Center.
+
+You can also update the bundled Node.js runtime independently by running:
+
+```shell
+hb-service update-node 
+```
+
+# How To Uninstall Homebridge
+
+You can uninstall Homebridge from Package Center.
+
+# Configuration Reference
+
+This table contains important information about your setup. You can use the information provided here as a reference when configuring or troubleshooting your environment after setting up Homebridge using the instructions below.
+
+|                               | File Location / Command                     |
+|-------------------------------|---------------------------------------------|
+| **Config File Path**          | `/volume1/homebridge/config.json`           |
+| **Storage Path**              | `/volume1/homebridge`                       |
+| **Plugin Path**               | `/volume1/homebridge/node_modules`          |
+| **Node Path**                 | `/volume1/@appstore/homebridge/app/bin/node`|
+| **Restart Command**           | `sudo hb-service restart`                   |
+| **View Logs Command**         | `sudo hb-service logs`                      |
+| **Install Plugin**            | `sudo hb-service add homebridge-example`    |
+| **Remove Plugin**             | `sudo hb-service remove homebridge-example` |
+| **Enter Homebridge Shell**    | `sudo hb-shell`                             |
