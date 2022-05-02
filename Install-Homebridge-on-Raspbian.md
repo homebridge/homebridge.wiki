@@ -23,8 +23,8 @@ Before you get started, make sure you have the following ready:
 
 Supported architectures:
 
-* armhf (armv6 / armv7)
-* aarch64 (arm64)
+* armhf (armv6 / armv7) - 32 bit
+* aarch64 (arm64) - 64 bit
 
 # Installing Homebridge
 
