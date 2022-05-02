@@ -1,87 +1,61 @@
 [comment]: <> (PLEASE DO NOT UPDATE THESE INSTRUCTIONS UNLESS YOU HAVE TESTED THE CHANGE THOROUGHLY!)
 
-This guide provides step-by-step instructions to show you how to install Homebridge on Debian, Ubuntu or Raspbian as a service so it will automatically start on boot.
+This guide provides step-by-step instructions to show you how to install Homebridge on a Raspberry Pi as a service so it will automatically start on boot.
+
+:bulb: **The [Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image#readme) is also available and built on Raspberry Pi OS Lite**
 
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
-  * [Step 1: Install Node.js](#step-1-install-nodejs)
-  * [Step 2: Install Homebridge and Homebridge UI](#step-2-install-homebridge-and-homebridge-ui)
+  * [Step 1: Add Homebridge Repository](#step-1-add-homebridge-repository)
+  * [Step 2: Install Homebridge](#step-2-install-homebridge)
   * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
-- [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
 - [Multiple Instances](#multiple-instances)
-- [Major Node.js Version Updates](#major-nodejs-version-updates)
+- [Updating](#updating)
+- [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
 - [Configuration Reference](#configuration-reference)
 
 # Prerequisites
 
 Before you get started, make sure you have the following ready:
 
-* A Debian, Ubuntu or Raspbian Linux machine.
+* A Raspberry Pi running Raspberry Pi OS, Ubuntu or other Debian based operating system.
 * Access to the Terminal. This can be via a desktop Terminal app, or remotely via SSH. You will need the ability to copy and paste commands from this guide into the terminal.
-* This guide is intended for a fresh install of Debian, Ubuntu or Raspbian Linux, at the very least you should ensure you do not already have Homebridge or Node.js installed on your system before getting started.
+
+Supported architectures:
+
+* armhf (armv6 / armv7)
+* aarch64 (arm64)
 
 # Installing Homebridge
 
-:bulb: **Homebridge also provides a [Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image#readme) built on Raspbian Lite.**
+## Step 1: Add Homebridge Repository
 
-## Step 1: Install Node.js
+Add the Homebridge Repository GPG key:
 
-Install the LTS version of Node.js from the official repository, as well as additional dependencies:
-
-```shell
-# setup repo
-curl -fsSL https://deb.nodesource.com/setup_16.x | sudo -E bash -
-
-# install Node.js
-sudo apt install -y nodejs gcc g++ make python3 net-tools
-
-# test node is working
-node -v
+```bash
+curl -sSfL https://repo.homebridge.io/KEY.gpg | sudo gpg --dearmor | sudo tee /usr/share/keyrings/homebridge.gpg  > /dev/null
 ```
 
-<details>
-<summary>:warning: Raspberry Pi 1 and Zero (v1) users click here for alternative Node.js installation instructions.</summary>
-<br>
+Add the Homebridge Repository to the system sources:
 
-> The installation of Node.js on arm32v6 devices such as the Raspberry Pi 1 and Raspberry Pi Zero (including W/WH v1) is not supported by the official repository using the steps above. Instead use the following commands to install Node.js.
-
-```shell
-# update repos
-sudo apt update
-
-# install deps
-sudo apt install -y gcc g++ make python git
-
-# install node and npm
-sudo curl -Lf# "https://unofficial-builds.nodejs.org/download/release/v16.15.0/node-v16.15.0-linux-armv6l.tar.gz" | sudo tar xzf - -C /usr/local --strip-components=1 --no-same-owner
-
-# test node is working
-node -v
+```bash
+echo "deb [signed-by=/usr/share/keyrings/homebridge.gpg] https://repo.homebridge.io stable main" | sudo tee /etc/apt/sources.list.d/homebridge.list > /dev/null
 ```
 
-</details>
 
-## Step 2: Install Homebridge and Homebridge UI
+## Step 2: Install Homebridge
 
-Install [Homebridge](https://github.com/homebridge/homebridge) and the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) using the following command:
-
-```
-sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
-```
-
-To setup Homebridge as a service that will start on boot you can use the provided `hb-service` command.
+Update repositories:
 
 ```
-sudo hb-service install --user homebridge
+sudo apt-get update
 ```
 
-<p align="center">
-  <img width="600px" src="https://user-images.githubusercontent.com/3979615/71888439-4291e580-3194-11ea-8687-a3d58f94ba47.gif">
-</p>
+Install Homebridge:
 
-This command will do everything that is required to setup Homebridge and the Homebridge UI as a service on your system, it will create the user if it does not already exist, and create the default Homebridge `config.json` under `/var/lib/homebridge` if it does not already exist.
-
-When setting up Homebridge as a service using this command, the UI will stay online even if Homebridge is crashing due to a bad plugin or configuration error.
+```
+sudo apt-get install homebridge
+```
 
 ## Complete: Login to the Homebridge UI
 
@@ -103,41 +77,77 @@ hostname -I
 
 Review the [Configuration Reference](#configuration-reference) at the bottom of this guide.
 
-# How To Uninstall Homebridge
 
-To remove the Homebridge service run:
-
-```
-sudo hb-service uninstall
-```
-
-To remove Homebridge and Homebridge Config UI X run:
-
-```
-sudo npm uninstall -g homebridge homebridge-config-ui-x
-```
 
 # Multiple Instances
 
-**:bulb: Homebridge now supports [[Child Bridges]] which are an easier to manage alternative to running multiple instances.**
+This installation method does not support multiple instances. Use [[Child Bridges]] instead.
 
-Some users like to run multiple instances of Homebridge.
+# Updating
 
-The `hb-service` command makes this easy to do via the `--service-name` flag.
+You can update Homebridge and the bundled Node.js runtime by installing the latest version of the Homebridge package using `apt`.
 
-[See the `hb-service` documentation for instructions.](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
+Update repositories:
 
-# Major Node.js Version Updates
+```
+sudo apt-get update
+```
 
-It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can update Node.js to the current LTS version of Node.js by running: 
+Install latest version of the Homebridge package:
+
+```
+sudo apt-get install homebridge
+```
+
+You can also update the bundled Node.js runtime independently by running:
 
 ```shell
+# don't use sudo if running from the Homebridge UI Terminal
 sudo hb-service update-node 
+```
+
+# How To Uninstall Homebridge
+
+To uninstall Homebridge run:
+
+```
+sudo apt-get remove homebridge
+```
+
+Optionally, remove the Homebridge repository:
+
+```
+sudo rm -rf /etc/apt/sources.list.d/homebridge.list
+```
+
+Optionally, to uninstall and **remove all plugins and user config run**: 
+
+```bash
+# WARNING: This will delete /var/lib/homebridge, all your plugins, and Homebridge config.
+sudo apt-get purge homebridge
 ```
 
 # Configuration Reference
 
 This table contains important information about your setup. You can use the information provided here as a reference when configuring or troubleshooting your environment after setting up Homebridge using the instructions below.
+
+|                               | File Location / Command                     |
+|-------------------------------|---------------------------------------------|
+| **Config File Path**          | `/var/lib/homebridge/config.json`           |
+| **Storage Path**              | `/var/lib/homebridge`                       |
+| **Plugin Path**               | `/var/lib/homebridge/node_modules`          |
+| **Node Path**                 | `/opt/homebridge/bin/node`                  |
+| **Restart Command**           | `sudo hb-service restart`                   |
+| **Stop Command**              | `sudo hb-service stop`                      |
+| **Start Command**             | `sudo hb-service start`                     |
+| **View Logs Command**         | `sudo hb-service logs`                      |
+| **Install Plugin**            | `sudo hb-service add homebridge-example`    |
+| **Remove Plugin**             | `sudo hb-service remove homebridge-example` |
+| **Enter Homebridge Shell**    | `sudo hb-shell`                             |
+
+<details>
+<summary>Click here for the configuration reference for setups done before May 2022</summary>
+<br>
 
 |                               | File Location / Command                  |
 |-------------------------------|------------------------------------------|
@@ -149,6 +159,8 @@ This table contains important information about your setup. You can use the info
 | **View Logs Command**         | `sudo hb-service logs`                   |
 | **Systemd Service File**      | `/etc/systemd/system/homebridge.service` |
 | **Systemd Env File**          | `/etc/default/homebridge`                |
+
+</details>
 
 <details>
 <summary>Click here for the configuration reference for setups done before January 2020</summary>
