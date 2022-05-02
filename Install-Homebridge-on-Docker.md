@@ -49,7 +49,7 @@ After ensuring Docker Compose is installed create a new file named `docker-compo
 version: '2'
 services:
   homebridge:
-    image: oznu/homebridge:latest
+    image: oznu/homebridge:ubuntu
     container_name: homebridge
     restart: always
     network_mode: host
