@@ -2,7 +2,7 @@
 
 This guide provides step-by-step instructions to show you how to install Homebridge on a Raspberry Pi as a service so it will automatically start on boot.
 
-:bulb: **The [Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image#readme) is also available and built on Raspberry Pi OS Lite**
+:bulb: **The [Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image#readme) is also available.**
 
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
