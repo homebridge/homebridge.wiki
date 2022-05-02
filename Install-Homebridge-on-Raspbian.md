@@ -19,7 +19,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 Before you get started, make sure you have the following ready:
 
 * A Raspberry Pi running Raspberry Pi OS, Ubuntu or other Debian based operating system.
-* Access to the [Terminal](https://www.raspberrypi.com/documentation/computers/using_linux.html#terminal). This can be via a desktop Terminal app, or remotely via SSH. You will need the ability to copy and paste commands from this guide into the terminal.
+* Access to the Terminal. This can be via a desktop [Terminal app](https://www.raspberrypi.com/documentation/computers/using_linux.html#terminal), or remotely via [SSH](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh). You will need the ability to copy and paste commands from this guide into the terminal.
 
 Supported architectures:
 
