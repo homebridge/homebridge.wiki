@@ -93,3 +93,5 @@ This table contains important information about your setup. You can use the info
 | **Install Plugin**            | `sudo hb-service add homebridge-example`    |
 | **Remove Plugin**             | `sudo hb-service remove homebridge-example` |
 | **Enter Homebridge Shell**    | `sudo hb-shell`                             |
+
+The Homebridge Synology Package is maintained by this project: https://github.com/oznu/homebridge-syno-spk
