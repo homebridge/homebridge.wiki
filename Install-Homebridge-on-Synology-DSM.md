@@ -23,7 +23,7 @@ Supported models:
 * **x86_64** - All Intel / AMD 64 bit CPU Models
 * **rtd1296** (armv8) - DS420j, DS220j, RS819, DS418, DS218, DS218play, DS118
 * **armada37xx** (armv8) - DS120j, DS119j
-**armada38x** (armv7) - DS419slim, DS218j, RS217, RS816, DS416j, DS416slim, DS216, DS216j, DS116
+* **armada38x** (armv7) - DS419slim, DS218j, RS217, RS816, DS416j, DS416slim, DS216, DS216j, DS116
 * **alpine** (armv7) - DS1817, DS1517, DS416, DS2015xs, DS1515, DS715, DS215+
 
 # Installing Homebridge
