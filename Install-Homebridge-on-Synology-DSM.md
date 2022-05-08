@@ -6,7 +6,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 - [Installing Homebridge](#installing-homebridge)
     + [Step 1: Add the Homebridge Synology Package Source](#step-1-add-the-homebridge-synology-package-source)
     + [Step 2: Install Homebridge Package](#step-2-install-homebridge-package)
-  * [Recommended Post-Install Steps](#complete-login-to-the-homebridge-ui)
+  * [Recommended Post-Install Steps](#recommended-post-install-steps)
   * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
 - [Multiple Instances](#multiple-instances)
 - [Updating](#updating)
