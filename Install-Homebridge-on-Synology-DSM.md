@@ -6,6 +6,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 - [Installing Homebridge](#installing-homebridge)
     + [Step 1: Add the Homebridge Synology Package Source](#step-1-add-the-homebridge-synology-package-source)
     + [Step 2: Install Homebridge Package](#step-2-install-homebridge-package)
+  * [Recommended Post-Install Steps](#complete-login-to-the-homebridge-ui)
   * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
 - [Multiple Instances](#multiple-instances)
 - [Updating](#updating)
@@ -48,7 +49,7 @@ This package will deploy Homebridge and the Homebridge UI natively on your Synol
 
 *Please note low power device make take 10-15 minutes to install the package.*
 
-## Recommended Post-Install Steps:
+## Recommended Post-Install Steps
 
 * [Enable compiling native modules](https://github.com/oznu/homebridge-syno-spk/wiki/DSM-7:-Enable-Compiling-Of-Native-Modules)
 * [Install ffmpeg with libfdk_aac](https://github.com/oznu/homebridge-syno-spk/wiki/DSM-7:-ffmpeg-with-libfdk_aac)
