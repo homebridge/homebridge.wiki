@@ -67,7 +67,7 @@ http://<ip address of your synology nas>:8581
 
 The default user is **`admin`** with password **`admin`**.
 
-If you have the Synology Firewall enabled, make a rule to allow access to port `8581` and the port Homebridge was assigned to is created.
+If you have the Synology Firewall enabled, make a rule to allow access to port `8581` and the port Homebridge was assigned too.
 
 # Multiple Instances
 
