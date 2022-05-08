@@ -48,6 +48,12 @@ This package will deploy Homebridge and the Homebridge UI natively on your Synol
 
 *Please note low power device make take 10-15 minutes to install the package.*
 
+## Recommended Post-Install Steps:
+
+* [Enable compiling native modules](https://github.com/oznu/homebridge-syno-spk/wiki/DSM-7:-Enable-Compiling-Of-Native-Modules)
+* [Install ffmpeg with libfdk_aac](https://github.com/oznu/homebridge-syno-spk/wiki/DSM-7:-ffmpeg-with-libfdk_aac)
+* [Install git](https://github.com/oznu/homebridge-syno-spk/wiki/DSM-7:-Install-git)
+
 ## Complete: Login to the Homebridge UI
 
 The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
