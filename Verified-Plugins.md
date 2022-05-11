@@ -42,6 +42,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino) |
 | [homebridge-adt-pulse](https://www.npmjs.com/package/homebridge-adt-pulse) |
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
+| [homebridge-air-q](https://www.npmjs.com/package/homebridge-air-q) |
 | [homebridge-airport-express-playing](https://www.npmjs.com/package/homebridge-airport-express-playing) |
 | [homebridge-airconditioner-mitsubishi-au-nz](https://www.npmjs.com/package/homebridge-airconditioner-mitsubishi-au-nz) |
 | [homebridge-airthings](https://www.npmjs.com/package/homebridge-airthings) |
@@ -96,10 +97,12 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-doorbird](https://www.npmjs.com/package/homebridge-doorbird) |
 | [homebridge-dreamscreen-rm](https://www.npmjs.com/package/homebridge-dreamscreen-rm) |
 | [homebridge-dummy](https://www.npmjs.com/package/homebridge-dummy) |
+| [homebridge-dune-hd](https://www.npmjs.com/package/homebridge-dune-hd) |
 | [homebridge-dynamicapi](https://www.npmjs.com/package/homebridge-dynamicapi) |
 | [homebridge-dyson-pure-cool](https://www.npmjs.com/package/homebridge-dyson-pure-cool) |
 | [homebridge-ecoplug](https://www.npmjs.com/package/homebridge-ecoplug) |
 | [homebridge-edomoticz](https://www.npmjs.com/package/homebridge-edomoticz) |
+| [homebridge-egreat-androidtv](https://www.npmjs.com/package/homebridge-egreat-androidtv) |
 | [homebridge-electra-smart](https://www.npmjs.com/package/homebridge-electra-smart) |
 | [homebridge-elkm1](https://www.npmjs.com/package/homebridge-elkm1) |
 | [homebridge-enphase-envoy](https://www.npmjs.com/package/homebridge-enphase-envoy) |
@@ -166,6 +169,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-lightwaverf](https://www.npmjs.com/package/homebridge-lightwaverf) |
 | [homebridge-linak](https://www.npmjs.com/package/homebridge-linak) |
 | [homebridge-litter-robot-connect](https://www.npmjs.com/package/homebridge-litter-robot-connect) |
+| [homebridge-logic-switch](https://www.npmjs.com/package/homebridge-logic-switch) |
 | [homebridge-logo-platform](https://www.npmjs.com/package/homebridge-logo-platform) |
 | [homebridge-lutron-caseta-leap](https://www.npmjs.com/package/homebridge-lutron-caseta-leap) |
 | [homebridge-luxtronik2](https://www.npmjs.com/package/homebridge-luxtronik2) |
@@ -278,6 +282,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-smartcielo](https://www.npmjs.com/package/homebridge-smartcielo) |
 | [homebridge-smartdry](https://www.npmjs.com/package/homebridge-smartdry) |
 | [homebridge-smartglass](https://www.npmjs.com/package/homebridge-smartglass) |
+| [homebridge-smarthomeng](https://www.npmjs.com/package/homebridge-smarthomeng) |
 | [homebridge-smartthings](https://www.npmjs.com/package/homebridge-smartthings) |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion) |
 | [homebridge-solaxcloud-api](https://www.npmjs.com/package/homebridge-solaxcloud-api) |
@@ -314,6 +319,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tuya-platform-talrhvfork](https://www.npmjs.com/package/homebridge-tuya-platform-talrhvfork) |
 | [homebridge-twinkly](https://www.npmjs.com/package/homebridge-twinkly) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
+| [homebridge-unifi-poe-control](https://www.npmjs.com/package/homebridge-unifi-poe-control) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
 | [homebridge-vesync-v2](https://www.npmjs.com/package/homebridge-vesync-v2) |
@@ -337,5 +343,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-xiaomi-roborock-vacuum](https://www.npmjs.com/package/homebridge-xiaomi-roborock-vacuum) |
 | [homebridge-yeelighter](https://www.npmjs.com/package/homebridge-yeelighter) |
 | [homebridge-z2m](https://www.npmjs.com/package/homebridge-z2m) |
+| [homebridge-zidoo-androidtv](https://www.npmjs.com/package/homebridge-zidoo-androidtv) |
 | [homebridge-zigbee-nt](https://www.npmjs.com/package/homebridge-zigbee-nt) |
 | [homebridge-zp](https://www.npmjs.com/package/homebridge-zp) |
