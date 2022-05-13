@@ -67,8 +67,6 @@ The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interfac
 
 Login to the web interface by going to `http://<ip address of your server>:8581`.
 
-The default user is **`admin`** with password **`admin`**.
-
 To find the IP address of your server you can run:
 
 ```
