@@ -160,6 +160,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-konnected](https://www.npmjs.com/package/homebridge-konnected) |
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo) |
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid) |
+| [homebridge-leviton](https://www.npmjs.com/package/homebridge-leviton) |
 | [homebridge-levoit-air-purifier](https://www.npmjs.com/package/homebridge-levoit-air-purifier) |
 | [homebridge-levoit-humidifiers](https://www.npmjs.com/package/homebridge-levoit-humidifiers) |
 | [homebridge-lg-thinq](https://www.npmjs.com/package/homebridge-lg-thinq) |
