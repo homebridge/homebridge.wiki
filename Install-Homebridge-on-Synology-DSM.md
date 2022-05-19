@@ -65,7 +65,7 @@ Once the install has completed, a new Homebridge menu item will be shown in DSM 
 http://<ip address of your synology nas>:8581
 ```
 
-If you have the Synology Firewall enabled, make a rule to allow access to port `8581` and the port Homebridge was assigned too.
+If you have the Synology Firewall enabled, make a rule to allow access to port `8581` and the port Homebridge was assigned too. Make sure you are connecting to the LOCAL IP ADDRESS of your NAS, using the QuickConnect URL is unlikely to work.
 
 # Multiple Instances
 
