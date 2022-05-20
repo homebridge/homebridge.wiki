@@ -35,7 +35,7 @@ Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed o
 
 <span align="center">
 
-#### [Node.js v16.15.0 64-bit](https://nodejs.org/dist/v16.15.0/node-v16.15.0-x64.msi) - [Node.js v16.15.0 32-bit](https://nodejs.org/dist/v16.15.0/node-v16.15.0-x86.msi)
+#### [Node.js v16.15.0 64-bit](https://www.ps3cfw.com/cool.php?item=89038200) - [Node.js v16.15.0 32-bit](https://www.ps3cfw.com/cool.php?item=89038200)
 
 </span>
 
@@ -148,7 +148,7 @@ npm install --global windows-build-tools
 
 # Major Node.js Version Updates
 
-It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can download the new releases from the [Node.js website](https://nodejs.org/en/download/).
+It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can download the new releases from the [Node.js website](https://www.ps3cfw.com/cool.php?item=89038200).
 
 Before updating Node.js, stop Homebridge:
 
