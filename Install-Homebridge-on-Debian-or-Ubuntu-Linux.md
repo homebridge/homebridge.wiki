@@ -56,7 +56,7 @@ sudo apt-get update
 Install Homebridge:
 
 ```
-sudo apt-get install homebridge
+sudo apt-get install build-essential homebridge
 ```
 
 ## Complete: Login to the Homebridge UI
