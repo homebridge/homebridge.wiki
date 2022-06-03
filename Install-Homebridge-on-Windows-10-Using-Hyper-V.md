@@ -81,7 +81,7 @@ Then follow the following steps to create your virtual machine:
 4. On the *Specify Generation* tab, choose **Generation 1**.
 5. On the *Assign Memory* tab, give the virtual machine at least 1024MB of RAM, and UNCHECK the "Use Dynamic Memory" checkbox.
 6. On the *Configure Networking* tab, set the Connection to **External VM Switch** (created in the previous step).
-7. On the *Connect Virtual Hard Disk* tab, set the hard disk size to 8GB or larger.
+7. On the *Connect Virtual Hard Disk* tab, set the hard disk size to 16GB or larger.
 8. On the *Installation Options* tab, select "Install an operating system from a bootable CD/DVD-ROM", then select "Image File" and choose the **homebridge-vm-image.iso** ISO file you downloaded earlier.
 9. On the *Summary* tab, click **Finish**.
 
