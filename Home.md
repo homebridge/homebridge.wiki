@@ -32,9 +32,9 @@
 
 <img align="left" src="https://user-images.githubusercontent.com/3979615/59593218-e0f52580-9134-11e9-8b77-585755af5d99.png" alt="windows" height="75" width="75"/>
 
-### Windows 10
+### Windows 10 / 11
 
-[[Install Homebridge on Windows 10 Using Hyper V]]
+[[Install Homebridge on Windows 10 / 11 Using Hyper V]]
 
 ---
 
