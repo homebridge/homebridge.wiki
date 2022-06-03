@@ -1,6 +1,6 @@
 [comment]: <> (PLEASE DO NOT UPDATE THESE INSTRUCTIONS UNLESS YOU HAVE TESTED THE CHANGE THOROUGHLY!)
 
-This guide provides step-by-step instructions to show you how to install Homebridge on Windows 10 Enterprise, Pro, or Education x64 using a Hyper-V virtual machine running Ubuntu Linux that will automatically start on boot.
+This guide provides step-by-step instructions to show you how to install Homebridge on Windows 10 / 11 Enterprise, Pro, or Education x64 using a Hyper-V virtual machine running Ubuntu Linux that will automatically start on boot.
 
 - [Prerequisites](#prerequisites)
 - [Enable the Hyper-V Role](#enable-the-hyper-v-role)
@@ -16,8 +16,8 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 Before you get started, make sure you have the following ready:
 
-* A computer running an update-to-date version of Windows 10 Enterprise, Pro, or Education 64 bit
-* :warning: Windows 10 Home Edition is **NOT** supported as it cannot run Hyper-V
+* A computer running an update-to-date version of Windows 10 / 11 Enterprise, Pro, or Education 64 bit
+* :warning: Windows 10 / 11 Home Edition is **NOT** supported as it cannot run Hyper-V
 * VT-x / AMD-V capability enabled in your system BIOS.
 * An account with Administrator Privileges.
 * A DHCP-enabled network.
