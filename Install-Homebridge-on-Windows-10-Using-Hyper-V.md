@@ -69,9 +69,9 @@ Download the latest Homebridge VM ISO file here:
 
 ### [homebridge-vm-image.iso (70 MB)](https://github.com/homebridge/homebridge-vm-image/releases/latest/download/homebridge-vm-image.iso)
 
-</span>
+**:warning: Save the ISO to a safe location, this will need to stay attached to your virtual machine. :warning:**
 
-Save the ISO to a safe location, this will need to stay attached to your virtual machine.
+</span>
 
 Then follow the following steps to create your virtual machine:
 
