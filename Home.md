@@ -34,7 +34,7 @@
 
 ### Windows 10 / 11
 
-[[Install Homebridge on Windows 10 / 11 Using Hyper V]]
+[[Install Homebridge on Windows 10 / 11 Using Hyper V|Install Homebridge on Windows 10 Using Hyper V]]
 
 ---
 
