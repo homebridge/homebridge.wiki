@@ -67,7 +67,7 @@ Download the latest Homebridge VM ISO file here:
 
 <span align="center">
 
-### [homebridge-vm-image.iso (70 MB)](https://github.com/oznu/homebridge-vm-image/releases/latest/download/homebridge-vm-image.iso)
+### [homebridge-vm-image.iso (70 MB)](https://github.com/homebridge/homebridge-vm-image/releases/latest/download/homebridge-vm-image.iso)
 
 </span>
 
