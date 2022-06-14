@@ -160,6 +160,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-konnected](https://www.npmjs.com/package/homebridge-konnected) |
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo) |
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid) |
+| [homebridge-leviton](https://www.npmjs.com/package/homebridge-leviton) |
 | [homebridge-levoit-air-purifier](https://www.npmjs.com/package/homebridge-levoit-air-purifier) |
 | [homebridge-levoit-humidifiers](https://www.npmjs.com/package/homebridge-levoit-humidifiers) |
 | [homebridge-lg-thinq](https://www.npmjs.com/package/homebridge-lg-thinq) |
@@ -317,6 +318,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tp-link-tapo](https://www.npmjs.com/package/homebridge-tp-link-tapo) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-tuya](https://www.npmjs.com/package/homebridge-tuya) |
+| [homebridge-tuya-ir](https://www.npmjs.com/package/homebridge-tuya-ir) |
 | [homebridge-tuya-platform](https://www.npmjs.com/package/homebridge-tuya-platform) |
 | [homebridge-tuya-platform-talrhvfork](https://www.npmjs.com/package/homebridge-tuya-platform-talrhvfork) |
 | [homebridge-twinkly](https://www.npmjs.com/package/homebridge-twinkly) |
@@ -344,6 +346,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-xiaomi-mi-air-purifier](https://www.npmjs.com/package/homebridge-xiaomi-mi-air-purifier) |
 | [homebridge-xiaomi-roborock-vacuum](https://www.npmjs.com/package/homebridge-xiaomi-roborock-vacuum) |
 | [homebridge-yeelighter](https://www.npmjs.com/package/homebridge-yeelighter) |
+| [homebridge-yet-another-ping](https://www.npmjs.com/package/homebridge-yet-another-ping) |
 | [homebridge-z2m](https://www.npmjs.com/package/homebridge-z2m) |
 | [homebridge-zidoo-androidtv](https://www.npmjs.com/package/homebridge-zidoo-androidtv) |
 | [homebridge-zigbee-nt](https://www.npmjs.com/package/homebridge-zigbee-nt) |

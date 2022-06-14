@@ -29,7 +29,7 @@ Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed o
 
 <span align="center">
 
-#### [Download Node.js v16.15.1 x64 macOS Installer](https://nodejs.org/dist/v16.15.1/node-v16.15.1.pkg)
+#### [Download Node.js v16.15.1 macOS Installer](https://nodejs.org/dist/v16.15.1/node-v16.15.1.pkg)
 
 </span>
 

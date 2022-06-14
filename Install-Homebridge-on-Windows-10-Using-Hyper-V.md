@@ -1,6 +1,6 @@
 [comment]: <> (PLEASE DO NOT UPDATE THESE INSTRUCTIONS UNLESS YOU HAVE TESTED THE CHANGE THOROUGHLY!)
 
-This guide provides step-by-step instructions to show you how to install Homebridge on Windows 10 Enterprise, Pro, or Education x64 using a Hyper-V virtual machine running Ubuntu Linux that will automatically start on boot.
+This guide provides step-by-step instructions to show you how to install Homebridge on Windows 10 / 11 Enterprise, Pro, or Education x64 using a Hyper-V virtual machine running Ubuntu Linux that will automatically start on boot.
 
 - [Prerequisites](#prerequisites)
 - [Enable the Hyper-V Role](#enable-the-hyper-v-role)
@@ -16,7 +16,8 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 Before you get started, make sure you have the following ready:
 
-* A computer running an update-to-date version of Windows 10 Enterprise, Pro, or Education 64 bit (Windows 10 Home edition is **NOT** supported as it cannot run Hyper-V).
+* A computer running an update-to-date version of Windows 10 / 11 Enterprise, Pro, or Education 64 bit
+* :warning: Windows 10 / 11 Home Edition is **NOT** supported as it cannot run Hyper-V
 * VT-x / AMD-V capability enabled in your system BIOS.
 * An account with Administrator Privileges.
 * A DHCP-enabled network.
@@ -66,11 +67,11 @@ Download the latest Homebridge VM ISO file here:
 
 <span align="center">
 
-### [homebridge-vm-image.iso (70 MB)](https://github.com/oznu/homebridge-vm-image/releases/latest/download/homebridge-vm-image.iso)
+### [homebridge-vm-image.iso (70 MB)](https://github.com/homebridge/homebridge-vm-image/releases/latest/download/homebridge-vm-image.iso)
+
+**:warning: Save the ISO to a safe location, this will need to stay attached to your virtual machine. :warning:**
 
 </span>
-
-Save the ISO to a safe location, this will need to stay attached to your virtual machine.
 
 Then follow the following steps to create your virtual machine:
 
@@ -80,7 +81,7 @@ Then follow the following steps to create your virtual machine:
 4. On the *Specify Generation* tab, choose **Generation 1**.
 5. On the *Assign Memory* tab, give the virtual machine at least 1024MB of RAM, and UNCHECK the "Use Dynamic Memory" checkbox.
 6. On the *Configure Networking* tab, set the Connection to **External VM Switch** (created in the previous step).
-7. On the *Connect Virtual Hard Disk* tab, set the hard disk size to 8GB or larger.
+7. On the *Connect Virtual Hard Disk* tab, set the hard disk size to 16GB or larger.
 8. On the *Installation Options* tab, select "Install an operating system from a bootable CD/DVD-ROM", then select "Image File" and choose the **homebridge-vm-image.iso** ISO file you downloaded earlier.
 9. On the *Summary* tab, click **Finish**.
 
