@@ -124,6 +124,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-flobymoen](https://www.npmjs.com/package/homebridge-flobymoen) |
 | [homebridge-flume](https://www.npmjs.com/package/homebridge-flume) |
 | [homebridge-fordpass](https://www.npmjs.com/package/homebridge-fordpass) |
+| [homebridge-freeathome-local-api](https://www.npmjs.com/package/homebridge-freeathome-local-api) |
 | [homebridge-freebox-player-delta](https://www.npmjs.com/package/homebridge-freebox-player-delta) |
 | [homebridge-fritz-platform](https://www.npmjs.com/package/homebridge-fritz-platform) |
 | [homebridge-ftp-motion](https://www.npmjs.com/package/homebridge-ftp-motion) |
@@ -344,6 +345,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-wol](https://www.npmjs.com/package/homebridge-wol) |
 | [homebridge-ws](https://www.npmjs.com/package/homebridge-ws) |
 | [homebridge-wyze-robovac](https://www.npmjs.com/package/homebridge-wyze-robovac) |
+| [homebridge-wyze-smart-home](https://www.npmjs.com/package/homebridge-wyze-smart-home) |
 | [homebridge-xbox-tv](https://www.npmjs.com/package/homebridge-xbox-tv) |
 | [homebridge-xfinityhome](https://www.npmjs.com/package/homebridge-xfinityhome) |
 | [homebridge-xiaomi-aqara-ac-cooler](https://www.npmjs.com/package/homebridge-xiaomi-aqara-ac-cooler) |
