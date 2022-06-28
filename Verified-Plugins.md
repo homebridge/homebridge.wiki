@@ -58,6 +58,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-apple-tv-remote](https://www.npmjs.com/package/homebridge-apple-tv-remote) |
 | [homebridge-aqicn](https://www.npmjs.com/package/homebridge-aqicn) |
 | [homebridge-automower](https://www.npmjs.com/package/homebridge-automower) |
+| [homebridge-automower-platform](https://www.npmjs.com/package/homebridge-automower-platform) |
 | [homebridge-awair2](https://www.npmjs.com/package/homebridge-awair2) |
 | [homebridge-away-mode](https://www.npmjs.com/package/homebridge-away-mode) |
 | [homebridge-balboa-spa](https://www.npmjs.com/package/homebridge-balboa-spa) |
