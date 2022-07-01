@@ -21,6 +21,8 @@ This will generate and download a `.tar.gz` file containing the entire contents 
 
 You can restore a previously generated backup archive using the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x).
 
+**:warning: If you are using this tool to migrate from one host to another, shutdown or stop the old host before restoring!**
+
 1. Ensure you have setup Homebridge using one the methods described in the [Homebridge wiki](https://github.com/homebridge/homebridge/wiki).
 2. Login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner select *Backup / Restore*.
 3. Click *Browse* and select the backup archive you previously generated.
