@@ -21,7 +21,8 @@ Before you get started, make sure you have the following ready:
 
 Supported models:
 
-* **x86_64** - All Intel / AMD 64 bit CPU Models
+* **x86_64** - All 64 bit Intel / AMD CPU Models
+* **evansport** (i686) - DS214play, DS414play, DS415play
 * **rtd1296** (armv8) - DS420j, DS220j, RS819, DS418, DS218, DS218play, DS118
 * **armada37xx** (armv8) - DS120j, DS119j
 * **armada38x** (armv7) - DS419slim, DS218j, RS217, RS816, DS416j, DS416slim, DS216, DS216j, DS116
