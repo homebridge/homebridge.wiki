@@ -48,7 +48,7 @@ npm -v
 Install [Homebridge](https://github.com/homebridge/homebridge) and the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) using the following command:
 
 ```
-sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
+sudo npm install --location=global --unsafe-perm homebridge homebridge-config-ui-x
 ```
 
 To setup Homebridge as a service that will start on boot you can use the provided `hb-service` command.
@@ -86,7 +86,7 @@ sudo hb-service uninstall
 To remove Homebridge and Homebridge Config UI X run:
 
 ```
-sudo npm uninstall -g homebridge homebridge-config-ui-x
+sudo npm uninstall --location=global homebridge homebridge-config-ui-x
 ```
 
 # Multiple Instances
