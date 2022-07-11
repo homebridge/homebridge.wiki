@@ -22,6 +22,7 @@ Before you get started, make sure you have the following ready:
 * [Homebridge with Docker on Synology DSM](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Synology)
 * [Homebridge with Docker on QNAP Container Station](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-QNAP)
 * [Homebridge with Docker on Unraid](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Unraid)
+* [Homebridge with Docker on TrueNAS Scale](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale)
 
 ### Portainer Users:
 
