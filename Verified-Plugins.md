@@ -47,6 +47,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-airport-express-playing](https://www.npmjs.com/package/homebridge-airport-express-playing) |
 | [homebridge-airthings](https://www.npmjs.com/package/homebridge-airthings) |
 | [homebridge-airzone-cloud](https://www.npmjs.com/package/homebridge-airzone-cloud) |
+| [homebridge-aladdinconnect](https://www.npmjs.com/package/homebridge-aladdinconnect) |
 | [homebridge-aladdin-connect-garage-door](https://www.npmjs.com/package/homebridge-aladdin-connect-garage-door) |
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
 | [homebridge-alexa-player](https://www.npmjs.com/package/homebridge-alexa-player) |
@@ -317,6 +318,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tapo-camera](https://www.npmjs.com/package/homebridge-tapo-camera) |
 | [homebridge-tasmota-control](https://www.npmjs.com/package/homebridge-tasmota-control) |
 | [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control) |
+| [homebridge-temperature-sensor-dht](https://www.npmjs.com/package/homebridge-temperature-sensor-dht) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
 | [homebridge-tesy-heater-v2](https://www.npmjs.com/package/homebridge-tesy-heater-v2) |
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
