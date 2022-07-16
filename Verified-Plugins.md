@@ -74,6 +74,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-broadlink-heater-cooler](https://www.npmjs.com/package/homebridge-broadlink-heater-cooler) |
 | [homebridge-browsercam](https://www.npmjs.com/package/homebridge-browsercam) |
 | [homebridge-button-platform](https://www.npmjs.com/package/homebridge-button-platform) |
+| [homebridge-calendar-scheduler](https://www.npmjs.com/package/homebridge-calendar-scheduler) |
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-camera-ui](https://www.npmjs.com/package/homebridge-camera-ui) |
 | [homebridge-carrier-infinity](https://www.npmjs.com/package/homebridge-carrier-infinity) |
