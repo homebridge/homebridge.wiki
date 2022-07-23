@@ -65,7 +65,7 @@ sudo apt-get install homebridge
 
 The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
-Login to the web interface by going to `http://<ip address of your server>:8581`.
+Login to the web interface by going to `http://<ip address of your server>:8581` or by going to `http://homebridge.local/`.
 
 To find the IP address of your server you can run:
 
