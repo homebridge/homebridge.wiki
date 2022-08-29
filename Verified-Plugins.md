@@ -40,6 +40,7 @@ These plugins have been verified by the Homebridge team:
 | [@switchbot/homebridge-switchbot](https://www.npmjs.com/package/@switchbot/homebridge-switchbot) |
 | [homebridge-3em-energy-meter](https://www.npmjs.com/package/homebridge-3em-energy-meter) |
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino) |
+| [homebridge-actron-que](https://www.npmjs.com/package/homebridge-actron-que) |
 | [homebridge-adt-pulse](https://www.npmjs.com/package/homebridge-adt-pulse) |
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
 | [homebridge-air-q](https://www.npmjs.com/package/homebridge-air-q) |
@@ -67,6 +68,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-blinds-cmd](https://www.npmjs.com/package/homebridge-blinds-cmd) |
 | [homebridge-blink-for-home](https://www.npmjs.com/package/homebridge-blink-for-home) |
 | [homebridge-bold](https://www.npmjs.com/package/homebridge-bold) |
+| [homebridge-boschcontrolpanel_bgseries](https://www.npmjs.com/package/homebridge-boschcontrolpanel_bgseries) |
 | [homebridge-bond](https://www.npmjs.com/package/homebridge-bond) |
 | [homebridge-bravia](https://www.npmjs.com/package/homebridge-bravia) |
 | [homebridge-bravia-tvos](https://www.npmjs.com/package/homebridge-bravia-tvos) |
@@ -74,6 +76,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-broadlink-heater-cooler](https://www.npmjs.com/package/homebridge-broadlink-heater-cooler) |
 | [homebridge-browsercam](https://www.npmjs.com/package/homebridge-browsercam) |
 | [homebridge-button-platform](https://www.npmjs.com/package/homebridge-button-platform) |
+| [homebridge-caddx-interlogix](https://www.npmjs.com/package/homebridge-caddx-interlogix) |
 | [homebridge-calendar-scheduler](https://www.npmjs.com/package/homebridge-calendar-scheduler) |
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-camera-ui](https://www.npmjs.com/package/homebridge-camera-ui) |
@@ -259,6 +262,8 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-presence-switch-slack](https://www.npmjs.com/package/homebridge-presence-switch-slack) |
 | [homebridge-printer](https://www.npmjs.com/package/homebridge-printer) |
 | [homebridge-programmable-http-switch](https://www.npmjs.com/package/homebridge-programmable-http-switch) |
+| [homebridge-prosegur](https://www.npmjs.com/package/homebridge-prosegur) |
+| [homebridge-prusa-link](https://www.npmjs.com/package/homebridge-prusa-link) |
 | [homebridge-rachio-irrigation](https://www.npmjs.com/package/homebridge-rachio-irrigation) |
 | [homebridge-rainbird](https://www.npmjs.com/package/homebridge-rainbird) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
@@ -325,6 +330,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
 | [homebridge-thermobit](https://www.npmjs.com/package/homebridge-thermobit) |
 | [homebridge-tidbyt](https://www.npmjs.com/package/homebridge-tidbyt) |
+| [homebridge-tivo-control](https://www.npmjs.com/package/homebridge-tivo-control) |
 | [homebridge-tp-link-powerline](https://www.npmjs.com/package/homebridge-tp-link-powerline) |
 | [homebridge-tp-link-tapo](https://www.npmjs.com/package/homebridge-tp-link-tapo) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
@@ -333,6 +339,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tuya-platform](https://www.npmjs.com/package/homebridge-tuya-platform) |
 | [homebridge-tuya-platform-talrhvfork](https://www.npmjs.com/package/homebridge-tuya-platform-talrhvfork) |
 | [homebridge-twinkly](https://www.npmjs.com/package/homebridge-twinkly) |
+| [homebridge-uconnect](https://www.npmjs.com/package/homebridge-uconnect) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
 | [homebridge-unifi-poe-control](https://www.npmjs.com/package/homebridge-unifi-poe-control) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
@@ -343,6 +350,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-vieramatic](https://www.npmjs.com/package/homebridge-vieramatic) |
 | [homebridge-volvo](https://www.npmjs.com/package/homebridge-volvo) |
 | [homebridge-washingmachine-pow](https://www.npmjs.com/package/homebridge-washingmachine-pow) |
+| [homebridge-wattbox](https://www.npmjs.com/package/homebridge-wattbox) |
 | [homebridge-weather-plus](https://www.npmjs.com/package/homebridge-weather-plus) |
 | [homebridge-webos-tv](https://www.npmjs.com/package/homebridge-webos-tv) |
 | [homebridge-website-change-check](https://www.npmjs.com/package/homebridge-website-change-check) |
