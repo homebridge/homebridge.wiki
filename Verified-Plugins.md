@@ -92,6 +92,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
 | [homebridge-daikin-oneplus](https://www.npmjs.com/package/homebridge-daikin-oneplus) |
+| [homebridge-daikin-smart-ac](https://www.npmjs.com/package/homebridge-daikin-smart-ac) |
 | [homebridge-daikin-tempsensor-nocloud](https://www.npmjs.com/package/homebridge-daikin-tempsensor-nocloud) |
 | [homebridge-deconz](https://www.npmjs.com/package/homebridge-deconz) |
 | [homebridge-deebot](https://www.npmjs.com/package/homebridge-deebot) |
@@ -162,6 +163,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
 | [homebridge-hyundai-bluelink](https://www.npmjs.com/package/homebridge-hyundai-bluelink) |
 | [homebridge-i6-bigassfans](https://www.npmjs.com/package/homebridge-i6-bigassfans) |
+| [homebridge-infinitude-v2](https://www.npmjs.com/package/homebridge-infinitude-v2) |
 | [homebridge-intercom-automation-hat](https://www.npmjs.com/package/homebridge-intercom-automation-hat) |
 | [homebridge-irobot](https://www.npmjs.com/package/homebridge-irobot) |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
@@ -334,6 +336,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tp-link-powerline](https://www.npmjs.com/package/homebridge-tp-link-powerline) |
 | [homebridge-tp-link-tapo](https://www.npmjs.com/package/homebridge-tp-link-tapo) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
+| [homebridge-ttlock](https://www.npmjs.com/package/homebridge-ttlock) |
 | [homebridge-tuya](https://www.npmjs.com/package/homebridge-tuya) |
 | [homebridge-tuya-ir](https://www.npmjs.com/package/homebridge-tuya-ir) |
 | [homebridge-tuya-platform](https://www.npmjs.com/package/homebridge-tuya-platform) |
