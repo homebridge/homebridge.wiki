@@ -118,7 +118,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-elkm1](https://www.npmjs.com/package/homebridge-elkm1) |
 | [homebridge-enphase-envoy](https://www.npmjs.com/package/homebridge-enphase-envoy) |
 | [homebridge-enviroplus](https://www.npmjs.com/package/homebridge-enviroplus) |
-| [homebridge-enviroplus](https://www.npmjs.com/package/homebridge-enviroplus) |
 | [homebridge-envisalink](https://www.npmjs.com/package/homebridge-envisalink) |
 | [homebridge-envisalink-ademco](https://www.npmjs.com/package/homebridge-envisalink-ademco) |
 | [homebridge-eosstb](https://www.npmjs.com/package/homebridge-eosstb) |
