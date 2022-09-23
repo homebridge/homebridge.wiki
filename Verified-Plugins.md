@@ -266,6 +266,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-programmable-http-switch](https://www.npmjs.com/package/homebridge-programmable-http-switch) |
 | [homebridge-prosegur](https://www.npmjs.com/package/homebridge-prosegur) |
 | [homebridge-prusa-link](https://www.npmjs.com/package/homebridge-prusa-link) |
+| [homebridge-purpleair-sensor](https://www.npmjs.com/package/homebridge-purpleair-sensor) |
 | [homebridge-rachio-irrigation](https://www.npmjs.com/package/homebridge-rachio-irrigation) |
 | [homebridge-rainbird](https://www.npmjs.com/package/homebridge-rainbird) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
