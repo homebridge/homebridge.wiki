@@ -270,6 +270,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-rachio-irrigation](https://www.npmjs.com/package/homebridge-rachio-irrigation) |
 | [homebridge-rainbird](https://www.npmjs.com/package/homebridge-rainbird) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
+| [homebridge-resideo](https://www.npmjs.com/package/homebridge-resideo) |
 | [homebridge-rgb-ledstrip](https://www.npmjs.com/package/homebridge-rgb-ledstrip) |
 | [homebridge-ring](https://www.npmjs.com/package/homebridge-ring) |
 | [homebridge-rinnai-controlr](https://www.npmjs.com/package/homebridge-rinnai-controlr) |
