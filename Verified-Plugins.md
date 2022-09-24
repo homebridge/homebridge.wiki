@@ -155,7 +155,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect) |
 | [homebridge-homeqtt-alarm](https://www.npmjs.com/package/homebridge-homeqtt-alarm) |
 | [homebridge-homeworks](https://www.npmjs.com/package/homebridge-homeworks) |
-| [homebridge-honeywell-home](https://www.npmjs.com/package/homebridge-honeywell-home) |
 | [homebridge-http-curtain](https://www.npmjs.com/package/homebridge-http-curtain) |
 | [homebridge-http-garage-doors](https://www.npmjs.com/package/homebridge-http-garage-doors) |
 | [homebridge-http-iot](https://www.npmjs.com/package/homebridge-http-iot) |
