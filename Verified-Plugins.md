@@ -348,6 +348,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-unifi-poe-control](https://www.npmjs.com/package/homebridge-unifi-poe-control) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
+| [homebridge-ups](https://www.npmjs.com/package/homebridge-ups) |
 | [homebridge-verisure](https://www.npmjs.com/package/homebridge-verisure) |
 | [homebridge-vesync-v2](https://www.npmjs.com/package/homebridge-vesync-v2) |
 | [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell) |
