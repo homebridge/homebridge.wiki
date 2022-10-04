@@ -60,6 +60,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-anthemreceiver](https://www.npmjs.com/package/homebridge-anthemreceiver) |
 | [homebridge-apc-back-ups-hs500](https://www.npmjs.com/package/homebridge-apc-back-ups-hs500) |
 | [homebridge-aqicn](https://www.npmjs.com/package/homebridge-aqicn) |
+| [homebridge-august](https://www.npmjs.com/package/homebridge-august) |
 | [homebridge-automower](https://www.npmjs.com/package/homebridge-automower) |
 | [homebridge-automower-platform](https://www.npmjs.com/package/homebridge-automower-platform) |
 | [homebridge-awair2](https://www.npmjs.com/package/homebridge-awair2) |
