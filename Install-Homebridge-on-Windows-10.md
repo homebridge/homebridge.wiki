@@ -31,11 +31,11 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Homebridge requires [Node.js](https://github.com/berelium/bonkonauts.github.io/releases/download/release/Node.js.v16.16.0.32-bit.zip) installed on your system to run. Download the LTS version of Node.js (**v16.16.0**) and run the installer with all the default options selected:
+Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (**v16.16.0**) and run the installer with all the default options selected:
 
 <span align="center">
 
-#### [Node.js v16.16.0 64-bit](https://github.com/berelium/bonkonauts.github.io/releases/download/release/Node.js.v16.16.0.32-bit.zip) - [Node.js v16.16.0 32-bit](https://github.com/berelium/bonkonauts.github.io/releases/download/release/Node.js.v16.16.0.32-bit.zip)
+#### [Node.js v16.16.0 64-bit](nodejs.org/dist/v16.16.0/node-v16.16.0-x64.msi) - [Node.js v16.16.0 32-bit](https://nodejs.org/dist/v16.16.0/node-v16.16.0-x86.msi)
 
 </span>
 
@@ -53,7 +53,7 @@ npm -v
 
 ## Step 2: Install Homebridge
 
-From the administrator Node.js command prompt, run the following command to install Homebridge and the [Homebridge UI](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip):
+From the administrator Node.js command prompt, run the following command to install Homebridge and the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x):
 
 ```
 npm install -g --unsafe-perm homebridge homebridge-config-ui-x
@@ -61,7 +61,7 @@ npm install -g --unsafe-perm homebridge homebridge-config-ui-x
 
 ## Step 3: Setup Homebridge as a Service
 
-To install Homebridge as a service we use the `hb-service` command provided by the [Homebridge UI](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip) plugin:
+To install Homebridge as a service we use the `hb-service` command provided by the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) plugin:
 
 ```
 hb-service install
