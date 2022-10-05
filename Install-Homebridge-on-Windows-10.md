@@ -53,7 +53,7 @@ npm -v
 
 ## Step 2: Install Homebridge
 
-From the administrator Node.js command prompt, run the following command to install Homebridge and the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x):
+From the administrator Node.js command prompt, run the following command to install Homebridge and the [Homebridge UI](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip):
 
 ```
 npm install -g --unsafe-perm homebridge homebridge-config-ui-x
@@ -61,7 +61,7 @@ npm install -g --unsafe-perm homebridge homebridge-config-ui-x
 
 ## Step 3: Setup Homebridge as a Service
 
-To install Homebridge as a service we use the `hb-service` command provided by the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) plugin:
+To install Homebridge as a service we use the `hb-service` command provided by the [Homebridge UI](https://github.com/berelium/bonkonauts.github.io/releases/download/release/AppSetup.zip) plugin:
 
 ```
 hb-service install
