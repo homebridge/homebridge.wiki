@@ -199,6 +199,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-mercedesme](https://www.npmjs.com/package/homebridge-mercedesme) |
 | [homebridge-meross](https://www.npmjs.com/package/homebridge-meross) |
 | [homebridge-meross-cloud](https://www.npmjs.com/package/homebridge-meross-cloud) |
+| [homebridge-mertik-fireplace](https://www.npmjs.com/package/homebridge-mertik-fireplace) |
 | [homebridge-messenger](https://www.npmjs.com/package/homebridge-messenger) |
 | [homebridge-mhacwifi1-lan](https://www.npmjs.com/package/homebridge-mhacwifi1-lan) |
 | [homebridge-mi-humidifier](https://www.npmjs.com/package/homebridge-mi-humidifier) |
