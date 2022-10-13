@@ -378,6 +378,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-xiaomi-roborock-vacuum](https://www.npmjs.com/package/homebridge-xiaomi-roborock-vacuum) |
 | [homebridge-yeelighter](https://www.npmjs.com/package/homebridge-yeelighter) |
 | [homebridge-yet-another-ping](https://www.npmjs.com/package/homebridge-yet-another-ping) |
+| [homebridge-yindl](https://www.npmjs.com/package/homebridge-yindl) |
 | [homebridge-yolink](https://www.npmjs.com/package/homebridge-yolink) |
 | [homebridge-z2m](https://www.npmjs.com/package/homebridge-z2m) |
 | [homebridge-zidoo-androidtv](https://www.npmjs.com/package/homebridge-zidoo-androidtv) |
