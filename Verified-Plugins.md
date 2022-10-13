@@ -279,6 +279,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-rinnai-controlr](https://www.npmjs.com/package/homebridge-rinnai-controlr) |
 | [homebridge-rinnai-touch-platform](https://www.npmjs.com/package/homebridge-rinnai-touch-platform) |
 | [homebridge-robonect](https://www.npmjs.com/package/homebridge-robonect) |
+| [homebridge-rointe-unofficial](https://www.npmjs.com/package/homebridge-rointe-unofficial) |
 | [homebridge-roomba2](https://www.npmjs.com/package/homebridge-roomba2) |
 | [homebridge-roomme](https://www.npmjs.com/package/homebridge-roomme) |
 | [homebridge-rpi](https://www.npmjs.com/package/homebridge-rpi) |
