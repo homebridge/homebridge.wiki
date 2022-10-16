@@ -86,6 +86,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-camera-ffmpeg](https://www.npmjs.com/package/homebridge-camera-ffmpeg) |
 | [homebridge-camera-ui](https://www.npmjs.com/package/homebridge-camera-ui) |
 | [homebridge-carrier-infinity](https://www.npmjs.com/package/homebridge-carrier-infinity) |
+| [homebridge-cleanmate](https://www.npmjs.com/package/homebridge-cleanmate) |
 | [homebridge-cmd4-advantageair](https://www.npmjs.com/package/homebridge-cmd4-advantageair) |
 | [homebridge-comelit-platform](https://www.npmjs.com/package/homebridge-comelit-platform) |
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
