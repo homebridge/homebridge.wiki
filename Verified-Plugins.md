@@ -257,6 +257,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-philips-android-tv](https://www.npmjs.com/package/homebridge-philips-android-tv) |
 | [homebridge-philipsair-platform](https://www.npmjs.com/package/homebridge-philipsair-platform) |
 | [homebridge-pico](https://www.npmjs.com/package/homebridge-pico) |
+| [homebridge-pico-w-bridge](https://www.npmjs.com/package/homebridge-pico-w-bridge) |
 | [homebridge-pihole](https://www.npmjs.com/package/homebridge-pihole) |
 | [homebridge-platform-maxcube](https://www.npmjs.com/package/homebridge-platform-maxcube) |
 | [homebridge-platform-orbit](https://www.npmjs.com/package/homebridge-platform-orbit) |
@@ -357,8 +358,10 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
 | [homebridge-ups](https://www.npmjs.com/package/homebridge-ups) |
+| [homebridge-velux-active](https://www.npmjs.com/package/homebridge-velux-active) |
 | [homebridge-verisure](https://www.npmjs.com/package/homebridge-verisure) |
 | [homebridge-vesync-v2](https://www.npmjs.com/package/homebridge-vesync-v2) |
+| [homebridge-velux-active](https://www.npmjs.com/package/homebridge-velux-active) |
 | [homebridge-videodoorbell](https://www.npmjs.com/package/homebridge-videodoorbell) |
 | [homebridge-vieramatic](https://www.npmjs.com/package/homebridge-vieramatic) |
 | [homebridge-volvo](https://www.npmjs.com/package/homebridge-volvo) |
