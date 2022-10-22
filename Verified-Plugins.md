@@ -29,6 +29,7 @@ These plugins have been verified by the Homebridge team:
 
 | Plugin  |                                                                 
 |---------|
+| [@0x5e/homebridge-tuya-platform](https://www.npmjs.com/package/@0x5e/homebridge-tuya-platform) |
 | [@balansse/homebridge-vivint](https://www.npmjs.com/package/@balansse/homebridge-vivint) |
 | [@busse/homebridge-pluggit](https://www.npmjs.com/package/@busse/homebridge-pluggit) |
 | [@fjs21/homebridge-blueair](https://www.npmjs.com/package/@fjs21/homebridge-blueair) |
