@@ -68,6 +68,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-away-mode](https://www.npmjs.com/package/homebridge-away-mode) |
 | [homebridge-balboa-spa](https://www.npmjs.com/package/homebridge-balboa-spa) |
 | [homebridge-batterytender](https://www.npmjs.com/package/homebridge-batterytender) |
+| [homebridge-bcp-charger](https://www.npmjs.com/package/homebridge-bcp-charger) |
 | [homebridge-bed-control](https://www.npmjs.com/package/homebridge-bed-control) |
 | [homebridge-beoplay](https://www.npmjs.com/package/homebridge-beoplay) |
 | [homebridge-blinds](https://www.npmjs.com/package/homebridge-blinds) |
