@@ -32,6 +32,7 @@ These plugins have been verified by the Homebridge team:
 | [@0x5e/homebridge-tuya-platform](https://www.npmjs.com/package/@0x5e/homebridge-tuya-platform) |
 | [@balansse/homebridge-vivint](https://www.npmjs.com/package/@balansse/homebridge-vivint) |
 | [@busse/homebridge-pluggit](https://www.npmjs.com/package/@busse/homebridge-pluggit) |
+| [@danielgindi/homebridge-bcp-charger](https://www.npmjs.com/package/@danielgindi/homebridge-bcp-charger) |
 | [@fjs21/homebridge-blueair](https://www.npmjs.com/package/@fjs21/homebridge-blueair) |
 | [@jdes/homebridge-tost-corp-somfy-rts-web](https://www.npmjs.com/package/@jdes/homebridge-tost-corp-somfy-rts-web) |
 | [@hansfriedrich/homebridge-feller-wiser](https://www.npmjs.com/package/@hansfriedrich/homebridge-feller-wiser) |
@@ -68,7 +69,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-away-mode](https://www.npmjs.com/package/homebridge-away-mode) |
 | [homebridge-balboa-spa](https://www.npmjs.com/package/homebridge-balboa-spa) |
 | [homebridge-batterytender](https://www.npmjs.com/package/homebridge-batterytender) |
-| [homebridge-bcp-charger](https://www.npmjs.com/package/homebridge-bcp-charger) |
 | [homebridge-bed-control](https://www.npmjs.com/package/homebridge-bed-control) |
 | [homebridge-beoplay](https://www.npmjs.com/package/homebridge-beoplay) |
 | [homebridge-blinds](https://www.npmjs.com/package/homebridge-blinds) |
