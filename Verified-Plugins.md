@@ -45,6 +45,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-3em-energy-meter](https://www.npmjs.com/package/homebridge-3em-energy-meter) |
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino) |
 | [homebridge-actron-que](https://www.npmjs.com/package/homebridge-actron-que) |
+| [homebridge-adguardhome](https://www.npmjs.com/package/homebridge-adguardhome) |
 | [homebridge-adt-pulse](https://www.npmjs.com/package/homebridge-adt-pulse) |
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
 | [homebridge-air-q](https://www.npmjs.com/package/homebridge-air-q) |
