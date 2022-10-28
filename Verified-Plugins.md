@@ -317,7 +317,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion) |
 | [homebridge-solaxcloud-api](https://www.npmjs.com/package/homebridge-solaxcloud-api) |
 | [homebridge-solis5g-battery](https://www.npmjs.com/package/homebridge-solis5g-battery) |
-| [homebridge-soma](https://www.npmjs.com/package/homebridge-soma) |
 | [homebridge-somfy-hotwired](https://www.npmjs.com/package/homebridge-somfy-hotwired) |
 | [homebridge-somneo](https://www.npmjs.com/package/homebridge-somneo) |
 | [homebridge-sonos](https://www.npmjs.com/package/homebridge-sonos) |
