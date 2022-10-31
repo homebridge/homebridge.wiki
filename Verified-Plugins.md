@@ -160,6 +160,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-hatch-baby-rest](https://www.npmjs.com/package/homebridge-hatch-baby-rest) |
 | [homebridge-hilo](https://www.npmjs.com/package/homebridge-hilo) |
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect) |
+| [homebridge-homekit-control](https://www.npmjs.com/package/homebridge-homekit-control) |
 | [homebridge-homeqtt-alarm](https://www.npmjs.com/package/homebridge-homeqtt-alarm) |
 | [homebridge-homeworks](https://www.npmjs.com/package/homebridge-homeworks) |
 | [homebridge-http-curtain](https://www.npmjs.com/package/homebridge-http-curtain) |
@@ -314,6 +315,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-smartglass](https://www.npmjs.com/package/homebridge-smartglass) |
 | [homebridge-smarthomeng](https://www.npmjs.com/package/homebridge-smarthomeng) |
 | [homebridge-smartthings](https://www.npmjs.com/package/homebridge-smartthings) |
+| [homebridge-smartthings-ik](https://www.npmjs.com/package/homebridge-smartthings-ik) |
 | [homebridge-smtp-motion](https://www.npmjs.com/package/homebridge-smtp-motion) |
 | [homebridge-solaxcloud-api](https://www.npmjs.com/package/homebridge-solaxcloud-api) |
 | [homebridge-solis5g-battery](https://www.npmjs.com/package/homebridge-solis5g-battery) |
@@ -343,6 +345,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tesy-heater-v2](https://www.npmjs.com/package/homebridge-tesy-heater-v2) |
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
 | [homebridge-thermobit](https://www.npmjs.com/package/homebridge-thermobit) |
+| [homebridge-tibberswitch](https://www.npmjs.com/package/homebridge-tibberswitch) |
 | [homebridge-tidbyt](https://www.npmjs.com/package/homebridge-tidbyt) |
 | [homebridge-tivo-control](https://www.npmjs.com/package/homebridge-tivo-control) |
 | [homebridge-tp-link-powerline](https://www.npmjs.com/package/homebridge-tp-link-powerline) |
