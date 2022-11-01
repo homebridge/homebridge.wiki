@@ -13,8 +13,8 @@ Homebridge does not support odd-numbered releases of Node.js, such as 13.x, 15.x
 
 Updating Node.js is not a risk-free exercise, so it is recommended users only do so when required.
 
-* If you are running Node.js **v12.x** now is a good time to update.
-* If you are running Node.js **v14.x** there is no urgent need to update, as we will still be supporting this version until April 2023, however you can still do so if you like.
+* If you are running Node.js **v12.x** or **v14.x** now is a good time to update.
+* If you are running Node.js **v16.x** there is no urgent need to update, as we will still be supporting this version until September 2023, however you can still do so if you like.
 
 ## How To Update Node.js
 
@@ -33,7 +33,7 @@ This tool will only update Node.js if it can safely do so. If you've installed N
 You can roll back to a previous version by appending the version number to the command:
 
 ```shell
-sudo hb-service update-node 12.19.0
+sudo hb-service update-node 16.18.0
 ```
 
 ### Windows 10
