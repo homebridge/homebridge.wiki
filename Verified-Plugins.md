@@ -373,6 +373,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-washingmachine-pow](https://www.npmjs.com/package/homebridge-washingmachine-pow) |
 | [homebridge-wattbox](https://www.npmjs.com/package/homebridge-wattbox) |
 | [homebridge-weather-plus](https://www.npmjs.com/package/homebridge-weather-plus) |
+| [homebridge-weatherflow-tempest](https://www.npmjs.com/package/homebridge-weatherflow-tempest) |
 | [homebridge-webos-tv](https://www.npmjs.com/package/homebridge-webos-tv) |
 | [homebridge-website-change-check](https://www.npmjs.com/package/homebridge-website-change-check) |
 | [homebridge-wemo](https://www.npmjs.com/package/homebridge-wemo) |
