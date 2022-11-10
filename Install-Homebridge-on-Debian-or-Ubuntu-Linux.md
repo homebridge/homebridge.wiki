@@ -22,7 +22,6 @@ Before you get started, make sure you have the following ready:
 Supported architectures:
 
 * x86_64
-* i386
 * armhf (armv6 / armv7)
 * aarch64 (arm64)
 
