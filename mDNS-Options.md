@@ -37,17 +37,22 @@ Note that your system must have the `avahi-daemon` and `dbus` services installed
 As of Homebridge 1.6.0, Linux users can choose the `resolved` advertiser, which uses systemd-resolved via D-Bus. If your system already uses systemd-resolved for mDNS support, this will likely provide the best experience. You can check this by running `resolvectl mdns`; if the first line is `Global: yes`, you should use this advertiser.
 
 Using the `resolved` advertiser has the following prerequisites:
+
 - Having `systemd-resolved` and `dbus` services installed and running.
 - Having `MulticastDNS` configured and enabled (see https://linuxreviews.org/Systemd-resolved).
-- Having configured the respective permissions to allow homebridge to access `systemd-resolved` (see below).
+- Having configured the respective permissions to allow Homebridge to access `systemd-resolved` (see below).
 
 Setting up the `resolved` advertiser is only advised for more experienced users.
 
-#### Configuring permissions for SystemD-Resolved
+#### Configuring permissions for systemd-resolved
 
-The user that runs Homebridge must have permission to register and unregister DNS-SD services with `systemd-resolved`. If you installed Homebridge using the official `apt` package, this should be handled for you automatically. Otherwise, you'll need to create a file in `/etc/polkit-1/localauthority/30-site.d` named `homebridge.pkla` with the following contents:
+The user that runs Homebridge must have permission to register and unregister DNS-SD services with `systemd-resolved`. If you installed Homebridge using the official [`apt`](https://github.com/homebridge/homebridge-apt-pkg#using-apt) package, this should be handled for you automatically. Otherwise, you'll need to do this manually. First, run `pkcheck --version` to see what version of Polkit you're running.
 
-```pkla
+##### Polkit version 0.105 or lower
+
+If the version is 0.105 or below, create a file in `/etc/polkit-1/localauthority/30-site.d` named `homebridge.pkla` with the following contents:
+
+```
 [Homebridge ManageService]
 Identity=unix-user:homebridge
 Action=org.freedesktop.resolve1.register-service;org.freedesktop.resolve1.unregister-service
@@ -55,6 +60,22 @@ ResultAny=yes
 ```
 
 If you run Homebridge as a different user than `homebridge`, you'll need to adjust the `Identity` line accordingly.
+
+##### Polkit version 0.106 or higher
+
+If the version is 0.106 or higher, create a file in `/etc/polkit-1/rules.d` named `homebridge.rules` with the following contents:
+
+```
+polkit.addRule(function(action, subject) {
+    if ((action.id == "org.freedesktop.resolve1.register-service" ||
+        action.id == "org.freedesktop.resolve1.unregister-service") &&
+        subject.user == "homebridge") {
+        return polkit.Result.YES;
+    }
+});
+```
+
+If you run Homebridge as a different user than `homebridge`, you'll need to adjust the condition accordingly.
 
 ## How To Set mDNS Advertiser
 
