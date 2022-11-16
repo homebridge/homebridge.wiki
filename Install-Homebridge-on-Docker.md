@@ -50,14 +50,16 @@ After ensuring Docker Compose is installed create a new file named `docker-compo
 version: '2'
 services:
   homebridge:
-    image: oznu/homebridge:ubuntu
-    container_name: homebridge
+    image: oznu/homebridge:latest
     restart: always
     network_mode: host
-    environment:
-      - HOMEBRIDGE_CONFIG_UI_PORT=8581
     volumes:
-      - ./homebridge:/homebridge
+      - ./volumes/homebridge:/homebridge
+    logging:
+      driver: json-file
+      options:
+        max-size: "10mb"
+        max-file: "1"
 ```
 
 For more details on the environment options see the [oznu/docker-homebridge project page](https://github.com/oznu/docker-homebridge).
