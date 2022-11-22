@@ -277,6 +277,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-prusa-link](https://www.npmjs.com/package/homebridge-prusa-link) |
 | [homebridge-purpleair-sensor](https://www.npmjs.com/package/homebridge-purpleair-sensor) |
 | [homebridge-rachio-irrigation](https://www.npmjs.com/package/homebridge-rachio-irrigation) |
+| [homebridge-radiora2](https://www.npmjs.com/package/homebridge-radiora2) |
 | [homebridge-rainbird](https://www.npmjs.com/package/homebridge-rainbird) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
 | [homebridge-resideo](https://www.npmjs.com/package/homebridge-resideo) |
@@ -362,6 +363,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-unifi-poe-control](https://www.npmjs.com/package/homebridge-unifi-poe-control) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
+| [homebridge-unifi-smartpower](https://www.npmjs.com/package/homebridge-unifi-smartpower) |
 | [homebridge-ups](https://www.npmjs.com/package/homebridge-ups) |
 | [homebridge-velux-active](https://www.npmjs.com/package/homebridge-velux-active) |
 | [homebridge-verisure](https://www.npmjs.com/package/homebridge-verisure) |
@@ -391,7 +393,9 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-yeelighter](https://www.npmjs.com/package/homebridge-yeelighter) |
 | [homebridge-yet-another-ping](https://www.npmjs.com/package/homebridge-yet-another-ping) |
 | [homebridge-yindl](https://www.npmjs.com/package/homebridge-yindl) |
+| [homebridge-yokis-usb](https://www.npmjs.com/package/homebridge-yokis-usb) |
 | [homebridge-yolink](https://www.npmjs.com/package/homebridge-yolink) |
+| [homebridge-yokis-usb](https://www.npmjs.com/package/homebridge-yokis-usb) |
 | [homebridge-z2m](https://www.npmjs.com/package/homebridge-z2m) |
 | [homebridge-zidoo-androidtv](https://www.npmjs.com/package/homebridge-zidoo-androidtv) |
 | [homebridge-zigbee-nt](https://www.npmjs.com/package/homebridge-zigbee-nt) |
