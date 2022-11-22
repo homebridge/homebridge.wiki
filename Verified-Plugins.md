@@ -44,8 +44,11 @@ These plugins have been verified by the Homebridge team:
 | [@switchbot/homebridge-switchbot](https://www.npmjs.com/package/@switchbot/homebridge-switchbot) |
 | [homebridge-3em-energy-meter](https://www.npmjs.com/package/homebridge-3em-energy-meter) |
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino) |
+| [homebridge-abode-lights](https://www.npmjs.com/package/homebridge-abode-lights) |
 | [homebridge-actron-que](https://www.npmjs.com/package/homebridge-actron-que) |
+| [homebridge-abode-lights](https://www.npmjs.com/package/homebridge-abode-lights) |
 | [homebridge-adguardhome](https://www.npmjs.com/package/homebridge-adguardhome) |
+| [homebridge-abode-lights](https://www.npmjs.com/package/homebridge-abode-lights) |
 | [homebridge-adt-pulse](https://www.npmjs.com/package/homebridge-adt-pulse) |
 | [homebridge-advanced-timer](https://www.npmjs.com/package/homebridge-advanced-timer) |
 | [homebridge-air-q](https://www.npmjs.com/package/homebridge-air-q) |
