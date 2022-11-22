@@ -178,6 +178,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-irobot](https://www.npmjs.com/package/homebridge-irobot) |
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
 | [homebridge-jewish-calendar](https://www.npmjs.com/package/homebridge-jewish-calendar) |
+| [homebridge-juicebox](https://www.npmjs.com/package/homebridge-juicebox) |
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights) |
 | [homebridge-kiwigrid](https://www.npmjs.com/package/homebridge-kiwigrid) |
 | [homebridge-kodi](https://www.npmjs.com/package/homebridge-kodi) |
