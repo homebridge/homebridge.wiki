@@ -71,6 +71,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-automower-platform](https://www.npmjs.com/package/homebridge-automower-platform) |
 | [homebridge-awair2](https://www.npmjs.com/package/homebridge-awair2) |
 | [homebridge-away-mode](https://www.npmjs.com/package/homebridge-away-mode) |
+| [homebridge-aws-iot](https://www.npmjs.com/package/homebridge-aws-iot) |
 | [homebridge-balboa-spa](https://www.npmjs.com/package/homebridge-balboa-spa) |
 | [homebridge-batterytender](https://www.npmjs.com/package/homebridge-batterytender) |
 | [homebridge-bed-control](https://www.npmjs.com/package/homebridge-bed-control) |
@@ -207,7 +208,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-meraki-control](https://www.npmjs.com/package/homebridge-meraki-control) |
 | [homebridge-mercedesme](https://www.npmjs.com/package/homebridge-mercedesme) |
 | [homebridge-meross](https://www.npmjs.com/package/homebridge-meross) |
-| [homebridge-meross-cloud](https://www.npmjs.com/package/homebridge-meross-cloud) |
 | [homebridge-mertik-fireplace](https://www.npmjs.com/package/homebridge-mertik-fireplace) |
 | [homebridge-messenger](https://www.npmjs.com/package/homebridge-messenger) |
 | [homebridge-mhacwifi1-lan](https://www.npmjs.com/package/homebridge-mhacwifi1-lan) |
@@ -351,6 +351,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-texecom-connect](https://www.npmjs.com/package/homebridge-texecom-connect) |
 | [homebridge-thermobit](https://www.npmjs.com/package/homebridge-thermobit) |
 | [homebridge-tibberswitch](https://www.npmjs.com/package/homebridge-tibberswitch) |
+| [homebridge-tibber-price](https://www.npmjs.com/package/homebridge-tibber-price) |
 | [homebridge-tidbyt](https://www.npmjs.com/package/homebridge-tidbyt) |
 | [homebridge-tivo-control](https://www.npmjs.com/package/homebridge-tivo-control) |
 | [homebridge-tp-link-powerline](https://www.npmjs.com/package/homebridge-tp-link-powerline) |
