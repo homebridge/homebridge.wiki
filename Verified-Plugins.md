@@ -271,6 +271,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-pentair-intellicenter](https://www.npmjs.com/package/homebridge-pentair-intellicenter) |
 | [homebridge-people-pro](https://www.npmjs.com/package/homebridge-people-pro) |
 | [homebridge-petkit-pet-feeder](https://www.npmjs.com/package/homebridge-petkit-pet-feeder) |
+| [homebridge-petkit-platform](https://www.npmjs.com/package/homebridge-petkit-platform) |
 | [homebridge-petsafe-smart-feed](https://www.npmjs.com/package/homebridge-petsafe-smart-feed) |
 | [homebridge-philips-air](https://www.npmjs.com/package/homebridge-philips-air) |
 | [homebridge-philips-android-tv](https://www.npmjs.com/package/homebridge-philips-android-tv) |
@@ -378,6 +379,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-twinkly](https://www.npmjs.com/package/homebridge-twinkly) |
 | [homebridge-uconnect](https://www.npmjs.com/package/homebridge-uconnect) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
+| [homebridge-unifi-occupancy](https://www.npmjs.com/package/homebridge-unifi-occupancy) |
 | [homebridge-unifi-poe-control](https://www.npmjs.com/package/homebridge-unifi-poe-control) |
 | [homebridge-unifi-protect](https://www.npmjs.com/package/homebridge-unifi-protect) |
 | [homebridge-unifi-protect-camera-motion](https://www.npmjs.com/package/homebridge-unifi-protect-camera-motion) |
