@@ -171,6 +171,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-haieracbridge-platform](https://www.npmjs.com/package/homebridge-haieracbridge-platform) |
 | [homebridge-harmony](https://www.npmjs.com/package/homebridge-harmony) |
 | [homebridge-hatch-baby-rest](https://www.npmjs.com/package/homebridge-hatch-baby-rest) |
+| [homebridge-hikconnect](https://www.npmjs.com/package/homebridge-hikconnect) |
 | [homebridge-hilo](https://www.npmjs.com/package/homebridge-hilo) |
 | [homebridge-homeconnect](https://www.npmjs.com/package/homebridge-homeconnect) |
 | [homebridge-homekit-control](https://www.npmjs.com/package/homebridge-homekit-control) |
