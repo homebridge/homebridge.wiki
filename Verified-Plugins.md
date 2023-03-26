@@ -381,7 +381,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tuya-ir](https://www.npmjs.com/package/homebridge-tuya-ir) |
 | [homebridge-tuya-platform](https://www.npmjs.com/package/homebridge-tuya-platform) |
 | [homebridge-tuya-platform-talrhvfork](https://www.npmjs.com/package/homebridge-tuya-platform-talrhvfork) |
-| [homebridge-twinkly](https://www.npmjs.com/package/homebridge-twinkly) |
+| [homebridge-twinkly-plus](https://github.com/vanHoesel/homebridge-twinkly-plus) |
 | [homebridge-uconnect](https://www.npmjs.com/package/homebridge-uconnect) |
 | [homebridge-ueboom](https://www.npmjs.com/package/homebridge-ueboom) |
 | [homebridge-unifi-occupancy](https://www.npmjs.com/package/homebridge-unifi-occupancy) |
