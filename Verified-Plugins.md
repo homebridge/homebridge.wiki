@@ -184,6 +184,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-http-garage-doors](https://www.npmjs.com/package/homebridge-http-garage-doors) |
 | [homebridge-http-iot](https://www.npmjs.com/package/homebridge-http-iot) |
 | [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7) |
+| [homebridge-hubspace](https://github.com/sajmonr/homebridge-hubspace) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
 | [homebridge-hyundai-bluelink](https://www.npmjs.com/package/homebridge-hyundai-bluelink) |
 | [homebridge-i6-bigassfans](https://www.npmjs.com/package/homebridge-i6-bigassfans) |
