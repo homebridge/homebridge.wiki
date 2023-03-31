@@ -88,6 +88,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-blinds-cmd](https://www.npmjs.com/package/homebridge-blinds-cmd) |
 | [homebridge-blink-for-home](https://www.npmjs.com/package/homebridge-blink-for-home) |
 | [homebridge-bold](https://www.npmjs.com/package/homebridge-bold) |
+| [homebridge-bold-ble](https://www.npmjs.com/package/homebridge-bold-ble) |
 | [homebridge-boschcontrolpanel_bgseries](https://www.npmjs.com/package/homebridge-boschcontrolpanel_bgseries) |
 | [homebridge-bond](https://www.npmjs.com/package/homebridge-bond) |
 | [homebridge-bravia](https://www.npmjs.com/package/homebridge-bravia) |
