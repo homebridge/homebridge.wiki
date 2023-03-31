@@ -113,6 +113,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-daelim-smarthome](https://www.npmjs.com/package/homebridge-daelim-smarthome) |
 | [homebridge-dafang-mqtt-republish](https://www.npmjs.com/package/homebridge-dafang-mqtt-republish) |
 | [homebridge-dahua-alerts](https://www.npmjs.com/package/homebridge-dahua-alerts) |
+| [homebridge-daikin-cloud](https://www.npmjs.com/package/homebridge-daikin-cloud) |
 | [homebridge-daikin-local](https://www.npmjs.com/package/homebridge-daikin-local) |
 | [homebridge-daikin-oneplus](https://www.npmjs.com/package/homebridge-daikin-oneplus) |
 | [homebridge-daikin-smart-ac](https://www.npmjs.com/package/homebridge-daikin-smart-ac) |
