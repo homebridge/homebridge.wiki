@@ -141,6 +141,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-enphase-envoy](https://www.npmjs.com/package/homebridge-enphase-envoy) |
 | [homebridge-enviroindoor](https://github.com/mhawkshaw/homebridge-enviroindoor) |
 | [homebridge-enviroplus](https://www.npmjs.com/package/homebridge-enviroplus) |
+| [homebridge-envirourban](https://www.npmjs.com/package/homebridge-envirourban) |
 | [homebridge-envisalink](https://www.npmjs.com/package/homebridge-envisalink) |
 | [homebridge-envisalink-ademco](https://www.npmjs.com/package/homebridge-envisalink-ademco) |
 | [homebridge-eosstb](https://www.npmjs.com/package/homebridge-eosstb) |
