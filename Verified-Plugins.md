@@ -360,6 +360,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-sunsa](https://www.npmjs.com/package/homebridge-sunsa) |
 | [homebridge-switchbot-bluetooth-platform](https://www.npmjs.com/package/homebridge-switchbot-bluetooth-platform) |
 | [homebridge-switchbot-for-mac](https://www.npmjs.com/package/homebridge-switchbot-for-mac) |
+| [homebridge-switch-button](https://www.npmjs.com/package/homebridge-switch-button) |
 | [homebridge-switcher-platform](https://www.npmjs.com/package/homebridge-switcher-platform) |
 | [homebridge-tadiran-ac](https://www.npmjs.com/package/homebridge-tadiran-ac) |
 | [homebridge-tado-ac](https://www.npmjs.com/package/homebridge-tado-ac) |
