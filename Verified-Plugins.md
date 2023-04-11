@@ -235,7 +235,6 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-micronova-agua-iot-stove](https://www.npmjs.com/package/homebridge-micronova-agua-iot-stove) |
 | [homebridge-midea-air](https://www.npmjs.com/package/homebridge-midea-air) |
 | [homebridge-mieleathome](https://www.npmjs.com/package/homebridge-mieleathome) |
-| [homebridge-mihome4u](https://www.npmjs.com/package/homebridge-mihome4u) |
 | [homebridge-mihomegateway](https://www.npmjs.com/package/homebridge-mihomegateway) |
 | [homebridge-milighthub-platform](https://www.npmjs.com/package/homebridge-milighthub-platform) |
 | [homebridge-miot](https://www.npmjs.com/package/homebridge-miot) |
@@ -354,6 +353,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-sonos-starter-track](https://www.npmjs.com/package/homebridge-sonos-starter-track) |
 | [homebridge-sony-audio](https://www.npmjs.com/package/homebridge-sony-audio) |
 | [homebridge-sp108e-platform](https://www.npmjs.com/package/homebridge-sp108e-platform) |
+| [homebridge-spruce-irrigation](https://www.npmjs.com/package/homebridge-spruce-irrigation) |
 | [homebridge-stagekit](https://www.npmjs.com/package/homebridge-stagekit) |
 | [homebridge-stagg-ekg-plus](https://www.npmjs.com/package/homebridge-stagg-ekg-plus) |
 | [homebridge-star-projector](https://www.npmjs.com/package/homebridge-star-projector) |
