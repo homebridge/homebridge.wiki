@@ -205,6 +205,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-kumo](https://www.npmjs.com/package/homebridge-kumo) |
 | [homebridge-landroid](https://www.npmjs.com/package/homebridge-landroid) |
 | [homebridge-lay-z-spa](https://www.npmjs.com/package/homebridge-lay-z-spa) |
+| [homebridge-level-sense](https://www.npmjs.com/package/homebridge-level-sense) |
 | [homebridge-leviton](https://www.npmjs.com/package/homebridge-leviton) |
 | [homebridge-levoit-air-purifier](https://www.npmjs.com/package/homebridge-levoit-air-purifier) |
 | [homebridge-levoit-humidifiers](https://www.npmjs.com/package/homebridge-levoit-humidifiers) |
