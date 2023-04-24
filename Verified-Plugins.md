@@ -151,6 +151,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-ewelink](https://www.npmjs.com/package/homebridge-ewelink) |
 | [homebridge-exivo](https://www.npmjs.com/package/homebridge-exivo) |
 | [homebridge-ezviz](https://www.npmjs.com/package/homebridge-ezviz) |
+| [homebridge-fenix-tft-wifi](https://www.npmjs.com/package/homebridge-fenix-tft-wifi) |
 | [homebridge-fhem](https://www.npmjs.com/package/homebridge-fhem) |
 | [homebridge-fibaro-hc3](https://www.npmjs.com/package/homebridge-fibaro-hc3) |
 | [homebridge-fibaro-home-center](https://www.npmjs.com/package/homebridge-fibaro-home-center) |
