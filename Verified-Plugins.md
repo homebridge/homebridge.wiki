@@ -128,6 +128,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-deye](https://www.npmjs.com/package/homebridge-deye) |
 | [homebridge-doorbird](https://www.npmjs.com/package/homebridge-doorbird) |
 | [homebridge-dreamscreen-rm](https://www.npmjs.com/package/homebridge-dreamscreen-rm) |
+| [homebridge-dreo](https://www.npmjs.com/package/homebridge-dreo) |
 | [homebridge-dummy](https://www.npmjs.com/package/homebridge-dummy) |
 | [homebridge-dune-hd](https://www.npmjs.com/package/homebridge-dune-hd) |
 | [homebridge-dynamicapi](https://www.npmjs.com/package/homebridge-dynamicapi) |
