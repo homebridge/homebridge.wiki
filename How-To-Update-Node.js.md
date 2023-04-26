@@ -2,19 +2,20 @@ Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed o
 
 Homebridge (and [verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)) support all current **Active** and **Maintenance** LTS releases of Node.js. At the time of writing, this means we will support:
 
-* <del>Node.js 12.x until April 2022</del>
-* Node.js 14.x until April 2023
-* Node.js 16.x until September 2023
-* Node.js 18.x until April 2025
+* <del>Node.js `12.x` until April 2022</del>
+* Node.js `14.x` until April 2023
+* Node.js `16.x` until September 2023
+* Node.js `18.x` until April 2025
+* Node.js `20.x` from October 2023 until April 2026
 
-Homebridge does not support odd-numbered releases of Node.js, such as 13.x, 15.x, 17.x. or 19.x
+Homebridge does not support odd-numbered releases of Node.js, such as 15.x, 17.x. or 19.x
 
 ## Should I Update Node.js?
 
 Updating Node.js is not a risk-free exercise, so it is recommended users only do so when required.
 
-* If you are running Node.js **v12.x** or **v14.x** now is a good time to update.
-* If you are running Node.js **v16.x** there is no urgent need to update, as we will still be supporting this version until September 2023, however you can still do so if you like.
+* If you are running Node.js **v12.x**, **v14.x** or **v16.x**, now is a good time to update.
+* If you are running Node.js **v18.x** there is no urgent need to update, as we will still be supporting this version until April 2025, however, you can still do so if you like.
 
 ## How To Update Node.js
 
@@ -33,7 +34,7 @@ This tool will only update Node.js if it can safely do so. If you've installed N
 You can roll back to a previous version by appending the version number to the command:
 
 ```shell
-sudo hb-service update-node 16.18.0
+sudo hb-service update-node 18.16.0
 ```
 
 ### Windows 10
