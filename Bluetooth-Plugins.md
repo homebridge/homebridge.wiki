@@ -1,1 +1,1 @@
-todo
+This page is under construction but is meant to be a helpful guide to enabling Bluetooth on your Homebridge instance for various plugins that utilise BLE.
