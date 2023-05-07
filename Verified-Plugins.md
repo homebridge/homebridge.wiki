@@ -297,6 +297,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-plex-webhooks](https://www.npmjs.com/package/homebridge-plex-webhooks) |
 | [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee) |
 | [homebridge-plugin-update-check](https://www.npmjs.com/package/homebridge-plugin-update-check) |
+| [homebridge-porsche-taycan](https://www.npmjs.com/package/homebridge-porsche-taycan) |
 | [homebridge-presence-switch-msgraph](https://www.npmjs.com/package/homebridge-presence-switch-msgraph) |
 | [homebridge-presence-switch-slack](https://www.npmjs.com/package/homebridge-presence-switch-slack) |
 | [homebridge-printer](https://www.npmjs.com/package/homebridge-printer) |
