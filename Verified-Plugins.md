@@ -279,6 +279,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-owfs](https://www.npmjs.com/package/homebridge-owfs) |
 | [homebridge-p1](https://www.npmjs.com/package/homebridge-p1) |
 | [homebridge-panasonic-ac-platform](https://www.npmjs.com/package/homebridge-panasonic-ac-platform) |
+| [homebridge-panasonic-miraie-ac-platform](https://www.npmjs.com/package/homebridge-panasonic-miraie-ac-platform) |
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume) |
 | [homebridge-pentair-intellicenter](https://www.npmjs.com/package/homebridge-pentair-intellicenter) |
 | [homebridge-people-pro](https://www.npmjs.com/package/homebridge-people-pro) |
