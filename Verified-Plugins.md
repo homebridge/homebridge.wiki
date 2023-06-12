@@ -282,6 +282,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-panasonic-miraie-ac-platform](https://www.npmjs.com/package/homebridge-panasonic-miraie-ac-platform) |
 | [homebridge-pc-volume](https://www.npmjs.com/package/homebridge-pc-volume) |
 | [homebridge-pentair-intellicenter](https://www.npmjs.com/package/homebridge-pentair-intellicenter) |
+| [homebridge-pentair-screenlogic](https://www.npmjs.com/package/homebridge-pentair-screenlogic) |
 | [homebridge-people-pro](https://www.npmjs.com/package/homebridge-people-pro) |
 | [homebridge-petkit-pet-feeder](https://www.npmjs.com/package/homebridge-petkit-pet-feeder) |
 | [homebridge-petkit-platform](https://www.npmjs.com/package/homebridge-petkit-platform) |
