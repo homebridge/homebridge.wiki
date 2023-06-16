@@ -137,6 +137,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-easee](https://www.npmjs.com/package/homebridge-easee) |
 | [homebridge-ecoplug](https://www.npmjs.com/package/homebridge-ecoplug) |
 | [homebridge-edomoticz](https://www.npmjs.com/package/homebridge-edomoticz) |
+| [homebridge-eggtimer-plugin](https://www.npmjs.com/package/homebridge-eggtimer-plugin) |
 | [homebridge-egreat-androidtv](https://www.npmjs.com/package/homebridge-egreat-androidtv) |
 | [homebridge-electra-smart](https://www.npmjs.com/package/homebridge-electra-smart) |
 | [homebridge-elkm1](https://www.npmjs.com/package/homebridge-elkm1) |
