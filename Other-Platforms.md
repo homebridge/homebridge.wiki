@@ -4,6 +4,8 @@ This page provides a list of third party guides showing show to install Homebrid
 
 ## Android
 
+* [Homebridge on Android](https://github.com/Orachigami/homebridge-android) (links to external GitHub repo, unofficial)
+
 ## Firewalla Gold and Purple
 
 * [Homebridge on Firewalla Gold and Purple Router Installation Guide](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
