@@ -2,6 +2,8 @@ This page provides a list of third party guides showing show to install Homebrid
 
 **Note that any of these may not have been created and/or verified by the Homebridge team.**
 
+## Android
+
 ## Firewalla Gold and Purple
 
 * [Homebridge on Firewalla Gold and Purple Router Installation Guide](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
@@ -21,16 +23,16 @@ This page provides a list of third party guides showing show to install Homebrid
 
 * [[Homebridge on LibreELEC|https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-LibreELEC]]
 
-## Synology DSM
-
-* [[Install Homebridge on Synology DSM 7|Install Homebridge on Synology DSM]]
-* [How to install Homebridge on Synology with Docker](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Synology)
-
 ## QNAP NAS
 
 Homebridge can run on a QNAP NAS devices that support Docker / Container Station.
 
 * [How to install Homebridge on QNAP with Docker](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-QNAP)
+
+## Synology DSM
+
+* [[Install Homebridge on Synology DSM 7|Install Homebridge on Synology DSM]]
+* [How to install Homebridge on Synology with Docker](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Synology)
 
 ## Unraid
 
