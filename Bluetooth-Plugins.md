@@ -1,13 +1,13 @@
-### Info
+# Bluetooth Plugins
 
 - Most Homebridge plugins use the [@abandonware/noble](https://github.com/abandonware/noble) plugin to utilise a BLE connection.
 
-### List of Helpful BLE Issues
+## List of Helpful BLE Issues
 
 * [#425](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/425#issuecomment-1190864279): Docker/Noble Issue
 * [#511](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/511#issuecomment-1292801346): Bluetooth HCI socket failing to download
 
-### For Docker:
+## For Docker:
 
 For most systems, the Dbus socket is in `/run/dbus`. The socket must be available in the container for a Homebridge plugin to be able to connect to Dbus and access the Bluetooth adapter. When starting with docker run, this can be accomplished by adding `-v /run/dbus:/run/dbus:ro` to the command. If the Dbus socket is in `/var/run/dbus` on the host system, use `-v /var/run/dbus:/run/dbus:ro` instead.
 
