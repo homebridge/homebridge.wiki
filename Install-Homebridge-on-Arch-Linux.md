@@ -36,7 +36,7 @@ node -v
 
 ## Step 2: Install Homebridge and Homebridge UI
 
-Install [Homebridge](https://github.com/homebridge/homebridge) and the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) using the following command:
+Install [Homebridge](https://github.com/homebridge/homebridge) and the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) using the following command:
 
 ```
 sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
@@ -58,7 +58,7 @@ When setting up Homebridge as a service using this command, the UI will stay onl
 
 ## Complete: Login to the Homebridge UI
 
-The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
+The [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
 Login to the web interface by going to `http://<ip address of your server>:8581`.
 
@@ -90,7 +90,7 @@ Some users like to run multiple instances of Homebridge.
 
 The `hb-service` command makes this easy to do via the `--service-name` flag.
 
-[See the `hb-service` documentation for instructions.](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
+[See the `hb-service` documentation for instructions.](https://github.com/homebridge/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
 
 # Major Node.js Version Updates
 

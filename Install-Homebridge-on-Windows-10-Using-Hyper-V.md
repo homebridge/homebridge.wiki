@@ -95,7 +95,7 @@ The VM will now boot and start Homebridge. You can manage Homebridge by going to
 
 # Manage Homebridge
 
-The [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
+The [Homebridge Config UI X](https://github.com/homebridge/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
 Login to the web interface by going to `http://<ip address of your server>:8581`. You can access this site using any device on your local network.
 

@@ -53,7 +53,7 @@ npm -v
 
 ## Step 2: Install Homebridge
 
-From the administrator Node.js command prompt, run the following command to install Homebridge and the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x):
+From the administrator Node.js command prompt, run the following command to install Homebridge and the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x):
 
 ```
 npm install -g --unsafe-perm homebridge homebridge-config-ui-x
@@ -61,7 +61,7 @@ npm install -g --unsafe-perm homebridge homebridge-config-ui-x
 
 ## Step 3: Setup Homebridge as a Service
 
-To install Homebridge as a service we use the `hb-service` command provided by the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) plugin:
+To install Homebridge as a service we use the `hb-service` command provided by the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) plugin:
 
 ```
 hb-service install
@@ -77,7 +77,7 @@ If you see a Windows Firewall warning, make sure you grant Node.js permissions t
 
 To access the Homebridge UI go to `http://localhost:8581` in your browser.
 
-The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) will allow you to install, remove and update plugins, and modify the Homebridge `config.json`.
+The [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) will allow you to install, remove and update plugins, and modify the Homebridge `config.json`.
 
 <p align="center">
   <img width="600px" src="https://user-images.githubusercontent.com/3979615/71886653-b16d3f80-3190-11ea-9ff8-49dc4ae4fff0.png">
@@ -128,7 +128,7 @@ Some users like to run multiple instances of Homebridge.
 
 The `hb-service` command makes this easy to do via the `--service-name` flag.
 
-[See the `hb-service` documentation for instructions.](https://github.com/oznu/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
+[See the `hb-service` documentation for instructions.](https://github.com/homebridge/homebridge-config-ui-x/wiki/Homebridge-Service-Command#multiple-instances)
 
 # Additional Utilities
 

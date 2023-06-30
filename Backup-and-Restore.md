@@ -1,6 +1,6 @@
 This article will explain how to backup and restore your Homebridge instance.
 
-A Homebridge backup generated using the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) contains the entire contents of your Homebridge storage directory, which includes your Homebridge config, cached accessories, HomeKit pairings, plugin information, and Homebridge UI user accounts.
+A Homebridge backup generated using the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) contains the entire contents of your Homebridge storage directory, which includes your Homebridge config, cached accessories, HomeKit pairings, plugin information, and Homebridge UI user accounts.
 
 The backups can be used to rollback your existing system, or migrate to a new server.
 
@@ -8,7 +8,7 @@ Backup archives are cross-platform compatible, for example, a backup archive gen
 
 ## Backup
 
-1. Login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner select *Backup / Restore*.
+1. Login to the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner select *Backup / Restore*.
 2. Clicking the *Download Backup Archive* button
 
 This will generate and download a `.tar.gz` file containing the entire contents of your Homebridge storage folder, including your `config.json`, a list of installed plugins, cached accessories, and HomeKit pairing information.
@@ -19,12 +19,12 @@ This will generate and download a `.tar.gz` file containing the entire contents 
 
 ## Restore
 
-You can restore a previously generated backup archive using the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x).
+You can restore a previously generated backup archive using the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x).
 
 **:warning: If you are using this tool to migrate from one host to another, shutdown or stop the old host before restoring!**
 
 1. Ensure you have setup Homebridge using one the methods described in the [Homebridge wiki](https://github.com/homebridge/homebridge/wiki).
-2. Login to the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner select *Backup / Restore*.
+2. Login to the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner select *Backup / Restore*.
 3. Click *Browse* and select the backup archive you previously generated.
 4. Click *Restore Backup*.
 

@@ -2,7 +2,7 @@
 
 JSON can be a tricky thing to understand, but it is simpler than you might first think. Below are steps for understanding JSON structure and helpful tips to configure your Homebridge `config.json` file.
 
-Before going too far, be sure to use a code editor like [Visual Studio Code](https://code.visualstudio.com/) instead of just a text edit app to build your JSON file. Homebridge UI apps such as [Homebridge Config UI X](https://github.com/oznu/homebridge-config-ui-x) have a built in JSON editors that will ensure your JSON is valid and matches what Homebridge is expecting.
+Before going too far, be sure to use a code editor like [Visual Studio Code](https://code.visualstudio.com/) instead of just a text edit app to build your JSON file. Homebridge UI apps such as [Homebridge Config UI X](https://github.com/homebridge/homebridge-config-ui-x) have a built in JSON editors that will ensure your JSON is valid and matches what Homebridge is expecting.
 
 Now that you have a good code editor installed, check out this example of a simple JSON file. It's been colour coded to help highlight each section.
 

@@ -52,13 +52,13 @@ This package will deploy Homebridge and the Homebridge UI natively on your Synol
 
 ## Recommended Post-Install Steps
 
-* [Enable compiling native modules](https://github.com/oznu/homebridge-syno-spk/wiki/DSM-7:-Enable-Compiling-Of-Native-Modules)
-* [Install ffmpeg with libfdk_aac](https://github.com/oznu/homebridge-syno-spk/wiki/DSM-7:-ffmpeg-with-libfdk_aac)
-* [Install git](https://github.com/oznu/homebridge-syno-spk/wiki/DSM-7:-Install-git)
+* [Enable compiling native modules](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM-7:-Enable-Compiling-Of-Native-Modules)
+* [Install ffmpeg with libfdk_aac](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM-7:-ffmpeg-with-libfdk_aac)
+* [Install git](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM-7:-Install-git)
 
 ## Complete: Login to the Homebridge UI
 
-The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
+The [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
 Once the install has completed, a new Homebridge menu item will be shown in DSM which will open the Homebridge UI or you can navigate to:
 
@@ -102,4 +102,4 @@ This table contains important information about your setup. You can use the info
 | **Remove Plugin**             | `sudo hb-service remove homebridge-example` |
 | **Enter Homebridge Shell**    | `sudo hb-shell`                             |
 
-The Homebridge Synology Package is maintained by this project: https://github.com/oznu/homebridge-syno-spk
+The Homebridge Synology Package is maintained by this project: https://github.com/homebridge/homebridge-syno-spk

@@ -1,6 +1,6 @@
 ## Using the Homebridge UI
 
-Using the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x), it is possible to install a previous plugin version, or the beta test version of a plugin.
+Using the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x), it is possible to install a previous plugin version, or the beta test version of a plugin.
 
 **Step 1:** To do this, select the **Install Previous Version** button on the plugin tile:
 
