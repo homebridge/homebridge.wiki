@@ -19,22 +19,22 @@ Before you get started, make sure you have the following ready:
 
 ### Synology, Unraid, or QNAP NAS Users:
 
-* [Homebridge with Docker on Synology DSM](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Synology)
-* [Homebridge with Docker on QNAP Container Station](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-QNAP)
-* [Homebridge with Docker on Unraid](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Unraid)
-* [Homebridge with Docker on TrueNAS Scale](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale)
+* [Homebridge with Docker on Synology DSM](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Synology)
+* [Homebridge with Docker on QNAP Container Station](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-QNAP)
+* [Homebridge with Docker on Unraid](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Unraid)
+* [Homebridge with Docker on TrueNAS Scale](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale)
 
 ### Portainer Users:
 
-* [Homebridge with Docker using Portainer](https://github.com/oznu/docker-homebridge/wiki/Homebridge-on-Portainer)
+* [Homebridge with Docker using Portainer](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Portainer)
 
 ### Firewalla Gold and Purple Users:
 
-* [Running Homebridge on Firewalla Gold & Purple with Docker](https://github.com/oznu/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
+* [Running Homebridge on Firewalla Gold & Purple with Docker](https://github.com/homebridge/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
 
 # Install Homebridge
 
-The [Homebridge Docker image](https://github.com/oznu/docker-homebridge) supports `amd64`, `arm32v6` and `arm64v8` host architectures. The correct image for your system will automatically be downloaded.
+The [Homebridge Docker image](https://github.com/homebridge/docker-homebridge) supports `amd64`, `arm32v6` and `arm64v8` host architectures. The correct image for your system will automatically be downloaded.
 
 ## Step 1: Ensure Docker Compose is installed
 
@@ -50,7 +50,7 @@ After ensuring Docker Compose is installed create a new file named `docker-compo
 version: '2'
 services:
   homebridge:
-    image: oznu/homebridge:latest
+    image: homebridge/homebridge:latest
     restart: always
     network_mode: host
     volumes:
@@ -62,7 +62,7 @@ services:
         max-file: "1"
 ```
 
-For more details on the environment options see the [oznu/docker-homebridge project page](https://github.com/oznu/docker-homebridge).
+For more details on the environment options see the [homebridge/docker-homebridge project page](https://github.com/homebridge/docker-homebridge).
 
 ## Step 3: Start Homebridge
 
@@ -74,7 +74,7 @@ docker-compose up -d
 
 ## Complete: Login to the Homebridge UI
 
-The [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
+The [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
 Login to the web interface by going to `http://<ip address of your server>:8581`.
 
