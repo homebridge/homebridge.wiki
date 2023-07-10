@@ -387,7 +387,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tibber-price](https://www.npmjs.com/package/homebridge-tibber-price) |
 | [homebridge-tidbyt](https://www.npmjs.com/package/homebridge-tidbyt) |
 | [homebridge-tivo-control](https://www.npmjs.com/package/homebridge-tivo-control) |
-| [homebridge-tp-link-powerline](https://www.npmjs.com/package/homebridge-tp-link-powerline) |
+| [homebridge-tp-link-access-control](https://www.npmjs.com/package/homebridge-tp-link-access-control) |
 | [homebridge-tp-link-tapo](https://www.npmjs.com/package/homebridge-tp-link-tapo) |
 | [homebridge-tplink-smarthome](https://www.npmjs.com/package/homebridge-tplink-smarthome) |
 | [homebridge-ttlock](https://www.npmjs.com/package/homebridge-ttlock) |
