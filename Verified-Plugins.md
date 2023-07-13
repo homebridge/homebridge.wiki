@@ -338,6 +338,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-sepsadsecurity](https://www.npmjs.com/package/homebridge-sepsadsecurity) |
 | [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly) |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng) |
+| [homebridge-shelly-2pm-plus](https://www.npmjs.com/package/homebridge-shelly-2pm-plus) |
 | [homebridge-sht3x](https://www.npmjs.com/package/homebridge-sht3x) |
 | [homebridge-signalk](https://www.npmjs.com/package/homebridge-signalk) |
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
