@@ -27,6 +27,7 @@
 * [[Backup and Restore]]
 * [[Beta Testing|Homebridge-Beta-Testing]]
 * [[Bluetooth Plugins]]
+* [[Useful Links]]
 
 ### Plugin Development
 * [Developer Documentation](https://developers.homebridge.io)
