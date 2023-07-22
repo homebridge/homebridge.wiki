@@ -32,7 +32,7 @@
 ### Plugin Development
 * [Developer Documentation](https://developers.homebridge.io)
 * [[Template: Generic Plugin|https://github.com/homebridge/homebridge-plugin-template]]
-* [[Template: Bridged Camera Plugin|https://github.com/homebridge/homebridge-examples/tree/master/bridged-camera-example-typescript]]
+* [[Template: Camera Plugin|https://github.com/homebridge/homebridge-plugin-camera-template]]
 
 ### Plugins
 * [[Verified Plugins|Verified Plugins]]
