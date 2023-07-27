@@ -41,7 +41,7 @@
 * Useful Links
   * [[Characteristic Warnings]]
   * [[Donation Links]]
-  * [[Plugin Settings GUI]]
+  * [Plugin Settings GUI](https://developers.homebridge.io/#/config-schema)
 
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
