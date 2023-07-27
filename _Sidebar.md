@@ -29,12 +29,13 @@
 * [[Bluetooth Plugins]]
 * [[Useful Links]]
 
+### Plugins
+* [[Verified Plugins|Verified Plugins]]
+
 ### Plugin Development
 * [Developer Documentation](https://developers.homebridge.io)
 * [[Template: Generic Plugin|https://github.com/homebridge/homebridge-plugin-template]]
 * [[Template: Camera Plugin|https://github.com/homebridge/homebridge-plugin-camera-template]]
 
-### Plugins
-* [[Verified Plugins|Verified Plugins]]
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
