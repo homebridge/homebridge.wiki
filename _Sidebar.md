@@ -38,7 +38,8 @@
 * [API Ref: HAP-NodeJS](https://developers.homebridge.io/HAP-NodeJS/index.html)
 * [[Template: Generic Plugin|https://github.com/homebridge/homebridge-plugin-template]]
 * [[Template: Camera Plugin|https://github.com/homebridge/homebridge-plugin-camera-template]]
-* [[Useful Dev Links]]
+* Useful Links
+  * [[Donation Links]]
 
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
