@@ -2,19 +2,27 @@
 
 - Most Homebridge plugins use the [@abandonware/noble](https://github.com/abandonware/noble) plugin to utilise a BLE connection.
 
-The rest of this guide is meant for users of plugins which use [@abandonware/noble](https://github.com/abandonware/noble).
+The rest of this guide is meant for users of plugins which use this package.
+
 ### Plugins Using `@abandonware/noble` For BLE
 
+Here is a subset of some of the **[verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)** which use `@abandonware/noble`:
 
-
-Here is a subset of some of the plugins which use `@abandonware/noble`
+| Plugin  |                                                                 
+|---------|
+| [homebridge-govee](https://www.npmjs.com/package/homebridge-govee) |
+| [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) |
 
 If you are using a plugin which uses a different package for BLE connectivity, refer to the plugin-specific instructions/guides.
 
-### List of Helpful BLE Issues
+### Helpful BLE Issues
 
-* [#425](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/425#issuecomment-1190864279): Docker/Noble Issue
-* [#511](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/511#issuecomment-1292801346): Bluetooth HCI socket failing to download
+| Ref | Plugin | Issue | Description |                                                                 
+|:---:|--------|-------|------|
+| 1 | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#425](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/425#issuecomment-1190864279) | Docker/Noble Issue |
+| 2 | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#511](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/511#issuecomment-1292801346) | Bluetooth HCI socket failing to download |
+| 3 | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#691](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/691#issuecomment-1510001817) | 404 Error when installing and related system command failure |
+| 4 | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#713](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/713#issuecomment-1510022812) | fails due to missing file |
 
 ### For Docker:
 
@@ -27,7 +35,7 @@ volumes:
   - /run/dbus:/run/dbus:ro
 ```
 
-#### Steps that may help resolve BLE Issues (from `homebridge-switchbot` issue #691)
+### More Info Ref #3
 
 1. SSH into the server
 2. `cd /var/lib/homebridge/node_modules/@switchbot`
@@ -42,21 +50,21 @@ volumes:
 11. Done
 
 
-#### Helpful comments to resolve BLE Issues (from `homebridge-switchbot` issue #713)
-##### First
-* @pmcdowall A workaround I found is by Installing Bluetooth tools in DSM [as referred to here.](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM-7:-Enable-Compiling-Of-Native-Modules)
+### More Info Ref #4
+#### First
+- @pmcdowall A workaround I found is by Installing Bluetooth tools in DSM [as referred to here.](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM-7:-Enable-Compiling-Of-Native-Modules)
 
-##### Second
-* SSH into my Synology NAS and then;
-```
-sudo hb-shell
-cd /volume1/homebridge/
-npm i @abandonware/bluetooth-hci-socket
-npm i @abandonware/noble
-```
-Exit the shell, return to Homebridge UI and update Switchbot. Successfully completes update to 2.5.3.
+#### Second
+- SSH into my Synology NAS and then;
+    ```bash
+    sudo hb-shell
+    cd /volume1/homebridge/
+    npm i @abandonware/bluetooth-hci-socket
+    npm i @abandonware/noble
+    ```
+Exit the shell, return to Homebridge UI and update Switchbot.
 
-##### Third
-* In case anyone else is running into this issue and the fixes above didn't work for them, [reinstalling Entware](https://github.com/Entware/Entware/wiki/Install-on-Synology-NAS) and the [native BLE build dependencies](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM-7:-Enable-Compiling-Of-Native-Modules) did the trick for me.
+#### Third
+- In case anyone else is running into this issue and the fixes above didn't work for them, [reinstalling Entware](https://github.com/Entware/Entware/wiki/Install-on-Synology-NAS) and the [native BLE build dependencies](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM-7:-Enable-Compiling-Of-Native-Modules) did the trick for me.
 
-* It seems that sometime between my initial installation of the plugin and the most recent updates, something broke in my Entware environment that made the bluetooth-hci + noble builds fail. 
+- It seems that sometime between my initial installation of the plugin and the most recent updates, something broke in my Entware environment that made the bluetooth-hci + noble builds fail. 
