@@ -41,6 +41,7 @@
 * Useful Links
   * [[Characteristic Warnings]]
   * [[Donation Links]]
+  * [[Plugin Settings GUI]]
 
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
