@@ -26,11 +26,11 @@
 * [[How To Update Node.js]]
 * [[Backup and Restore]]
 * [[Beta Testing|Homebridge-Beta-Testing]]
-* [[Bluetooth Plugins]]
 * [[Useful Links]]
 
 ### Plugins
 * [[Verified Plugins|Verified Plugins]]
+* [[Bluetooth Plugins]]
 
 ### Plugin Development
 * [Developer Docs Intro](https://developers.homebridge.io)
