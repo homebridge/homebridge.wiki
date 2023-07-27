@@ -33,7 +33,9 @@
 * [[Verified Plugins|Verified Plugins]]
 
 ### Plugin Development
-* [Developer Documentation](https://developers.homebridge.io)
+* [Developer Docs Intro](https://developers.homebridge.io)
+* [API Ref: Homebridge](https://developers.homebridge.io/#/api/reference)
+* [API Ref: HAP-NodeJS](https://developers.homebridge.io/HAP-NodeJS/index.html)
 * [[Template: Generic Plugin|https://github.com/homebridge/homebridge-plugin-template]]
 * [[Template: Camera Plugin|https://github.com/homebridge/homebridge-plugin-camera-template]]
 
