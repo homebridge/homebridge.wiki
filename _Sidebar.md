@@ -39,6 +39,7 @@
 * [[Template: Generic Plugin|https://github.com/homebridge/homebridge-plugin-template]]
 * [[Template: Camera Plugin|https://github.com/homebridge/homebridge-plugin-camera-template]]
 * Useful Links
+  * [[Characteristic Warnings]]
   * [[Donation Links]]
 
 
