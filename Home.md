@@ -51,4 +51,3 @@
 ### Synology DSM
 
 [[Install Homebridge on Synology DSM 7|Install Homebridge on Synology DSM]]
-
