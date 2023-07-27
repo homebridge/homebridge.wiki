@@ -1,7 +1,10 @@
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
 
+### Wiki Lists
+- [Homebridge Wiki](https://github.com/homebridge/homebridge/wiki)
+- [Homebridge UI Wiki](https://github.com/homebridge/homebridge-config-ui-x/wiki)
+
 ### Installation
-* [[Home]]
 * [[Raspberry Pi|Install Homebridge on Raspbian]]
 * [[Debian, Ubuntu|Install Homebridge on Debian or Ubuntu Linux]]
 * [[CentOS, Fedora, Red Hat|Install Homebridge on Red Hat, CentOS or Fedora Linux]]
