@@ -18,7 +18,6 @@
 ### Help & How To
 * [[FAQ|Basic Troubleshooting]]
 * [[Adding To HomeKit|Connecting Homebridge To HomeKit]]
-* [[Change Homebridge Version|How To Change Homebridge Version]]
 * [[mDNS Options]]
 * [[Child Bridges]]
 * [[Remote Access]]
@@ -28,8 +27,12 @@
 * [[HomeKit Glossary of Terms]]
 * [[How To Update Node.js]]
 * [[Backup and Restore]]
-* [[Beta Testing|Homebridge-Beta-Testing]]
 * [[Useful Links]]
+
+### Versioning
+* [[Change Homebridge Version|How To Change Homebridge Version]]
+* [Change Homebridge UI Version](https://github.com/homebridge/homebridge-config-ui-x/wiki/How-To-Test-Upcoming-Changes)
+* [[Change Plugin Version|How to Install Alternate Plugin Versions]]
 
 ### Plugins
 * [[Verified Plugins|Verified Plugins]]
