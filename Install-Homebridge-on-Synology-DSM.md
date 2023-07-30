@@ -32,6 +32,8 @@ Supported models:
 
 This package will deploy Homebridge and the Homebridge UI natively on your Synology NAS. It will create a new shared named `homebridge` to store the Homebridge configuration and user data.
 
+This package leverages the Synology supplied NodeJS 18 package.
+
 ### Step 1: Add the Homebridge Synology Package Source
 
 1. Open Package Center in DSM and select the `Settings` option.
@@ -74,13 +76,7 @@ This installation method does not support multiple instances. Use [[Child Bridge
 
 # Updating
 
-You can update Homebridge and the bundled Node.js runtime by installing the latest version of the Homebridge package from Package Center.
-
-You can also update the bundled Node.js runtime independently by running:
-
-```shell
-hb-service update-node 
-```
+You can update Homebridge installing the latest version of the Homebridge package from Package Center.
 
 # How To Uninstall Homebridge
 
