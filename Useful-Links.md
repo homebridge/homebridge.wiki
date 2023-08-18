@@ -1,6 +1,8 @@
 # Useful Links
 
-This is a collection of links that need to be categorised.
+This is a collection of links that need to be categorised. These links here are provided to try and help, they are not necessarily endorsed by the Homebridge team.
+
+⚠️ Please use any advice from these links at your own risk
 
 #### Homebridge and NPM/Node locations on Raspberry Pi OS / Ubuntu
 - https://reddit.com/r/homebridge/comments/vusfib/homebridge_and_npm_node_locations_on_raspberry_pi/
