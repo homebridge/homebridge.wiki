@@ -65,6 +65,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-aladdin-connect-garage-door](https://www.npmjs.com/package/homebridge-aladdin-connect-garage-door) |
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
 | [homebridge-alexa-player](https://www.npmjs.com/package/homebridge-alexa-player) |
+| [homebridge-alexa-smarthome](https://www.npmjs.com/package/homebridge-alexa-smarthome) |
 | [homebridge-amazondash-mac](https://www.npmjs.com/package/homebridge-amazondash-mac) |
 | [homebridge-ambiback](https://www.npmjs.com/package/homebridge-ambiback) |
 | [homebridge-androidtv](https://www.npmjs.com/package/homebridge-androidtv) |
