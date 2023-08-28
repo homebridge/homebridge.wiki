@@ -58,6 +58,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-aeg-wellbeing](https://www.npmjs.com/package/homebridge-aeg-wellbeing) |
 | [homebridge-air-q](https://www.npmjs.com/package/homebridge-air-q) |
 | [homebridge-airconditioner-mitsubishi-au-nz](https://www.npmjs.com/package/homebridge-airconditioner-mitsubishi-au-nz) |
+| [homebridge-airport-express-connected](https://www.npmjs.com/package/homebridge-airport-express-connected) |
 | [homebridge-airport-express-playing](https://www.npmjs.com/package/homebridge-airport-express-playing) |
 | [homebridge-airthings](https://www.npmjs.com/package/homebridge-airthings) |
 | [homebridge-airzone-cloud](https://www.npmjs.com/package/homebridge-airzone-cloud) |
