@@ -120,6 +120,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-daikin-oneplus](https://www.npmjs.com/package/homebridge-daikin-oneplus) |
 | [homebridge-daikin-smart-ac](https://www.npmjs.com/package/homebridge-daikin-smart-ac) |
 | [homebridge-daikin-tempsensor-nocloud](https://www.npmjs.com/package/homebridge-daikin-tempsensor-nocloud) |
+| [homebridge-davis](https://www.npmjs.com/package/homebridge-davis) |
 | [homebridge-deconz](https://www.npmjs.com/package/homebridge-deconz) |
 | [homebridge-deebot](https://www.npmjs.com/package/homebridge-deebot) |
 | [homebridge-deebotecovacs](https://www.npmjs.com/package/homebridge-deebotecovacs) |
