@@ -340,6 +340,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-sensibo-ac](https://www.npmjs.com/package/homebridge-sensibo-ac) |
 | [homebridge-sensit-tank-monitor](https://www.npmjs.com/package/homebridge-sensit-tank-monitor) |
 | [homebridge-sepsadsecurity](https://www.npmjs.com/package/homebridge-sepsadsecurity) |
+| [homebridge-sharkiq](https://www.npmjs.com/package/homebridge-sharkiq) |
 | [homebridge-shelly](https://www.npmjs.com/package/homebridge-shelly) |
 | [homebridge-shelly-ng](https://www.npmjs.com/package/homebridge-shelly-ng) |
 | [homebridge-shelly-2pm-plus](https://www.npmjs.com/package/homebridge-shelly-2pm-plus) |
