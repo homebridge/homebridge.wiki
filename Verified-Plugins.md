@@ -193,6 +193,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-http-curtain](https://www.npmjs.com/package/homebridge-http-curtain) |
 | [homebridge-http-garage-doors](https://www.npmjs.com/package/homebridge-http-garage-doors) |
 | [homebridge-http-iot](https://www.npmjs.com/package/homebridge-http-iot) |
+| [homebridge-http-json-thermometer](https://www.npmjs.com/package/homebridge-http-json-thermometer) |
 | [homebridge-http-leak-sensor](https://www.npmjs.com/package/homebridge-http-leak-sensor) |
 | [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7) |
 | [homebridge-hubspace](https://github.com/sajmonr/homebridge-hubspace) |
