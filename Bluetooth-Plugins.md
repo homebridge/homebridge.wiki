@@ -22,8 +22,8 @@ If you are using a plugin which uses a different package for BLE connectivity, r
 If the Bluetooth does not initially work then you may need to run these commands in the Homebridge terminal:
 
 ```bash
-sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev pi-bluetooth
-sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
+$ sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev pi-bluetooth
+$ sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
 ```
 
 The second command may need to be run in a direct SSH terminal to the Pi rather than the terminal in the Homebridge UI. Don't be too concerned if it doesn't work.
@@ -31,8 +31,8 @@ The second command may need to be run in a direct SSH terminal to the Pi rather 
 ### Other Debian Systems
 
 ```bash
-sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
-sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
+$ sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
+$ sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
 ```
 
 The second command may need to be run in a direct SSH terminal to the Pi rather than the terminal in the Homebridge UI. Don't be too concerned if it doesn't work.
