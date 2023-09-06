@@ -1,6 +1,6 @@
 # Bluetooth Plugins
 
-- Most Homebridge plugins use the [@abandonware/noble](https://github.com/abandonware/noble) plugin to utilise a BLE connection.
+Most Homebridge plugins that make use of Bluetooth use the [@abandonware/noble](https://github.com/abandonware/noble) package.
 
 The rest of this guide is meant for users of plugins which use this package.
 
