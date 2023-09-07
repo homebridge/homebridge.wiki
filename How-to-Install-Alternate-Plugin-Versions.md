@@ -4,11 +4,11 @@ Using the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x),
 
 1. To do this, select the **Install Alternate Version** button on the plugin tile:
 
-    <img width="600px" src="https://user-images.githubusercontent.com/3979615/95858648-1ea9a300-0da9-11eb-8aab-fd63f8324189.png">
+    <img width="600px" src="https://github.com/homebridge/homebridge/assets/43026681/40f09c85-8499-4e8b-8f00-1c2ddb931b64">
 
 2. Then select the version you want to install:
 
-    <img width="400px" src="https://user-images.githubusercontent.com/3979615/95858714-384aea80-0da9-11eb-9241-446d08548d99.png">
+    <img width="400px" src="https://github.com/homebridge/homebridge/assets/43026681/b4507b74-e29d-49d6-a75e-5a4a12bb0076">
 
 3. Restart Homebridge (or the plugin bridge) to take effect.
 
@@ -21,4 +21,3 @@ $ sudo npm install -g --unsafe-perm homebridge-dummy@0.11.77
 ```
 
 Restart Homebridge (or the plugin bridge) to take effect.
-
