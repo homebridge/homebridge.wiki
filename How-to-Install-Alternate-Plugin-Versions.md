@@ -1,6 +1,6 @@
 ## Using the Homebridge UI
 
-Using the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x), it is possible to install a previous plugin version or the beta version of a plugin.
+Using the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x), it is possible to install a different version of any plugin you already have installed.
 
 1. To do this, select the **Install Alternate Version** button on the plugin tile:
 
