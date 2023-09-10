@@ -39,15 +39,22 @@
 * [[Bluetooth Plugins]]
 
 ### Plugin Development
-* [Developer Docs Intro](https://developers.homebridge.io)
-* [API Ref: Homebridge](https://developers.homebridge.io/#/api/reference)
-* [API Ref: HAP-NodeJS](https://developers.homebridge.io/HAP-NodeJS/index.html)
-* [[Template: Generic Plugin|https://github.com/homebridge/homebridge-plugin-template]]
-* [[Template: Camera Plugin|https://github.com/homebridge/homebridge-plugin-camera-template]]
-* Useful Links
-  * [[Characteristic Warnings]]
-  * [[Donation Links]]
+* [Developer Docs](https://developers.homebridge.io)
+* API Reference
+  * [API: Homebridge](https://developers.homebridge.io/#/api/reference)
+  * [API: HAP-NodeJS](https://developers.homebridge.io/HAP-NodeJS/index.html)
+* Plugin Templates
+  * [[Template: Generic Plugin|https://github.com/homebridge/homebridge-plugin-template]]
+  * [[Template: Camera Plugin|https://github.com/homebridge/homebridge-plugin-camera-template]]
+* Other Links (Internal)
   * [Plugin Settings GUI](https://developers.homebridge.io/#/config-schema)
+  * [[Donation Links]]
+  * [[Characteristic Warnings]]
+* Other Links (External)
+  * [Getting Started Video](https://www.youtube.com/watch?v=cptIm2naxs4)
+  
+  
+  
 
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
