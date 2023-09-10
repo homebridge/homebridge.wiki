@@ -253,6 +253,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-mqtt-tasmota](https://www.npmjs.com/package/homebridge-mqtt-tasmota) |
 | [homebridge-mqtt](https://www.npmjs.com/package/homebridge-mqtt) |
 | [homebridge-mqttthing](https://www.npmjs.com/package/homebridge-mqttthing) |
+| [homebridge-multiswitcheroo](https://www.npmjs.com/package/homebridge-multiswitcheroo) |
 | [homebridge-music](https://www.npmjs.com/package/homebridge-music) |
 | [homebridge-musiccast-multiroom](https://www.npmjs.com/package/homebridge-musiccast-multiroom) |
 | [homebridge-my-wallbox](https://www.npmjs.com/package/homebridge-my-wallbox) |
