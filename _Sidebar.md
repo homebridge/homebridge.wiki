@@ -51,9 +51,5 @@
   * [[Characteristic Warnings]]
 * Other Links (External)
   * [Getting Started Video](https://www.youtube.com/watch?v=cptIm2naxs4)
-  
-  
-  
-
 
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
