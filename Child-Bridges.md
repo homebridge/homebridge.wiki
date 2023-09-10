@@ -2,12 +2,12 @@ This feature is only available in Homebridge v1.3.0 or later.
 
 ## Overview
 
-This feature allows any Homebridge platform or accessory to optionally run as its own independent accessory, separate from the main bridge, and in an isolated process. There are several reasons / benefits from doing this:
+This feature allows any Homebridge platform or accessory to run as its own independent bridge, separate from the main bridge, and in an isolated process. There are several reasons/benefits of doing this:
 
 * Isolate plugin code from the main bridge - in this mode the plugin will run in its own child process, preventing it from ever crashing the main bridge if a fatal exception occurs. 
-* If the plugin process does crash, Homebridge will automatically restart it, without impacting the main bridge or other plugins.
-* The plugin is protected from dependency polution caused by other plugins (rarely happens).
-* Isolate slow plugins, preventing them from slowing down the main bridge or other plugins - HomeKit requests the status of all the accessories on a single bridge  when the Home app is opened, as a result the response time is only as fast as your slowest plugin. Loading your accessory / platform as a separate bridge will allow HomeKit to make concurrent requests.
+  * If the plugin process does crash, Homebridge will automatically restart it, without impacting the main bridge or other plugins.
+* The plugin is protected from dependency pollution caused by other plugins (which rarely happens).
+* Isolate slow plugins, preventing them from slowing down the main bridge or other plugins - HomeKit requests the status of all the accessories on a single bridge when the Home app is opened, as a result, the response time is only as fast as your slowest plugin. Loading your accessory/platform as a separate bridge will allow HomeKit to make concurrent requests.
 * Easily work around the 149 accessory limitation of a bridge without having to run multiple instances.
 * Run multiple instances of platform-based plugins (for example, connecting two different Ring accounts using the `homebridge-ring` plugin).
 * Prevent static platform plugins from blocking the main bridge or other plugins while it initialises (for example, `homebridge-hue` while it is trying to discover the Hue/Deconz bridge) 
@@ -15,16 +15,17 @@ This feature allows any Homebridge platform or accessory to optionally run as it
 
 This will work with all existing plugins without requiring any code changes. 
 
-## How
+## Setup
 
-You can use the Homebridge UI to enable the feature by selecting the `Bridge Settings` option from any plugin:
+You can use the Homebridge UI to enable this feature by selecting the 'Bridge Settings' option from any plugin:
 
-![image](https://user-images.githubusercontent.com/3979615/106237586-38d19900-6253-11eb-8fd7-92728644c0b9.png)
-
+<p align="center">
+  <img src="https://github.com/homebridge/homebridge/assets/43026681/0e7303dd-096a-4cd5-bd5d-6818ac2fe67b">
+</p>
 
 If you don't use the Homebridge UI, you can also manually add the required config to each platform/accessory config block you want to be exposed as a separate bridge:
 
-> Make sure the username and port are unique! They must not be the same as the main bridge or another other child bridge!
+> Make sure the username and port are unique - they must not be the same as the main bridge or another other child bridge!
 
 ```json5
 "_bridge": {
@@ -61,16 +62,16 @@ You can also optionally set the following:
 * `port` - recommended - defaults to a random unused port
 * `pin` - optional - defaults to the same as the main bridge
 * `name` - optional - defaults to accessory/platform name
-* `model` - optional - defaults to same as main bridge
+* `model` - optional - defaults to same as the main bridge
 * `manufacturer` - optional - defaults to same as main bridge
 * `setupID` - optional - default to randomly generated unique setup id
 
-After restarting Homebridge, you will need to pair the child bridge separately, either by scanning the QR code shown for the accessory or platform in the Homebridge UI; or manually:
+After restarting Homebridge, you will need to pair the child bridge separately to HomeKit. You can do this either by scanning the QR code shown for the plugin in the Homebridge UI, or manually:
 
 1. Open the Home App
 2. `Add Accessory`
 3. `I Don't have a Code or Cannot Scan`
-4.  Select platform/accessory
+4. Select platform/accessory
 5. Enter PIN (default same as main bridge)
 
 ## Multiple accessories on the same child bridge
@@ -79,15 +80,15 @@ With Homebridge v1.3.2 you can assign multiple accessories of the same type and 
 
 * Only `accessory` type plugins can have multiple accessories on the same child bridge.
 * You cannot have multiple `platforms` on a single child bridge. 
-* All accessories on a single child bridge must be from the same plugin and using the same alias.
+* All accessories on a single child bridge must be from the same plugin and use the same alias.
 
-There is no UI for this, to enable this functionality you will need to edit the config.json manually and set the `"_bridge"."username"` for each accessory you want on the same bridge to be the same value. The bridge settings, such as port and name will be set from the first child bridge in the list for that username.
+There is no UI for this, to enable this functionality you will need to edit the config.json manually and set the `_bridge.username` for each accessory you want on the same bridge to be the same value. The bridge settings, such as port and name will be set from the first child bridge in the list for that username.
 
 Example:
 
 ```json5
-// this example show how to have multiple accessories (of the same type) on a single child bridge
-// see example above for a standard child bridge setup
+// This example show how to have multiple accessories (of the same type) on a single child bridge
+// See the example above for a standard child bridge setup
 "accessories": [
   {
     "accessory": "DummySwitch"
@@ -109,27 +110,27 @@ Example:
 
 ## Homebridge UI Integration
 
-The Homebridge UI provides users with a simple way to toggle this feature on or off per platform / accessory (generating a unique username etc). 
+The Homebridge UI provides users with a simple way to toggle this feature on or off per platform/accessory (generating a unique username, etc.). 
 
 It also displays a QR code and the current paired status of each bridge.
 
 <p align="center">
-<img alt="homebridge child bridge pairing" src="https://user-images.githubusercontent.com/3979615/106985952-7f2c7800-67be-11eb-8b90-0a81d3cb8aba.png" width="600px">
+<img alt="homebridge child bridge pairing" src="https://github.com/homebridge/homebridge/assets/43026681/781794e0-289b-40c5-9b6d-1bf49d3e09a3" width="600px">
 </p>
 
-### hb-service features
+### `hb-service` Features
 
-When running Homebridge with `hb-service` users can also:
+When running Homebridge with `hb-service`, the following features are available:
 
-* Users can also restart individual platforms/accessories.
-* Add an optional child bridge status widget to Homebridge UI dashboard (click the add widget button). This will show the current status of each child bridge, and allow users to restart a single bridge right from the dashboard.
+* You can restart individual platforms/accessories
+* You can add an optional child bridge status widget to the Homebridge UI dashboard (click the add widget button). This will show the current status of each child bridge, and allow restarting a single bridge right from the dashboard.
 
 <p align="center">
-<img alt="homebridge child bridge widget" src="https://user-images.githubusercontent.com/3979615/106985707-07f6e400-67be-11eb-9bd3-145a9956c764.png">
+<img alt="homebridge child bridge widget" src="https://github.com/homebridge/homebridge/assets/43026681/a909712b-c13c-4105-96fd-fb147f0a4019">
 </p>
 
 ## System Resource Usage
 
-Each child bridge spawns it's own Node.js process, this takes a certain amount of system RAM (usually 20-30 MB) and CPU resources. You should keep track of the available resources on your system before spawning too many child bridges.
+Each child bridge spawns its own Node.js process. This takes a certain amount of system RAM (usually 20-30 MB) and CPU resources. You should keep track of the available resources on your system before spawning too many child bridges.
 
-Using the "Ciao" mDNS Advertiser will reduce CPU usage significantly.
+Using the "Ciao" [mDNS Advertiser](https://github.com/homebridge/homebridge/wiki/mDNS-Options) will reduce CPU usage significantly.
