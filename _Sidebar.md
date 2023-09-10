@@ -25,7 +25,7 @@
 * [[Child Bridges]]
 * [[Remote Access]]
 * [[Backup and Restore]]
-* [[iOS Homemanager App]]
+* [[iOS Homemanager App|iOS App]]
 * [[Useful Links]]
 
 ### Versioning
