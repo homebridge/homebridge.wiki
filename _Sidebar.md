@@ -16,17 +16,16 @@
 * [[Other Platforms]]
 
 ### Help & How To
-* [[FAQ|Basic Troubleshooting]]
-* [[Adding To HomeKit|Connecting Homebridge To HomeKit]]
+* [[Basic Troubleshooting]]
+* [[Manage Node Version|How To Update Node.js]]
+* [[HomeKit Glossary of Terms]]
+* [[Connect To HomeKit|Connecting Homebridge To HomeKit]]
+* [[Config Explained|Homebridge Config JSON Explained]]
 * [[mDNS Options]]
 * [[Child Bridges]]
 * [[Remote Access]]
-* [[Config.json Explained|Homebridge Config JSON Explained]]
-* [[Basic Troubleshooting]]
-* [[iOS App]]
-* [[HomeKit Glossary of Terms]]
-* [[How To Update Node.js]]
 * [[Backup and Restore]]
+* [[iOS Homemanager App]]
 * [[Useful Links]]
 
 ### Versioning
