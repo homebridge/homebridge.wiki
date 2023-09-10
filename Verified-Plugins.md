@@ -252,6 +252,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo) |
 | [homebridge-mqtt-tasmota](https://www.npmjs.com/package/homebridge-mqtt-tasmota) |
 | [homebridge-mqtt](https://www.npmjs.com/package/homebridge-mqtt) |
+| [homebridge-mqttsmokesensor](https://www.npmjs.com/package/homebridge-mqttsmokesensor) |
 | [homebridge-mqttthing](https://www.npmjs.com/package/homebridge-mqttthing) |
 | [homebridge-multiswitcheroo](https://www.npmjs.com/package/homebridge-multiswitcheroo) |
 | [homebridge-music](https://www.npmjs.com/package/homebridge-music) |
