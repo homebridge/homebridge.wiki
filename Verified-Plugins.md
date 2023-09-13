@@ -29,8 +29,8 @@ See https://github.com/homebridge/verified
 
 These plugins have been verified by the Homebridge team:
 
-| Plugin  |                                                                 
-|---------|
+| Plugin  | Date Verified | PR |
+|---------|:-------------:|:--:|
 | [@0x5e/homebridge-tuya-platform](https://www.npmjs.com/package/@0x5e/homebridge-tuya-platform) |
 | [@balansse/homebridge-vivint](https://www.npmjs.com/package/@balansse/homebridge-vivint) |
 | [@busse/homebridge-pluggit](https://www.npmjs.com/package/@busse/homebridge-pluggit) |
