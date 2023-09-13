@@ -50,7 +50,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-3em-energy-meter](https://www.npmjs.com/package/homebridge-3em-energy-meter) |
 | [homebridge-433-arduino](https://www.npmjs.com/package/homebridge-433-arduino) |
 | [homebridge-abode-lights](https://www.npmjs.com/package/homebridge-abode-lights) |
-| [homebridge-actron-neo](https://www.npmjs.com/package/homebridge-actron-neo) |
+| [homebridge-actron-neo](https://www.npmjs.com/package/homebridge-actron-neo) | 2023-09-14 | [↗](https://github.com/homebridge/verified/issues/574) |
 | [homebridge-actron-que](https://www.npmjs.com/package/homebridge-actron-que) |
 | [homebridge-adguardhome](https://www.npmjs.com/package/homebridge-adguardhome) |
 | [homebridge-adt-pulse](https://www.npmjs.com/package/homebridge-adt-pulse) |
@@ -121,7 +121,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-daikin-oneplus](https://www.npmjs.com/package/homebridge-daikin-oneplus) |
 | [homebridge-daikin-smart-ac](https://www.npmjs.com/package/homebridge-daikin-smart-ac) |
 | [homebridge-daikin-tempsensor-nocloud](https://www.npmjs.com/package/homebridge-daikin-tempsensor-nocloud) |
-| [homebridge-davis](https://www.npmjs.com/package/homebridge-davis) |
+| [homebridge-davis](https://www.npmjs.com/package/homebridge-davis) | 2023-09-01 | [↗](https://github.com/homebridge/verified/issues/566) |
 | [homebridge-deconz](https://www.npmjs.com/package/homebridge-deconz) |
 | [homebridge-deebot](https://www.npmjs.com/package/homebridge-deebot) |
 | [homebridge-deebotecovacs](https://www.npmjs.com/package/homebridge-deebotecovacs) |
@@ -253,7 +253,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-moodo](https://www.npmjs.com/package/homebridge-moodo) |
 | [homebridge-mqtt-tasmota](https://www.npmjs.com/package/homebridge-mqtt-tasmota) |
 | [homebridge-mqtt](https://www.npmjs.com/package/homebridge-mqtt) |
-| [homebridge-mqttsmokesensor](https://www.npmjs.com/package/homebridge-mqttsmokesensor) |
+| [homebridge-mqttsmokesensor](https://www.npmjs.com/package/homebridge-mqttsmokesensor) | 2023-09-11 | [↗](https://github.com/homebridge/verified/issues/573) |
 | [homebridge-mqttthing](https://www.npmjs.com/package/homebridge-mqttthing) |
 | [homebridge-multiswitcheroo](https://www.npmjs.com/package/homebridge-multiswitcheroo) |
 | [homebridge-music](https://www.npmjs.com/package/homebridge-music) |
