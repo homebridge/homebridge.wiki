@@ -3,9 +3,9 @@
 
 Homebridge plugins that are marked as **Verified** have been reviewed by the Homebridge project team to ensure they meet some basic requirements that encourage best practices and a trouble-free user experience.
 
-## Requirements
+This list may be updated from time to time. Any existing verified plugin will have met the requirements at the time of verification, and not necessarily the current requirements.
 
-Plugins marked as **Verified** have been tested to ensure they meet the following requirements:
+## Current Requirements
 
 * The plugin must successfully install.
 * The plugin must implement the [Homebridge Plugin Settings GUI](https://developers.homebridge.io/#/config-schema).
