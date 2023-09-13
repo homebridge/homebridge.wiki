@@ -319,6 +319,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-purpleair](https://www.npmjs.com/package/homebridge-purpleair) |
 | [homebridge-qolsys](https://www.npmjs.com/package/homebridge-qolsys) |
 | [homebridge-rachio-irrigation](https://www.npmjs.com/package/homebridge-rachio-irrigation) |
+| [homebridge-rademacher-homepilot](https://www.npmjs.com/package/homebridge-rademacher-homepilot) |
 | [homebridge-radiora2](https://www.npmjs.com/package/homebridge-radiora2) |
 | [homebridge-rainbird](https://www.npmjs.com/package/homebridge-rainbird) |
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
