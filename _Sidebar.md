@@ -25,6 +25,7 @@
 * [[Child Bridges]]
 * [[Remote Access]]
 * [[Backup and Restore]]
+* [FFmpeg for Homebridge](https://github.com/homebridge/ffmpeg-for-homebridge#readme)
 * [[iOS Homemanager App|iOS App]]
 * [[Useful Links]]
 
