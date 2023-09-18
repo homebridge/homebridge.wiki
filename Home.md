@@ -51,3 +51,44 @@
 ### Synology DSM
 
 [[Install Homebridge on Synology DSM 7|Install Homebridge on Synology DSM]]
+
+
+---
+
+### Help & How To
+* [[Basic Troubleshooting]]
+* [[Manage Node Version|How To Update Node.js]]
+* [[HomeKit Glossary of Terms]]
+* [[Connect To HomeKit|Connecting Homebridge To HomeKit]]
+* [[Config Explained|Homebridge Config JSON Explained]]
+* [[mDNS Options]]
+* [[Child Bridges]]
+* [[Remote Access]]
+* [[Backup and Restore]]
+* [FFmpeg for Homebridge](https://github.com/homebridge/ffmpeg-for-homebridge#readme)
+* [[iOS Homemanager App|iOS App]]
+* [[Useful Links]]
+
+### Versioning
+* [[Change Homebridge Version|How To Change Homebridge Version]]
+* [Change Homebridge UI Version](https://github.com/homebridge/homebridge-config-ui-x/wiki/How-To-Test-Upcoming-Changes)
+* [[Change Plugin Version|How to Install Alternate Plugin Versions]]
+
+### Plugins
+* [[Verified Plugins|Verified Plugins]]
+* [[Bluetooth Plugins]]
+
+### Plugin Development
+* [Developer Docs](https://developers.homebridge.io)
+* API Reference
+  * [API: Homebridge](https://developers.homebridge.io/#/api/reference)
+  * [API: HAP-NodeJS](https://developers.homebridge.io/HAP-NodeJS/index.html)
+* Plugin Templates
+  * [[Template: Generic Plugin|https://github.com/homebridge/homebridge-plugin-template]]
+  * [[Template: Camera Plugin|https://github.com/homebridge/homebridge-plugin-camera-template]]
+* Other Links (Internal)
+  * [Plugin Settings GUI](https://developers.homebridge.io/#/config-schema)
+  * [[Donation Links]]
+  * [[Characteristic Warnings]]
+* Other Links (External)
+  * [Getting Started Video](https://www.youtube.com/watch?v=cptIm2naxs4)
