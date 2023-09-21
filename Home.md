@@ -8,7 +8,7 @@
 
 ### Raspberry Pi
 
-[Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) <br> [[Install Homebridge on Raspbian|Install Homebridge on Raspbian]]
+[Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) <br> [Install Homebridge on Raspbian](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Raspbian)
 
 ---
 
@@ -16,8 +16,8 @@
 
 ### Linux
 
-[[Debian or Ubuntu Linux|Install Homebridge on Debian or Ubuntu Linux]] |
-[[Red Hat, CentOS or Fedora Linux|Install Homebridge on Red Hat, CentOS or Fedora Linux]] | [[Arch / Manjaro Linux|Install Homebridge on Arch Linux]] <br>
+[Debian or Ubuntu Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux) |
+[Red Hat, CentOS or Fedora Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Red-Hat%2C-CentOS-or-Fedora-Linux) | [Arch / Manjaro Linux|Install Homebridge on Arch Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Arch-Linux) <br>
 
 
 ---
@@ -26,7 +26,7 @@
 
 ### macOS
 
-[[Install Homebridge on macOS|Install Homebridge on macOS]]
+[Install Homebridge on macOS](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-macOS)
 
 ---
 
@@ -34,7 +34,7 @@
 
 ### Windows 10 / 11
 
-[[Install Homebridge on Windows 10 / 11 Using Hyper V|Install Homebridge on Windows 10 Using Hyper V]]
+[Install Homebridge on Windows 10 / 11 Using Hyper V](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10-Using-Hyper-V)
 
 ---
 
@@ -42,7 +42,7 @@
 
 ### Docker
 
-[[Install Homebridge on Docker|Install Homebridge on Docker]]  <br> [Synology](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Synology) | [Unraid](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Unraid) | [QNAP](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-QNAP) | [TrueNAS Scale](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale)
+[Install Homebridge on Docker](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Docker)  <br> [Synology](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Synology) | [Unraid](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Unraid) | [QNAP](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-QNAP) | [TrueNAS Scale](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale)
 
 ---
 
@@ -50,7 +50,7 @@
 
 ### Synology DSM
 
-[[Install Homebridge on Synology DSM 7|Install Homebridge on Synology DSM]]
+[Install Homebridge on Synology DSM 7](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Synology-DSM)
 
 
 ---
