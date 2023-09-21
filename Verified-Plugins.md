@@ -382,6 +382,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-switch-button](https://www.npmjs.com/package/homebridge-switch-button) |
 | [homebridge-switchbot-bluetooth-platform](https://www.npmjs.com/package/homebridge-switchbot-bluetooth-platform) |
 | [homebridge-switchbot-for-mac](https://www.npmjs.com/package/homebridge-switchbot-for-mac) |
+| [homebridge-switchbot-sensor-ble](https://www.npmjs.com/package/homebridge-switchbot-sensor-ble) | 2023-09-21 | [↗](https://github.com/homebridge/verified/issues/565) |
 | [homebridge-switcher-platform](https://www.npmjs.com/package/homebridge-switcher-platform) |
 | [homebridge-tadiran-ac](https://www.npmjs.com/package/homebridge-tadiran-ac) |
 | [homebridge-tado-ac](https://www.npmjs.com/package/homebridge-tado-ac) |
