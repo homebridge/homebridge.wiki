@@ -5,15 +5,15 @@
 - [Homebridge UI Wiki](https://github.com/homebridge/homebridge-config-ui-x/wiki)
 
 ### Installation
-* [[Raspberry Pi|Install Homebridge on Raspbian]]
-* [[Debian, Ubuntu|Install Homebridge on Debian or Ubuntu Linux]]
-* [[CentOS, Fedora, Red Hat|Install Homebridge on Red Hat, CentOS or Fedora Linux]]
-* [[Arch, Manjaro|Install Homebridge on Arch Linux]]
-* [[macOS|Install Homebridge on macOS]]
-* [[Windows 10 / 11 (Hyper-V)|Install Homebridge on Windows 10 Using Hyper V]]
-* [[Docker|Install Homebridge on Docker]]
-* [[Synology DSM 7|Install Homebridge on Synology DSM]]
-* [[Other Platforms]]
+* [Raspberry Pi](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Raspbian)
+* [Debian, Ubuntu](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux)
+* [CentOS, Fedora, Red Hat](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Red-Hat%2C-CentOS-or-Fedora-Linux)
+* [Arch, Manjaro](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Arch-Linux)
+* [macOS](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-macOS)
+* [Windows 10 / 11 (Hyper-V)](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10-Using-Hyper-V)
+* [Docker](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Docker)
+* [Synology DSM 7](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Synology-DSM)
+* [Other Platforms](https://github.com/homebridge/homebridge/wiki/Other-Platforms)
 
 ### Help & How To
 * [[Basic Troubleshooting]]
