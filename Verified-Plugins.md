@@ -355,6 +355,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-simplisafe3](https://www.npmjs.com/package/homebridge-simplisafe3) |
 | [homebridge-skybell](https://www.npmjs.com/package/homebridge-skybell) |
 | [homebridge-slide-shutter](https://www.npmjs.com/package/homebridge-slide-shutter) |
+| [homebridge-sma-home-manager](https://www.npmjs.com/package/homebridge-sma-home-manager) | 2023-10-12 | [↗](https://github.com/homebridge/verified/issues/527) |
 | [homebridge-smart-irrigation](https://www.npmjs.com/package/homebridge-smart-irrigation) |
 | [homebridge-smartcielo](https://www.npmjs.com/package/homebridge-smartcielo) |
 | [homebridge-smartdry](https://www.npmjs.com/package/homebridge-smartdry) |
