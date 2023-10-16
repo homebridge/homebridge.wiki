@@ -322,6 +322,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-rademacher-homepilot](https://www.npmjs.com/package/homebridge-rademacher-homepilot) | 2023-09-14 | [↗](https://github.com/homebridge/verified/issues/569) |
 | [homebridge-radiora2](https://www.npmjs.com/package/homebridge-radiora2) |
 | [homebridge-rainbird](https://www.npmjs.com/package/homebridge-rainbird) |
+| [homebridge-red-alert-via-kumta](https://www.npmjs.com/package/homebridge-red-alert-via-kumta) | 2023-10-16 | [↗](https://github.com/homebridge/verified/issues/577)
 | [homebridge-remootio](https://www.npmjs.com/package/homebridge-remootio) |
 | [homebridge-resideo](https://www.npmjs.com/package/homebridge-resideo) |
 | [homebridge-rgb-ledstrip](https://www.npmjs.com/package/homebridge-rgb-ledstrip) |
