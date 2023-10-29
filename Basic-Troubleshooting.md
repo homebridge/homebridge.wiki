@@ -71,6 +71,18 @@ In this example the issue is the second "D". The correctly formatted version wou
 ## Error - EADDRINUSE
 This error is a Generic TCP/IP message thrown by nodejs apps trying to listen on a port already being listened to. This is normally caused by a homebridge process running in the background without you realizing it. If you've set your homebridge install to run when your system starts up, try removing this until your setup/config is complete. 
 
+## Error - update-node - Your version of Linux does not meet the GLIBC version
+
+### If running on the Homebridge Raspbian Image
+
+1 - Backup and make copy of config.
+2 - Flash SD with newest Homebridge Image.
+3 - Boot up Homebridge.
+4 - Restore backup.
+5 - Update plugins etc.
+Check if everything works correctly (there are all devices, plug-ins, no errors in the logs, etc.).
+If everything is ok, turn on Apple hubs.
+
 ## Remote Access
 Are you trying to setup Remote Access to your homebridge server/computer? You'll need to search for resources specific to remote access to your system (ubuntu, Windows, Apple, etc... 
 
