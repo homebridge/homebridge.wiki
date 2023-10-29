@@ -25,11 +25,11 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (**v16.16.0**) and run the installer with all the default options selected:
+Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (**v20.9.0**) and run the installer with all the default options selected:
 
 <span align="center">
 
-#### [Download Node.js v16.16.0 macOS Installer](https://nodejs.org/dist/v16.16.0/node-v16.16.0.pkg)
+#### [Download Node.js v20.9.0 macOS Installer](https://nodejs.org/dist/v20.9.0/node-v20.9.0.pkg)
 
 </span>
 
@@ -51,15 +51,15 @@ Install [Homebridge](https://github.com/homebridge/homebridge) and the [Homebrid
 sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
 ```
 
-To setup Homebridge as a service that will start on boot you can use the provided `hb-service` command.
+To set up Homebridge as a service that will start on boot you can use the provided `hb-service` command.
 
 ```
 sudo hb-service install
 ```
 
-This command will do everything that is required to setup Homebridge and the Homebridge UI as a service.
+This command will do everything that is required to set up Homebridge and the Homebridge UI as a service.
 
-The Homebridge service will be setup using the user account you are currently logged in as and does not require sudo/root privileges once setup.
+The Homebridge service will be set up using the user account you are currently logged in as and does not require sudo/root privileges once set up.
 
 The Homebridge `config.json` can be found under `~/.homebridge` and will be created automatically if it does not already exist.
 
@@ -91,7 +91,7 @@ sudo npm uninstall --location=global homebridge homebridge-config-ui-x
 
 # Multiple Instances
 
-**:bulb: Homebridge now supports [[Child Bridges]] which are an easier to manage alternative to running multiple instances.**
+**:bulb: Homebridge now supports [[Child Bridges]] which are an easier-to-manage alternative to running multiple instances.**
 
 Some users like to run multiple instances of Homebridge.
 
