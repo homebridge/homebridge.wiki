@@ -54,6 +54,3 @@ It is important to update Node.js using the **same method** you originally used 
 * Avoid `nvm` or `n` - these are great tools for developers, but require additional configuration when running Homebridge as a service user.
 
 Failing to adhere to these guidelines will likely result in you having multiple copies of Node.js installed which will cause many strange problems (if you have done this, see how to fix it on [Linux](https://github.com/homebridge/homebridge/wiki/How-To-Fix-Node.js-Install-Issues-On-Linux) and [macOS](https://github.com/homebridge/homebridge/wiki/How-To-Fix-Node.js-Install-Issues-On-macOS)).
-
-## How to handle _Your version of Linux does not meet the GLIBC version requirements to use this tool to upgrade Node.js..._
-
