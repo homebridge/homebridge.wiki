@@ -177,7 +177,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-gpio-doorbell](https://www.npmjs.com/package/homebridge-gpio-doorbell) |
 | [homebridge-gpio-rgb-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgb-ledstrip) |
 | [homebridge-gpio-rgbw-ledstrip](https://www.npmjs.com/package/homebridge-gpio-rgbw-ledstrip) |
-| [homebridge-gree-airconditioner](https://www.npmjs.com/package/homebridge-gree-airconditioner) | 2023-09-30 | [↗](https://github.com/homebridge/verified/issues/575) |
+| [homebridge-gree-ac](https://www.npmjs.com/package/homebridge-gree-ac) | 2023-09-30 | [↗](https://github.com/homebridge/verified/issues/575) |
 | [homebridge-green-mountain-grills](https://www.npmjs.com/package/homebridge-green-mountain-grills) |
 | [homebridge-grohe-sense](https://www.npmjs.com/package/homebridge-grohe-sense) |
 | [homebridge-gsh](https://www.npmjs.com/package/homebridge-gsh) |
