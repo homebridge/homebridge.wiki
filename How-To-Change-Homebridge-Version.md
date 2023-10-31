@@ -1,7 +1,7 @@
 ## Current Versions
 
-<a href="https://www.npmjs.com/package/homebridge"><img title="current version" src="https://badgen.net/npm/v/homebridge/latest?label=current version"></a>
-<a href="https://www.npmjs.com/package/homebridge/v/beta"><img title="npm version" src="https://badgen.net/npm/v/homebridge/beta?label=beta"></a>
+<a href="https://www.npmjs.com/package/homebridge"><img title="latest" src="https://badgen.net/npm/v/homebridge/latest?label=latest"></a>
+<a href="https://www.npmjs.com/package/homebridge/v/beta"><img title="beta" src="https://badgen.net/npm/v/homebridge/beta?label=beta"></a>
 
 ## Manage Stable Version
 
