@@ -45,6 +45,16 @@ You can use the same method as above:
 
 Restart Homebridge to take effect.
 
+### Using Command Line:
+
+To install the beta version:
+
+```bash
+$ sudo npm install -g --unsafe-perm homebridge@beta
+```
+
+Restart Homebridge to take effect.
+
 ### Updates
 
 If you are currently running a beta version of Homebridge you will receive an update notification in the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) when a new stable or beta build is released.
