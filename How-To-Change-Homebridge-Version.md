@@ -39,7 +39,7 @@ Restart Homebridge to take effect.
 
 ### Using Homebridge UI:
 
-You can use the same method as above (v4.29.0 or later):
+You can use the same method as above:
 
 ![change-homebridge-version](https://user-images.githubusercontent.com/3979615/96521915-15936700-12be-11eb-9826-f19b201d20db.gif)
 
