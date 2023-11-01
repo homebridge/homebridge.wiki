@@ -61,6 +61,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-airconditioner-mitsubishi-au-nz](https://www.npmjs.com/package/homebridge-airconditioner-mitsubishi-au-nz) |
 | [homebridge-airport-express-connected](https://www.npmjs.com/package/homebridge-airport-express-connected) |
 | [homebridge-airthings](https://www.npmjs.com/package/homebridge-airthings) |
+| [homebridge-airtouch5-platform](https://www.npmjs.com/package/homebridge-airtouch5-platform) | 2023-10-01 | [↗](https://github.com/homebridge/verified/issues/580) |
 | [homebridge-airzone-cloud](https://www.npmjs.com/package/homebridge-airzone-cloud) |
 | [homebridge-aladdin-connect-garage-door](https://www.npmjs.com/package/homebridge-aladdin-connect-garage-door) |
 | [homebridge-aladdinconnect](https://www.npmjs.com/package/homebridge-aladdinconnect) |
