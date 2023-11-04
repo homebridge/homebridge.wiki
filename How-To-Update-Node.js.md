@@ -42,7 +42,7 @@ sudo hb-service update-node 18.18.0
 
 ### Docker
 
-Users running in Docker should update Node.js by pulling down the latest version of the [Homebridge Docker Image](https://github.com/homebridge/docker-homebridge). Please note that we moved the Homebridge Docker image into the homebridge domain in the spring of 2023, and if your install predates that you will need to update the image location from oznu/homebridge to homebridge/homebridge.
+Users running in Docker should update Node.js by pulling down the latest version of the [Homebridge Docker Image](https://github.com/homebridge/docker-homebridge). Please note that we moved the Homebridge Docker image into the homebridge domain in the spring of 2023, and if your install predates that you will need to update the image location from `oznu/homebridge` to `homebridge/homebridge`.
 
 While not recommended, if you are using the "Ubuntu" or "Debian" variant of the image, you can also update inside the container using `hb-service update-node` and then restart manually. Users running the "Alpine Linux" variant cannot use `hb-service update-node`.
 
