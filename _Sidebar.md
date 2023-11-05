@@ -13,7 +13,6 @@
 
 ### Homebridge Help
 * [Basic Troubleshooting](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting)
-* [Manage Node Version](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js)
 * [HomeKit Glossary of Terms](https://github.com/homebridge/homebridge/wiki/HomeKit-Glossary-of-Terms)
 * [Connect To HomeKit](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit)
 * [Config File](https://github.com/homebridge/homebridge/wiki/Homebridge-Config-JSON-Explained)
@@ -40,9 +39,10 @@
 - [Troubleshooting](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting)
 
 ### Versioning
-* [Change Homebridge Version](https://github.com/homebridge/homebridge/wiki/How-To-Change-Homebridge-Version)
-* [Change Homebridge UI Version](https://github.com/homebridge/homebridge-config-ui-x/wiki/How-To-Test-Upcoming-Changes)
-* [Change Plugin Version](https://github.com/homebridge/homebridge/wiki/How-to-Install-Alternate-Plugin-Versions)
+* [Manage Homebridge Version](https://github.com/homebridge/homebridge/wiki/How-To-Change-Homebridge-Version)
+* [Manage Homebridge UI Version](https://github.com/homebridge/homebridge-config-ui-x/wiki/How-To-Test-Upcoming-Changes)
+* [Manage Plugin Version](https://github.com/homebridge/homebridge/wiki/How-to-Install-Alternate-Plugin-Versions)
+* [Manage Node Version](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js)
 
 ### Plugins
 * [Verified Plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
