@@ -16,6 +16,19 @@ Updating Node.js is not a risk-free exercise, so it is recommended users only do
 * If you are running Node.js **v14.x** or **v16.x**, now is a good time to update.
 * If you are running Node.js **v18.x** there is no urgent need to update, as we will still be supporting this version until April 2025, however, you can still do so if you like.
 
+## Does my operating system support an updated NodeJS
+
+If your running an older operating system you will not be able to update your NodeJS installation until your operating system is updated, and the update-node command will fail with `Your version of Linux does not meet the GLIBC version requirements to use this tool to upgrade Node.js`.
+
+To check your GLIBC version you can run the command `getconf GNU_LIBC_VERSION` on Linux and Raspbian platforms.
+
+| To Install Node.js: | Needed `GLIBC` Version |
+|:-------------------:|:----------------------:|
+|         `18`        |        `>=2.28`        |
+|         `20`        |        `>=2.29`        |
+
+To update your GLIBC version, this will require the operating system to be updated prior to updating NodeJS.
+
 ## How To Update Node.js
 
 If you have followed one of the [Homebridge Install Guides](https://github.com/homebridge/homebridge/wiki), you can refer back to the guide for your platform to see how to update Node.js.
