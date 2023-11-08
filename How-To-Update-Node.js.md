@@ -27,7 +27,9 @@ To check your GLIBC version you can run the command `getconf GNU_LIBC_VERSION` o
 |         `18`        |        `>=2.28`        |
 |         `20`        |        `>=2.29`        |
 
-To update your GLIBC version, this will require the operating system to be updated prior to updating NodeJS.
+To update your GLIBC version, this will require the operating system to be updated prior to updating NodeJS.  An operating system update will require rebuilding your setup, but with some simple steps, you will not lose your existing configuration. Creating a Homebridge Archive/Backup and restoring it after the Operating System upgrade will keep your existing configuration and HomeKit settings. Also doing the Operating System upgrade on a new SD card will allow you to keep your existing card as an additional backup.
+
+It is also recommended to shut down your Apple home hubs during the update, and turn on again after the update is complete.
 
 ## How To Update Node.js
 
