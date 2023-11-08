@@ -24,14 +24,11 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Install the LTS version of Node.js from the official repository, as well as additional dependencies:
+Install the LTS version of Node.js from the [official repository](https://github.com/nodesource/distributions#installation-instructions), as well as additional dependencies:
 
 ```shell
-# setup repo
-curl -sL https://rpm.nodesource.com/setup_lts.x | sudo bash -
-
-# install Node.js
-sudo yum install -y nodejs gcc-c++ make net-tools python2 python3
+# install additional dependencies
+sudo yum install -y gcc-c++ make net-tools python2 python3
 
 # install build tools
 sudo yum groupinstall -y 'Development Tools'
