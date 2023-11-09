@@ -84,7 +84,7 @@ This installation method does not support multiple instances. Use [[Child Bridge
 
 # Updating
 
-You can update Homebridge and the bundled Node.js runtime by installing the latest version of the Homebridge package using `apt`.
+You can update Homebridge and the bundled Node.js runtime by installing the latest version of the Homebridge package using `apt`, and not impact your existing homebridge configuration.
 
 Update repositories:
 
@@ -95,14 +95,18 @@ sudo apt-get update
 Install latest version of the Homebridge package:
 
 ```
-sudo apt-get install homebridge
+sudo apt-get upgrade homebridge
 ```
 
-You can also update the bundled Node.js runtime independently by running:
+Please note that this will install the homebridge apt pkg versions of NodeJS, Homebridge and Homebridge-Config-UI-X overwriting any local changes to those packages. 
 
-```shell
-# don't use sudo if running from the Homebridge UI Terminal
-sudo hb-service update-node 
+## Downgrading to previous release
+
+This will downgrade the homebridge apt package version to an earlier release ie `1.1.0` and not remove your existing homebridge configuration.  A list of previous releases is [here.](https://github.com/homebridge/homebridge-apt-pkg/releases) This will install the homebridge apt pkg versions of NodeJS, Homebridge and Homebridge-Config-UI-X overwriting any local changes.
+
+```
+sudo apt-get remove homebridge
+sudo apt-get install homebridge=1.1.0
 ```
 
 # How To Uninstall Homebridge
