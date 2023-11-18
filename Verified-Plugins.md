@@ -270,6 +270,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
 | [homebridge-network-presence](https://www.npmjs.com/package/homebridge-network-presence) |
+| [homebridge-ngbs-icon-thermostat](https://www.npmjs.com/package/homebridge-ngbs-icon-thermosta) | 2023-10-11 | [↗](https://github.com/homebridge/verified/issues/581)|
 | [homebridge-node-alarm-dot-com](https://www.npmjs.com/package/homebridge-node-alarm-dot-com) |
 | [homebridge-noip](https://www.npmjs.com/package/homebridge-noip) |
 | [homebridge-notifyevents](https://www.npmjs.com/package/homebridge-notifyevents) |
