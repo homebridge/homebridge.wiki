@@ -200,6 +200,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-hubitat-tonesto7](https://www.npmjs.com/package/homebridge-hubitat-tonesto7) |
 | [homebridge-hubspace](https://github.com/sajmonr/homebridge-hubspace) |
 | [homebridge-hue](https://www.npmjs.com/package/homebridge-hue) |
+| [homebridge-hyperion-jub](https://www.npmjs.com/package/homebridge-hyperion-jub) | 2023-11-10 | [↗](https://github.com/homebridge/verified/issues/588) |
 | [homebridge-hyundai-bluelink](https://www.npmjs.com/package/homebridge-hyundai-bluelink) |
 | [homebridge-i6-bigassfans](https://www.npmjs.com/package/homebridge-i6-bigassfans) |
 | [homebridge-infinitude-v2](https://www.npmjs.com/package/homebridge-infinitude-v2) |
