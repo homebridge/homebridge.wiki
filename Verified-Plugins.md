@@ -395,8 +395,10 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-tado-ac](https://www.npmjs.com/package/homebridge-tado-ac) |
 | [homebridge-tado-platform](https://www.npmjs.com/package/homebridge-tado-platform) |
 | [homebridge-tapo-camera](https://www.npmjs.com/package/homebridge-tapo-camera) |
+| [homebridge-tasmota](https://www.npmjs.com/package/homebridge-tasmota) |
 | [homebridge-tasmota-control](https://www.npmjs.com/package/homebridge-tasmota-control) |
 | [homebridge-tasmota-zbbridge](https://www.npmjs.com/package/homebridge-tasmota-zbbridge) |
+| [homebridge-tcc](https://www.npmjs.com/package/homebridge-tcc) |
 | [homebridge-television-universal-control](https://www.npmjs.com/package/homebridge-television-universal-control) |
 | [homebridge-temperature-sensor-dht](https://www.npmjs.com/package/homebridge-temperature-sensor-dht) |
 | [homebridge-tesla](https://www.npmjs.com/package/homebridge-tesla) |
