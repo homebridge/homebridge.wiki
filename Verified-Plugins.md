@@ -210,6 +210,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-jablotron](https://www.npmjs.com/package/homebridge-jablotron) |
 | [homebridge-jewish-calendar](https://www.npmjs.com/package/homebridge-jewish-calendar) |
 | [homebridge-juicebox](https://www.npmjs.com/package/homebridge-juicebox) |
+| [homebridge-kasa-hub](https://www.npmjs.com/package/homebridge-kasa-hub) | 2023-12-03 | [↗](https://github.com/homebridge/verified/issues/603)|
 | [homebridge-keylights](https://www.npmjs.com/package/homebridge-keylights) |
 | [homebridge-kiwigrid](https://www.npmjs.com/package/homebridge-kiwigrid) |
 | [homebridge-kodi](https://www.npmjs.com/package/homebridge-kodi) |
@@ -271,7 +272,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-nest-cam](https://www.npmjs.com/package/homebridge-nest-cam) |
 | [homebridge-nest](https://www.npmjs.com/package/homebridge-nest) |
 | [homebridge-network-presence](https://www.npmjs.com/package/homebridge-network-presence) |
-| [homebridge-ngbs-icon-thermostat](https://www.npmjs.com/package/homebridge-ngbs-icon-thermosta) | 2023-11-11 | [↗](https://github.com/homebridge/verified/issues/581)|
+| [homebridge-ngbs-icon-thermostat](https://www.npmjs.com/package/homebridge-ngbs-icon-thermostat) | 2023-11-11 | [↗](https://github.com/homebridge/verified/issues/581)|
 | [homebridge-node-alarm-dot-com](https://www.npmjs.com/package/homebridge-node-alarm-dot-com) |
 | [homebridge-noip](https://www.npmjs.com/package/homebridge-noip) |
 | [homebridge-notifyevents](https://www.npmjs.com/package/homebridge-notifyevents) |
