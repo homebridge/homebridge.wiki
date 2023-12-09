@@ -72,6 +72,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-alexa](https://www.npmjs.com/package/homebridge-alexa) |
 | [homebridge-amazondash-mac](https://www.npmjs.com/package/homebridge-amazondash-mac) |
 | [homebridge-ambiback](https://www.npmjs.com/package/homebridge-ambiback) |
+| [homebridge-ambient-weather-sensors](https://www.npmjs.com/package/homebridge-ambient-weather-sensors) | 2023-12-09 | [↗](https://github.com/homebridge/verified/issues/611) |
 | [homebridge-androidtv](https://www.npmjs.com/package/homebridge-androidtv) |
 | [homebridge-anthemreceiver](https://www.npmjs.com/package/homebridge-anthemreceiver) |
 | [homebridge-apc-back-ups-hs500](https://www.npmjs.com/package/homebridge-apc-back-ups-hs500) |
