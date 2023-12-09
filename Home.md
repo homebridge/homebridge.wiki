@@ -89,7 +89,7 @@
 * [Change Plugin Version](https://github.com/homebridge/homebridge/wiki/How-to-Install-Alternate-Plugin-Versions)
 
 ### Plugins
-* [Verified Plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)
+* [Verified Plugins](https://github.com/homebridge/verified/wiki/Verified-Plugins)
 * [Bluetooth Plugins](https://github.com/homebridge/homebridge/wiki/Bluetooth-Plugins)
 
 ### Plugin Development
