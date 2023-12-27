@@ -4,6 +4,8 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 
 - [Debug Mode](#Debug_Mode)
 - [Validate `config.json` Format](#validate-configjson-format)
+- [Understanding Where Your Files Are (macOS)](#understanding-where-your-files-are-macos)
+- [Reset Pairing/Accessories](#reset-pairingaccessories)
 
 ## Debug Mode
 To run Homebridge in full debug mode run the following command `DEBUG=* homebridge -D`.    
@@ -15,7 +17,7 @@ To prevent these errors, use an online JSON validator like [JSON Lint](https://j
 
 As a side effect, most utilities format your configuration.
 
-## Understanding where your files are (macOS)
+## Understanding Where Your Files Are (macOS)
 Users running Homebridge on macOS may have difficulty locating their Homebridge install and logs. This is because Homebridge is installed in a _hidden_ folder that begins with a period: `.homebridge`
 
 By default, macOS hides folders and files that start with a "period". To toggle the visibility of these hidden files and folders, open a finder window and use the following shortcut: `cmd-shift .`
@@ -33,7 +35,7 @@ rm -rf persist`. If you prefer using a GUI to access the files use `open ~/.home
 4. Change your username in the `config.json` file.
 5. Restart your computer/server (advanced users can quit/restart Homebridge and any boot processes rather than reboot).
 
-## Home couldn't connect to this accessory
+## Home Can't Connect To Accessory
 Once you have Homebridge successfully running, you may also get errors in the Home app when adding accessories. One common error occurs after scanning the QR code. While trying to connect for 20 seconds or so, the following error is displayed: `Home couldn't connect to this accessory`.
 
 This _appears_ to result from some cache issue in the Home app as resetting Homebridge (above) does not resolve the issue. This [WiFi trick](https://github.com/nfarina/homebridge/issues/1794) appears to work however:
@@ -58,7 +60,7 @@ Assuming you have Homebridge running, from that server run one of the following 
 tail -f /var/lib/homebridge/homebridge.log
 ```
 
-## Error - Not a valid username
+## Error - Not A Valid Username
 This error results from a problem in the config.json file and may look something like this:
 
 ```
@@ -75,13 +77,7 @@ Are you trying to set up Remote Access to your homebridge server/computer? You'l
 
 Remote access support for Apple can be found [here](https://support.apple.com/en-us/HT204893).
 
-## Best Homekit app
+## Best Homekit App
 Originally (2016) there was some [discussion](https://github.com/nfarina/homebridge/issues/520) about apps to use to manage homekit apps. However, many people are simply using Apple's native Home app. This is the best choice for beginners.
 
 Alternatives to Home that are well-rated and actively developed as of this writing (Jan 2019) include [Home 3](https://itunes.apple.com/us/app/home-3/id995994352?mt=8) (paid) and [Home Assistant](https://itunes.apple.com/us/app/home-assistant-open-source-home-automation/id1099568401?mt=8) (the latter is for super-advanced users who are running home-assistant.io and have integrated their homekit devices into home assistant).  
-
-## Asking for help
-To help diagnosis, please provide the following information:
-
-1. Your configuration file, **please remove the sensitive information**
-2. The part of the error log pertinent to your issue
