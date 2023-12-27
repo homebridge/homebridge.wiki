@@ -2,6 +2,9 @@ There does not yet exist a way to do systematic troubleshooting. However, we enc
 
 For example, if you have permissions trouble or errors installing npm, solve that problem first by using any error messages to search for solutions. Once that problem is solved, move on to the next problem.
 
+### Homebridge Troubleshooting (on this page)
+
+- [Home](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting)
 - [Debug Mode](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#Debug_Mode)
 - [Validate `config.json` Format](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#validate-configjson-format)
 - [Understanding Where Your Files Are (macOS)](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#understanding-where-your-files-are-macos)
@@ -11,6 +14,15 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 - [Error - Not A Valid Username](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#error---not-a-valid-username)
 - [Error - `EADDRINUSE`](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#error---eaddrinuse)
 - [Best HomeKit App](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#best-homekit-app)
+
+### Homebridge UI Troubleshooting
+
+- [Home](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting)
+- [NPM Registry Issues](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#npm-registry-issues)
+- [Eero Routers](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#eero-routers)
+- [Multiple Instances Of Homebridge Found Installed](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#multiple-instances-of-homebridge-found-installed)
+- [Unable To Find Homebridge Installation](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#unable-to-find-homebridge-installation)
+- [Error - `update-node` - Your Version Of Linux Does Not Meet The GLIBC Version](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#error---update-node---your-version-of-linux-does-not-meet-the-glibc-version)
 
 ## Debug Mode
 To run Homebridge in full debug mode run the following command `DEBUG=* homebridge -D`.    
