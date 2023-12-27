@@ -6,6 +6,11 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 - [Validate `config.json` Format](#validate-configjson-format)
 - [Understanding Where Your Files Are (macOS)](#understanding-where-your-files-are-macos)
 - [Reset Pairing/Accessories](#reset-pairingaccessories)
+- [Home Can't Connect To Accessory](#home-cant-connect-to-accessory)
+- [Error - Not A Valid Username](#error---not-a-valid-username)
+- [Error - `EADDRINUSE`](#error---eaddrinuse)
+- [Remote Access](#remote-access)
+- [Best HomeKit App](#best-homekit-app)
 
 ## Debug Mode
 To run Homebridge in full debug mode run the following command `DEBUG=* homebridge -D`.    
@@ -46,7 +51,7 @@ This _appears_ to result from some cache issue in the Home app as resetting Home
 
 This error can also occur when [mDNS](https://github.com/homebridge/homebridge/wiki/mDNS-Options) needs to be configured, e.g. when Avanti needs to be set up on Linux.
 
-## Examine logs for errors
+## Examine Logs For Errors
 Homebridge logs to:
 
 - `/var/lib/homebridge/homebridge.log`
@@ -69,7 +74,7 @@ Receiving " Error: Not a valid username: DD: 33: 4E: F4: DF: 31 . Must be 6 pair
 
 In this example, the issue is the second "D". The correctly formatted version would look like "D3:33:4E:F4:DF:31".   
 
-## Error - EADDRINUSE
+## Error - `EADDRINUSE`
 This error is a Generic TCP/IP message thrown by Node.js apps trying to listen on a port already being listened to. This is normally caused by a homebridge process running in the background without you realizing it. If you've set your homebridge install to run when your system starts up, try removing this until your setup/config is complete. 
 
 ## Remote Access
@@ -77,7 +82,7 @@ Are you trying to set up Remote Access to your homebridge server/computer? You'l
 
 Remote access support for Apple can be found [here](https://support.apple.com/en-us/HT204893).
 
-## Best Homekit App
+## Best HomeKit App
 Originally (2016) there was some [discussion](https://github.com/nfarina/homebridge/issues/520) about apps to use to manage homekit apps. However, many people are simply using Apple's native Home app. This is the best choice for beginners.
 
 Alternatives to Home that are well-rated and actively developed as of this writing (Jan 2019) include [Home 3](https://itunes.apple.com/us/app/home-3/id995994352?mt=8) (paid) and [Home Assistant](https://itunes.apple.com/us/app/home-assistant-open-source-home-automation/id1099568401?mt=8) (the latter is for super-advanced users who are running home-assistant.io and have integrated their homekit devices into home assistant).  
