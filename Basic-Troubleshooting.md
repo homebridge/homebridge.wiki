@@ -2,15 +2,15 @@ There does not yet exist a way to do systematic troubleshooting. However, we enc
 
 For example, if you have permissions trouble or errors installing npm, solve that problem first by using any error messages to search for solutions. Once that problem is solved, move on to the next problem.
 
-- [Debug Mode](#Debug_Mode)
-- [Validate `config.json` Format](#validate-configjson-format)
-- [Understanding Where Your Files Are (macOS)](#understanding-where-your-files-are-macos)
-- [Reset Pairing/Accessories](#reset-pairingaccessories)
-- [Home Can't Connect To Accessory](#home-cant-connect-to-accessory)
-- [Examine Logs For Errors](#examine-logs-for-errors)
-- [Error - Not A Valid Username](#error---not-a-valid-username)
-- [Error - `EADDRINUSE`](#error---eaddrinuse)
-- [Best HomeKit App](#best-homekit-app)
+- [Debug Mode](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#Debug_Mode)
+- [Validate `config.json` Format](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#validate-configjson-format)
+- [Understanding Where Your Files Are (macOS)](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#understanding-where-your-files-are-macos)
+- [Reset Pairing/Accessories](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#reset-pairingaccessories)
+- [Home Can't Connect To Accessory](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#home-cant-connect-to-accessory)
+- [Examine Logs For Errors](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#examine-logs-for-errors)
+- [Error - Not A Valid Username](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#error---not-a-valid-username)
+- [Error - `EADDRINUSE`](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#error---eaddrinuse)
+- [Best HomeKit App](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#best-homekit-app)
 
 ## Debug Mode
 To run Homebridge in full debug mode run the following command `DEBUG=* homebridge -D`.    
