@@ -1,4 +1,5 @@
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
+<!-- PLEASE TRY AND KEEP THIS IN SYNC WITH THE SIDEBAR IN: HOMEBRIDGE/HOMEBRIDGE-CONFIG-UI-X/VERIFIED WIKIS -->
 
 ### Installation
 * [Raspberry Pi](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Raspbian)
@@ -25,7 +26,7 @@
 * [Useful Links](https://github.com/homebridge/homebridge/wiki/Useful-Links)
 
 ### Homebridge UI Help
-- [API Reference](https://github.com/homebridge/homebridge-config-ui-x/wiki/API-Reference)
+- [Basic Troubleshooting](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting)
 - [Config Options](https://github.com/homebridge/homebridge-config-ui-x/wiki/Config-Options)
 - [Enabling Accessory Control](https://github.com/homebridge/homebridge-config-ui-x/wiki/Enabling-Accessory-Control)
 - [Enabling UI with Docker](https://github.com/homebridge/homebridge-config-ui-x/wiki/Enabling-UI-with-Docker)
@@ -35,8 +36,6 @@
 - [Reverse Proxy: Nginx and SSL](https://github.com/homebridge/homebridge-config-ui-x/wiki/Reverse-Proxy%3A-Nginx-and-SSL)
 - [Standalone Mode](https://github.com/homebridge/homebridge-config-ui-x/wiki/Standalone-Mode)
 - [Swap From Standalone To Service Mode](https://github.com/homebridge/homebridge-config-ui-x/wiki/How-To-Swap-From-Standalone-Mode-to-Service-Mode)
-- [Test Upcoming Changes](https://github.com/homebridge/homebridge-config-ui-x/wiki/How-To-Test-Upcoming-Changes)
-- [Troubleshooting](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting)
 
 ### Versioning
 * [Manage Homebridge Version](https://github.com/homebridge/homebridge/wiki/How-To-Change-Homebridge-Version)
@@ -48,11 +47,12 @@
 * [Verified Plugins](https://github.com/homebridge/verified/wiki/Verified-Plugins)
 * [Bluetooth Plugins](https://github.com/homebridge/homebridge/wiki/Bluetooth-Plugins)
 
-### Plugin Development
+### Developers
 * [Developer Docs](https://developers.homebridge.io)
 * API Reference
   * [API: Homebridge](https://developers.homebridge.io/#/api/reference)
   * [API: HAP-NodeJS](https://developers.homebridge.io/HAP-NodeJS/index.html)
+  * [API: Local Swagger Docs](https://github.com/homebridge/homebridge-config-ui-x/wiki/API-Reference)
 * Plugin Templates
   * [Template: Generic Plugin](https://github.com/homebridge/homebridge-plugin-template)
   * [Template: Camera Plugin](https://github.com/homebridge/homebridge-plugin-camera-template)
