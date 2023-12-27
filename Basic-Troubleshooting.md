@@ -7,6 +7,7 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 - [Understanding Where Your Files Are (macOS)](#understanding-where-your-files-are-macos)
 - [Reset Pairing/Accessories](#reset-pairingaccessories)
 - [Home Can't Connect To Accessory](#home-cant-connect-to-accessory)
+- [Examine Logs For Errors](#examine-logs-for-errors)
 - [Error - Not A Valid Username](#error---not-a-valid-username)
 - [Error - `EADDRINUSE`](#error---eaddrinuse)
 - [Remote Access](#remote-access)
