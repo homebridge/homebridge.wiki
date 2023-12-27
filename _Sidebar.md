@@ -14,15 +14,15 @@
 
 ### Homebridge Help
 * [Basic Troubleshooting](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting)
-* [HomeKit Glossary of Terms](https://github.com/homebridge/homebridge/wiki/HomeKit-Glossary-of-Terms)
-* [Connect To HomeKit](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit)
-* [Config File](https://github.com/homebridge/homebridge/wiki/Homebridge-Config-JSON-Explained)
-* [mDNS Options](https://github.com/homebridge/homebridge/wiki/mDNS-Options)
-* [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges)
-* [Remote Access](https://github.com/homebridge/homebridge/wiki/Remote-Access)
 * [Backup and Restore](https://github.com/homebridge/homebridge/wiki/Backup-and-Restore)
+* [Child Bridges](https://github.com/homebridge/homebridge/wiki/Child-Bridges)
+* [Config File](https://github.com/homebridge/homebridge/wiki/Homebridge-Config-JSON-Explained)
+* [Connect To HomeKit](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit)
 * [FFmpeg for Homebridge](https://github.com/homebridge/ffmpeg-for-homebridge#readme)
+* [HomeKit Glossary of Terms](https://github.com/homebridge/homebridge/wiki/HomeKit-Glossary-of-Terms)
 * [iOS Homemanager App](https://github.com/homebridge/homebridge/wiki/iOS-App)
+* [mDNS Options](https://github.com/homebridge/homebridge/wiki/mDNS-Options)
+* [Remote Access](https://github.com/homebridge/homebridge/wiki/Remote-Access)
 * [Useful Links](https://github.com/homebridge/homebridge/wiki/Useful-Links)
 
 ### Homebridge UI Help
