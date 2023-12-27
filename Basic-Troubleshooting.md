@@ -10,7 +10,6 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 - [Examine Logs For Errors](#examine-logs-for-errors)
 - [Error - Not A Valid Username](#error---not-a-valid-username)
 - [Error - `EADDRINUSE`](#error---eaddrinuse)
-- [Remote Access](#remote-access)
 - [Best HomeKit App](#best-homekit-app)
 
 ## Debug Mode
@@ -77,11 +76,6 @@ In this example, the issue is the second "D". The correctly formatted version wo
 
 ## Error - `EADDRINUSE`
 This error is a Generic TCP/IP message thrown by Node.js apps trying to listen on a port already being listened to. This is normally caused by a homebridge process running in the background without you realizing it. If you've set your homebridge install to run when your system starts up, try removing this until your setup/config is complete. 
-
-## Remote Access
-Are you trying to set up Remote Access to your homebridge server/computer? You'll need to search for resources specific to remote access to your system (ubuntu, Windows, Apple, etc... 
-
-Remote access support for Apple can be found [here](https://support.apple.com/en-us/HT204893).
 
 ## Best HomeKit App
 Originally (2016) there was some [discussion](https://github.com/nfarina/homebridge/issues/520) about apps to use to manage homekit apps. However, many people are simply using Apple's native Home app. This is the best choice for beginners.
