@@ -65,7 +65,7 @@ This _appears_ to result from some cache issue in the Home app as resetting Home
 
 This error can also occur when [mDNS](https://github.com/homebridge/homebridge/wiki/mDNS-Options) needs to be configured, e.g. when Avanti needs to be set up on Linux.
 
-#### Potential Solution 2 (User Solution)
+#### Potential Solution 2 (User Solution, thanks [@flowoy96](https://github.com/flowoy96)!)
 
 I opened Container Manager (DSM7) on my Synology NAS and stopped the container. I deleted it and started a new one. I did NOT remove the settings and files from the mounted folder, so I was able to keep my configuration. When starting the new container, I switch the network setting from "bridge" to "host". After that, the container had the correct IPv4 (my NAS's address) and I was able to connect to the UI <NAS-IP>:8581. Then I could easily add Homebridge to HomeKit and everything was exposed correctly.
 
