@@ -53,6 +53,8 @@ rm -rf persist`. If you prefer using a GUI to access the files use `open ~/.home
 5. Restart your computer/server (advanced users can quit/restart Homebridge and any boot processes rather than reboot).
 
 ## Home Can't Connect To Accessory
+
+#### Potential Solution 1
 Once you have Homebridge successfully running, you may also get errors in the Home app when adding accessories. One common error occurs after scanning the QR code. While trying to connect for 20 seconds or so, the following error is displayed: `Home couldn't connect to this accessory`.
 
 This _appears_ to result from some cache issue in the Home app as resetting Homebridge (above) does not resolve the issue. This [WiFi trick](https://github.com/nfarina/homebridge/issues/1794) appears to work however:
@@ -62,6 +64,10 @@ This _appears_ to result from some cache issue in the Home app as resetting Home
 4. Attempt to add the Homebridge platforms/accessories as you normally would.
 
 This error can also occur when [mDNS](https://github.com/homebridge/homebridge/wiki/mDNS-Options) needs to be configured, e.g. when Avanti needs to be set up on Linux.
+
+#### Potential Solution 2 (User Solution)
+
+I opened Container Manager (DSM7) on my Synology NAS and stopped the container. I deleted it and started a new one. I did NOT remove the settings and files from the mounted folder, so I was able to keep my configuration. When starting the new container, I switch the network setting from "bridge" to "host". After that, the container had the correct IPv4 (my NAS's address) and I was able to connect to the UI <NAS-IP>:8581. Then I could easily add Homebridge to HomeKit and everything was exposed correctly.
 
 ## Examine Logs For Errors
 Homebridge logs to:
