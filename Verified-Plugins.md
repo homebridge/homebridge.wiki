@@ -108,6 +108,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-camera-ui](https://www.npmjs.com/package/homebridge-camera-ui) |
 | [homebridge-carrier-infinity](https://www.npmjs.com/package/homebridge-carrier-infinity) |
 | [homebridge-cleanmate](https://www.npmjs.com/package/homebridge-cleanmate) |
+| [homebridge-cloudflared-tunnel](https://www.npmjs.com/package/homebridge-cloudflared-tunnel) | 2024-01-12 | [↗](https://github.com/homebridge/verified/issues/681) |
 | [homebridge-cmd4-advantageair](https://www.npmjs.com/package/homebridge-cmd4-advantageair) |
 | [homebridge-comelit-platform](https://www.npmjs.com/package/homebridge-comelit-platform) |
 | [homebridge-comelit-sb-platform](https://www.npmjs.com/package/homebridge-comelit-sb-platform) |
@@ -240,6 +241,7 @@ These plugins have been verified by the Homebridge team:
 | [homebridge-luxtronik2](https://www.npmjs.com/package/homebridge-luxtronik2) |
 | [homebridge-magic-occupancy](https://www.npmjs.com/package/homebridge-magic-occupancy) |
 | [homebridge-magichome-dynamic-platform](https://www.npmjs.com/package/homebridge-magichome-dynamic-platform) |
+| [homebridge-meater](https://www.npmjs.com/package/homebridge-meater) | 2024-01-12 | [↗](https://github.com/homebridge/verified/issues/682) |
 | [homebridge-melcloud-control](https://www.npmjs.com/package/homebridge-melcloud-control) |
 | [homebridge-meraki-control](https://www.npmjs.com/package/homebridge-meraki-control) |
 | [homebridge-mercedesme](https://www.npmjs.com/package/homebridge-mercedesme) |
