@@ -24,13 +24,24 @@ In those cases, it might be helpful to manually define the set of network interf
 On some systems, there is already a mDNS advertiser stack running (e.g. avahi on linux).
 There might be issues running multiple mDNS advertisers on the same host (see [Notice on native mDNS responders](https://github.com/homebridge/ciao#notice-on-native-mdns-responders)).
 
-### Avahi (Linux Only)
+### Avahi (Linux and Docker)
 
 [Avahi](http://avahi.org/) is a mDNS advertiser that is installed by default on many linux distributions.
 As of Homebridge 1.4.0, Homebridge can be configured to advertise itself by interfacing with avahi via its dBus interface.
 
 For Linux users, `Avahi` should provide the best experience.
 Note that your system must have the `avahi-daemon` and `dbus` services installed and running for this option to work.
+
+For using the host's `avahi-daemon` from Docker, mount `/var/run/dbus:/var/run/dbus` and `/var/run/avahi-daemon/socket:/var/run/avahi-daemon/socket` as volumes so the container has a path to communicate with the `avahi-daemon`. Unless you've disabled AppArmor on your Linux distro, or it's disabled by default, you'll also need to set a `security_opt` setting of `apparmor:unconfined`, otherwise AppArmor will block the container's attempt to talk to Avahi via `dbus`. Here's a sample snippet of what this all looks like in a `docker-compose.yml`:
+
+```
+    security_opt:
+      - apparmor:unconfined
+    volumes:
+      - /var/run/dbus:/var/run/dbus
+      - /var/run/avahi-daemon/socket:/var/run/avahi-daemon/socket
+      - ...
+```
 
 ### systemd-resolved (Linux only, experimental)
 
