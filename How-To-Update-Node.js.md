@@ -18,7 +18,7 @@ Updating Node.js is not a risk-free exercise, so it is recommended users only do
 
 ## Does my operating system support an updated NodeJS
 
-If your running an older operating system you will not be able to update your NodeJS installation until your operating system is updated, and the update-node command will fail with `Your version of Linux does not meet the GLIBC version requirements to use this tool to upgrade Node.js`.
+If you are running an older operating system you will not be able to update your NodeJS installation until your operating system is updated, and the update-node command will fail with `Your version of Linux does not meet the GLIBC version requirements to use this tool to upgrade Node.js`.
 
 To check your GLIBC version you can run the command `getconf GNU_LIBC_VERSION` on Linux and Raspbian platforms.
 
