@@ -2,6 +2,7 @@
 
 <a href="https://www.npmjs.com/package/homebridge"><img title="latest" src="https://badgen.net/npm/v/homebridge/latest?label=latest"></a>
 <a href="https://www.npmjs.com/package/homebridge/v/beta"><img title="beta" src="https://badgen.net/npm/v/homebridge/beta?label=beta"></a>
+<a href="https://www.npmjs.com/package/homebridge/v/alpha"><img title="alpha" src="https://badgen.net/npm/v/homebridge/alpha?label=alpha"></a>
 
 ## Manage Stable Version
 
