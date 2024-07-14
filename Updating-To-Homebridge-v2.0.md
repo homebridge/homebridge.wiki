@@ -1,3 +1,9 @@
+## For Users
+
+To write
+
+## For Plugin Developers
+
 Because of the **Breaking Changes** in HAP-NodeJS v1.0.0, there may be some changes that you will have to make to your plugins.
 - Common long-deprecated code patterns that may need updating:
   - Use of enums off the HAP API object are not support.
