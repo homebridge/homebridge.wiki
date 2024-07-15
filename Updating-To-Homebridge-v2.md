@@ -4,9 +4,9 @@ To write
 
 ## For Plugin Developers
 
-### `HAP-NodeJS v1.0.0`
+### `HAP-NodeJS v1`
 
-Because of the **breaking changes** in HAP-NodeJS v1.0.0, you may need to make some changes to your plugins.
+Because of the **breaking changes** in HAP-NodeJS v1, you may need to make some changes to your plugins.
 
 To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version file differences](https://github.com/homebridge/HAP-NodeJS/compare/v0.12.2...v1.0.0).
 
@@ -19,8 +19,8 @@ To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version 
   - `Accessory.getServiceByUUIDAndSubType()` has been removed:
     - Instead of `accessory.getServiceByUUIDAndSubType(Service, 'some-name');` you can simply use `accessory.getService('some-name');`
 
-### `Homebridge v2.0.0`
+### `Homebridge v2`
 
-Because of the **breaking changes** in Homebridge v2.0.0, you may need to make some changes to your plugins.
+Because of the **breaking changes** in Homebridge v2, you may need to make some changes to your plugins.
 
 Homebridge 2.0 is still in beta. To see the current set of changes between `v1.8.3` and `v2.0.0`, see the [version file differences](https://github.com/homebridge/homebridge/pull/3650/files).
