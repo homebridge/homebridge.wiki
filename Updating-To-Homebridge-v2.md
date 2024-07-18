@@ -25,3 +25,13 @@ To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version 
 Because of the **breaking changes** in Homebridge v2, you may need to make some changes to your plugins.
 
 Homebridge 2.0 is still in beta. To see the current set of changes between `v1.8.3` and `v2.0.0`, see the [version file differences](https://github.com/homebridge/homebridge/pull/3650/files).
+
+
+#### Plugins with identified issues
+
+| Plugin | Version | Status |
+| - | - | - |
+| [homebridge-cmdswitch2-no-logs](https://github.com/joepool/homebridge-cmdswitch2-no-logs) | 0.3.6 | |
+| [homebridge-homekit-control](https://github.com/minamoanes/homebridge-homekit-control) | 0.2.6 | |
+| [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) | 4.6.9 | |
+ 
