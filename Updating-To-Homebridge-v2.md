@@ -18,7 +18,7 @@ To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version 
   - `Characteristic.getValue()` has been removed in favour of `Characteristic.value`
   - `Accessory.getServiceByUUIDAndSubType()` has been removed:
     - Instead of `accessory.getServiceByUUIDAndSubType(Service, 'some-name');` you can simply use `accessory.getService('some-name');`
-  - `accessory.updateReachability()` has been removed
+  - `accessory.updateReachability()` has been removed - reachability in general is no longer supported
 
 ### `Homebridge v2`
 
