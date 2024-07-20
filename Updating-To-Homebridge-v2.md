@@ -34,4 +34,5 @@ Homebridge 2.0 is still in beta. To see the current set of changes between `v1.8
 | [homebridge-cmdswitch2-no-logs](https://github.com/joepool/homebridge-cmdswitch2-no-logs) | 0.3.6 | |
 | [homebridge-homekit-control](https://github.com/minamoanes/homebridge-homekit-control) | 0.2.6 | |
 | [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) | 4.6.9 | |
+| [homebridge-ring](https://github.com/dgreif/ring) | 12.1.1 / 13.0.0-beta.2 | |
  
