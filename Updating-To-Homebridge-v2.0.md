@@ -1,0 +1,1 @@
+Continue to https://github.com/homebridge/homebridge/wiki/Updating-To-Homebridge-v2 →
