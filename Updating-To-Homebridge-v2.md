@@ -1,6 +1,17 @@
 ## For Users
 
-To write
+- *Will plugins updated for Homebridge v2 still work with Homebridge v1?*
+  - Yes.
+- *Do all plugins need to be updated for Homebridge v2?*
+  - No, most plugins probably won't need any changes and will work properly. Just some plugins that make use of old functions will need updating.
+  - A non-exhaustive list of plugins that need updating can be seen below:
+    | Plugin | Version | Status |
+    | - | - | - |
+    | [homebridge-cmdswitch2-no-logs](https://github.com/joepool/homebridge-cmdswitch2-no-logs) | 0.3.6 | |
+    | [homebridge-homekit-control](https://github.com/minamoanes/homebridge-homekit-control) | 0.2.6 | |
+    | [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) | 4.6.9 | |
+    | [homebridge-ring](https://github.com/dgreif/ring) | 12.1.1 / 13.0.0-beta.2 | |
+ 
 
 ## For Plugin Developers
 
@@ -26,13 +37,3 @@ Because of the **breaking changes** in Homebridge v2, you may need to make some 
 
 Homebridge 2.0 is still in beta. To see the current set of changes between `v1.8.3` and `v2.0.0`, see the [version file differences](https://github.com/homebridge/homebridge/pull/3650/files).
 
-
-#### Plugins with identified issues
-
-| Plugin | Version | Status |
-| - | - | - |
-| [homebridge-cmdswitch2-no-logs](https://github.com/joepool/homebridge-cmdswitch2-no-logs) | 0.3.6 | |
-| [homebridge-homekit-control](https://github.com/minamoanes/homebridge-homekit-control) | 0.2.6 | |
-| [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) | 4.6.9 | |
-| [homebridge-ring](https://github.com/dgreif/ring) | 12.1.1 / 13.0.0-beta.2 | |
- 
