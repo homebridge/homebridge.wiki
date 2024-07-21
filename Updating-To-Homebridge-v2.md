@@ -37,3 +37,11 @@ Because of the **breaking changes** in Homebridge v2, you may need to make some 
 
 Homebridge 2.0 is still in beta. To see the current set of changes between `v1.8.3` and `v2.0.0`, see the [version file differences](https://github.com/homebridge/homebridge/pull/3650/files).
 
+Once you have tested your plugin(s) function correctly on Homebridge v2, you can update your `package.json`'s `engines.homebridge` value to show that your plugin is ready.
+
+```json
+  "engines": {
+    "homebridge": "^1.6.0 || ^2.0.0-alpha.0",
+    "node": "^18.20.4 || ^20.15.1"
+  },
+```
