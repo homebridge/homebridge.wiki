@@ -53,7 +53,7 @@ Once you have tested your plugin(s) function correctly on Homebridge v2, you can
 
 ```json
   "engines": {
-    "homebridge": "^1.6.0 || ^2.0.0-alpha.0",
+    "homebridge": "^1.6.0 || ^2.0.0-beta.0",
     "node": "^18.20.4 || ^20.15.1"
   },
 ```
