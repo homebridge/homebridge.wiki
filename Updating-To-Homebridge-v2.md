@@ -1,5 +1,9 @@
 ## For Users
 
+- *What would happen if I update to Homebridge v2 and I am running a plugin that needs updating?*
+  - If you are running the plugin in a child bridge, then Homebridge itself will still load properly. The plugin's child bridge process would likely continually restart as the error is created each time the plugin tries to load.
+  - If you are not running the plugin in a child bridge, then the Homebridge process itself would likely continually crash and restart.
+  - Note that in either case, the Homebridge UI would still be fully accessible to disable specific plugins if needed.
 - *Will plugins updated for Homebridge v2 still work with Homebridge v1?*
   - Yes.
 - *Do all plugins need to be updated for Homebridge v2?*
