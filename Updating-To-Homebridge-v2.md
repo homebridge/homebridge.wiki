@@ -1,5 +1,6 @@
 ## For Users
 
+- With Homebridge v2, `ciao` is set as the default `MDNSAdvertiser` if you experience any issues with `no response` devices, you can set your default advertiser back to `bonjour-hap` by going into Homebrige Settings.
 - *What would happen if I update to Homebridge v2 and I am running a plugin that needs updating?*
   - If you are running the plugin in a child bridge, then Homebridge itself will still load properly. The plugin's child bridge process would likely continually restart as the error is created each time the plugin tries to load.
   - If you are not running the plugin in a child bridge, then the Homebridge process itself would likely continually crash and restart.
