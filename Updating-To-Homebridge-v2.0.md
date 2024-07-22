@@ -1,1 +1,59 @@
-Continue to https://github.com/homebridge/homebridge/wiki/Updating-To-Homebridge-v2 →
+## For Users
+
+#### Changes to Default Advertiser
+
+- With Homebridge v2, `ciao` is now the default `MDNSAdvertiser`. If you experience any issues with `no response` devices, you can set your default advertiser back to `Bonjour HAP` in the Homebridge UI → Settings → mDNS Advertiser.
+  - If you have already set a specific mDNS advertiser then this will continue to be used.
+  - If you do not already have a specific mDNS advertiser set, and wish to continue using Bonjour HAP, then you should use the Homebridge settings to choose this option **before** you update to Homebridge v2.
+
+#### Plugins
+
+- *What would happen if I update to Homebridge v2 and I am running a plugin that needs updating?*
+  - If you are running the plugin in a child bridge, then Homebridge itself will still load properly. The plugin's child bridge process would likely continually restart as the error is created each time the plugin tries to load.
+  - If you are not running the plugin in a child bridge, then the Homebridge process itself would likely continually crash and restart.
+  - Note that in either case, the Homebridge UI would still be fully accessible to disable specific plugins if needed.
+- *Will plugins updated for Homebridge v2 still work with Homebridge v1?*
+  - Yes.
+- *Do all plugins need to be updated for Homebridge v2?*
+  - No, most plugins probably won't need any changes and will work properly. Just some plugins that make use of old functions will need updating.
+  - A non-exhaustive list of plugins that need updating can be seen below:
+    | Plugin | Version | Status |
+    | - | - | - |
+    | [homebridge-cmdswitch2-no-logs](https://github.com/joepool/homebridge-cmdswitch2-no-logs) | 0.3.6 | |
+    | [homebridge-homekit-control](https://github.com/minamoanes/homebridge-homekit-control) | 0.2.6 | |
+    | [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) | 4.6.9 | |
+    | [homebridge-ring](https://github.com/dgreif/ring) | 12.1.1 / 13.0.0-beta.2 | |
+ 
+
+## For Plugin Developers
+
+### `HAP-NodeJS v1`
+
+Because of the **breaking changes** in HAP-NodeJS v1, you may need to make some changes to your plugins.
+
+To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version file differences](https://github.com/homebridge/HAP-NodeJS/compare/v0.12.2...v1.0.0).
+
+- Common long-deprecated code patterns that may need updating:
+  - Use of enums off the `Characteristic` class is no longer supported:
+    - Instead of `const Units = Characteristic.Units;` you will need to use `const Units = api.hap.Units;`
+    - Instead of `const Formats = Characteristic.Formats;` you will need to use `const Formats = api.hap.Formats;`
+    - Instead of `const Perms = Characteristic.Perms;` you will need to use `const Perms = api.hap.Perms;`
+  - `Characteristic.getValue()` has been removed in favour of `Characteristic.value`
+  - `Accessory.getServiceByUUIDAndSubType()` has been removed:
+    - Instead of `accessory.getServiceByUUIDAndSubType(Service, 'some-name');` you can simply use `accessory.getService('some-name');`
+  - `accessory.updateReachability()` has been removed - reachability in general is no longer supported
+
+### `Homebridge v2`
+
+Because of the **breaking changes** in Homebridge v2, you may need to make some changes to your plugins.
+
+Homebridge 2.0 is still in beta. To see the current set of changes between `v1.8.3` and `v2.0.0`, see the [version file differences](https://github.com/homebridge/homebridge/compare/latest...beta-2.0.0).
+
+Once you have tested your plugin(s) function correctly on Homebridge v2, you can update your `package.json`'s `engines.homebridge` value to show that your plugin is ready.
+
+```json
+  "engines": {
+    "homebridge": "^1.6.0 || ^2.0.0-beta.0",
+    "node": "^18.20.4 || ^20.15.1"
+  },
+```
