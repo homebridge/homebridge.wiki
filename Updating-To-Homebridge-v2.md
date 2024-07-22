@@ -47,7 +47,7 @@ To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version 
 
 Because of the **breaking changes** in Homebridge v2, you may need to make some changes to your plugins.
 
-Homebridge 2.0 is still in beta. To see the current set of changes between `v1.8.3` and `v2.0.0`, see the [version file differences](https://github.com/homebridge/homebridge/pull/3650/files).
+Homebridge 2.0 is still in beta. To see the current set of changes between `v1.8.3` and `v2.0.0`, see the [version file differences](https://github.com/homebridge/homebridge/compare/latest...beta-2.0.0).
 
 Once you have tested your plugin(s) function correctly on Homebridge v2, you can update your `package.json`'s `engines.homebridge` value to show that your plugin is ready.
 
