@@ -57,3 +57,5 @@ Once you have tested your plugin(s) function correctly on Homebridge v2, you can
     "node": "^18.20.4 || ^20.15.1"
   },
 ```
+
+Once Homebridge v2 has been released, you can change remove the `-beta.0` from the `homebridge` versions.
