@@ -1,10 +1,8 @@
 ## For Users
 
-#### Changes to Default Advertiser
+#### Testing
 
-- With Homebridge v2, `ciao` is now the default `MDNSAdvertiser`. If you experience any issues with `no response` devices, you can set your default advertiser back to `Bonjour HAP` in the Homebridge UI → Settings → mDNS Advertiser.
-  - If you have already set a specific mDNS advertiser then this will continue to be used.
-  - If you do not already have a specific mDNS advertiser set, and wish to continue using Bonjour HAP, then you should use the Homebridge settings to choose this option **before** you update to Homebridge v2.
+To write...
 
 #### Plugins
 
@@ -23,7 +21,12 @@
     | [homebridge-homekit-control](https://github.com/minamoanes/homebridge-homekit-control) | `0.2.6` | |
     | [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) | `4.6.9` | |
     | [homebridge-ring](https://github.com/dgreif/ring) | `12.1.1` / `13.0.0-beta.2` | `13.0.0-beta.2` |
- 
+
+#### Changes to Default Advertiser
+
+- With Homebridge v2, `ciao` is now the default `MDNSAdvertiser`. If you experience any issues with `no response` devices, you can set your default advertiser back to `Bonjour HAP` in the Homebridge UI → Settings → mDNS Advertiser.
+  - If you have already set a specific mDNS advertiser then this will continue to be used.
+  - If you do not already have a specific mDNS advertiser set, and wish to continue using Bonjour HAP, then you should use the Homebridge settings to choose this option **before** you update to Homebridge v2.
 
 ## For Plugin Developers
 
