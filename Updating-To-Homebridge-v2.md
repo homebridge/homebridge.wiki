@@ -22,6 +22,10 @@ To write...
     | [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) | `4.6.9` | | | [#663](https://github.com/chrisjshull/homebridge-nest/pull/663) |
     | [homebridge-ring](https://github.com/dgreif/ring) | `12.1.1` / `13.0.0-beta.2` | `13.0.0-beta.2` | [#1447](https://github.com/dgreif/ring/pull/1447) | |
     | [homebridge-webos-tv](https://github.com/merdok/homebridge-webos-tv) | `2.4.4` | | [#537](https://github.com/merdok/homebridge-webos-tv/issues/537) | |
+    | [homebridge-cmd4](https://github.com/ztalbot2000/homebridge-cmd4) | `7.1.0` | | [#146](https://github.com/ztalbot2000/homebridge-cmd4/issues/146) | |
+    | [homebridge-xiaomi-roborock-vacuum](https://github.com/homebridge-xiaomi-roborock-vacuum/homebridge-xiaomi-roborock-vacuum) | `0.31.1` | | [#958](https://github.com/homebridge-xiaomi-roborock-vacuum/homebridge-xiaomi-roborock-vacuum/issues/958) | |
+    | [homebridge-broadlink-rm](https://github.com/kiwi-cam/homebridge-broadlink-rm) | `4.4.17` | | [#722](https://github.com/kiwi-cam/homebridge-broadlink-rm/issues/722) | |
+    | [homebridge-BOMgovau](https://github.com/SteveCohen/homebridge-BOMgovau) | `0.1.6` | | [#14](https://github.com/SteveCohen/homebridge-BOMgovau/issues/14) | |
 
 #### Changes to Default Advertiser
 
