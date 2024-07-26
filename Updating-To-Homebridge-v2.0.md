@@ -15,12 +15,13 @@ To write...
 - *Do all plugins need to be updated for Homebridge v2?*
   - No, most plugins probably won't need any changes and will work properly. Just some plugins that make use of old functions will need updating.
   - A non-exhaustive list of plugins that need updating can be seen below:
-    | Plugin | Problematic Versions | Fixed Versions |
-    | - | :-: | :-: |
-    | [homebridge-cmdswitch2-no-logs](https://github.com/joepool/homebridge-cmdswitch2-no-logs) | `0.3.6` | |
-    | [homebridge-homekit-control](https://github.com/minamoanes/homebridge-homekit-control) | `0.2.6` | |
-    | [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) | `4.6.9` | |
-    | [homebridge-ring](https://github.com/dgreif/ring) | `12.1.1` / `13.0.0-beta.2` | `13.0.0-beta.2` |
+    | Plugin | Problematic Versions | Fixed Versions | Open Issue | PR for Fix |
+    | - | :-: | :-: | :-: | :-: |
+    | [homebridge-cmdswitch2-no-logs](https://github.com/joepool/homebridge-cmdswitch2-no-logs) | `0.3.6` | `0.4.0` | | |
+    | [homebridge-homekit-control](https://github.com/minamoanes/homebridge-homekit-control) | `0.2.6` | | | [#24](https://github.com/minamoanes/homebridge-homekit-control/pull/24) |
+    | [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) | `4.6.9` | | | [#663](https://github.com/chrisjshull/homebridge-nest/pull/663) |
+    | [homebridge-ring](https://github.com/dgreif/ring) | `12.1.1` / `13.0.0-beta.2` | `13.0.0-beta.2` | [#1447](https://github.com/dgreif/ring/pull/1447) | |
+    | [homebridge-webos-tv](https://github.com/merdok/homebridge-webos-tv) | `2.4.4` | | [#537](https://github.com/merdok/homebridge-webos-tv/issues/537) | |
 
 #### Changes to Default Advertiser
 
