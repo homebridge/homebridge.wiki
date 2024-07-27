@@ -20,7 +20,7 @@ To write...
     | [homebridge-cmdswitch2-no-logs](https://github.com/joepool/homebridge-cmdswitch2-no-logs) | `0.3.6` | `0.4.0` | | |
     | [homebridge-homekit-control](https://github.com/minamoanes/homebridge-homekit-control) | `0.2.6` | | | [#24](https://github.com/minamoanes/homebridge-homekit-control/pull/24) |
     | [homebridge-nest](https://github.com/chrisjshull/homebridge-nest) | `4.6.9` | | | [#663](https://github.com/chrisjshull/homebridge-nest/pull/663) |
-    | [homebridge-ring](https://github.com/dgreif/ring) | `12.1.1` / `13.0.0-beta.2` | `13.0.0-beta.6` | [#1447](https://github.com/dgreif/ring/pull/1447) | |
+    | [homebridge-ring](https://github.com/dgreif/ring) | `12.1.1` | `13.0.0-beta.6` | [#1447](https://github.com/dgreif/ring/pull/1447) | |
     | [homebridge-webos-tv](https://github.com/merdok/homebridge-webos-tv) | `2.4.4` | | [#537](https://github.com/merdok/homebridge-webos-tv/issues/537) | |
     | [homebridge-cmd4](https://github.com/ztalbot2000/homebridge-cmd4) | `7.1.0` | | [#146](https://github.com/ztalbot2000/homebridge-cmd4/issues/146) | |
     | [homebridge-xiaomi-roborock-vacuum](https://github.com/homebridge-xiaomi-roborock-vacuum/homebridge-xiaomi-roborock-vacuum) | `0.31.1` | | [#958](https://github.com/homebridge-xiaomi-roborock-vacuum/homebridge-xiaomi-roborock-vacuum/issues/958) | |
