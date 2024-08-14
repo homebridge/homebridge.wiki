@@ -47,7 +47,8 @@ To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version 
     - Instead of `const Perms = Characteristic.Perms;` you will need to use `const Perms = api.hap.Perms;`
   - `Characteristic.getValue()` has been removed in favour of `Characteristic.value`
   - `Accessory.getServiceByUUIDAndSubType()` has been removed: you can simply swap this for `Accessory.getServiceById()`
-  - `accessory.updateReachability()` has been removed - reachability in general is no longer supported
+  - `Accessory.updateReachability()` has been removed: reachability in general is no longer supported
+  - `Accessory.setPrimaryService(Service) has been removed: use `Service.setPrimaryService()` instead
 
 ### `Homebridge v2`
 
