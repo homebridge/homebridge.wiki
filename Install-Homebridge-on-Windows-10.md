@@ -31,11 +31,12 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (**v16.16.0**) and run the installer with all the default options selected:
+Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the Active LTS version of Node.js (August 2024: **v20**) and run the installer with all the default options selected:
 
 <span align="center">
 
-#### [Node.js v16.16.0 64-bit](nodejs.org/dist/v16.16.0/node-v16.16.0-x64.msi) - [Node.js v16.16.0 32-bit](https://nodejs.org/dist/v16.16.0/node-v16.16.0-x86.msi)
+
+#### [Node.js active LTS prebuilt installer](nodejs.org/en/download/prebuilt-installer)
 
 </span>
 
@@ -148,7 +149,7 @@ npm install --global windows-build-tools
 
 # Major Node.js Version Updates
 
-It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can download the new releases from the [Node.js website](https://nodejs.org/en/download/).
+It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. As at August 2024, the Active LTS version was v20. You can download new releases from the [Node.js website](https://nodejs.org/en/download/).
 
 Before updating Node.js, stop Homebridge:
 
