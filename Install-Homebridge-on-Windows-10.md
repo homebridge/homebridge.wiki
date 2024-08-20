@@ -1,6 +1,6 @@
 [comment]: <> (PLEASE DO NOT UPDATE THESE INSTRUCTIONS UNLESS YOU HAVE TESTED THE CHANGE THOROUGHLY!)
 
-This guide provides step-by-step instructions to show you how to install Homebridge on Windows 10 as a service so it will automatically start on boot.
+This guide provides step-by-step instructions to show you how to install Homebridge on Windows 10 / 11 as a service so it will automatically start on boot.
 
 - [Prerequisites](#prerequisites)
 - [Install Homebridge](#install-homebridge)
@@ -20,11 +20,11 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 > **:warning: Some users report their iOS devices are not able to connect Homebridge running natively on Windows 10.** <br>
 > For this reason we recommend running Homebridge in a Linux virtual machine instead.<br>
-> If you are using Windows 10 Pro / Edu / Enterprise, you can follow [our guide for setting up Homebridge using Hyper-V](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10-Using-Hyper-V), otherwise, see the [required network settings](https://github.com/homebridge/homebridge/wiki/VirtualBox-and-Parallels-Desktop-VM-Network-Settings) for a VM running in Virtual Box or VMWare Workstation.
+> If you are using Windows 10 / 11 Pro / Edu / Enterprise, you can follow [our guide for setting up Homebridge using Hyper-V](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10-Using-Hyper-V), otherwise, see the [required network settings](https://github.com/homebridge/homebridge/wiki/VirtualBox-and-Parallels-Desktop-VM-Network-Settings) for a VM running in Virtual Box or VMWare Workstation.
 
 Before you get started, make sure you have the following ready:
 
-* A computer running an update-to-date version of Windows 10 (this guide is based on 1903).
+* A computer running an update-to-date version of Windows 10 / 11 (this guide is based on 1903).
 * An account with Administrator Privileges.
 
 # Install Homebridge
