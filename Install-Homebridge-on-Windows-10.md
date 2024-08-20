@@ -1,6 +1,6 @@
 [comment]: <> (PLEASE DO NOT UPDATE THESE INSTRUCTIONS UNLESS YOU HAVE TESTED THE CHANGE THOROUGHLY!)
 
-This guide provides step-by-step instructions to show you how to install Homebridge on Windows 10 / 11 as a service so it will automatically start on boot.
+This guide provides step-by-step instructions to show you how to install Homebridge on Windows 10 / 11 as a service so it will automatically start on boot. Note: these instructions were originally written for Windows 10, but apply equally well to Windows 11.
 
 - [Prerequisites](#prerequisites)
 - [Install Homebridge](#install-homebridge)
