@@ -36,7 +36,7 @@ Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed o
 <span align="center">
 
 
-#### [Node.js active LTS prebuilt installer](nodejs.org/en/download/prebuilt-installer)
+#### [Node.js active LTS prebuilt installer](https://nodejs.org/en/download/prebuilt-installer)
 
 </span>
 
