@@ -18,7 +18,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 # Prerequisites
 
-> **:warning: Some users report their iOS devices are not able to connect Homebridge running natively on Windows 10.** <br>
+> **:warning: Some users report their iOS devices are not able to connect Homebridge running natively on Windows 10 / 11.** <br>
 > For this reason we recommend running Homebridge in a Linux virtual machine instead.<br>
 > If you are using Windows 10 / 11 Pro / Edu / Enterprise, you can follow [our guide for setting up Homebridge using Hyper-V](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10-Using-Hyper-V), otherwise, see the [required network settings](https://github.com/homebridge/homebridge/wiki/VirtualBox-and-Parallels-Desktop-VM-Network-Settings) for a VM running in Virtual Box or VMWare Workstation.
 
