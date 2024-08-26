@@ -41,6 +41,7 @@ Because of the **breaking changes** in HAP-NodeJS v1, you may need to make some 
 To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version file differences](https://github.com/homebridge/HAP-NodeJS/compare/v0.12.2...v1.0.0).
 
 - Common long-deprecated code patterns that may need updating:
+  - `BatteryService` has been removed in favour of `Battery`
   - Use of enums off the `Characteristic` class is no longer supported:
     - Instead of `const Units = Characteristic.Units;` you will need to use `const Units = api.hap.Units;`
     - Instead of `const Formats = Characteristic.Formats;` you will need to use `const Formats = api.hap.Formats;`
