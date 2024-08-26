@@ -49,6 +49,18 @@ To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version 
   - `Accessory.getServiceByUUIDAndSubType()` has been removed: you can simply swap this for `Accessory.getServiceById()`
   - `Accessory.updateReachability()` has been removed: reachability in general is no longer supported
   - `Accessory.setPrimaryService(Service)` has been removed: use `Service.setPrimaryService()` instead
+  - Remove the long-deprecated init().
+  - Deprecate Core, BridgedCore and legacy Camera characteristics
+    - For deprecated Core and BridgedCore see: https://github.com/homebridge/HAP-NodeJS/wiki/Deprecation-of-Core-and-BridgeCore
+  - For deprecated `storagePath` switch to `HAPStorage.setCustomStoragePath`
+  - For `AudioCodec` switch to AudioStreamingCodec
+  - For `VideoCodec` switch to H264CodecParameters
+  - For `StreamAudioParams` switch to AudioStreamingOptions
+  - For `StreamVideoParams` switch to VideoStreamingOptions
+  - For `cameraSource` switch to `CameraController`
+  - Other deprecated code to highlight removed: `useLegacyAdvertiser`, `AccessoryLoader`
+  - For Fix: Naming for `Characteristic.ProgramMode` has been corrected from `PROGRAM_SCHEDULED_MANUAL_MODE_` to `PROGRAM_SCHEDULED_MANUAL_MODE`
+
 
 ### `Homebridge v2`
 
