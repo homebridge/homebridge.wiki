@@ -6,9 +6,9 @@ To write...
 
 #### Plugins
 
-- *What would happen if I update to Homebridge v2 and I am running a plugin that needs updating?*
-  - If you are running the plugin in a child bridge, then Homebridge itself will still load properly. The plugin's child bridge process would likely continually restart as the error is created each time the plugin tries to load.
-  - If you are not running the plugin in a child bridge, then the Homebridge process itself would likely continually crash and restart.
+- *What would happen if I update to Homebridge v2 and run a plugin that needs updating?*
+  - If you run the plugin in a child bridge, Homebridge will still load correctly. The plugin's child bridge process would likely continually restart as the error is created each time the plugin tries to load.
+  - If you are not running the plugin in a child bridge, then the Homebridge process will likely continually crash and restart.
   - Note that in either case, the Homebridge UI would still be fully accessible to disable specific plugins if needed.
 - *Will plugins updated for Homebridge v2 still work with Homebridge v1?*
   - Yes.
@@ -28,17 +28,17 @@ To write...
 
 #### Changes to Default Advertiser
 
-- With Homebridge v2, `ciao` is now the default `MDNSAdvertiser`. If you experience any issues with `no response` devices, you can set your default advertiser back to `Bonjour HAP` in the Homebridge UI → Settings → mDNS Advertiser.
-  - If you have already set a specific mDNS advertiser then this will continue to be used.
-  - If you do not already have a specific mDNS advertiser set, and wish to continue using Bonjour HAP, then you should use the Homebridge settings to choose this option **before** you update to Homebridge v2.
+- With Homebridge v2, `avahi` is now the default `MDNSAdvertiser` if available; otherwise, `ciao` will be used. If you experience any issues with `no response` devices, you can set your default advertiser back to `Bonjour HAP` in the Homebridge UI → Settings → mDNS Advertiser.
+  - If you have already set a specific mDNS advertiser, this will continue to be used.
+  - If you do not already have a specific mDNS advertiser set and wish to continue using Bonjour HAP, then you should use the Homebridge settings to choose this option **before** you update to Homebridge v2.
 
 ## For Plugin Developers
 
 ### `HAP-NodeJS v1`
 
-Because of the **breaking changes** in HAP-NodeJS v1, you may need to make some changes to your plugins.
+You may need to change your plugins because of the **breaking changes** in HAP-NodeJS v1.
 
-To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version file differences](https://github.com/homebridge/HAP-NodeJS/compare/v0.12.2...v1.0.0).
+To see the complete set of changes between `v0.12.3` and `v1.0.0`, see the [version file differences](https://github.com/homebridge/HAP-NodeJS/compare/v0.12.2...v1.0.0).
 
 - Common long-deprecated code patterns that may need updating:
   - `BatteryService` has been removed in favour of `Battery`
@@ -47,7 +47,7 @@ To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version 
     - Instead of `const Formats = Characteristic.Formats;` you will need to use `const Formats = api.hap.Formats;`
     - Instead of `const Perms = Characteristic.Perms;` you will need to use `const Perms = api.hap.Perms;`
   - `Characteristic.getValue()` has been removed in favour of `Characteristic.value`
-  - `Accessory.getServiceByUUIDAndSubType()` has been removed: you can simply swap this for `Accessory.getServiceById()`
+  - `Accessory.getServiceByUUIDAndSubType()` has been removed: you can swap this for `Accessory.getServiceById()`
   - `Accessory.updateReachability()` has been removed: reachability in general is no longer supported
   - `Accessory.setPrimaryService(Service)` has been removed: use `Service.setPrimaryService()` instead
   - Remove the long-deprecated init().
@@ -65,9 +65,9 @@ To see the full set of changes between `v0.12.3` and `v1.0.0`, see the [version 
 
 ### `Homebridge v2`
 
-Because of the **breaking changes** in Homebridge v2, you may need to make some changes to your plugins.
+You may need to change your plugins because of the **breaking changes** in Homebridge v2.
 
-Homebridge 2.0 is still in beta. To see the current set of changes between `v1.8.3` and `v2.0.0`, see the [version file differences](https://github.com/homebridge/homebridge/compare/latest...beta-2.0.0).
+Homebridge 2.0 is still in beta. To see the current changes between `v1.8.3` and `v2.0.0`, see the [version file differences](https://github.com/homebridge/homebridge/compare/latest...beta-2.0.0).
 
 Once you have tested your plugin(s) function correctly on Homebridge v2, you can update your `package.json`'s `engines.homebridge` value to show that your plugin is ready.
 
