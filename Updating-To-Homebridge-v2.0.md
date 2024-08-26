@@ -78,4 +78,6 @@ Once you have tested your plugin(s) function correctly on Homebridge v2, you can
   },
 ```
 
-Once Homebridge v2 has been released, you can change remove the `-beta.0` from the `homebridge` versions.
+Users will see a green tick in the readiness check in the UI once they have installed a version of your plugin with this in the `engines`.
+
+Once Homebridge v2 has been released, you can remove the `-beta.0` from the `homebridge` versions.
