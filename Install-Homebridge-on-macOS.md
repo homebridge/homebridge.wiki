@@ -11,7 +11,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 - [Multiple Instances](#multiple-instances)
 - [Major Node.js Version Updates](#major-nodejs-version-updates)
 - [Configuration Reference](#configuration-reference)
-- [MacOS 15.0 Sequoia](#macOS-15.0-sequoia)
+- [MacOS 15.0 Sequoia](#macos-150--sequoia)
 
 # Prerequisites
 
