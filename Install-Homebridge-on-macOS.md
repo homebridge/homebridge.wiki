@@ -11,6 +11,7 @@ This guide provides step-by-step instructions to show you how to install Homebri
 - [Multiple Instances](#multiple-instances)
 - [Major Node.js Version Updates](#major-nodejs-version-updates)
 - [Configuration Reference](#configuration-reference)
+- [MacOS 15.0 Sequoia](#macOS-15.0-sequoia)
 
 # Prerequisites
 
@@ -137,3 +138,7 @@ This table contains important information about your setup. You can use the info
 | **Launchctl Service File**       | `~/Library/LaunchAgents/com.homebridge.server.plist`                     |
 
 </details>
+
+# MacOS 15.0 / Sequoia
+
+We have had reports from some users of issues when running on MacOS Sequoia, and not being able to connect to the Home App.  To resolve the issue, the user needed to enable `node` under `macOS settings > Privacy & Security > Local network`.
