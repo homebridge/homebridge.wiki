@@ -141,4 +141,6 @@ This table contains important information about your setup. You can use the info
 
 # MacOS 15.0 / Sequoia
 
-We have had reports from some users of issues when running on MacOS Sequoia, and not being able to connect to the Home App.  To resolve the issue, the user needed to enable `node` under `macOS settings > Privacy & Security > Local network`.
+MacOS Sequoia introduce new function to control what applications have access to the network. If you have problems with connections, make sure 'node' has access to local network in `macOS Settings > Privacy & Security > Local network` (if there is no switch for 'node' try reinstalling `node`).
+
+Homebridge logs could contains messages like this `Error: connect EHOSTUNREACH 192.168.0.72:80`
