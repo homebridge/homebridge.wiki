@@ -44,7 +44,7 @@
 * [Manage Node Version](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js)
 
 ### Plugins
-* [Verified Plugins](https://github.com/homebridge/verified/wiki/Verified-Plugins)
+* [Verified Plugins](https://github.com/homebridge/plugins/wiki/Verified-Plugins)
 * [Bluetooth Plugins](https://github.com/homebridge/homebridge/wiki/Bluetooth-Plugins)
 
 ### Developers
