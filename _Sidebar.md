@@ -46,6 +46,7 @@
 ### Plugins
 * [Verified Plugins](https://github.com/homebridge/plugins/wiki/Verified-Plugins)
 * [Bluetooth Plugins](https://github.com/homebridge/homebridge/wiki/Bluetooth-Plugins)
+* [Unmaintained Plugins](https://github.com/homebridge/plugins/wiki/Unmaintained-Plugins)
 
 ### Developers
 * [Developer Docs](https://developers.homebridge.io)
