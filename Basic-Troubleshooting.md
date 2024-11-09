@@ -18,6 +18,9 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 ### Homebridge UI Troubleshooting
 
 - [Home](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting)
+- [Errors During Installation](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#errors-during-installation)
+- [Home App Says Accessory Already Added](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#home-app-says-accessory-already-added)
+- [My iOS App Can't Find Homebridge](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#my-ios-app-cant-find-homebridge)
 - [NPM Registry Issues](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#npm-registry-issues)
 - [Eero Routers](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#eero-routers)
 - [Multiple Instances Of Homebridge Found Installed](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#multiple-instances-of-homebridge-found-installed)
