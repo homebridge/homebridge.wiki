@@ -8,27 +8,37 @@ Backup archives are cross-platform compatible, for example, a backup archive gen
 
 ## Backup
 
-1. Login to the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner select *Backup / Restore*.
-2. Clicking the *Download Backup Archive* button
+1. Log in to the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x), and from the side menu, click `Settings` and select `Backup & Restore` option.
+2. Clicking the *Backup Now* button
 
 This will generate and download a `.tar.gz` file containing the entire contents of your Homebridge storage folder, including your `config.json`, a list of installed plugins, cached accessories, and HomeKit pairing information.
 
 <p align="center">
-<img alt="homebridge-ui-backup" width="600px" src="https://user-images.githubusercontent.com/3979615/78121921-b96b1180-7457-11ea-9f8a-f20e295e21b1.png">
+<img alt="homebridge-ui-backup" width="600px" src="https://github.com/user-attachments/assets/6e133616-f746-4ae9-85be-93da57c1f11c">
 </p>
 
 ## Restore
 
 You can restore a previously generated backup archive using the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x).
 
-**:warning: If you are using this tool to migrate from one host to another, shutdown or stop the old host before restoring!**
+**:warning: If you use this tool to migrate from one host to another, shut down or stop the old host before restoring!**
 
-1. Ensure you have setup Homebridge using one the methods described in the [Homebridge wiki](https://github.com/homebridge/homebridge/wiki).
-2. Login to the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) and from the drop down menu in the upper-right-corner select *Backup / Restore*.
-3. Click *Browse* and select the backup archive you previously generated.
-4. Click *Restore Backup*.
+<p align="center">
+<img alt="homebridge-ui-backup" width="600px" src="https://github.com/user-attachments/assets/a3bbf73e-cf06-4871-80c1-54d25f1c33c5">
+</p>
 
-Your Homebridge backup will now be restored and any missing plugins will be installed. Once the operation has completed click *Restart Homebridge*.
+1. Ensure you have set up Homebridge using one of the methods described in the [Homebridge wiki](https://github.com/homebridge/homebridge/wiki).
+2. Log in to the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x), and from the side menu, click `Settings` and select `Backup & Restore` option.
+3. Select the `Restore Now` option, and a new window will appear where you can upload your backup file.
+4. Click `Restore`.
+
+Your Homebridge backup will be restored, and any missing plugins will be installed. Once the operation has completed, click *Restart Homebridge*.
+
+You can use the `Backup & Restore` window to manage the automated backups that your system may create. Use the three buttons to:
+
+- Directly restore this backup without having to download and re-upload the file
+- Download this backup file
+- Delete this backup file
 
 ## Connection Issues After Restoring
 
@@ -36,4 +46,4 @@ In some cases, after doing a restore, you may need to [[Reset Homebridge|Connect
 
 ## Backup and Restore without the Homebridge UI
 
-To make a backup without the Homebridge UI, you can archive or make a copy of the Homebridge storage directory (the one that contains your `config.json` file). To restore, just extract or copy the contents back to the Homebridge storage directory. You will need to manually reinstall any plugins.
+To make a backup without the Homebridge UI, you can archive or make a copy of the Homebridge storage directory (the one that contains your `config.json` file). To restore, extract or copy the contents to the Homebridge storage directory. You will need to manually reinstall any plugins.
