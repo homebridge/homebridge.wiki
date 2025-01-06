@@ -4,10 +4,10 @@ This feature is only available in Homebridge v1.3.0 or later.
 
 This feature allows any Homebridge platform or accessory to run as its own independent bridge, separate from the main bridge, and in an isolated process. There are several reasons/benefits of doing this:
 
-* Isolate plugin code from the main bridge - in this mode the plugin will run in its own child process, preventing it from ever crashing the main bridge if a fatal exception occurs. 
-  * If the plugin process does crash, Homebridge will automatically restart it, without impacting the main bridge or other plugins.
+* Isolate plugin code from the main bridge - in this mode, the plugin will run in its own child process, preventing it from ever crashing the main bridge if a fatal exception occurs. 
+  * If the plugin process crashes, Homebridge will automatically restart it without impacting the main bridge or other plugins.
 * The plugin is protected from dependency pollution caused by other plugins (which rarely happens).
-* Isolate slow plugins, preventing them from slowing down the main bridge or other plugins - HomeKit requests the status of all the accessories on a single bridge when the Home app is opened, as a result, the response time is only as fast as your slowest plugin. Loading your accessory/platform as a separate bridge will allow HomeKit to make concurrent requests.
+* Isolate slow plugins, preventing them from slowing down the main bridge or other plugins - HomeKit requests the status of all the accessories on a single bridge when the Home app is opened. As a result, the response time is only as fast as your slowest plugin. Loading your accessory/platform as a separate bridge will allow HomeKit to make concurrent requests.
 * Easily work around the 149 accessory limitation of a bridge without having to run multiple instances.
 * Run multiple instances of platform-based plugins (for example, connecting two different Ring accounts using the `homebridge-ring` plugin).
 * Prevent static platform plugins from blocking the main bridge or other plugins while it initialises (for example, `homebridge-hue` while it is trying to discover the Hue/Deconz bridge) 
@@ -25,7 +25,7 @@ You can use the Homebridge UI to enable this feature by selecting the 'Child Bri
 
 If you don't use the Homebridge UI, you can also manually add the required config to each platform/accessory config block you want to be exposed as a separate bridge:
 
-> Make sure the username and port are unique - they must not be the same as the main bridge or another other child bridge!
+> Make sure the username and port are unique - they must not be the same as the main bridge or another child bridge!
 
 ```json5
 "_bridge": {
@@ -66,7 +66,7 @@ You can also optionally set the following:
 * `manufacturer` - optional - defaults to same as main bridge
 * `setupID` - optional - default to randomly generated unique setup id
 
-After restarting Homebridge, you will need to pair the child bridge separately to HomeKit. You can do this either by scanning the QR code shown for the plugin in the Homebridge UI, or manually:
+After restarting Homebridge, you must pair the child bridge separately to HomeKit. You can do this either by scanning the QR code shown for the plugin in the Homebridge UI or manually:
 
 1. Open the Home App
 2. `Add Accessory`
@@ -78,7 +78,7 @@ After restarting Homebridge, you will need to pair the child bridge separately t
 
 With Homebridge v1.3.2 you can assign multiple accessories of the same type and same plugin to a single child bridge.
 
-* Only `accessory` type plugins can have multiple accessories on the same child bridge.
+* Only `accessory` plugins can have multiple accessories on the same child bridge.
 * You cannot have multiple `platforms` on a single child bridge. 
 * All accessories on a single child bridge must be from the same plugin and use the same alias.
 
@@ -110,7 +110,7 @@ Example:
 
 ## Homebridge UI Integration
 
-The Homebridge UI provides users with a simple way to toggle this feature on or off per platform/accessory (generating a unique username, etc.). 
+The Homebridge UI provides users a simple way to toggle this feature on or off per platform/accessory (generating a unique username, etc.). 
 
 It also displays a QR code and the current paired status of each bridge.
 
@@ -123,7 +123,7 @@ It also displays a QR code and the current paired status of each bridge.
 When running Homebridge with `hb-service`, the following features are available:
 
 * You can restart individual platforms/accessories
-* You can add an optional child bridge status widget to the Homebridge UI dashboard (click the add widget button). This will show the current status of each child bridge, and allow restarting a single bridge right from the dashboard.
+* You can add an optional child bridge status widget to the Homebridge UI dashboard (click the add widget button). This will show the current status of each child bridge and allow restarting them from the dashboard.
 
 <p align="center">
 <img alt="homebridge child bridge widget" src="https://github.com/homebridge/homebridge/assets/43026681/a909712b-c13c-4105-96fd-fb147f0a4019">
