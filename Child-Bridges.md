@@ -17,7 +17,7 @@ This will work with all existing plugins without requiring any code changes.
 
 ## Setup
 
-You can use the Homebridge UI to enable this feature by selecting the 'Child Bridge Config' option from any plugin:
+You can use the Homebridge UI to enable this feature by selecting the 'Child Bridge Config' (or `Set Up Child Bridge`) option from any plugin:
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/c8cfb251-2661-40e6-a5ef-0a747467b6d5">
