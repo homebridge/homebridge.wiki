@@ -17,10 +17,10 @@ This will work with all existing plugins without requiring any code changes.
 
 ## Setup
 
-You can use the Homebridge UI to enable this feature by selecting the 'Bridge Settings' option from any plugin:
+You can use the Homebridge UI to enable this feature by selecting the 'Child Bridge Config' option from any plugin:
 
 <p align="center">
-  <img src="https://github.com/homebridge/homebridge/assets/43026681/0e7303dd-096a-4cd5-bd5d-6818ac2fe67b">
+  <img src="https://github.com/user-attachments/assets/c8cfb251-2661-40e6-a5ef-0a747467b6d5">
 </p>
 
 If you don't use the Homebridge UI, you can also manually add the required config to each platform/accessory config block you want to be exposed as a separate bridge:
@@ -115,7 +115,7 @@ The Homebridge UI provides users with a simple way to toggle this feature on or 
 It also displays a QR code and the current paired status of each bridge.
 
 <p align="center">
-<img alt="homebridge child bridge pairing" src="https://github.com/homebridge/homebridge/assets/43026681/781794e0-289b-40c5-9b6d-1bf49d3e09a3" width="600px">
+<img alt="homebridge child bridge pairing" src="https://github.com/user-attachments/assets/7537049d-9bf0-4ab3-924e-6f0cd6011bd0" width="600px">
 </p>
 
 ### `hb-service` Features
