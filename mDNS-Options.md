@@ -90,10 +90,10 @@ If you run Homebridge as a different user than `homebridge`, you'll need to adju
 
 ## How To Set mDNS Advertiser
 
-You can set the mDNS Advertiser from the "Homebridge Settings" section in the Homebridge UI:
+You can set the mDNS Advertiser from the settings section in the Homebridge UI:
 
 <p align="center">
-<img alt="homebridge network settings" src="https://user-images.githubusercontent.com/3979615/108574360-4ae2bb00-736b-11eb-9505-f9ae8faa0878.png" width="600px">
+  <img width="600px" src="https://github.com/user-attachments/assets/e579bae2-074e-44a4-b8a8-1d14a5825672">
 </p>
 
 Alternatively, you can manually add this to the `config.json`:
@@ -117,7 +117,7 @@ A more detailed explanation can be found in the [technical documentation](https:
 You can select the network interfaces Homebridge should advertise / listen from the "Homebridge Settings" section of the Homebridge UI:
 
 <p align="center">
-<img alt="homebridge network interface selection" src="https://user-images.githubusercontent.com/3979615/108574612-00ae0980-736c-11eb-9586-f8396360179b.png" width="600px">
+  <img width="600px" src="https://github.com/user-attachments/assets/107f572d-99a5-41b1-acff-dbd5c0908c04">
 </p>
 
 Alternatively, you can manually add this to the `config.json`:
