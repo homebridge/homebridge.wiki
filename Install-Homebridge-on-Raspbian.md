@@ -22,12 +22,12 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 Before you get started, make sure you have the following ready:
 
-* A Raspberry Pi running Raspberry Pi OS, Ubuntu or other Debian based operating system.
+* A Raspberry Pi 2 or greater running Raspberry Pi OS, Ubuntu or other Debian based operating system. ( Last version supporting RPI 1 and RPi Zero W was [v1.3.12](https://github.com/homebridge/homebridge-apt-pkg/releases/tag/v1.3.12))
 * Access to the Terminal. This can be via a desktop [Terminal app](https://www.raspberrypi.com/documentation/computers/using_linux.html#terminal), or remotely via [SSH](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh). You will need the ability to copy and paste commands from this guide into the terminal.
 
 Supported architectures:
 
-* armhf (armv6 / armv7) - 32 bit
+* armhf (armv7) - 32 bit
 * aarch64 (arm64) - 64 bit
 
 # Installing Homebridge
