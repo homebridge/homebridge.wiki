@@ -1,5 +1,5 @@
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
-<!-- PLEASE TRY AND KEEP THIS IN SYNC WITH THE SIDEBAR IN: HOMEBRIDGE/HOMEBRIDGE-CONFIG-UI-X/VERIFIED WIKIS -->
+<!-- PLEASE TRY AND KEEP THIS IN SYNC WITH THE SIDEBAR IN: HOMEBRIDGE/HOMEBRIDGE-CONFIG-UI-X/PLUGINS WIKIS -->
 
 ### Installation
 * [Raspberry Pi](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Raspbian)
@@ -44,6 +44,7 @@
 * [Manage Node Version](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js)
 
 ### Plugins
+* [Scoped Plugins](https://github.com/homebridge/plugins/wiki/Scoped-Plugins)
 * [Verified Plugins](https://github.com/homebridge/plugins/wiki/Verified-Plugins)
 * [Bluetooth Plugins](https://github.com/homebridge/homebridge/wiki/Bluetooth-Plugins)
 * [Unmaintained Plugins](https://github.com/homebridge/plugins/wiki/Unmaintained-Plugins)
