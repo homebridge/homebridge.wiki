@@ -29,8 +29,6 @@ Supported architectures:
 
 ## Step 1: Add Homebridge Repository
 
-Make sure you have the tools required to add the Homebridge repository installed:
-
 Add the Homebridge Repository GPG key:
 
 ```bash
