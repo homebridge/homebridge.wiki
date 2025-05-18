@@ -1,8 +1,8 @@
 Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. You will need to update the Node.js runtime from time to time to enable support for new features.
 
-Homebridge (and [verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)) support all current **Active** and **Maintenance** LTS releases of Node.js. At the time of writing, this means we will support:
+Homebridge (and [verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)) supports all current **Active** and **Maintenance** LTS releases of Node.js. At the time of writing, this means we support:
 
-* Node.js `18.x` until April 2025
+* ~~Node.js `18.x` until April 2025~~
 * Node.js `20.x` until April 2026
 * Node.js `22.x` until April 2027
 * Node.js `24.x` from October 2025 until April 2028
@@ -13,23 +13,22 @@ Homebridge does not support odd-numbered releases of Node.js, such as `21.x` and
 
 Updating Node.js is not a risk-free exercise, so users should only do so when required.
 
-* If you are running Node.js **v16.x** or below, now is a good time to update.
-* If you are running Node.js **v18.x** there is no urgent need to update, as we will still be supporting this version until April 2025, however, you can still do so if you like.
+* If you are running Node.js **v18.x** or below, now is a good time to update.
+* If you are running Node.js **v20.x** there is no urgent need to update, as we will still be supporting this version until April 2026, however, you can still do so if you like.
 
 ## Does my operating system support an updated NodeJS
 
-If you are running an older operating system you will not be able to update your NodeJS installation until your operating system is updated, and the update-node command will fail with `Your version of Linux does not meet the GLIBC version requirements to use this tool to upgrade Node.js`.
+If you are running an older operating system, you will not be able to update your NodeJS installation until your operating system is updated, and the update-node command will fail with `Your version of Linux does not meet the GLIBC version requirements to use this tool to upgrade Node.js`.
 
 To check your GLIBC version, you can run the command `getconf GNU_LIBC_VERSION` on Linux and Raspbian platforms.
 
 | To Install Node.js: | Needed `GLIBC` Version |
 |:-------------------:|:----------------------:|
-|         `18`        |        `>=2.28`        |
 |         `20`        |        `>=2.31`        |
 
-To update your GLIBC version, you will need to update the operating system prior to updating NodeJS. An operating system update will require rebuilding your setup, but with some simple steps, you will not lose your existing configuration. Creating a Homebridge Archive/Backup and restoring it after the Operating System upgrade will keep your configuration and HomeKit settings. Also, upgrading the operating system on a new SD card will allow you to keep your existing card as an additional backup.
+To update your GLIBC version, you will need to update the operating system before updating NodeJS. An operating system update will require rebuilding your setup, but with some simple steps, you will not lose your existing configuration. Creating a Homebridge Archive/Backup and restoring it after the Operating System upgrade will keep your configuration and HomeKit settings. Also, upgrading the operating system on a new SD card will allow you to keep your existing card as an additional backup.
 
-It is also recommended that you shut down your Apple home hubs during the update and turn them on again after the update is complete.
+It is also recommended that you shut down your Apple Home hubs during the update and turn them on again after the update is complete.
 
 ## How To Update Node.js
 
