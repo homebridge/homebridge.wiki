@@ -65,15 +65,12 @@ You will need to create a new virtual switch that will allow the Homebridge virt
 
 Download the latest Homebridge VM ISO file here:
 
-<span align="center">
+### [X86](https://github.com/homebridge/homebridge-vm-image/releases/latest/download/homebridge-amd64.img.gz) Image
 
-### [X86](https://github.com/homebridge/homebridge-vm-image/releases/latest/download/homebridge-amd64.img.gz) 
-
-### [ARM](https://github.com/homebridge/homebridge-vm-image/releases/latest/download/homebridge-arm64.img.gz) 
+### [ARM](https://github.com/homebridge/homebridge-vm-image/releases/latest/download/homebridge-arm64.img.gz) Image
 
 **:warning: Save the ISO to a safe location, this will need to stay attached to your virtual machine. :warning:**
 
-</span>
 
 Then follow the following steps to create your virtual machine:
 
