@@ -67,7 +67,9 @@ Download the latest Homebridge VM ISO file here:
 
 <span align="center">
 
-### [homebridge-vm-image.iso (70 MB)](https://github.com/homebridge/homebridge-vm-image/releases/latest/download/homebridge-vm-image.iso)
+### [X86](https://github.com/homebridge/homebridge-vm-image/releases/latest/download/homebridge-amd64.img.gz) 
+
+### [ARM](https://github.com/homebridge/homebridge-vm-image/releases/latest/download/homebridge-arm64.img.gz) 
 
 **:warning: Save the ISO to a safe location, this will need to stay attached to your virtual machine. :warning:**
 
