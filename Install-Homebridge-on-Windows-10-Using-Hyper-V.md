@@ -67,7 +67,7 @@ Download the latest Homebridge VM ISO file here:
 
 <span align="center">
 
-### [homebridge-vm-image.iso (70 MB)](https://github.com/homebridge/homebridge-vm-image/releases/latest/download/homebridge-vm-image.iso)
+### [homebridge-vm-image.iso (70 MB)](https://github.com/homebridge/homebridge-vm-image-boot2docker/releases/latest/download/homebridge-vm-image.iso)
 
 **:warning: Save the ISO to a safe location, this will need to stay attached to your virtual machine. :warning:**
 
