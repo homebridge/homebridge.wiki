@@ -1,45 +1,47 @@
 This page provides a list of third party guides showing show to install Homebridge on other platforms.
 
-**Note that any of these may not have been created and/or verified by the Homebridge team.**
-
-## Android
-
-* [Homebridge on Android](https://github.com/Orachigami/homebridge-android) (links to external GitHub repo, unofficial)
-
-## Firewalla Gold and Purple
+### Firewalla Gold and Purple
 
 * [Homebridge on Firewalla Gold and Purple Router Installation Guide](https://github.com/homebridge/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
 
-## FreeNAS
+### FreeNAS
 
 * [[Homebridge on FreeNAS 11.1 Installation Guide|FreeNAS 11.1 Installation using a Jail]]
 * [[Homebridge on FreeNAS 11 Installation Guide|FreeNAS 11 Installation using a Jail]]
 * [[Homebridge on FreeNAS 9.10 Installation Guide|FreeNAS 9.10 BSD Jail]]
 * [[Homebridge on FreeNAS 9.3 and 9.10 Installation Guide|FreeNAS 9.3 and 9.10 Jail Installation]]
 
-## Intel Edison
+### Intel Edison
 
 * [[Homebridge on Intel Edison|Intel Edison]]
 
-## LibreELEC
+### LibreELEC
 
 * [[Homebridge on LibreELEC|https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-LibreELEC]]
 
-## QNAP NAS
+### QNAP NAS
 
 Homebridge can run on a QNAP NAS devices that support Docker / Container Station.
 
 * [How to install Homebridge on QNAP with Docker](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-QNAP)
 
-## Synology DSM
+### Synology DSM
 
 * [[Install Homebridge on Synology DSM 7|Install Homebridge on Synology DSM]]
 * [How to install Homebridge on Synology with Docker](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Synology)
 
-## Unraid
+### Unraid
 
 * [How to install Homebridge on Unraid with Docker](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Unraid)
 
-## VirtualBox / Parallels Desktop
+### VirtualBox / Parallels Desktop
 
 * [[VirtualBox and Parallels Desktop VM Network Settings]]
+
+### Unofficial
+
+The following resources are community-created and not officially maintained by Homebridge, so use them at your own risk. The links are to external GitHub repositories.
+
+* [Homebridge on Android](https://github.com/Orachigami/homebridge-android) 
+* [Homebridge FFmpeg Intel HW Transcoding Docker](https://github.com/keithah/homebridge-ffmpeg-intel)
+
