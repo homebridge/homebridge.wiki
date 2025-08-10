@@ -27,15 +27,15 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (**v20.9.0**) and run the installer with all the default options selected:
+Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (**v22.18.0**) and run the installer with all the default options selected:
 
 <span align="center">
 
-#### [Download Node.js v20.9.0 macOS Installer](https://nodejs.org/dist/v20.9.0/node-v20.9.0.pkg)
+#### [Download Node.js v22.18.0 macOS Installer](https://nodejs.org/dist/v22.18.0/node-v22.18.0.pkg)
 
 </span>
 
-From a Terminal window test that Node.js is working:
+From a Terminal window, test that Node.js is working:
 
 ```bash
 # test node.js is working
@@ -53,7 +53,7 @@ Install [Homebridge](https://github.com/homebridge/homebridge) and the [Homebrid
 sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
 ```
 
-To set up Homebridge as a service that will start on boot you can use the provided `hb-service` command.
+To set up Homebridge as a service that will start on boot, you can use the provided `hb-service` command.
 
 ```
 sudo hb-service install
@@ -67,7 +67,7 @@ The Homebridge `config.json` can be found under `~/.homebridge` and will be crea
 
 ## Complete: Login to the Homebridge UI
 
-Login to the web interface by going to `http://localhost:8581`.
+Log in to the web interface by going to `http://localhost:8581`.
 
 The [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) web interface will allow you to install, remove and update plugins, and modify the Homebridge config.json and manage other aspects of your Homebridge service.
 
@@ -79,13 +79,13 @@ Review the [Configuration Reference](#configuration-reference) at the bottom of 
 
 # How To Uninstall Homebridge
 
-To remove the Homebridge service run:
+To remove the Homebridge service, run:
 
 ```
 sudo hb-service uninstall
 ```
 
-To remove Homebridge and Homebridge Config UI X run:
+To remove Homebridge and the Homebridge UI, run:
 
 ```
 sudo npm uninstall --location=global homebridge homebridge-config-ui-x
@@ -104,7 +104,7 @@ The `hb-service` command makes this easy to do via the `--service-name` flag.
 
 # Major Node.js Version Updates
 
-It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can update Node.js to the current LTS version of Node.js by running: 
+It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can update Node.js to the current LTS version by running: 
 
 ```shell
 sudo hb-service update-node 
