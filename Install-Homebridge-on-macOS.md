@@ -18,7 +18,7 @@ There are two ways to run Homebridge on macOS:
 - Works on both Intel and Apple Silicon Macs
 - Simpler backup and restore process
 
-**[View Homebridge VM Image Installation Instructions →](https://github.com/homebridge/homebridge-vm-image)**
+**[View Homebridge VM Image Installation Instructions →](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Virtual-Machine)**
 
 The VM Image supports UTM (recommended for macOS) and VirtualBox.
 
