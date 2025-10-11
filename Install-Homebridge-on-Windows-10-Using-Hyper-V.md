@@ -6,7 +6,7 @@ This guide provides instructions for installing Homebridge on Windows 10/11 usin
 
 ## Recommended Installation Method
 
-**We recommend using the [Homebridge VM Image](https://github.com/homebridge/homebridge-vm-image)** for the best experience on Windows with Hyper-V. This provides:
+**We recommend using the [Homebridge VM Image](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Virtual-Machine)** for the best experience on Windows with Hyper-V. This provides:
 
 - Pre-configured Debian-based virtual machine
 - Automatic updates for Homebridge, Node.js, and plugins
@@ -14,7 +14,7 @@ This guide provides instructions for installing Homebridge on Windows 10/11 usin
 - Simplified setup process
 - Regular security updates
 
-**[View Homebridge VM Image Installation Instructions →](https://github.com/homebridge/homebridge-vm-image)**
+**[View Homebridge VM Image Installation Instructions →](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Virtual-Machine)**
 
 ---
 
