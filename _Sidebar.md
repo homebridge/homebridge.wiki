@@ -9,6 +9,7 @@
 * [macOS](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-macOS)
 * [Windows 10 / 11 (Hyper-V)](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10-Using-Hyper-V)
 * [Docker](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Docker)
+* [Virtual Machine](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Virtual-Machine)
 * [Synology DSM 7](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Synology-DSM)
 * [Other Platforms](https://github.com/homebridge/homebridge/wiki/Other-Platforms)
 

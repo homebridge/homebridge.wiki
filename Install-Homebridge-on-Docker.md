@@ -3,10 +3,14 @@
 This guide provides step-by-step instructions to show you how to install Homebridge on Docker as a service so it will automatically start on boot.
 
 - [Prerequisites](#prerequisites)
+    - [Synology, Unraid, or QNAP NAS Users:](#synology-unraid-or-qnap-nas-users)
+    - [Portainer Users:](#portainer-users)
+    - [Firewalla Gold and Purple Users:](#firewalla-gold-and-purple-users)
 - [Install Homebridge](#install-homebridge)
-  * [Step 1: Ensure Docker Compose is installed](#step-1-ensure-docker-compose-is-installed)
-  * [Step 2: Create Docker Compose Manifest](#step-2-create-docker-compose-manifest)
-  * [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
+  - [Step 1: Ensure Docker Compose is installed](#step-1-ensure-docker-compose-is-installed)
+  - [Step 2: Create Docker Compose Manifest](#step-2-create-docker-compose-manifest)
+  - [Step 3: Start Homebridge](#step-3-start-homebridge)
+  - [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
 - [Major Node.js Version Updates](#major-nodejs-version-updates)
 - [Configuration Reference](#configuration-reference)
 
