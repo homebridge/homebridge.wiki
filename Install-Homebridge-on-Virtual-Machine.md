@@ -9,7 +9,7 @@ This guide provides step-by-step instructions for installing Homebridge as a Vir
 The virtual disk is created using a similar process to the Homebridge Raspbian image. It leverages Debian as the operating system, with Node.js, Homebridge, and the Homebridge UI pre-installed and configured.
 
 <p align="center">
-  <img src="assets/First Boot.png">
+    ![Console](https://github.com/homebridge/homebridge-vm-image/raw/latest/assets/Console.png)
 </p>
 
 ## Table of Contents
