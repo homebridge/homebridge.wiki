@@ -1,6 +1,4 @@
-# hb-config - Homebridge VM Configuration Tool
-
-## Overview
+# Overview
 
 `hb-config` is a command-line configuration utility designed specifically for the Homebridge VM image. It provides an easy-to-use menu interface for managing your Homebridge installation, including updates, system configuration, and advanced options.
 
