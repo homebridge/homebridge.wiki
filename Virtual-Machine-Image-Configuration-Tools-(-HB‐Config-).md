@@ -3,6 +3,13 @@
 
 `hb-config` is a command-line configuration utility designed specifically for the Homebridge VM image. It provides an easy-to-use menu interface for managing your Homebridge installation, including updates, system configuration, and advanced options.
 
+To launch the configuration tool, connect to your Homebridge VM via SSH and run:
+
+```bash
+sudo hb-config
+```
+
+**Important:** Most operations cannot be performed from the Homebridge UI Terminal and require a proper SSH connection.
 
 <!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
 
@@ -27,13 +34,7 @@
 
 
 
-To launch the configuration tool, connect to your Homebridge VM via SSH and run:
 
-```bash
-sudo hb-config
-```
-
-**Important:** Most operations cannot be performed from the Homebridge UI Terminal and require a proper SSH connection.
 
 ## Main Menu Options
 
