@@ -3,6 +3,30 @@
 
 `hb-config` is a command-line configuration utility designed specifically for the Homebridge VM image. It provides an easy-to-use menu interface for managing your Homebridge installation, including updates, system configuration, and advanced options.
 
+
+<!-- @import "[TOC]" {cmd="toc" depthFrom=1 depthTo=6 orderedList=false} -->
+
+<!-- code_chunk_output -->
+
+- [Overview](#overview)
+  - [Main Menu Options](#main-menu-options)
+    - [1. Update Node.js](#1-update-nodejs)
+    - [2. Update Homebridge](#2-update-homebridge)
+    - [3. Restore Config](#3-restore-config)
+    - [4. Nginx Options](#4-nginx-options)
+      - [Available Options:](#available-options)
+      - [Features:](#features)
+      - [SSL Certificate Locations:](#ssl-certificate-locations)
+    - [5. Advanced Options](#5-advanced-options)
+      - [A1 - Change Hostname](#a1---change-hostname)
+      - [A2 - Expand Filesystem](#a2---expand-filesystem)
+    - [8. Update](#8-update)
+  - [Support](#support)
+
+<!-- /code_chunk_output -->
+
+
+
 To launch the configuration tool, connect to your Homebridge VM via SSH and run:
 
 ```bash
