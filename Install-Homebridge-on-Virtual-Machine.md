@@ -21,15 +21,11 @@ The virtual disk is created using a similar process to the Homebridge Raspbian i
   - [Virtual Machine Specifications](#virtual-machine-specifications)
   - [Release Streams](#release-streams)
     - [Download Locations](#download-locations)
-  - [Installation Instructions](#installation-instructions)
-    - [Using Virtual Disk Images](#using-virtual-disk-images)
-      - [Step 1: Download the Image](#step-1-download-the-image)
-      - [Step 2: Create a New Virtual Machine](#step-2-create-a-new-virtual-machine)
-      - [Step 3: Start and Configure](#step-3-start-and-configure)
+  - [Installation Instructions - Appliance](#installation-instructions---appliance)
     - [Using Microsoft Hyper-V Appliance](#using-microsoft-hyper-v-appliance)
       - [Step 1: Download](#step-1-download)
       - [Step 2: Import the Virtual Machine](#step-2-import-the-virtual-machine)
-      - [Step 3: Start and Configure](#step-3-start-and-configure-1)
+      - [Step 3: Start and Configure](#step-3-start-and-configure)
     - [Using VirtualBox Appliance](#using-virtualbox-appliance)
       - [Step 1: Download](#step-1-download-1)
       - [Step 2: Import the Appliance](#step-2-import-the-appliance)
@@ -38,6 +34,11 @@ The virtual disk is created using a similar process to the Homebridge Raspbian i
     - [Using UTM Appliance](#using-utm-appliance)
       - [Step 1: Download](#step-1-download-2)
       - [Step 2: Extract and Import](#step-2-extract-and-import)
+      - [Step 3: Start and Configure](#step-3-start-and-configure-1)
+  - [Installation Instructions - Virtual Disk](#installation-instructions---virtual-disk)
+    - [Using Virtual Disk Images](#using-virtual-disk-images)
+      - [Step 1: Download the Image](#step-1-download-the-image)
+      - [Step 2: Create a New Virtual Machine](#step-2-create-a-new-virtual-machine)
       - [Step 3: Start and Configure](#step-3-start-and-configure-2)
   - [First Boot Setup](#first-boot-setup)
     - [Creating Your Account](#creating-your-account)
@@ -119,52 +120,7 @@ All virtual disk and appliance images are packaged in a GitHub releases:
 - **Stable/Latest:** [Latest Release](https://github.com/homebridge/homebridge-vm-image/releases/latest)
 - **Beta/Alpha:** Select the appropriate tag from [All Releases](https://github.com/homebridge/homebridge-vm-image/tags)
 
----
-
-## Installation Instructions
-
-### Using Virtual Disk Images
-
-Virtual disk images provide maximum flexibility and work with most virtualization platforms.
-
-#### Step 1: Download the Image
-
-1. Navigate to the appropriate release (Stable, Beta, or Alpha)
-2. Download the virtual disk image matching:
-   - Your host CPU architecture (amd64 or arm64)
-   - Your virtualization platform (QCOW2, VDI, VHDX, or VMDK)
-3. Extract the downloaded file if compressed (.gz)
-
-#### Step 2: Create a New Virtual Machine
-
-1. Open your virtualization software (Hyper-V, VirtualBox, Parallels Desktop, ESXi, etc.)
-2. Create a new virtual machine with these settings:
-
-**Basic Settings:**
-- **Operating System:** Linux → Debian → Debian 12 (64-bit) or Debian 12 (ARM 64-bit)
-- **Hyper-V Users:** Select "Generation 1 VM"
-
-**Hardware Requirements:**
-- **RAM:** 4GB minimum (recommended: 8GB)
-- **CPU:** 1 core minimum (recommended: 2+ cores)
-- **Network Adapter:** 
-  - **VirtualBox/Parallels:** [Bridged Adapter](https://github.com/homebridge/homebridge/wiki/VirtualBox-and-Parallels-Desktop-VM-Network-Settings)
-  - **Hyper-V:** [External Switch](https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/create-a-virtual-switch-for-hyper-v-virtual-machines)
-  - **UTM:** Network Mode: Bridged
-  - **Others:** The virtual machine needs to use a bridged network interface.
-
-**Disk Configuration:**
-- Select "Use an existing virtual hard disk"
-- Browse to the extracted virtual disk image file
-- **Important:** Store the disk image in a permanent location - it must remain accessible to the VM
-
-3. Complete the VM creation wizard
-
-#### Step 3: Start and Configure
-
-1. Start your VM
-2. Follow the [First Boot Setup](#first-boot-setup) instructions below
-3. Connect to the Homebridge UI at the address shown in the console (e.g., `http://192.168.1.100:8581`)
+## Installation Instructions - Appliance
 
 ---
 
@@ -253,6 +209,53 @@ Download the UTM appliance for your CPU architecture:
 #### Step 3: Start and Configure
 
 1. Start your VM from UTM
+2. Follow the [First Boot Setup](#first-boot-setup) instructions below
+3. Connect to the Homebridge UI at the address shown in the console (e.g., `http://192.168.1.100:8581`)
+
+---
+
+## Installation Instructions - Virtual Disk
+
+### Using Virtual Disk Images
+
+Virtual disk images provide maximum flexibility and work with most virtualization platforms.
+
+#### Step 1: Download the Image
+
+1. Navigate to the appropriate release (Stable, Beta, or Alpha)
+2. Download the virtual disk image matching:
+   - Your host CPU architecture (amd64 or arm64)
+   - Your virtualization platform (QCOW2, VDI, VHDX, or VMDK)
+3. Extract the downloaded file if compressed (.gz)
+
+#### Step 2: Create a New Virtual Machine
+
+1. Open your virtualization software (Hyper-V, VirtualBox, Parallels Desktop, ESXi, etc.)
+2. Create a new virtual machine with these settings:
+
+**Basic Settings:**
+- **Operating System:** Linux → Debian → Debian 12 (64-bit) or Debian 12 (ARM 64-bit)
+- **Hyper-V Users:** Select "Generation 1 VM"
+
+**Hardware Requirements:**
+- **RAM:** 4GB minimum (recommended: 8GB)
+- **CPU:** 1 core minimum (recommended: 2+ cores)
+- **Network Adapter:** 
+  - **VirtualBox/Parallels:** [Bridged Adapter](https://github.com/homebridge/homebridge/wiki/VirtualBox-and-Parallels-Desktop-VM-Network-Settings)
+  - **Hyper-V:** [External Switch](https://docs.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/create-a-virtual-switch-for-hyper-v-virtual-machines)
+  - **UTM:** Network Mode: Bridged
+  - **Others:** The virtual machine needs to use a bridged network interface.
+
+**Disk Configuration:**
+- Select "Use an existing virtual hard disk"
+- Browse to the extracted virtual disk image file
+- **Important:** Store the disk image in a permanent location - it must remain accessible to the VM
+
+3. Complete the VM creation wizard
+
+#### Step 3: Start and Configure
+
+1. Start your VM
 2. Follow the [First Boot Setup](#first-boot-setup) instructions below
 3. Connect to the Homebridge UI at the address shown in the console (e.g., `http://192.168.1.100:8581`)
 
