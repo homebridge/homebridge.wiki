@@ -1,4 +1,5 @@
 # Overview
+<img width="640" alt="hb-config" align="right" src="https://github.com/user-attachments/assets/74c59272-5d0e-40b9-ad33-9174b25b111c" />
 
 `hb-config` is a command-line configuration utility designed specifically for the Homebridge VM image. It provides an easy-to-use menu interface for managing your Homebridge installation, including updates, system configuration, and advanced options.
 
@@ -71,6 +72,7 @@ Configure the Nginx reverse proxy settings for your Homebridge web interface.
 - **Let's Encrypt example:** `/etc/letsencrypt/live/example.com/fullchain.pem`
 
 ### 5. Advanced Options
+<img width="640" align="right" alt="Advanced Options" src="https://github.com/user-attachments/assets/197c614c-55ab-4c7d-a658-e50ff1bd3d0b" />
 
 Access to system-level configuration options.
 
