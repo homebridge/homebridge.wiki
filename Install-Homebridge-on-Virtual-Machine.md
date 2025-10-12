@@ -43,6 +43,7 @@ The virtual disk is created using a similar process to the Homebridge Raspbian i
   - [First Boot Setup](#first-boot-setup)
     - [Creating Your Account](#creating-your-account)
     - [What Happens Next](#what-happens-next)
+    - [Managing Virtual Machine Settings](#Managing-Virtual-Machine-Settings)
   - [Configuration Reference](#configuration-reference)
   - [Support](#support)
 
@@ -287,6 +288,11 @@ When you first start your Homebridge VM, you'll need to create a local user acco
 - On UTM and VirtualBox, the virtual hard disk will automatically expand to 50GB
 
 > **Troubleshooting:** If the first boot setup screen doesn't appear or you accidentally cancel it, simply restart the VM to display it again.
+
+
+### Managing Virtual Machine Settings
+
+[Virtual Machine Image Configuration Tools](https://github.com/homebridge/homebridge/wiki/Virtual-Machine-Image-Configuration-Tools-(-HB%E2%80%90Config-))
 
 ---
 
