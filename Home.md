@@ -54,7 +54,7 @@
 
 ---
 
-<img align="left" src="https://user-images.githubusercontent.com/3979615/78118531-dc46f700-7452-11ea-95e5-977f79d1904f.png" alt="docker" height="75" width="75"/>
+<img align="left" src="https://github.com/user-attachments/assets/c305ca8b-146c-4d43-98b6-ebabb23be290" alt="VM" height="75" width="75"/>
 
 ### Virtual Machine
 
