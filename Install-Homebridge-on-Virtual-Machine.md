@@ -2,15 +2,13 @@
 
 # Homebridge Virtual Machine Installation Guide
 
+<img align="right" src="https://github.com/homebridge/homebridge-vm-image/raw/latest/assets/Console.png" width="640px">
+
 This guide provides step-by-step instructions for installing Homebridge as a Virtual Machine. We provide Virtual Machine Appliances and Virtual Disks for both x86 and ARM architecture hosts. The Virtual Machine is a preconfigured implementation of Homebridge running on a Debian-based system.
 
 **Recommended for:** Non-Linux systems where Docker or native installation cannot be used, such as Windows or macOS hosts.
 
 The virtual disk is created using a similar process to the Homebridge Raspbian image. It leverages Debian as the operating system, with Node.js, Homebridge, and the Homebridge UI pre-installed and configured.
-
-<p align="center">
-    ![Console](https://github.com/homebridge/homebridge-vm-image/raw/latest/assets/Console.png)
-</p>
 
 ## Table of Contents
 
@@ -116,7 +114,7 @@ Homebridge VM images are available in three release streams to suit different ne
 
 ### Download Locations
 
-All virtual disk and appliance images are packaged as GitHub releases:
+All virtual disk and appliance images are packaged in a GitHub releases:
 
 - **Stable/Latest:** [Latest Release](https://github.com/homebridge/homebridge-vm-image/releases/latest)
 - **Beta/Alpha:** Select the appropriate tag from [All Releases](https://github.com/homebridge/homebridge-vm-image/tags)
@@ -179,6 +177,7 @@ The Hyper-V appliance provides the fastest setup for Windows users.
 #### Step 1: Download
 
 1. Download the latest Hyper-V appliance image (**HYPERV**) for your CPU architecture
+
 2. Extract the downloaded archive
 
 #### Step 2: Import the Virtual Machine
@@ -209,9 +208,6 @@ The OVA appliance provides the simplest setup for VirtualBox users.
 #### Step 1: Download
 
 Download the OVA appliance for your CPU architecture:
-- [Stable Release](https://github.com/homebridge/homebridge-vm-image/releases/tag/2025-10-03)
-- [Beta Release](https://github.com/homebridge/homebridge-vm-image/releases/tag/beta-2025-10-02)
-- [Alpha Release](https://github.com/homebridge/homebridge-vm-image/releases/tag/alpha-2025-10-02)
 
 #### Step 2: Import the Appliance
 
@@ -244,9 +240,6 @@ The UTM appliance is optimized for macOS users, especially those with Apple Sili
 #### Step 1: Download
 
 Download the UTM appliance for your CPU architecture:
-- [Stable Release](https://github.com/homebridge/homebridge-vm-image/releases/tag/2025-10-03)
-- [Beta Release](https://github.com/homebridge/homebridge-vm-image/releases/tag/beta-2025-10-02)
-- [Alpha Release](https://github.com/homebridge/homebridge-vm-image/releases/tag/alpha-2025-10-02)
 
 #### Step 2: Extract and Import
 
@@ -267,11 +260,9 @@ Download the UTM appliance for your CPU architecture:
 
 ## First Boot Setup
 
-When you first start your Homebridge VM, you'll need to create a local user account.
+<img align="right" src="https://github.com/homebridge/homebridge-vm-image/raw/latest/assets/First%20Boot.png" width="640px">
 
-<p align="center">
-  <img src="assets/First Boot.png">
-</p>
+When you first start your Homebridge VM, you'll need to create a local user account.
 
 ### Creating Your Account
 
@@ -315,5 +306,5 @@ If you encounter issues or have questions:
 
 1. Check the [Homebridge Wiki](https://github.com/homebridge/homebridge/wiki)
 2. Search existing [GitHub Issues](https://github.com/homebridge/homebridge-vm-image/issues)
-3. Join the [Homebridge Discord](https://discord.gg/homebridge) community
+3. Join the [Homebridge Discord #hb-vm-image](https://discord.gg/homebridge) community
 4. Create a new issue with detailed information about your problem
