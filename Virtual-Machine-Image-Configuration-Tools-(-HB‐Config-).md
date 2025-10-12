@@ -32,9 +32,7 @@ sudo hb-config
 
 <!-- /code_chunk_output -->
 
-
-
-
+---
 
 ## Main Menu Options
 
@@ -44,6 +42,8 @@ Updates Node.js to the latest LTS (Long Term Support) version using the `hb-serv
 
 - Automatically updates to the recommended version for Homebridge
 - Exits after completion (restart hb-config if needed)
+
+---
 
 ### 2. Update Homebridge
 
@@ -55,6 +55,8 @@ Updates Homebridge to the latest version using the official apt package reposito
 - Installs the latest Homebridge package
 
 **Note:** Cannot be run from the Homebridge UI Terminal.
+
+---
 
 ### 3. Restore Config
 
@@ -68,6 +70,8 @@ Restores Homebridge to factory default settings by removing all custom configura
 - Reinstall Homebridge with default settings
 
 **Note:** Cannot be run from the Homebridge UI Terminal.
+
+---
 
 ### 4. Nginx Options
 
@@ -96,10 +100,15 @@ Configure the Nginx reverse proxy settings for your Homebridge web interface.
 - **Default private key:** `/etc/nginx/ssl/homebridge.local.key`
 - **Let's Encrypt example:** `/etc/letsencrypt/live/example.com/fullchain.pem`
 
+---
+
 ### 5. Advanced Options
+
 <img width="640" align="right" alt="Advanced Options" src="https://github.com/user-attachments/assets/197c614c-55ab-4c7d-a658-e50ff1bd3d0b" />
 
 Access to system-level configuration options.
+
+---
 
 #### A1 - Change Hostname
 
@@ -114,6 +123,8 @@ Change the network hostname for your Homebridge VM.
 
 **Note:** Requires a reboot to take effect.
 
+---
+
 #### A2 - Expand Filesystem
 
 Expands the virtual filesystem to use all available space on the virtual disk.  The virtual disk allocation needs to be increased in the Virtual Machine Settings/Configuration first.
@@ -123,6 +134,8 @@ Expands the virtual filesystem to use all available space on the virtual disk.  
 - Operation may take several minutes depending on disk size
 - Requires a reboot to take effect
 - Logs output to `/var/log/diskexpand.log`
+
+---
 
 ### 8. Update
 
