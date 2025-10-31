@@ -142,7 +142,7 @@ The Hyper-V appliance provides the fastest setup for Windows users.
 ```
 output
 --> homebridge-vm-image-stable-arm64-export
-    --> homebridge-vm-image-stable-arm64-export  
+    --> homebridge-vm-image-stable-arm64
 ```
 
 
