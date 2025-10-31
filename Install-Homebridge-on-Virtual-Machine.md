@@ -135,13 +135,23 @@ The Hyper-V appliance provides the fastest setup for Windows users.
 
 1. Download the latest Hyper-V appliance image (**HYPERV**) for your CPU architecture
 
-2. Extract the downloaded archive
+2. Extract the downloaded archive, and move to a more permanent location.  
+
+3. The extracted folder structure looks like this:
+
+```
+output
+--> homebridge-vm-image-stable-arm64-export
+    --> homebridge-vm-image-stable-arm64-export  
+```
+
 
 #### Step 2: Import the Virtual Machine
 
 1. Open Hyper-V Manager
 2. Select **Action** → **Import Virtual Machine**
-3. Browse to the extracted appliance folder
+3. Browse to the extracted appliance folder ie `homebridge-vm-image-stable-arm64-export`
+4. Choose Import Type **Copy**
 4. Complete the import wizard
 
 **Pre-configured Settings:**
