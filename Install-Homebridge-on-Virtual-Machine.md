@@ -129,7 +129,9 @@ All virtual disk and appliance images are packaged in a GitHub releases:
 
 The Hyper-V appliance provides the fastest setup for Windows users.
 
-> **Requirements:** Windows 10/11 Enterprise, Pro, or Education (64-bit). Windows Home Edition does not support Hyper-V - use VirtualBox instead.
+> **Requirements:** Windows 11 Enterprise, Pro, or Education (64-bit). Windows Home Edition does not support Hyper-V - use VirtualBox instead.
+> 
+> **HyperV Version:** Current Appliance is HyperV version 10.0 - [Support Matrix](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/deploy/upgrade-virtual-machine-version-in-hyper-v-on-windows-or-windows-server#supported-vm-configuration-versions-for-long-term-servicing-hosts)
 
 #### Step 1: Download
 
