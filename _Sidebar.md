@@ -6,9 +6,9 @@
 * [Debian, Ubuntu](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux)
 * [CentOS, Fedora, Red Hat](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Red-Hat%2C-CentOS-or-Fedora-Linux)
 * [Arch, Manjaro](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Arch-Linux)
-* [macOS](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-macOS)
 * [Docker](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Docker)
-* [Virtual Machine](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Virtual-Machine)
+* [Virtual Machine ( Windows and MacOS)](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Virtual-Machine)
+* [macOS](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-macOS)
 * [Synology DSM 7](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Synology-DSM)
 * [Other Platforms](https://github.com/homebridge/homebridge/wiki/Other-Platforms)
 
