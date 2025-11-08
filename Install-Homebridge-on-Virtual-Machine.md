@@ -131,28 +131,28 @@ The Hyper-V appliance provides the fastest setup for Windows users.
 
 > **Requirements:** Windows 11 Enterprise, Pro, or Education (64-bit). Windows Home Edition does not support Hyper-V - use VirtualBox instead.
 > 
-> **HyperV Version:** Current Appliance is HyperV version 10.0 - [Support Matrix](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/deploy/upgrade-virtual-machine-version-in-hyper-v-on-windows-or-windows-server#supported-vm-configuration-versions-for-long-term-servicing-hosts)
+> **HyperV Version:** Windows 10 - Version 8.0, Windows 11 - Version 10.0 [Support Matrix](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/deploy/upgrade-virtual-machine-version-in-hyper-v-on-windows-or-windows-server#supported-vm-configuration-versions-for-long-term-servicing-hosts)
 
 #### Step 1: Download
 
-1. Download the latest Hyper-V appliance image (**HYPERV**) for your CPU architecture
+1. Download the latest Hyper-V appliance image (**HyperV**) for your CPU architecture and version
 
 2. Extract the downloaded archive, and move to a more permanent location.  
 
 3. The extracted folder structure looks like this:
 
 ```
-output
---> homebridge-vm-image-stable-arm64-export
-    --> homebridge-vm-image-stable-arm64
+homebridge-vm-image-stable-arm64-hyperv8.0
+--> Snapshots
+    Virtual Hard Disks
+    Virtual Machines
 ```
-
 
 #### Step 2: Import the Virtual Machine
 
 1. Open Hyper-V Manager
 2. Select **Action** → **Import Virtual Machine**
-3. Browse to the extracted appliance folder ie `homebridge-vm-image-stable-arm64-export`
+3. Browse to the extracted appliance folder ie `homebridge-vm-image-stable-arm64-hyperv8.0`
 4. Choose Import Type **Copy**
 4. Complete the import wizard
 
