@@ -22,7 +22,7 @@ There are two ways to run Homebridge on macOS:
 
 The VM Image supports UTM (recommended for macOS) and VirtualBox.
 
-### Option 2: Native Installation
+### Option 2: Native Installation ( Recommended for Power Users )
 
 The instructions below describe installing Homebridge directly on your macOS system. This method is ideal for:
 
@@ -30,6 +30,7 @@ The instructions below describe installing Homebridge directly on your macOS sys
 - Users who prefer not to use virtualization
 - Advanced users who need direct system access
 - Users with specific hardware requirements or plugins that need native access
+- Users of camera plugins like [homebridge-unifi-protect](https://github.com/hjdhjd/homebridge-unifi-protect)
 
 ---
 
