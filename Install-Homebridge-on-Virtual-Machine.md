@@ -248,6 +248,7 @@ Virtual disk images provide maximum flexibility and work with most virtualizatio
 
 **Basic Settings:**
 - **Operating System:** Linux → Debian → Debian 12 (64-bit) or Debian 12 (ARM 64-bit)
+- **UEFI:** UEFI must be enabled
 - **Hyper-V Users:** Select "Generation 1 VM"
 
 **Hardware Requirements:**
