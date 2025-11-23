@@ -44,11 +44,19 @@ sudo hb-service update-node
 
 This tool will only update Node.js if it can safely do so. If you've installed Node.js in a non-standard way, it will not change your system.
 
-You can roll back to a previous version by appending the version number to the command:
+#### You can roll back to a previous version by appending the version number to the command:
 
 ```shell
 sudo hb-service update-node 20.10.0
 ```
+
+#### You can update to a newer major version by appending the major version number to the command:
+
+```shell
+sudo hb-service update-node 24
+```
+
+This will install the latest available version of Node.js 24.x (e.g., v24.9.0).
 
 ### Windows 10
 
@@ -59,6 +67,8 @@ sudo hb-service update-node 20.10.0
 Users running in Docker should update Node.js by pulling down the latest version of the [Homebridge Docker Image](https://github.com/homebridge/docker-homebridge). Please note that we moved the Homebridge Docker image into the homebridge domain in the spring of 2023, and if your install predates that, you will need to update the image location from `oznu/homebridge` to `homebridge/homebridge`.
 
 While not recommended, if you use the "Ubuntu" or "Debian" variant of the image, you can also update inside the container using `hb-service update-node` and then restart manually. Users running the "Alpine Linux" variant cannot use `hb-service update-node`.
+
+
 
 ## What To Avoid
 
