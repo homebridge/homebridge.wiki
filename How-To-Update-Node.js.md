@@ -44,12 +44,6 @@ sudo hb-service update-node
 
 This tool will only update Node.js if it can safely do so. If you've installed Node.js in a non-standard way, it will not change your system.
 
-#### You can roll back to a previous version by appending the version number to the command:
-
-```shell
-sudo hb-service update-node 20.10.0
-```
-
 #### You can update to a newer major version by appending the major version number to the command:
 
 ```shell
@@ -57,6 +51,12 @@ sudo hb-service update-node 24
 ```
 
 This will install the latest available version of Node.js 24.x (e.g., v24.9.0).
+
+#### You can roll back to a previous version by appending the version number to the command:
+
+```shell
+sudo hb-service update-node 20.10.0
+```
 
 ### Windows 10
 
