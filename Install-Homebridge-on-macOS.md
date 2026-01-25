@@ -55,7 +55,7 @@ The instructions below describe installing Homebridge directly on your macOS sys
     - [Major Node.js Version Updates](#major-nodejs-version-updates)
     - [Configuration Reference](#configuration-reference)
     - [macOS 15.0 Sequoia](#macos-150-sequoia)
-      - [To setup Homebridge on macOS Sequoia to use a self-signed SSL certificate...](#to-setup-homebridge-on-macos-sequoia-to-use-a-self-signed-ssl-certificate)
+    - [Optional: Setup Homebridge on macOS Sequoia to use a self-signed SSL certificate...](#to-setup-homebridge-on-macos-sequoia-to-use-a-self-signed-ssl-certificate)
   - [Need Help?](#need-help)
 
 ### Prerequisites
@@ -184,13 +184,15 @@ This table contains important information about your setup. Use this as a refere
 
 </details>
 
-### macOS 15.0 Sequoia
+### macOS 15.0 Sequoia or Later
+
+#### Node Permissions
 
 macOS Sequoia introduced new functionality to control which applications have access to the network. If you experience connection problems, ensure that 'node' has access to the local network in **System Settings > Privacy & Security > Local network**. If there is no switch for 'node', try reinstalling Node.js.
 
 Homebridge logs may contain messages like: `Error: connect EHOSTUNREACH 192.168.0.72:80`
 
-#### To setup Homebridge on macOS Sequoia to use a self-signed SSL certificate...
+### To setup Homebridge on macOS Sequoia to use a self-signed SSL certificate...
 
 1. **Do NOT** generate the certificate with Keychain Access. It will export certificate/key combinations in .p12 format with the RC2-40-CBC Algorithm which is NOT supported by OpenSSL 3.x
 
