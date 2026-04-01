@@ -46,6 +46,7 @@
 ### Plugins
 * [Scoped Plugins](https://github.com/homebridge/plugins/wiki/Scoped-Plugins)
 * [Verified Plugins](https://github.com/homebridge/plugins/wiki/Verified-Plugins)
+* [Matter Plugins](https://github.com/homebridge/homebridge/wiki/Matter-Plugins)
 * [Bluetooth Plugins](https://github.com/homebridge/homebridge/wiki/Bluetooth-Plugins)
 * [Unmaintained Plugins](https://github.com/homebridge/plugins/wiki/Unmaintained-Plugins)
 
