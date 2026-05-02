@@ -1,9 +1,5 @@
 ## For Users
 
-#### Testing
-
-To write...
-
 #### Plugins
 
 - *What would happen if I update to Homebridge v2 and run a plugin that needs updating?*
