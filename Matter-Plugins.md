@@ -10,3 +10,4 @@
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-sharkiq.png" width="50"> | [@homebridge-plugins/homebridge-sharkiq](https://www.npmjs.com/package/@homebridge-plugins/homebridge-sharkiq) |
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-air.png" width="50"> | [@homebridge-plugins/homebridge-air](https://www.npmjs.com/package/@homebridge-plugins/homebridge-air) |
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-air.png" width="50"> | [@homebridge-plugins/homebridge-noip](https://www.npmjs.com/package/@homebridge-plugins/homebridge-noip) |
+| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-switchbot.png" width="50"> | [@switchbot/homebridge-switchbot](https://www.npmjs.com/package/@switchbot/homebridge-switchbot) |
