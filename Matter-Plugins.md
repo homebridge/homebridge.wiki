@@ -3,4 +3,4 @@
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-matter.png" width="50">      | [@homebridge-plugins/homebridge-matter](https://www.npmjs.com/package/@homebridge-plugins/homebridge-matter) |
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-tuya-matter.png" width="50"> | [homebridge-tuya-matter](https://www.npmjs.com/package/homebridge-tuya-matter)                               |
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-lutron.png" width="50"> | [homebridge-lutron](https://www.npmjs.com/package/homebridge-lutron)                               |
-| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-updater.png" width="50"> | [homebridge-updater](https://www.npmjs.com/package/homebridge-updater)                               |
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-updater](https://www.npmjs.com/package/homebridge-updater)                               |
