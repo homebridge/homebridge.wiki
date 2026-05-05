@@ -13,3 +13,4 @@
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-switchbot.png" width="50"> | [@switchbot/homebridge-switchbot](https://www.npmjs.com/package/@switchbot/homebridge-switchbot) |
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-roomba.png" width="50"> | [@homebridge-plugins/homebridge-roomba](https://www.npmjs.com/package/@homebridge-plugins/homebridge-roomba) |
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-cloudflared-tunnel.png" width="50"> | [@homebridge-plugins/homebridge-cloudflared-tunnel](https://www.npmjs.com/package/@homebridge-plugins/homebridge-cloudflared-tunnel) |
+| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-resideo.png" width="50"> | [@homebridge-plugins/homebridge-resideo](https://www.npmjs.com/package/@homebridge-plugins/homebridge-resideo) |
