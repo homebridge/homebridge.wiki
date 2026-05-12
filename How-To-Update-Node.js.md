@@ -3,7 +3,7 @@ Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed o
 Homebridge (and [verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)) supports all current **Active** and **Maintenance** LTS releases of Node.js. At the time of writing, this means we support:
 
 * ~~Node.js `18.x` until April 2025~~
-* Node.js `20.x` until April 2026
+* ~~Node.js `20.x` until April 2026~~
 * Node.js `22.x` until April 2027
 * Node.js `24.x` from October 2025 until April 2028
 * Node.js `26.x` from October 2026 until April 2029
@@ -58,7 +58,7 @@ This will install the latest available version of Node.js 24.x (e.g., v24.9.0).
 #### You can roll back to a previous version by appending the version number to the command:
 
 ```shell
-sudo hb-service update-node 20.10.0
+sudo hb-service update-node 22.12.0
 ```
 
 ### Windows 10
