@@ -166,6 +166,8 @@ This table contains important information about your setup. Use this as a refere
 | **Stop Command**                 | `sudo hb-service stop`                               |
 | **Start Command**                | `sudo hb-service start`                              |
 | **View Logs Command**            | `hb-service logs`                                    |
+| **Install Homebridge**   | `sudo hb-service install`                            |
+| **Uninstall Homebridge startup** | `sudo hb-service uninstall`                          |
 | **Launchctl Service File**       | `/Library/LaunchDaemons/com.homebridge.server.plist` |
 
 <details>
