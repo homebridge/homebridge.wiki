@@ -1,12 +1,15 @@
 # Bluetooth Plugins
 
-Most Homebridge plugins that make use of Bluetooth use the [@abandonware/noble](https://github.com/abandonware/noble) package.
+Most Homebridge plugins that make use of Bluetooth use the `noble` package, likely one of these forks:
+
+- [@stoprocent/noble](https://www.npmjs.com/package/@stoprocent/noble)
+- [@abandonware/noble](https://www.npmjs.com/package/@abandonware/noble)
 
 The rest of this guide is meant for users of plugins which use this package.
 
-## Plugins Using `@abandonware/noble` For BLE
+## Plugins Using `noble` For BLE
 
-Here is a subset of some of the **[verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)** which use `@abandonware/noble`:
+Here is a subset of some of the **[verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)** which use bluetooth:
 
 | Plugin  |                                                                 
 |---------|
