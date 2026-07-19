@@ -9,12 +9,25 @@ The rest of this guide is meant for users of plugins which use this package.
 
 ## Plugins Using `noble` For BLE
 
-Here is a subset of some of the **[verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)** which use bluetooth:
+Here is a subset of some of the **[verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)** which use bluetooth (either directly, or through a wrapper library that itself uses `noble`):
 
-|   | Plugin |                                                                 
-|:-:|--------|
-| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-govee.png" width="50">               | [@homebridge-plugins/homebridge-govee](https://www.npmjs.com/package/@homebridge-plugins/homebridge-govee)                                                 |
-| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-switchbot.png" width="50">               | [homebridge-switchbot](https://www.npmjs.com/package/homebridge-switchbot)                                                 |                     |
+|                                                                                                                                    | Plugin                                                                                                     |
+|------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [@dr_chai/homebridge-airthings](https://www.npmjs.com/package/@dr_chai/homebridge-airthings)               |
+| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-govee.png" width="50">         | [@homebridge-plugins/homebridge-govee](https://www.npmjs.com/package/@homebridge-plugins/homebridge-govee) |
+| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-switchbot.png" width="50">     | [@switchbot/homebridge-switchbot](https://www.npmjs.com/package/@switchbot/homebridge-switchbot)           |
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-ble-thermobeacon](https://www.npmjs.com/package/homebridge-ble-thermobeacon)                   |
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-bold-ble](https://www.npmjs.com/package/homebridge-bold-ble)                                   |
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-brewer](https://www.npmjs.com/package/homebridge-brewer)                                       |
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-bthome](https://www.npmjs.com/package/homebridge-bthome)                                       |
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-godox-tl](https://www.npmjs.com/package/homebridge-godox-tl)                                   |
+| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-lanternic.png" width="50">     | [homebridge-lanternic](https://www.npmjs.com/package/homebridge-lanternic)                                 |
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-lighthouse](https://www.npmjs.com/package/homebridge-lighthouse)                               |
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-linak](https://www.npmjs.com/package/homebridge-linak)                                         |
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-mi-hygrothermograph-hb2](https://www.npmjs.com/package/homebridge-mi-hygrothermograph-hb2)     |
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-plugin-govee](https://www.npmjs.com/package/homebridge-plugin-govee)                           |
+
+> **Note on `homebridge-linak`:** this plugin does control Bluetooth (LINAK standing desks), but it does not use `noble` itself — it shells out to a separate external tool (`idasen-controller`) which handles the Bluetooth connection. None of the `noble`/dbus troubleshooting below applies to it; see the plugin's own README for setup instead.
 
 If you are using a plugin which uses a different package for BLE connectivity, refer to the plugin-specific instructions/guides.
 
@@ -63,12 +76,12 @@ volumes:
 
 ## Helpful BLE Issues
 
-| Ref | Plugin | Issue | Description |                                                                 
-|:---:|--------|-------|------|
-| 1 | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#425](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/425#issuecomment-1190864279) | Docker/Noble Issue |
-| 2 | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#511](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/511#issuecomment-1292801346) | Bluetooth HCI socket failing to download |
-| 3 | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#691](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/691#issuecomment-1510001817) | 404 Error when installing and related system command failure |
-| 4 | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#713](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/713#issuecomment-1510022812) | fails due to missing file |
+| Ref | Plugin                                                                          | Issue                                                                                              | Description                                                     |
+|:---:|----------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|
+| 1   | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#425](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/425#issuecomment-1190864279) | Docker/Noble Issue                                              |
+| 2   | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#511](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/511#issuecomment-1292801346) | Bluetooth HCI socket failing to download                        |
+| 3   | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#691](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/691#issuecomment-1510001817) | 404 Error when installing and related system command failure    |
+| 4   | [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) | [#713](https://github.com/OpenWonderLabs/homebridge-switchbot/issues/713#issuecomment-1510022812) | fails due to missing file                                       |
 
 ### More Info Ref #3
 
