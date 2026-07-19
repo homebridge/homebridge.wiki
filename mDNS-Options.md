@@ -24,6 +24,28 @@ In those cases, it might be helpful to manually define the set of network interf
 On some systems, there is already a mDNS advertiser stack running (e.g. avahi on linux).
 There might be issues running multiple mDNS advertisers on the same host (see [Notice on native mDNS responders](https://github.com/homebridge/ciao#notice-on-native-mdns-responders)).
 
+#### Matter and IPv4 mDNS
+
+The Matter bridge (Homebridge v2.2.0 and later) runs its own mDNS responder on port 5353. This is separate from the advertiser selected above — it runs even when the advertiser is set to Avahi.
+
+When several programs share port 5353 on the same machine (for example avahi-daemon plus the Matter bridge), the system may deliver IPv4 mDNS traffic to only one of them. The usual symptom is that `<hostname>.local` stops resolving over IPv4 — the web UI no longer loads by name, while the IP address still works.
+
+If this happens, you can make the Matter mDNS responder IPv6-only, so it no longer competes for IPv4 traffic:
+
+```json5
+{
+  "bridge": {
+    // ...
+    "matter": {
+      // ...
+      "disableIpv4": true
+    }
+  }
+}
+```
+
+The same option exists per child bridge (`_bridge.matter.disableIpv4`), and both can be set from the Homebridge UI (v5.26.0 or later). This is safe on almost all networks: Matter requires IPv6, and Apple hubs communicate with Matter devices over IPv6.
+
 ### Avahi (Linux and Docker)
 
 [Avahi](http://avahi.org/) is a mDNS advertiser that is installed by default on many linux distributions.
