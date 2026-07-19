@@ -11,10 +11,10 @@ The rest of this guide is meant for users of plugins which use this package.
 
 Here is a subset of some of the **[verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)** which use bluetooth:
 
-| Plugin  |                                                                 
-|---------|
-| [homebridge-govee](https://www.npmjs.com/package/homebridge-govee) |
-| [homebridge-switchbot](https://github.com/OpenWonderLabs/homebridge-switchbot/) |
+|   | Plugin |                                                                 
+|:-:|--------|
+| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-govee.png" width="50">               | [@homebridge-plugins/homebridge-govee](https://www.npmjs.com/package/@homebridge-plugins/homebridge-govee)                                                 |
+| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-switchbot.png" width="50">               | [homebridge-switchbot](https://www.npmjs.com/package/homebridge-switchbot)                                                 |                     |
 
 If you are using a plugin which uses a different package for BLE connectivity, refer to the plugin-specific instructions/guides.
 
