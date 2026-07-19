@@ -57,7 +57,7 @@ npm -v
 From the administrator Node.js command prompt, run the following command to install Homebridge and the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x):
 
 ```
-npm install -g --unsafe-perm homebridge homebridge-config-ui-x
+npm install -g homebridge homebridge-config-ui-x
 ```
 
 ## Step 3: Setup Homebridge as a Service

@@ -58,11 +58,10 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](), [FreeNAS 9.10 BSD Jail]
 
 7. Install homebridge itself
 
-	Note the `--unsafe-perm`, which allows access to `/usr/local/lib/node_modules/homebridge/node_modules/mdns/.node-gyp`.
         Remember to set python executable location first
 	```console
    setenv PYTHON /usr/local/bin/python2.7
-	npm install -g --unsafe-perm homebridge
+	npm install -g homebridge
 	mkdir ~/.homebridge
 	cp /usr/local/lib/node_modules/homebridge/config-sample.json ~/.homebridge/config.json
 	```
@@ -112,16 +111,12 @@ Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](), [FreeNAS 9.10 BSD Jail]
 
 # Common Errors
 
-### gyp WARN EACCES user "root" does not have permission to access the dev dir
-
-Make sure you're using the `--unsafe-perm` flag
-
 ### Cannot find module '../build/Release/dns_sd_bindings'
 
 You need to re-insall the mdns dependency:
 
 ```
 $ cd /usr/local/lib/node_modules/homebridge
-$ npm install --unsafe-perm mdns
-$ npm rebuild --unsafe-perm
+$ npm install mdns
+$ npm rebuild
 ```

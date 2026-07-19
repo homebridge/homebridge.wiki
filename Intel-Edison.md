@@ -213,12 +213,12 @@ make: *** [all] Error 2
 
 Installing Homebridge with the main command listed on Github didn't work for me but I followed the [fix in an issue](https://github.com/nfarina/homebridge/issues/780#issuecomment-248703377):
 
-`npm install -g --unsafe-perm homebridge hap-nodejs node-gyp`
+`npm install -g homebridge hap-nodejs node-gyp`
 
 Ignore the deprecation warnings.
 
 `cd /usr/local/lib/node_modules/homebridge/`  
-`npm install --unsafe-perm bignum`  
+`npm install bignum`  
 `cd /usr/local/lib/node_modules/hap-nodejs/node_modules/mdns`  
 `node-gyp BUILDTYPE=Release rebuild`
 

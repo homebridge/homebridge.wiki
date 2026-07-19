@@ -17,7 +17,7 @@ Using the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x),
 To install an alternate plugin version using the command line run, just append `@version` to the end of the regular command (don't include the `v` prefix):
 
 ```bash
-$ sudo npm install -g --unsafe-perm homebridge-dummy@0.11.77
+$ sudo npm install -g homebridge-dummy@0.11.77
 ```
 
 Restart Homebridge (or the plugin bridge) to take effect.

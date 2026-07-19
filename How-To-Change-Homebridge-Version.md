@@ -23,7 +23,7 @@ Restart Homebridge to take effect.
 To install the latest version:
 
 ```bash
-$ sudo npm install -g --unsafe-perm homebridge@latest
+$ sudo npm install -g homebridge@latest
 ```
 
 Restart Homebridge to take effect.
@@ -31,7 +31,7 @@ Restart Homebridge to take effect.
 To install a different version of Homebridge, replace the `1.2.0` with the version you wish to install. See [past releases](https://www.npmjs.com/package/homebridge?activeTab=versions) of Homebridge on `npmjs.com`.
 
 ```bash
-$ sudo npm install -g --unsafe-perm homebridge@1.2.0
+$ sudo npm install -g homebridge@1.2.0
 ```
 
 Restart Homebridge to take effect.
@@ -51,7 +51,7 @@ Restart Homebridge to take effect.
 To install the beta version:
 
 ```bash
-$ sudo npm install -g --unsafe-perm homebridge@beta
+$ sudo npm install -g homebridge@beta
 ```
 
 Restart Homebridge to take effect.

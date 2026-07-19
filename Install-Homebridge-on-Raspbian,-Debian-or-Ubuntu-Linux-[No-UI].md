@@ -74,7 +74,7 @@ node -v
 Now install Homebridge:
 
 ```
-npm install -g --unsafe-perm homebridge
+npm install -g homebridge
 ```
 
 ## Step 3: Create Homebridge Service User

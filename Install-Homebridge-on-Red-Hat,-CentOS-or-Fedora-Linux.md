@@ -42,7 +42,7 @@ node -v
 Install [Homebridge](https://github.com/homebridge/homebridge) and the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) using the following command:
 
 ```
-sudo npm install -g --unsafe-perm homebridge homebridge-config-ui-x
+sudo npm install -g homebridge homebridge-config-ui-x
 ```
 
 To setup Homebridge as a service that will start on boot you can use the provided `hb-service` command.
