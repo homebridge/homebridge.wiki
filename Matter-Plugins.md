@@ -2,26 +2,42 @@
 
 Homebridge v2.0+ has built-in support for bridging accessories to [Matter](https://csa-iot.org/all-solutions/matter/), separate from the usual HomeKit/HAP pairing. The plugins below have gone further than default HAP support and added explicit Matter integration in their own code (for example checking `api.isMatterAvailable()`/`api.isMatterEnabled()` and registering dedicated Matter accessories) — this is a **subset of the [verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)**, not every plugin that happens to produce a HAP accessory.
 
-## Advertising Matter Support
+## Declaring Supported Transports
 
-If your plugin exposes accessories to Matter, add the `supports-matter` keyword to your `package.json`, alongside the `homebridge-plugin` keyword you already have:
+Plugins can declare which transports they publish accessories over, using two `package.json` keywords alongside the `homebridge-plugin` keyword you already have:
+
+- `supports-hap` — the plugin publishes accessories over HAP (HomeKit)
+- `supports-matter` — the plugin registers Matter accessories itself
 
 ```json
 {
   "keywords": [
     "homebridge-plugin",
+    "supports-hap",
     "supports-matter"
   ]
 }
 ```
 
-From Homebridge UI v5.28.0, plugins declaring this keyword show a small Matter badge on their plugin card, so users can see at a glance which plugins can expose accessories to Matter.
+**If you declare one transport keyword, declare all the transports you support** — the Homebridge UI reads a declaration as complete:
+
+| Keywords declared | Meaning | What the UI does |
+|---|---|---|
+| neither | Not declared — treated as a HAP plugin | Today's behaviour, no badge |
+| `supports-hap` only | HAP only | Today's behaviour |
+| `supports-matter` only | Matter only | New child bridges default to **Matter enabled, HAP disabled** — no unusable HAP QR code. Matter badge shown. |
+| both | Both transports | Today's behaviour (HAP on by default, Matter one click away). Matter badge shown. |
+
+From Homebridge UI v5.28.0:
+
+- Plugins declaring `supports-matter` show a small Matter badge on their plugin card, so users can see at a glance which plugins can expose accessories to Matter.
+- A Matter-only plugin (declares `supports-matter` without `supports-hap`) gets sensible child bridge defaults: brand-new child bridges are created with Matter enabled and HAP disabled, because the plugin publishes nothing over HAP and the HAP QR code would pair an empty bridge. These are defaults, not restrictions — both toggles stay visible, and existing child bridge configurations are never changed.
 
 A few things worth knowing:
 
-- Only add it if your plugin registers Matter accessories itself. It is not for plugins that simply produce HAP accessories, since Homebridge can bridge those to Matter regardless.
-- The keyword lives in the plugin's own `package.json`, so it travels with the package. It works for private and locally installed plugins too, not only ones published to npm.
-- The keyword is read from the published package, so the badge appears after your next release.
+- Only add `supports-matter` if your plugin registers Matter accessories itself. It is not for plugins that simply produce HAP accessories, since Homebridge can bridge those to Matter regardless.
+- The keywords live in the plugin's own `package.json`, so they travel with the package. They work for private and locally installed plugins too, not only ones published to npm.
+- The keywords are read from the published package, so the badge and the child bridge defaults take effect after your next release.
 
 ## Plugins
 
