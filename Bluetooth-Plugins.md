@@ -31,6 +31,17 @@ Here is a subset of some of the **[verified plugins](https://github.com/homebrid
 
 If you are using a plugin which uses a different package for BLE connectivity, refer to the plugin-specific instructions/guides.
 
+## Plugins Using `node-ble` For BLE
+
+These plugins talk to Bluetooth through [`node-ble`](https://www.npmjs.com/package/node-ble), which drives BlueZ over D-Bus rather than opening an HCI socket itself.
+
+|                                                                                                                                  | Plugin                                                                                                      |
+|------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-sleepys-elite](https://www.npmjs.com/package/homebridge-sleepys-elite)                         |
+
+The **System Requirements** below still apply — BlueZ has to be installed, and under Docker the D-Bus socket still has to be passed into the container. What does **not** apply is the `setcap` step: that grants the Node binary raw-socket access for `noble`, and `node-ble` does not need it because BlueZ does the talking.
+
+
 ## System Requirements
 
 ### Raspberry Pi/Homebridge RPi Image (Raspbian)
