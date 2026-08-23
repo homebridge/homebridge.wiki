@@ -17,7 +17,7 @@ Homebridge plugins that are marked as **verified** have been reviewed by the Hom
   - The plugin must not execute post-install scripts that modify the users' system in any way.
   - The plugin must not require the user to run Homebridge in a TTY or with non-standard startup parameters, even for initial configuration.
 - **Codebase**
-  - The plugin must implement the [Homebridge Plugin Settings GUI](https://developers.homebridge.io/#/config-schema).
+  - The plugin must implement the [Homebridge Plugin Settings GUI](https://developers.homebridge.io/#/config-screen/schema).
   - The plugin must not contain any analytics or calls that enable you to track the user.
   - If the plugin needs to write files to disk (cache, keys, etc.), it must store them inside the Home
 

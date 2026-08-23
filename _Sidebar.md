@@ -60,7 +60,7 @@
   * [Template: Generic Plugin](https://github.com/homebridge/homebridge-plugin-template)
   * [Template: Camera Plugin](https://github.com/homebridge/homebridge-plugin-camera-template)
 * Other Links (Internal)
-  * [Plugin Settings GUI](https://developers.homebridge.io/#/config-schema)
+  * [Plugin Settings GUI](https://developers.homebridge.io/#/config-screen/schema)
   * [Donation Links](https://github.com/homebridge/homebridge/wiki/Donation-Links)
   * [Characteristic Warnings](https://github.com/homebridge/homebridge/wiki/Characteristic-Warnings)
 * Other Links (External)
