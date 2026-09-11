@@ -21,17 +21,7 @@ Updating Node.js is not a risk-free exercise, so users should only do so when re
 
 ## Does my operating system support an updated NodeJS
 
-If you are running an older operating system, you will not be able to update your NodeJS installation until your operating system is updated, and the update-node command will fail with `Your version of Linux does not meet the GLIBC version requirements to use this tool to upgrade Node.js`.
-
-To check your GLIBC version, you can run the command `getconf GNU_LIBC_VERSION` on Linux and Raspbian platforms.
-
-| To Install Node.js: | Needed `GLIBC` Version |
-|:-------------------:|:----------------------:|
-|         `20`        |        `>=2.31`        |
-
-To update your GLIBC version, you will need to update the operating system before updating NodeJS. An operating system update will require rebuilding your setup, but with some simple steps, you will not lose your existing configuration. Creating a Homebridge Archive/Backup and restoring it after the Operating System upgrade will keep your configuration and HomeKit settings. Also, upgrading the operating system on a new SD card will allow you to keep your existing card as an additional backup.
-
-It is also recommended that you shut down your Apple Home hubs during the update and turn them on again after the update is complete.
+See [GLIBC requirements and update troubleshooting](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#error---update-node---your-version-of-linux-does-not-meet-the-glibc-version) in the Homebridge UI wiki for the requirements checked by `hb-service update-node`.
 
 ## How To Update Node.js
 
