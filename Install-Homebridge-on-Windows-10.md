@@ -57,8 +57,10 @@ npm -v
 From the administrator Node.js command prompt, run the following command to install Homebridge and the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x):
 
 ```
-npm install -g homebridge homebridge-config-ui-x
+npm install -g --allow-scripts=homebridge-config-ui-x,@homebridge/node-pty-prebuilt-multiarch,macos-temperature-sensor,osx-temperature-sensor homebridge homebridge-config-ui-x
 ```
+
+The `--allow-scripts` option allows the Homebridge UI and its native dependencies to run their installation scripts. Newer npm versions require explicit approval for these scripts during global installs. See [npm install-script approval](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#npm-install-script-approval) for details.
 
 ## Step 3: Setup Homebridge as a Service
 
