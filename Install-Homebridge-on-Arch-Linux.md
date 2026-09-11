@@ -24,11 +24,11 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Install the LTS version of Node.js as well as additional dependencies:
+Update the system and install Node.js 24 LTS and the additional dependencies. The `-Syu` option performs a full system upgrade; Arch does not support [partial upgrades](https://wiki.archlinux.org/title/System_maintenance#Partial_upgrades_are_unsupported).
 
 ```shell
 # Install Node.js and other deps
-sudo pacman -Sy nodejs-lts-gallium npm make gcc net-tools
+sudo pacman -Syu nodejs-lts-krypton npm make gcc net-tools
 
 # confirm node is working
 node -v

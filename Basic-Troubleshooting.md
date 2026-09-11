@@ -5,7 +5,7 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 ### Homebridge Troubleshooting (on this page)
 
 - [Home](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting)
-- [Debug Mode](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#Debug_Mode)
+- [Debug Mode](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#debug-mode)
 - [Validate `config.json` Format](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#validate-configjson-format)
 - [Understanding Where Your Files Are (macOS)](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#understanding-where-your-files-are-macos)
 - [Reset Pairing/Accessories](https://github.com/homebridge/homebridge/wiki/Basic-Troubleshooting#reset-pairingaccessories)
@@ -30,7 +30,16 @@ For example, if you have permissions trouble or errors installing npm, solve tha
 - [Error - `update-node` - Your Version Of Linux Does Not Meet The GLIBC Version](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#error---update-node---your-version-of-linux-does-not-meet-the-glibc-version)
 
 ## Debug Mode
-To run Homebridge in full debug mode run the following command `DEBUG=* homebridge -D`.    
+
+For installations managed by `hb-service`, enable Homebridge debug mode (`-D`) in the Homebridge UI settings and restart Homebridge from the UI. View the logs in the UI, then turn debug mode off and restart again when you have finished troubleshooting. If a plugin requires additional debug logging, follow that plugin's instructions.
+
+For a manually managed installation, stop the existing Homebridge process before starting it in the foreground. Run the following as the same user that normally runs Homebridge, replacing the example path with your actual storage directory:
+
+```shell
+DEBUG=* homebridge -D -U "/path/to/homebridge-storage"
+```
+
+This command uses POSIX shell syntax (Linux/macOS). Do not start a second Homebridge process while the service is running: it can conflict with the existing process and report `EADDRINUSE`.
 
 ## Validate `config.json` Format
 By far the most common issue new Homebridge users run into is formatting their configuration file. Many users will have misplaced a comma for example.
@@ -47,15 +56,18 @@ By default, macOS hides folders and files that start with a "period". To toggle 
 Once hidden file/folder visibility is toggled to the _on_ position, navigate to `Users/Your_Username` and the `.homebridge` folder will be visible.
 
 ## Reset Pairing/Accessories
-Configuring Homebridge with platforms and accessories typically requires a lot of trial and error. This applies both to the software setup, and adding accessories to HomeKit. 
 
-If you are stuck, you can reset Homebridge/HomeKit and start again. Here's how:
-1. Delete any Homebridge platforms/accessories from your Home app.
-2. Delete/remove any homebridge platforms/accessories from HomeKit.
-3. Delete all the files in the `.homebridge/persist` and `.homebridge/accessories`. Eg. `cd ~/.homebridge
-rm -rf persist`. If you prefer using a GUI to access the files use `open ~/.homebridge`.
-4. Change your username in the `config.json` file.
-5. Restart your computer/server (advanced users can quit/restart Homebridge and any boot processes rather than reboot).
+Resetting removes pairing information and requires pairing the affected bridges and accessories again. Make a [backup](https://github.com/homebridge/homebridge/wiki/Backup-and-Restore) first; Home app room assignments, scenes, and automations involving removed accessories may need to be recreated.
+
+Use the [Homebridge removal and reset instructions](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit#how-to-remove-homebridge). In the Homebridge UI, the reset option is under **Settings → Unpair All Bridges** (called **Reset Homebridge Accessory** in older UI versions).
+
+If the UI is unavailable and you need to reset manually:
+
+1. Remove the affected Homebridge bridges from the Home app.
+2. Stop Homebridge using its service manager, or stop the container for Docker installations.
+3. Locate the actual Homebridge storage directory containing `config.json`. Linux service installations normally use `/var/lib/homebridge`; native macOS installations normally use `~/.homebridge` under the service user's account. For Docker, use the host directory mounted at `/homebridge`. Check your installation guide or service configuration if you use a custom location.
+4. After backing up that directory, delete only its `persist` and `accessories` folders. Keep `config.json` and the remaining files.
+5. Start Homebridge again and pair the bridges and any separately exposed accessories in the Home app.
 
 ## Home Can't Connect To Accessory
 
@@ -75,18 +87,14 @@ This error can also occur when [mDNS](https://github.com/homebridge/homebridge/w
 I opened Container Manager (DSM7) on my Synology NAS and stopped the container. I deleted it and started a new one. I did NOT remove the settings and files from the mounted folder, so I was able to keep my configuration. When starting the new container, I switch the network setting from "bridge" to "host". After that, the container had the correct IPv4 (my NAS's address) and I was able to connect to the UI <NAS-IP>:8581. Then I could easily add Homebridge to HomeKit and everything was exposed correctly.
 
 ## Examine Logs For Errors
-Homebridge logs to:
 
-- `/var/lib/homebridge/homebridge.log`
+View the logs in the Homebridge UI. For installations managed by `hb-service`, you can also stream them from a terminal:
 
-
-**PROTIP**: Unix has the `tail` command, which makes it nice to see logs in real-time.
-
-Assuming you have Homebridge running, from that server run one of the following commands to see what is getting logged live.
-
+```shell
+hb-service logs
 ```
-tail -f /var/lib/homebridge/homebridge.log
-```
+
+Use `sudo hb-service logs` on Linux if required by your service permissions. For Docker, use the container's logs. For manually managed installations, check the log destination configured in your process manager.
 
 ## Error - Not A Valid Username
 This error results from a problem in the config.json file and may look something like this:
@@ -98,7 +106,7 @@ Receiving " Error: Not a valid username: DD: 33: 4E: F4: DF: 31 . Must be 6 pair
 In this example, the issue is the second "D". The correctly formatted version would look like "D3:33:4E:F4:DF:31".   
 
 ## Error - `EADDRINUSE`
-This error is a Generic TCP/IP message thrown by Node.js apps trying to listen on a port already being listened to. This is normally caused by a homebridge process running in the background without you realizing it. If you've set your homebridge install to run when your system starts up, try removing this until your setup/config is complete. 
+This error means a process is trying to listen on a port that is already in use. Check the address and port in the error and whether Homebridge is already running as a service or in another terminal. If you started an extra copy manually, stop that copy and use the existing service. If another application uses the port, change the appropriate port setting so each service has a unique port.
 
 ## Best HomeKit App
 Originally (2016) there was some [discussion](https://github.com/nfarina/homebridge/issues/520) about apps to use to manage homekit apps. However, many people are simply using Apple's native Home app. This is the best choice for beginners.
