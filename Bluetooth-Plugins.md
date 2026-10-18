@@ -37,6 +37,7 @@ These plugins talk to Bluetooth through [`node-ble`](https://www.npmjs.com/packa
 
 |                                                                                                                                  | Plugin                                                                                                      |
 |------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-eliot-smart-control.png" width="50"> | [homebridge-eliot-smart-control](https://www.npmjs.com/package/homebridge-eliot-smart-control)             |
 | <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-sleepys-elite](https://www.npmjs.com/package/homebridge-sleepys-elite)                         |
 
 The **System Requirements** below still apply — BlueZ has to be installed, and under Docker the D-Bus socket still has to be passed into the container. What does **not** apply is the `setcap` step: that grants the Node binary raw-socket access for `noble`, and `node-ble` does not need it because BlueZ does the talking.
