@@ -37,6 +37,7 @@ These plugins talk to Bluetooth through [`node-ble`](https://www.npmjs.com/packa
 
 |                                                                                                                                  | Plugin                                                                                                      |
 |------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|
+| <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-dyson-solarcycle-morph.png" width="50"> | [homebridge-dyson-solarcycle-morph](https://www.npmjs.com/package/homebridge-dyson-solarcycle-morph)       |
 | <img src="https://raw.githubusercontent.com/homebridge/plugins/refs/heads/latest/icons/homebridge-eliot-smart-control.png" width="50"> | [homebridge-eliot-smart-control](https://www.npmjs.com/package/homebridge-eliot-smart-control)             |
 | <img src="https://raw.githubusercontent.com/homebridge/branding/refs/heads/latest/logos/homebridge-color-square.png" width="50"> | [homebridge-sleepys-elite](https://www.npmjs.com/package/homebridge-sleepys-elite)                         |
 
