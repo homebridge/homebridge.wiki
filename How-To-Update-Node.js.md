@@ -1,6 +1,6 @@
 Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. You will need to update the Node.js runtime from time to time to enable support for new features.
 
-Homebridge (and [verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)) supports all current **Active** and **Maintenance** LTS releases of Node.js. At the time of writing, this means we support:
+Homebridge (and [verified plugins](https://github.com/homebridge/plugins/wiki/Verified-Plugins)) supports all current **Active** and **Maintenance** LTS releases of Node.js. At the time of writing, this means we support:
 
 * ~~Node.js `18.x` until April 2025~~
 * ~~Node.js `20.x` until April 2026~~

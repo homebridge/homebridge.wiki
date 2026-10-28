@@ -9,7 +9,7 @@ The rest of this guide is meant for users of plugins which use this package.
 
 ## Plugins Using `noble` For BLE
 
-Here is a subset of some of the **[verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)** which use bluetooth (either directly, or through a wrapper library that itself uses `noble`):
+Here is a subset of some of the **[verified plugins](https://github.com/homebridge/plugins/wiki/Verified-Plugins)** which use bluetooth (either directly, or through a wrapper library that itself uses `noble`):
 
 |                                                                                                                                    | Plugin                                                                                                     |
 |------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|

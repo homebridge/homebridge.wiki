@@ -1,6 +1,6 @@
 # Matter Plugins
 
-Homebridge v2.0+ has built-in support for bridging accessories to [Matter](https://csa-iot.org/all-solutions/matter/), separate from the usual HomeKit/HAP pairing. The plugins below have gone further than default HAP support and added explicit Matter integration in their own code (for example checking `api.isMatterAvailable()`/`api.isMatterEnabled()` and registering dedicated Matter accessories) — this is a **subset of the [verified plugins](https://github.com/homebridge/homebridge/wiki/Verified-Plugins)**, not every plugin that happens to produce a HAP accessory.
+Homebridge v2.0+ has built-in support for bridging accessories to [Matter](https://csa-iot.org/all-solutions/matter/), separate from the usual HomeKit/HAP pairing. The plugins below have gone further than default HAP support and added explicit Matter integration in their own code (for example checking `api.isMatterAvailable()`/`api.isMatterEnabled()` and registering dedicated Matter accessories) — this is a **subset of the [verified plugins](https://github.com/homebridge/plugins/wiki/Verified-Plugins)**, not every plugin that happens to produce a HAP accessory.
 
 ## Declaring Supported Transports
 
