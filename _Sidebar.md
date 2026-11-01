@@ -1,5 +1,5 @@
 <!-- THIS IS THE SIDEBAR MENU - DO NOT EDIT UNLESS YOU ARE INTENDING TO CHANGE THE MENU !! -->
-<!-- PLEASE TRY AND KEEP THIS IN SYNC WITH THE SIDEBAR IN: HOMEBRIDGE/HOMEBRIDGE-CONFIG-UI-X/PLUGINS WIKIS -->
+<!-- THIS SIDEBAR IS SHARED BY THE HOMEBRIDGE, HOMEBRIDGE UI, PLUGINS, RASPBERRY PI IMAGE, DOCKER, SYNOLOGY PACKAGE AND HAP-NODEJS WIKIS - KEEP EVERY COPY IDENTICAL -->
 
 ### Installation
 * [Raspberry Pi](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Raspbian)
@@ -49,6 +49,75 @@
 * [Matter Plugins](https://github.com/homebridge/homebridge/wiki/Matter-Plugins)
 * [Bluetooth Plugins](https://github.com/homebridge/homebridge/wiki/Bluetooth-Plugins)
 * [Unmaintained Plugins](https://github.com/homebridge/plugins/wiki/Unmaintained-Plugins)
+
+<details>
+<summary><strong>Raspberry Pi Image</strong></summary>
+
+* [Pi Image Home](https://github.com/homebridge/homebridge-raspbian-image/wiki)
+* [Getting Started](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started)
+* [Supported Raspberry Pi Models](https://github.com/homebridge/homebridge-raspbian-image/wiki/Supported-Raspberry-Pi-Models)
+* [Find the IP Address](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Find-IP-Address)
+* [Connect Via SSH](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Connect-Via-SSH)
+* [Connect Via VNC](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Connect-Via-VNC)
+* [Set the Date and Time](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Set-Date-And-Time)
+* [SSL / HTTPS Access](https://github.com/homebridge/homebridge-raspbian-image/wiki/SSL-HTTPS-Access)
+* [Disable the WiFi Setup Portal](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Disable-WiFi-Setup-Portal)
+* [Reset WiFi](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Reset-WiFi)
+* [Upgrade to the Latest Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-to-Upgrade-to-the-Latest-Homebridge-Raspbian-Image)
+* [Update Homebridge and Node.js](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Update-Homebridge-and-Node.js-Packages)
+* [Enable Debug or Insecure Mode](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Enable-Debug-or-Insecure-Mode)
+* [Install Pi-hole](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Install-Pi-Hole)
+* [Install AdGuard Home](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Install-AdGuard-Home)
+* [Install deCONZ (ConBee / RaspBee)](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Install-deCONZ-for-ConBee-or-RaspBee)
+* [Migrate From HOOBS](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Migrate-From-HOOBS-To-Homebridge)
+* [Fix Eero Router Connectivity](https://github.com/homebridge/homebridge-raspbian-image/wiki/How-To-Fix-Eero-Router-Internet-and-DNS-Connectivity-Issues)
+
+</details>
+
+<details>
+<summary><strong>Docker</strong></summary>
+
+* [Docker Image Home](https://github.com/homebridge/docker-homebridge/wiki)
+* [Update Docker Homebridge](https://github.com/homebridge/docker-homebridge/wiki/How-To-Update-Docker-Homebridge)
+* [Raspberry Pi](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Raspberry-Pi)
+* [Synology (Container Manager)](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Synology)
+* [QNAP](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-QNAP)
+* [Unraid](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Unraid)
+* [TrueNAS Scale](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale-24.10-or-later)
+* [Portainer](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Portainer)
+* [LibreELEC](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-LibreELEC)
+* [Firewalla Gold](https://github.com/homebridge/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
+* [Multiple Instances Example](https://github.com/homebridge/docker-homebridge/wiki/Multiple-Instances-Example)
+* [Synology DSM 6 (old)](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Synology-DSM-6-with-Docker)
+* [TrueNAS Scale before 24.10 (old)](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale-prior-to-24.10-Electric-Eel)
+
+</details>
+
+<details>
+<summary><strong>Synology Package</strong></summary>
+
+* [Synology Package Home](https://github.com/homebridge/homebridge-syno-spk/wiki)
+* [Enable SSL Access](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM7%3A-Enable-SSL-Access)
+* [Enable Compiling of Native Modules](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM-7%3A-Enable-Compiling-Of-Native-Modules)
+* [Install git](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM-7%3A-Install-git)
+* [ffmpeg with libfdk_aac](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM-7%3A-ffmpeg-with-libfdk_aac)
+* [Error Loading libatomic.so](https://github.com/homebridge/homebridge-syno-spk/wiki/DSM-7%3A-Error-loading-shared-library-libatomic.so)
+
+</details>
+
+<details>
+<summary><strong>HAP-NodeJS</strong></summary>
+
+* [HAP-NodeJS Home](https://github.com/homebridge/hap-nodejs/wiki)
+* [Using HAP-NodeJS as a Library](https://github.com/homebridge/hap-nodejs/wiki/Using-HAP-NodeJS-as-a-library)
+* [HomeKit Terminology](https://github.com/homebridge/hap-nodejs/wiki/HomeKit-Terminology)
+* [Presenting Erroneous State](https://github.com/homebridge/hap-nodejs/wiki/Presenting-Erroneous-Accessory-State-to-the-User)
+* [FAQ](https://github.com/homebridge/hap-nodejs/wiki/FAQ)
+* [Release Cycle](https://github.com/homebridge/hap-nodejs/wiki/Release-Cycle)
+* [Deprecation of Core and BridgeCore](https://github.com/homebridge/hap-nodejs/wiki/Deprecation-of-Core-and-BridgeCore)
+* [IP Camera (old)](https://github.com/homebridge/hap-nodejs/wiki/IP-Camera)
+
+</details>
 
 ### Developers
 * [Developer Docs](https://developers.homebridge.io)
