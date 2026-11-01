@@ -78,7 +78,7 @@ To remove the Homebridge service run:
 sudo hb-service uninstall
 ```
 
-To remove Homebridge and Homebridge Config UI X run:
+To remove Homebridge and the Homebridge UI run:
 
 ```
 sudo npm uninstall -g homebridge homebridge-config-ui-x
@@ -96,7 +96,7 @@ The `hb-service` command makes this easy to do via the `--service-name` flag.
 
 # Major Node.js Version Updates
 
-It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can update Node.js to the current LTS version of Node.js by running: 
+It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/previous-releases) version of Node.js. You can update Node.js to the current LTS version of Node.js by running: 
 
 ```shell
 sudo hb-service update-node 
