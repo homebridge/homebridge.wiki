@@ -22,7 +22,7 @@ There are two ways to run Homebridge on macOS:
 
 The VM Image supports UTM (recommended for macOS) and VirtualBox.
 
-### Option 2: Native Installation ( Recommended for Power Users )
+### Option 2: Native Installation (Recommended for Power Users)
 
 The instructions below describe installing Homebridge directly on your macOS system. This method is ideal for:
 
@@ -41,21 +41,21 @@ The instructions below describe installing Homebridge directly on your macOS sys
 - [Homebridge on macOS](#homebridge-on-macos)
   - [Installation Options](#installation-options)
     - [Option 1: Virtual Machine (Recommended for Most Users)](#option-1-virtual-machine-recommended-for-most-users)
-    - [Option 2: Native Installation](#option-2-native-installation)
+    - [Option 2: Native Installation (Recommended for Power Users)](#option-2-native-installation-recommended-for-power-users)
   - [Native Installation Instructions](#native-installation-instructions)
     - [Table of Contents](#table-of-contents)
     - [Prerequisites](#prerequisites)
     - [Installing Homebridge](#installing-homebridge)
       - [Step 1: Install Node.js](#step-1-install-nodejs)
-        - [Download Node.js v22.18.0 macOS Installer](#download-nodejs-v22180-macos-installer)
+        - [Download Node.js macOS Installer](#download-nodejs-macos-installer)
       - [Step 2: Install Homebridge and Homebridge UI](#step-2-install-homebridge-and-homebridge-ui)
       - [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
     - [How To Uninstall Homebridge](#how-to-uninstall-homebridge)
     - [Multiple Instances](#multiple-instances)
     - [Major Node.js Version Updates](#major-nodejs-version-updates)
     - [Configuration Reference](#configuration-reference)
-    - [macOS 15.0 Sequoia](#macos-150-sequoia)
-    - [Optional: Setup Homebridge on macOS Sequoia to use a self-signed SSL certificate...](#to-setup-homebridge-on-macos-sequoia-to-use-a-self-signed-ssl-certificate)
+    - [macOS 15.0 Sequoia or Later](#macos-150-sequoia-or-later)
+    - [Optional: Use HTTPS for the Homebridge UI](#optional-use-https-for-the-homebridge-ui)
   - [Need Help?](#need-help)
 
 ### Prerequisites
@@ -66,13 +66,13 @@ Before you get started, make sure you have the following:
 * Access to the Terminal app (found in Applications > Utilities or via Spotlight search)
 * The ability to copy and paste commands from this guide into Terminal
 * This guide is intended for machines that do not yet have Homebridge installed. Please remove any existing installations of Homebridge before you get started
-* Apple Silicon / M1/M2/M3 devices are fully supported
+* Apple Silicon (M-series) Macs are fully supported
 
 ### Installing Homebridge
 
 #### Step 1: Install Node.js
 
-Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of MacOS Installer Package and run the installer with all the default options selected:
+Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of the macOS Installer (.pkg) and run the installer with all the default options selected:
 
 <span align="center">
 
@@ -150,7 +150,7 @@ The `hb-service` command makes this easy via the `--service-name` flag.
 
 ### Major Node.js Version Updates
 
-It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can update Node.js to the current LTS version by running: 
+It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/previous-releases) version of Node.js. You can update Node.js to the current LTS version by running: 
 
 ```bash
 sudo hb-service update-node 
@@ -168,7 +168,7 @@ This table contains important information about your setup. Use this as a refere
 | **Stop Command**                 | `sudo hb-service stop`                               |
 | **Start Command**                | `sudo hb-service start`                              |
 | **View Logs Command**            | `hb-service logs`                                    |
-| **Install Homebridge**   | `sudo hb-service install`                            |
+| **Install Homebridge Service**   | `sudo hb-service install`                    |
 | **Uninstall Homebridge startup** | `sudo hb-service uninstall`                          |
 | **Launchctl Service File**       | `/Library/LaunchDaemons/com.homebridge.server.plist` |
 
@@ -196,7 +196,21 @@ macOS Sequoia introduced new functionality to control which applications have ac
 
 Homebridge logs may contain messages like: `Error: connect EHOSTUNREACH 192.168.0.72:80`
 
-### To setup Homebridge on macOS Sequoia to use a self-signed SSL certificate...
+### Optional: Use HTTPS for the Homebridge UI
+
+The quickest way is to let the Homebridge UI create a self-signed certificate for you:
+
+1. In the Homebridge UI, select **Settings** from the side menu
+2. Under **Security**, click the **Enable HTTPS** switch. This opens **Configure HTTPS Settings**
+3. Choose **Self-Signed Certificate**, check the list of hostnames, and click **Save**
+4. Restart Homebridge when asked
+5. Access the Homebridge UI at `https://YOUR_SERVERS_IP_ADDRESS:8581`
+
+Your browser will warn you that the certificate is self-signed. This is expected.
+
+#### Using your own certificate
+
+If you want to make your own certificate instead:
 
 1. **Do NOT** generate the certificate with Keychain Access. It will export certificate/key combinations in .p12 format with the RC2-40-CBC Algorithm which is NOT supported by OpenSSL 3.x
 
@@ -205,7 +219,7 @@ Homebridge logs may contain messages like: `Error: connect EHOSTUNREACH 192.168.
    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
    ```
 
-3. Use Homebrew to install OpenSSL (currently version 3.4.0):
+3. Use Homebrew to install OpenSSL:
    ```bash
    brew install openssl
    ```
@@ -225,44 +239,18 @@ Homebridge logs may contain messages like: `Error: connect EHOSTUNREACH 192.168.
    openssl pkcs12 -export -out homebridge.p12 -inkey homebridge.key -in homebridge.crt -name "Homebridge Certificate" -passout pass:MY_SECRET
    ```
 
-7. Change the owner and group of your p12 file to match the account Homebridge runs under:
-   ```bash
-   chown myusername:staff homebridge.p12
-   ```
+7. In the Homebridge UI, go to **Settings**, and under **Security** click the **Enable HTTPS** switch
 
-8. Change the permissions of your p12 file:
-   ```bash
-   chmod 600 homebridge.p12
-   ```
+8. Choose **Upload PFX Certificate**, select your `homebridge.p12` file, and enter the passphrase you used in place of `MY_SECRET` above
 
-9. In the Homebridge UI, click the three vertical dots on the upper right and select **Settings**
+9. Click **Save**, then restart Homebridge when asked
 
-10. Select **UI Advanced Settings**
-
-11. Expand the **SSL Settings** accordion
-
-12. In the **Path To PKCS#12 Certificate** field, enter the full path to the newly created p12 file
-
-13. In the **PKCS#12 Certificate Passphrase** field, enter the passphrase you used in place of `MY_SECRET` above
-
-14. Click **Save**
-
-15. **Do not** restart the server when asked
-
-16. On the Settings page, click the button next to **JSON Config**
-
-17. In the JSON under "platforms", find the object in the array called "Config". Change its "port" value to 443 (as long as this does not conflict with anything else running on your Mac)
-
-18. Click the **Save** button (floppy disk icon)
-
-19. Restart the Homebridge UI
-
-20. Access your Homebridge server at `https://YOUR_SERVERS_IP_ADDRESS`
+10. Access the Homebridge UI at `https://YOUR_SERVERS_IP_ADDRESS:8581`
 
 ---
 
 ## Need Help?
 
-- For VM Image installation, see the [Homebridge VM Image Wiki](https://github.com/homebridge/homebridge-vm-image)
+- For VM Image installation, see [[Install Homebridge on Virtual Machine]]
 - For general Homebridge help, visit the [Homebridge Wiki](https://github.com/homebridge/homebridge/wiki)
 - Join the [Homebridge Discord](https://discord.gg/homebridge) community
