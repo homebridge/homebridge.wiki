@@ -39,6 +39,25 @@ A few things worth knowing:
 - The keywords live in the plugin's own `package.json`, so they travel with the package. They work for private and locally installed plugins too, not only ones published to npm.
 - The keywords are read from the published package, so the badge and the child bridge defaults take effect after your next release.
 
+## Checking Which Transports a Bridge Uses
+
+The keywords describe your plugin. At runtime, a user can still turn HAP or Matter off for the bridge your plugin runs on. From Homebridge v2.5.0, a plugin can check this and skip work for a transport that will not publish anything:
+
+- `api.isHapEnabled()` - `true` if HAP is in use on this bridge. It is `true` by default and only `false` when HAP is turned off for the bridge.
+- `api.isHapExternalsOnly()` - `true` if only external HAP accessories publish from this bridge. The bridge accessory, and so every bridged accessory, is not published.
+- `api.isMatterEnabled()` - `true` if Matter is turned on for this bridge (available since v2.0.0).
+- `api.isMatterExternalsOnly()` - `true` if only external Matter accessories publish from this bridge. The bridge node, and so every bridged accessory, is not published.
+
+```js
+// Optional calls keep this safe on Homebridge versions before v2.5.0
+if (api.isHapEnabled?.() !== false && !api.isHapExternalsOnly?.()) {
+  // set up bridged HAP accessories
+}
+if (api.isMatterEnabled?.() && !api.isMatterExternalsOnly?.()) {
+  // register bridged Matter accessories
+}
+```
+
 ## Plugins
 
 |                                                                                                                                       | Plugin                                                                                                                               |
