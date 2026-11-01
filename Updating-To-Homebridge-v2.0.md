@@ -1,5 +1,11 @@
 ## For Users
 
+#### Node.js
+
+- Homebridge v2 needs Node.js v22, v24 or v26. Node.js v18 and v20 are not supported.
+- From Homebridge v2.5.0, Node.js v22 must be v22.12.0 or later.
+- Check and update your Node.js version **before** you update Homebridge. See [[How To Update Node.js]].
+
 #### Plugins
 
 - *What would happen if I update to Homebridge v2 and run a plugin that needs updating?*
@@ -10,20 +16,26 @@
   - Yes.
 - *Do all plugins need to be updated for Homebridge v2?*
   - No, most plugins probably won't need any changes and will work properly. Just some plugins that make use of old functions will need updating.
+- *How do I check if my plugins are ready?*
+  - The Homebridge UI shows a readiness check before you update. Plugins that have declared support for Homebridge v2 show a green tick.
+
+#### Matter
+
+- Homebridge v2 can also share accessories over Matter, for plugins that support it. Matter is optional and turned off by default. See [[Connecting Homebridge To HomeKit|Connecting-Homebridge-To-HomeKit#how-to-add-homebridge-to-matter]] and [[Matter Plugins]].
 
 #### Changes to Default Advertiser
 
-- With Homebridge v2, `avahi` is now the default `MDNSAdvertiser` if available; otherwise, `ciao` will be used. If you experience any issues with `no response` devices, you can set your default advertiser back to `Bonjour HAP` in the Homebridge UI → Settings → mDNS Advertiser.
+- With Homebridge v2, `ciao` is used when no `MDNSAdvertiser` is set (it used to be `bonjour-hap`). New installs set up by `hb-service` use `avahi` when the avahi daemon is running. If you experience any issues with `no response` devices, you can set your advertiser back to `Bonjour HAP` in the Homebridge UI → Settings → mDNS Advertiser.
   - If you have already set a specific mDNS advertiser, this will continue to be used.
   - If you do not already have a specific mDNS advertiser set and wish to continue using Bonjour HAP, then you should use the Homebridge settings to choose this option **before** you update to Homebridge v2.
 
 ## For Plugin Developers
 
-### `HAP-NodeJS v1`
+### `HAP-NodeJS v1` and later
 
-You may need to change your plugins because of the **breaking changes** in HAP-NodeJS v1.
+Homebridge v2 uses HAP-NodeJS v2, which is now published as `@homebridge/hap-nodejs`. You may need to change your plugins because of the **breaking changes** in HAP-NodeJS v1.
 
-To see the complete set of changes between `v0.12.3` and `v1.0.0`, see the [version file differences](https://github.com/homebridge/HAP-NodeJS/compare/v0.12.2...v1.0.0).
+To see the complete set of changes between `v0.12.3` and `v1.0.0`, see the [version file differences](https://github.com/homebridge/HAP-NodeJS/compare/v0.12.3...v1.0.0).
 
 - Common long-deprecated code patterns that may need updating:
   - `BatteryService` has been removed in favour of `Battery`
@@ -50,14 +62,26 @@ To see the complete set of changes between `v0.12.3` and `v1.0.0`, see the [vers
 
 ### `Homebridge v2`
 
-You may need to change your plugins because of the **breaking changes** in Homebridge v2.
+You may need to change your plugins because of the **breaking changes** in Homebridge v2:
+
+- **HAP-NodeJS package rename.** `hap-nodejs` is now `@homebridge/hap-nodejs`. The recommended path is to import HAP types from `homebridge` (which re-exports them) rather than depending on HAP-NodeJS directly.
+- **ES module only.** The `homebridge` package is now ESM (`"type": "module"`). Plugins that load `homebridge` with `require()` will not work; use `import` instead.
+- **`lib/` is now `dist/`.** Plugins that import from paths like `homebridge/lib/api` must switch to the public exports (`import { API } from 'homebridge'`).
+- **`bin/homebridge` is now `bin/homebridge.js`.** Only hardcoded paths to the script need updating.
+- **Removed APIs:**
+  - The module-level `withPrefix`, `setDebugEnabled`, `setTimestampEnabled` and `forceColor` exports. Use the same methods on the `Logger` class instead.
+  - `PlatformAccessory.reachable`, `PlatformAccessory.updateReachability`, `PlatformAccessory.getServiceByUUIDAndSubType` and `PlatformAccessory.configureCameraSource`.
+  - `API.publishCameraAccessories`. Use `API.publishExternalAccessories` instead.
+  - The `mdns` config field. Use `bridge.advertiser` instead.
+
+See the [Homebridge changelog](https://github.com/homebridge/homebridge/blob/latest/CHANGELOG.md) for the full list.
 
 Once you have tested your plugin(s) function correctly on Homebridge v2, you can update your `package.json`'s `engines.homebridge` value to show that your plugin is ready.
 
 ```json
   "engines": {
-    "homebridge": "^1.6.0 || ^2.0.0",
-    "node": "^22.12.0 || ^24.0.0"
+    "homebridge": "^1.8.0 || ^2.0.0",
+    "node": "^22.12.0 || ^24.0.0 || ^26.0.0"
   },
 ```
 
