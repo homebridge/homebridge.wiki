@@ -20,9 +20,9 @@ This guide provides instructions for installing Homebridge on Windows 10/11 usin
 
 ## Legacy Installation Method (Docker-based)
 
-The instructions below describe the legacy Docker-based installation method using a Boot2Docker ISO. This method is still functional but is no longer actively maintained.
+The instructions below describe the legacy Docker-based installation method using a Boot2Docker ISO. The [project behind this ISO](https://github.com/homebridge/homebridge-vm-image-boot2docker) is archived and has not been updated since 2021.
 
-**Note:** New users should prefer the [Homebridge VM Image](https://github.com/homebridge/homebridge-vm-image) method above.
+**Note:** New users should use the [Homebridge VM Image](https://github.com/homebridge/homebridge-vm-image) method above. The [Create External Virtual Switch](#create-external-virtual-switch) steps below are still useful if you set up the VM Image from a virtual disk.
 
 ### Table of Contents
 
@@ -125,7 +125,7 @@ The VM will boot and start Homebridge. You can manage Homebridge by navigating t
 
 ### Manage Homebridge
 
-The [Homebridge Config UI X](https://github.com/homebridge/homebridge-config-ui-x) web interface allows you to install, remove and update plugins, modify the Homebridge config.json, and manage other aspects of your Homebridge service.
+The [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) web interface allows you to install, remove and update plugins, modify the Homebridge config.json, and manage other aspects of your Homebridge service.
 
 Login to the web interface by navigating to `http://<ip address of your server>:8581`. You can access this from any device on your local network.
 
