@@ -8,7 +8,7 @@
 
 ### Raspberry Pi
 
-[Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) <br> [Install Homebridge on Raspbian](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Raspbian)
+[Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started) <br> [Install Homebridge on Raspberry Pi OS](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Raspbian)
 
 ---
 
@@ -17,7 +17,7 @@
 ### Linux
 
 [Debian or Ubuntu Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Debian-or-Ubuntu-Linux) |
-[Red Hat, CentOS or Fedora Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Red-Hat%2C-CentOS-or-Fedora-Linux) | [Arch / Manjaro Linux|Install Homebridge on Arch Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Arch-Linux) <br>
+[Red Hat, CentOS or Fedora Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Red-Hat%2C-CentOS-or-Fedora-Linux) | [Arch / Manjaro Linux](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Arch-Linux) <br>
 
 
 ---
@@ -33,9 +33,9 @@
 
 <img align="left" src="https://github.com/user-attachments/assets/c305ca8b-146c-4d43-98b6-ebabb23be290" alt="VM" height="75" width="75"/>
 
-### Virtual Machine - Windows and MacOS
+### Virtual Machine - Windows and macOS
 
-[Install Homebridge on Virtual Machine](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Virtual-Machine)
+[Install Homebridge on Virtual Machine](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Virtual-Machine) (recommended) <br> [Install Homebridge on Windows](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10)
 
 ---
 
