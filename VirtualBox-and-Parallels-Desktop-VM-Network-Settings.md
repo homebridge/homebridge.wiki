@@ -1,4 +1,4 @@
-If you want to run [Homebridge](https://github.com/homebridge/homebridge) in a Linux Virtual Machine using [VirtualBox](https://www.virtualbox.org/) (Linux, macOS or Windows) or [Parallels Desktop](https://www.parallels.com/au/products/desktop/) (macOS), you will need set the VM to use the "Bridged Adapter" network mode.
+If you want to run [Homebridge](https://github.com/homebridge/homebridge) in a Linux Virtual Machine using [VirtualBox](https://www.virtualbox.org/) (Linux, macOS or Windows) or [Parallels Desktop](https://www.parallels.com/au/products/desktop/) (macOS), you will need to set the VM to use the "Bridged Adapter" network mode.
 
 This mode will ensure the VM is running on the same, "real" network as your other devices, instead of a virtual network created by Virtual Box. 
 
@@ -30,7 +30,11 @@ This mode will ensure the VM is running on the same, "real" network as your othe
 
 ## Installing Homebridge
 
-You can then install the Linux distribution of your choice and follow the instructions on the Wiki to install Homebridge as a service:
+The easiest option is the ready-made Homebridge VM image, which already has Homebridge and the Homebridge UI installed:
+
+* [[Install Homebridge on Virtual Machine]]
+
+Or you can install the Linux distribution of your choice and follow the instructions on the Wiki to install Homebridge as a service:
 
 * [[Install Homebridge on Debian or Ubuntu Linux]]
 
