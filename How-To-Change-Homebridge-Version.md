@@ -20,6 +20,8 @@ Restart Homebridge to take effect.
 
 ### Using Command Line:
 
+The commands below are for installs where Homebridge was installed with `npm install -g` (for example macOS, Windows, Red Hat and Arch). If you used the Raspberry Pi image or the Debian / Ubuntu `apt` package, use the Homebridge UI method above instead.
+
 To install the latest version:
 
 ```bash
@@ -28,11 +30,13 @@ $ sudo npm install -g homebridge@latest
 
 Restart Homebridge to take effect.
 
-To install a different version of Homebridge, replace the `1.2.0` with the version you wish to install. See [past releases](https://www.npmjs.com/package/homebridge?activeTab=versions) of Homebridge on `npmjs.com`.
+To install a different version of Homebridge, replace the `2.4.0` with the version you wish to install. See [past releases](https://www.npmjs.com/package/homebridge?activeTab=versions) of Homebridge on `npmjs.com`.
 
 ```bash
-$ sudo npm install -g homebridge@1.2.0
+$ sudo npm install -g homebridge@2.4.0
 ```
+
+If you need to go back to Homebridge v1, the last v1 release is `1.11.4`. Before you install a different version, check that it supports your version of Node.js (see [[How To Update Node.js]]).
 
 Restart Homebridge to take effect.
 
