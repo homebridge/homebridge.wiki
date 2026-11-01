@@ -3,7 +3,7 @@ This page serves to explain some of the HomeKit terminology to the uninitiated.
 ### Bridge
 A bridge is a network component that allows access to and from a set of *accessories* from and to HomeKit. For this project, Homebridge is the only bridge. In HomeKit topology, bridges cannot be bridged, and cannot be cascaded. So Homebridge connects our non-homekit-enabled accessories to the HomeKit world through *plugins*. A bridge can bridge up to 149 accessories.
 
-The [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) allows plugins to be run in their own [child-bridge](https://github.com/homebridge/homebridge/wiki/Child-Bridges) - in an isolated process. See the link for more info.
+Homebridge also allows plugins to be run in their own [child bridge](https://github.com/homebridge/homebridge/wiki/Child-Bridges) - in an isolated process. You can set this up from the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x). See the link for more info.
 
 ### Plugin
 A Homebridge Plugin is a set of code that publishes accessories and/or a platform. Plugins are written specifically to interact with third-party devices that have their own unique APIs but are not natively HomeKit compatible.
@@ -54,11 +54,19 @@ A _scene_ is a collection of accessories and their desired states. You could cre
 
 Another scene example could be "Leaving Home" which sets every accessory to off.
 
-### Trigger
+### Automation
 
-A _trigger_ sets scenes at specific times, like when you get to locations or when a characteristic is in a specific state. In other words, a trigger is a set of user-definable conditions and/or events which must be met which results in the automatic execution of a scene.
+An _automation_ (sometimes called a _trigger_) sets scenes at specific times, like when you get to locations or when a characteristic is in a specific state. In other words, an automation is a set of user-definable conditions and/or events which must be met which results in the automatic execution of a scene.
 
 #### Example:
 
 - Every time you come home from work, you have a routine of turning on specific lights in your house. However, the exact time in which you come home varies, and you really only perform this routine in the winter when the sun is set before you get home from work.
-  - A location-based trigger with time conditions could be set up to automate this task. Create a scene called "Welcome Home" which has the desired set of the lights with their "on" levels set, then create a location trigger with the condition of "after sunset".
+  - A location-based automation with time conditions could be set up to automate this task. Create a scene called "Welcome Home" which has the desired set of the lights with their "on" levels set, then create a location automation with the condition of "after sunset".
+
+### HAP
+
+_HAP_ (HomeKit Accessory Protocol) is the protocol Apple's Home app uses to talk to accessories. Homebridge uses HAP to share your accessories with HomeKit.
+
+### Matter
+
+_Matter_ is a smart home standard that works with Apple Home, Google Home, Amazon Alexa, SmartThings and others. From v2, Homebridge can also share accessories over Matter, if the plugin supports it. See [[Matter Plugins]].
