@@ -20,23 +20,23 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 > **:warning: Some users report their iOS devices are not able to connect Homebridge running natively on Windows 10 / 11.** <br>
 > For this reason we recommend running Homebridge in a Linux virtual machine instead.<br>
-> If you are using Windows 10 / 11 Pro / Edu / Enterprise, you can follow [our guide for setting up Homebridge using Hyper-V](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10-Using-Hyper-V), otherwise, see the [required network settings](https://github.com/homebridge/homebridge/wiki/VirtualBox-and-Parallels-Desktop-VM-Network-Settings) for a VM running in Virtual Box or VMWare Workstation.
+> See [[Install Homebridge on Virtual Machine]] for the Homebridge VM image, which works with Hyper-V (Windows 10 / 11 Pro / Edu / Enterprise) and VirtualBox.
 
 Before you get started, make sure you have the following ready:
 
-* A computer running an update-to-date version of Windows 10 / 11 (this guide is based on 1903).
+* A computer running an up-to-date version of Windows 10 / 11.
 * An account with Administrator Privileges.
 
 # Install Homebridge
 
 ## Step 1: Install Node.js
 
-Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the Active LTS version of Node.js (August 2024: **v20**) and run the installer with all the default options selected:
+Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (Homebridge supports v22.12.0 or later, v24 and v26) and run the installer with all the default options selected:
 
 <span align="center">
 
 
-#### [Node.js active LTS prebuilt installer](https://nodejs.org/en/download/prebuilt-installer)
+#### [Node.js LTS Windows Installer](https://nodejs.org/en/download)
 
 </span>
 
@@ -90,7 +90,7 @@ Review the [Configuration Reference](#configuration-reference) at the bottom of 
 
 ## Using the command line
 
-To view your pairing QR code, you'll need to view the logs which are stored in the `$HOME\.homebridge\homebridge.log` file. You can view the from a Node.js command prompt with this command:
+To view your pairing QR code, you'll need to view the logs which are stored in the `$HOME\.homebridge\homebridge.log` file. You can view them from a Node.js command prompt with this command:
 
 ```
 hb-service logs
@@ -98,9 +98,9 @@ hb-service logs
 
 To edit your `config.json` file you can open the `$HOME\.homebridge\config.json` file in a code editor of your choosing ([VS Code](https://code.visualstudio.com/) is a good option with syntax checking).
 
-**Do not edit the `config.json` file using the a word processor that does text formatting as this will corrupt the file.**
+**Do not edit the `config.json` file using a word processor that does text formatting as this will corrupt the file.**
 
-After making any changes to your `config.json` you need to restart Homebridge using by stopping and starting the service in Task Manager. You can also run this command from a Node.js command prompt:
+After making any changes to your `config.json` you need to restart Homebridge by stopping and starting the service in Task Manager. You can also run this command from a Node.js command prompt:
 
 ```
 hb-service stop
@@ -109,13 +109,13 @@ hb-service start
 
 # How To Uninstall Homebridge
 
-Delete the service run the following command from a Node.js administrator command prompt:
+To delete the service, run the following command from a Node.js administrator command prompt:
 
 ```
 hb-service uninstall
 ```
 
-Remove Homebridge and Homebridge Config UI X:
+Remove Homebridge and the Homebridge UI:
 
 ```
 npm uninstall -g homebridge homebridge-config-ui-x
@@ -135,23 +135,25 @@ The `hb-service` command makes this easy to do via the `--service-name` flag.
 
 # Additional Utilities
 
-Some plugins may require you to have [`git`](https://en.wikipedia.org/wiki/Git) installed, or the [`windows-build-tools`](https://www.npmjs.com/package/windows-build-tools) to compile native modules.
+Some plugins may require you to have [`git`](https://en.wikipedia.org/wiki/Git) installed, or build tools to compile native modules.
 
 ### git
 
 While installing certain plugins you may encounter the `spawn git ENOENT` or `ENOGIT` error. To resolve this issue you need to install the `git` utility. You can download the installer from https://git-scm.com/downloads.
 
-### windows-build-tools
+### Build tools
 
-The [`windows-build-tools`](https://www.npmjs.com/package/windows-build-tools) allow Homebridge plugins to compile native code for your platform. While increasingly rare, some plugins will require this. To install the [`windows-build-tools`](https://www.npmjs.com/package/windows-build-tools) open a **Node.js command prompt as an Administrator** and run:
+Build tools allow Homebridge plugins to compile native code for your platform. While increasingly rare, some plugins will require this.
 
-```
-npm install --global windows-build-tools
-```
+The Node.js installer can install these for you. On the **Tools for Native Modules** page of the installer, tick the box to automatically install the necessary tools. If you skipped this, run the Node.js installer again and tick the box.
+
+The old `windows-build-tools` npm package is no longer needed and should not be used.
 
 # Major Node.js Version Updates
 
-It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. As at August 2024, the Active LTS version was v20. You can download new releases from the [Node.js website](https://nodejs.org/en/download/).
+It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/previous-releases) version of Node.js. See [[How To Update Node.js]] for the versions Homebridge supports. You can download new releases from the [Node.js website](https://nodejs.org/en/download/).
+
+`hb-service update-node` does not work on Windows, so you need to update Node.js with the installer.
 
 Before updating Node.js, stop Homebridge:
 
