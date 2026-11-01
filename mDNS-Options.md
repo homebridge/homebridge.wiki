@@ -4,7 +4,9 @@ Homebridge provides a range of mDNS Advertisers it can interface with to adverti
 
 ### Bonjour-HAP
 
-[Bonjour-HAP](https://github.com/homebridge/bonjour) is the default and legacy advertiser. It is not as efficient in terms of system resource usage and network traffic when compared to the other options.
+[Bonjour-HAP](https://github.com/homebridge/bonjour) is the legacy advertiser. It is not as efficient in terms of system resource usage and network traffic when compared to the other options.
+
+If no advertiser is set, Homebridge uses [Ciao](#ciao). New installs set up by `hb-service` use [Avahi](#avahi-linux-and-docker) if the avahi daemon is running, and Bonjour-HAP otherwise.
 
 ### Ciao
 
@@ -134,7 +136,7 @@ Alternatively, you can manually add this to the `config.json`:
 If your Homebridge host has multiple network interfaces, it may be necessary to restrict, or manually choose, which interfaces are advertised by the mDNS services. This option affects both the addresses advertised via mDNS SD and the interface the HAP server TCP socket is bound to.
 
 Note that this configuration only has an effect on the advertised addresses when using the `bonjour-hap` or `ciao` advertiser.
-A more detailed explanation can be found in the [technical documentation](https://developers.homebridge.io/HAP-NodeJS/interfaces/PublishInfo.html#bind).
+A more detailed explanation can be found in the [technical documentation](https://developers.homebridge.io/hap-nodejs/interfaces/PublishInfo.html#bind).
 
 You can select the network interfaces Homebridge should advertise / listen from the "Homebridge Settings" section of the Homebridge UI:
 
