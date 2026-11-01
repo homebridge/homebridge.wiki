@@ -19,6 +19,7 @@ Updating Node.js is not a risk-free exercise, so users should only do so when re
 * If you are running Node.js **v20.x** or below, now is a good time to update.
 * If you are running Node.js **v22.12.0** or a later v22 release, there is no urgent need to update, as we will still be supporting this version until April 2027, however, you can still do so if you like.
 * If you are running an **earlier v22 release** (v22.0.0 to v22.11.x), update to the latest v22 release before you update to Homebridge **v2.5.0** or later, which needs v22.12.0 or newer.
+* If you are on a **32-bit ARM** system (for example 32-bit Raspberry Pi OS), you cannot go past v22. Node.js v24 and later only come in 64-bit builds for ARM. To use a newer Node.js, move to a 64-bit operating system.
 
 ## Does my operating system support an updated NodeJS
 
@@ -44,7 +45,7 @@ This tool will only update Node.js if it can safely do so. If you've installed N
 sudo hb-service update-node 24
 ```
 
-This will install the latest available version of Node.js 24.x (e.g., v24.9.0).
+This will install the latest available version of Node.js 24.x (e.g., v24.22.2).
 
 #### You can roll back to a previous version by appending the version number to the command:
 
@@ -52,15 +53,15 @@ This will install the latest available version of Node.js 24.x (e.g., v24.9.0).
 sudo hb-service update-node 22.12.0
 ```
 
-### Windows 10
+### Windows
 
-**Windows 10** users can view update instructions [here](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10#major-nodejs-version-updates).
+**Windows** users can view update instructions [here](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10#major-nodejs-version-updates).
 
 ### Docker
 
 Users running in Docker should update Node.js by pulling down the latest version of the [Homebridge Docker Image](https://github.com/homebridge/docker-homebridge). Please note that we moved the Homebridge Docker image into the homebridge domain in the spring of 2023, and if your install predates that, you will need to update the image location from `oznu/homebridge` to `homebridge/homebridge`.
 
-While not recommended, if you use the "Ubuntu" or "Debian" variant of the image, you can also update inside the container using `hb-service update-node` and then restart manually. Users running the "Alpine Linux" variant cannot use `hb-service update-node`.
+While not recommended, you can also update inside the container using `hb-service update-node` and then restart manually.
 
 
 
