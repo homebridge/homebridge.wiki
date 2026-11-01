@@ -1,11 +1,10 @@
 [comment]: <> (PLEASE DO NOT UPDATE THESE INSTRUCTIONS UNLESS YOU HAVE TESTED THE CHANGE THOROUGHLY!)
 
-This guide provides step-by-step instructions to show you how to install Homebridge Synology DSM 7.
+This guide provides step-by-step instructions to show you how to install Homebridge on Synology DSM 7.
 
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
-    + [Step 1: Add the Homebridge Synology Package Source](#step-1-add-the-homebridge-synology-package-source)
-    + [Step 2: Install Homebridge Package](#step-2-install-homebridge-package)
+    + [Install Homebridge Package](#install-homebridge-package)
     + [Recommended Post-Install Steps](#recommended-post-install-steps)
     + [Complete: Login to the Homebridge UI](#complete-login-to-the-homebridge-ui)
 - [Multiple Instances](#multiple-instances)
@@ -22,17 +21,23 @@ Before you get started, make sure you have the following ready:
 Supported models:
 
 * **x86_64** - All 64 bit Intel / AMD CPU Models
-* **evansport** (i686) - DS214play, DS414play, DS415play
+* **evansport** (i686) - DS414play, DS415play
 * **rtd1296** (armv8) - DS420j, DS220j, RS819, DS418, DS218, DS218play, DS118
+* **rtd1619b** (armv8) - DS124, DS223, DS223j, DS423
 * **armada37xx** (armv8) - DS120j, DS119j
 * **armada38x** (armv7) - DS419slim, DS218j, RS217, RS816, DS416j, DS416slim, DS216, DS216j, DS116
-* **alpine** (armv7) - DS1817, DS1517, DS416, DS2015xs, DS1515, DS715, DS215+
+* **alpine** (armv7) - DS1817, DS1517, DS416, DS1515, DS715, DS215+
+
+Unsupported models (Node.js does not run on these):
+
+* **comcerto2k** - DS414j
+* **alpine** (armv7) - DS2015xs
 
 # Installing Homebridge
 
 This package will deploy Homebridge and the Homebridge UI natively on your Synology NAS. It will create a new shared named `homebridge` to store the Homebridge configuration and user data.
 
-This package leverages the Synology supplied NodeJS 22 package.
+This package uses the Node.js v22 package supplied by Synology.
 
 ###  Install Homebridge Package
 
@@ -41,7 +46,7 @@ This package leverages the Synology supplied NodeJS 22 package.
 3. Click `Agree` when warned about using a package from an unknown publisher.
 4. Click `Done` to confirm installation. 
 
-*Please note low power device make take 10-15 minutes to install the package.*
+*Please note low power devices may take 10-15 minutes to install the package.*
 
 ## Recommended Post-Install Steps
 
@@ -59,7 +64,7 @@ Once the install has completed, a new Homebridge menu item will be shown in DSM 
 http://<ip address of your synology nas>:8581
 ```
 
-If you have the Synology Firewall enabled, make a rule to allow access to port `8581` and the port Homebridge was assigned too. Make sure you are connecting to the LOCAL IP ADDRESS of your NAS, using the QuickConnect URL is unlikely to work.
+If you have the Synology Firewall enabled, make a rule to allow access to port `8581` and the port Homebridge was assigned to. Make sure you are connecting to the LOCAL IP ADDRESS of your NAS, using the QuickConnect URL is unlikely to work.
 
 # Multiple Instances
 
@@ -67,7 +72,7 @@ This installation method does not support multiple instances. Use [[Child Bridge
 
 # Updating
 
-You can update Homebridge installing the latest version of the Homebridge package from Package Center.
+You can update Homebridge by installing the latest version of the Homebridge package from Package Center.
 
 # How To Uninstall Homebridge
 
