@@ -1,3 +1,7 @@
+> [!WARNING]
+> This guide is old and is no longer maintained. FreeNAS is now called TrueNAS, and these steps are unlikely to work with current versions of Homebridge and Node.js.
+> On TrueNAS SCALE, run Homebridge in Docker instead: see [Homebridge on TrueNAS Scale](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale-24.10-or-later).
+
 Adapted from [FreeNAS 9.3 and 9.10 Jail Installation](), [FreeNAS 9.10 BSD Jail]() and [FreeNAS 11 Installation using a Jail by Pez Cuckow]()
 
 1. Create a jail
