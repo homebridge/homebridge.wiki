@@ -1,5 +1,3 @@
-This feature is only available in Homebridge v1.3.0 or later.
-
 ## Overview
 
 This feature allows any Homebridge platform or accessory to run as its own independent bridge, separate from the main bridge, and in an isolated process. There are several reasons/benefits of doing this:
@@ -12,6 +10,7 @@ This feature allows any Homebridge platform or accessory to run as its own indep
 * Run multiple instances of platform-based plugins (for example, connecting two different Ring accounts using the `homebridge-ring` plugin).
 * Prevent static platform plugins from blocking the main bridge or other plugins while it initialises (for example, `homebridge-hue` while it is trying to discover the Hue/Deconz bridge) 
 * Gain all the benefits of running multiple instances of Homebridge without the management overhead.
+* Turn on [Matter](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit#how-to-add-homebridge-to-matter) for just the plugins that support it (Homebridge v2).
 
 This will work with all existing plugins without requiring any code changes. 
 
@@ -59,12 +58,14 @@ Example:
 
 You can also optionally set the following:
 
-* `port` - recommended - defaults to a random unused port
+* `port` - recommended - the Homebridge UI picks a free port when it creates the child bridge
 * `pin` - optional - defaults to the same as the main bridge
 * `name` - optional - defaults to accessory/platform name
 * `model` - optional - defaults to same as the main bridge
 * `manufacturer` - optional - defaults to same as main bridge
 * `setupID` - optional - default to randomly generated unique setup id
+* `debugModeEnabled` - optional - set to `true` to turn on debug logging for this child bridge only
+* `matter` - optional - turns on Matter for this child bridge (Homebridge v2). It is easiest to set this up in the Homebridge UI.
 
 After restarting Homebridge, you must pair the child bridge separately to HomeKit. You can do this either by scanning the QR code shown for the plugin in the Homebridge UI or manually:
 
@@ -76,13 +77,15 @@ After restarting Homebridge, you must pair the child bridge separately to HomeKi
 
 ## Multiple accessories on the same child bridge
 
-With Homebridge v1.3.2 you can assign multiple accessories of the same type and same plugin to a single child bridge.
+You can assign multiple accessories of the same type and same plugin to a single child bridge.
 
 * Only `accessory` plugins can have multiple accessories on the same child bridge.
 * You cannot have multiple `platforms` on a single child bridge. 
 * All accessories on a single child bridge must be from the same plugin and use the same alias.
 
-There is no UI for this, to enable this functionality you will need to edit the config.json manually and set the `_bridge.username` for each accessory you want on the same bridge to be the same value. The bridge settings, such as port and name will be set from the first child bridge in the list for that username.
+In the Homebridge UI, open the *Child Bridge Config* for the accessory and use the *Link Existing Bridge* option to pick the bridge it should join.
+
+To do this by editing the config.json manually, set the `_bridge.username` for each accessory you want on the same bridge to be the same value. The bridge settings, such as port and name will be set from the first child bridge in the list for that username.
 
 Example:
 
@@ -133,4 +136,4 @@ When running Homebridge with `hb-service`, the following features are available:
 
 Each child bridge spawns its own Node.js process. This takes a certain amount of system RAM (usually 20-30 MB) and CPU resources. You should keep track of the available resources on your system before spawning too many child bridges.
 
-Using the "Ciao" [mDNS Advertiser](https://github.com/homebridge/homebridge/wiki/mDNS-Options) will reduce CPU usage significantly.
+Using the Avahi (Linux) or Ciao [mDNS Advertiser](https://github.com/homebridge/homebridge/wiki/mDNS-Options), rather than the legacy Bonjour-HAP advertiser, will reduce CPU usage significantly.
