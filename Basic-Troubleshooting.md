@@ -44,9 +44,9 @@ This command uses POSIX shell syntax (Linux/macOS). Do not start a second Homebr
 ## Validate `config.json` Format
 By far the most common issue new Homebridge users run into is formatting their configuration file. Many users will have misplaced a comma for example.
 
-To prevent these errors, use an online JSON validator like [JSON Lint](https://jsonlint.com/) or one of the many utilities here: [Google Search: Json Validator](http://bit.ly/2akDXn0)
+The JSON Config editor in the Homebridge UI checks your config for mistakes like this before it saves. If you edit the file by hand, paste it into a JSON validator such as [JSON Lint](https://jsonlint.com/) to check it.
 
-As a side effect, most utilities format your configuration.
+Most validators will also tidy up the layout of your config.
 
 ## Understanding Where Your Files Are (macOS)
 Users running Homebridge on macOS may have difficulty locating their Homebridge install and logs. This is because Homebridge is installed in a _hidden_ folder that begins with a period: `.homebridge`
@@ -59,7 +59,7 @@ Once hidden file/folder visibility is toggled to the _on_ position, navigate to 
 
 Resetting removes pairing information and requires pairing the affected bridges and accessories again. Make a [backup](https://github.com/homebridge/homebridge/wiki/Backup-and-Restore) first; Home app room assignments, scenes, and automations involving removed accessories may need to be recreated.
 
-Use the [Homebridge removal and reset instructions](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit#how-to-remove-homebridge). In the Homebridge UI, the reset option is under **Settings → Unpair All Bridges** (called **Reset Homebridge Accessory** in older UI versions).
+Use the [Homebridge removal and reset instructions](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit#how-to-remove-homebridge). In the Homebridge UI, the reset options are under **Settings → Bridges**: **Reset All Bridges** or **Reset Individual Bridges**.
 
 If the UI is unavailable and you need to reset manually:
 
@@ -74,17 +74,17 @@ If the UI is unavailable and you need to reset manually:
 #### Potential Solution 1
 Once you have Homebridge successfully running, you may also get errors in the Home app when adding accessories. One common error occurs after scanning the QR code. While trying to connect for 20 seconds or so, the following error is displayed: `Home couldn't connect to this accessory`.
 
-This _appears_ to result from some cache issue in the Home app as resetting Homebridge (above) does not resolve the issue. This [WiFi trick](https://github.com/nfarina/homebridge/issues/1794) appears to work however:
+This _appears_ to result from some cache issue in the Home app as resetting Homebridge (above) does not resolve the issue. This [WiFi trick](https://github.com/homebridge/homebridge/issues/1794) appears to work however:
 1. Reset Pairing/Accessories as described above.
 2. On your iOS device, use the `Forget Network` feature in your WiFi settings.
 3. Rejoin your WiFi network.
 4. Attempt to add the Homebridge platforms/accessories as you normally would.
 
-This error can also occur when [mDNS](https://github.com/homebridge/homebridge/wiki/mDNS-Options) needs to be configured, e.g. when Avanti needs to be set up on Linux.
+This error can also occur when [mDNS](https://github.com/homebridge/homebridge/wiki/mDNS-Options) needs to be configured, e.g. when Avahi needs to be set up on Linux.
 
 #### Potential Solution 2 (User Solution, thanks [@flowoy96](https://github.com/flowoy96)!)
 
-I opened Container Manager (DSM7) on my Synology NAS and stopped the container. I deleted it and started a new one. I did NOT remove the settings and files from the mounted folder, so I was able to keep my configuration. When starting the new container, I switch the network setting from "bridge" to "host". After that, the container had the correct IPv4 (my NAS's address) and I was able to connect to the UI <NAS-IP>:8581. Then I could easily add Homebridge to HomeKit and everything was exposed correctly.
+I opened Container Manager (DSM 7) on my Synology NAS and stopped the container. I deleted it and started a new one. I did NOT remove the settings and files from the mounted folder, so I was able to keep my configuration. When starting the new container, I switched the network setting from "bridge" to "host". After that, the container had the correct IPv4 address (my NAS's address) and I was able to connect to the UI at `<NAS-IP>:8581`. Then I could easily add Homebridge to HomeKit and everything was exposed correctly.
 
 ## Examine Logs For Errors
 
@@ -109,6 +109,8 @@ In this example, the issue is the second "D". The correctly formatted version wo
 This error means a process is trying to listen on a port that is already in use. Check the address and port in the error and whether Homebridge is already running as a service or in another terminal. If you started an extra copy manually, stop that copy and use the existing service. If another application uses the port, change the appropriate port setting so each service has a unique port.
 
 ## Best HomeKit App
-Originally (2016) there was some [discussion](https://github.com/nfarina/homebridge/issues/520) about apps to use to manage homekit apps. However, many people are simply using Apple's native Home app. This is the best choice for beginners.
+Apple's own Home app is the best choice for most people, and the one this wiki uses in its guides.
 
-Alternatives to Home that are well-rated and actively developed as of this writing (Jan 2019) include [Home 3](https://itunes.apple.com/us/app/home-3/id995994352?mt=8) (paid) and [Home Assistant](https://itunes.apple.com/us/app/home-assistant-open-source-home-automation/id1099568401?mt=8) (the latter is for super-advanced users who are running home-assistant.io and have integrated their homekit devices into home assistant).  
+Other HomeKit apps from the App Store also work with Homebridge, because Homebridge looks like any other HomeKit accessory to them. Some of these offer extra options that the Home app does not have.
+
+To manage Homebridge itself (plugins, settings and logs) from an iPhone or iPad, see [[iOS Apps|iOS App]].
