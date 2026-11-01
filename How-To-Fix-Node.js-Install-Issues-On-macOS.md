@@ -12,7 +12,7 @@ You will need to re-install all your Homebridge plugins after completing these s
 
 ### Remove Existing Homebridge Service
 
-The Homebridge service what makes Homebridge automatically start on boot. As part of this change we will change your process supervisor to use `hb-service` which is backed by `launchctl`. To do this you will need to remove your existing Homebridge service.
+The Homebridge service is what makes Homebridge automatically start on boot. As part of this change we will change your process supervisor to use `hb-service` which is backed by `launchctl`. To do this you will need to remove your existing Homebridge service.
 
 These commands will remove most macOS Homebridge services:
 
