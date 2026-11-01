@@ -1,3 +1,7 @@
+> [!WARNING]
+> This guide is old and is no longer maintained. Intel no longer makes the Edison board, and these steps will not work with current versions of Homebridge and Node.js.
+> For a small, low-power device, use a Raspberry Pi with the [Official Homebridge Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image/wiki/Getting-Started).
+
 # Homebridge on Intel Edison
 
 Installing Homebridge on [Edison](https://en.wikipedia.org/wiki/Intel_Edison) wasn't particularly straightforward. Intel's [Yocto Linux](https://www.yoctoproject.org/) image has some outdated tools, its existing mDNS service clashes with Homebridge's dependencies and its package manager doesn't have all the requirements. But I eventualy figured it out, and guess it should take about five hours to complete these steps (including downloading and some lengthy build times). 
