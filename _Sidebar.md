@@ -8,6 +8,7 @@
 * [Arch, Manjaro](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Arch-Linux)
 * [Docker](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Docker)
 * [Virtual Machine (Windows & macOS)](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Virtual-Machine)
+* [Windows](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Windows-10)
 * [macOS](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-macOS)
 * [Synology DSM 7](https://github.com/homebridge/homebridge/wiki/Install-Homebridge-on-Synology-DSM)
 * [Other Platforms](https://github.com/homebridge/homebridge/wiki/Other-Platforms)
@@ -20,7 +21,7 @@
 * [Connect To HomeKit](https://github.com/homebridge/homebridge/wiki/Connecting-Homebridge-To-HomeKit)
 * [FFmpeg for Homebridge](https://github.com/homebridge/ffmpeg-for-homebridge#readme)
 * [HomeKit Glossary of Terms](https://github.com/homebridge/homebridge/wiki/HomeKit-Glossary-of-Terms)
-* [iOS Homemanager App](https://github.com/homebridge/homebridge/wiki/iOS-App)
+* [iOS Apps](https://github.com/homebridge/homebridge/wiki/iOS-App)
 * [mDNS Options](https://github.com/homebridge/homebridge/wiki/mDNS-Options)
 * [Remote Access](https://github.com/homebridge/homebridge/wiki/Remote-Access)
 * [Useful Links](https://github.com/homebridge/homebridge/wiki/Useful-Links)
@@ -42,6 +43,7 @@
 * [Manage Homebridge UI Version](https://github.com/homebridge/homebridge-config-ui-x/wiki/How-To-Test-Upcoming-Changes)
 * [Manage Plugin Version](https://github.com/homebridge/homebridge/wiki/How-to-Install-Alternate-Plugin-Versions)
 * [Manage Node Version](https://github.com/homebridge/homebridge/wiki/How-To-Update-Node.js)
+* [Updating To Homebridge v2](https://github.com/homebridge/homebridge/wiki/Updating-To-Homebridge-v2.0)
 
 ### Plugins
 * [Scoped Plugins](https://github.com/homebridge/plugins/wiki/Scoped-Plugins)
@@ -54,7 +56,7 @@
 * [Developer Docs](https://developers.homebridge.io)
 * API Reference
   * [API: Homebridge](https://developers.homebridge.io/#/api/reference)
-  * [API: HAP-NodeJS](https://developers.homebridge.io/HAP-NodeJS/index.html)
+  * [API: HAP-NodeJS](https://developers.homebridge.io/hap-nodejs/)
   * [API: Local Swagger Docs](https://github.com/homebridge/homebridge-config-ui-x/wiki/API-Reference)
 * Plugin Templates
   * [Template: Generic Plugin](https://github.com/homebridge/homebridge-plugin-template)
