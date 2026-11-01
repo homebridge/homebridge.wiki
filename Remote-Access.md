@@ -11,5 +11,5 @@ The device that you set up as a home hub must remain in your home, connected to 
 
 ## Set up your HomePod, HomePod mini, or Apple TV as a home hub 
 
-The process for enabling remote access to Homebridge is the same as any "native" HomeKit accessory. See https://support.apple.com/en-au/HT207057 for instructions.
+The process for enabling remote access to Homebridge is the same as any "native" HomeKit accessory. See [Set up a home hub](https://support.apple.com/102557) on the Apple website for instructions.
 
