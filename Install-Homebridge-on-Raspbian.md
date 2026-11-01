@@ -22,17 +22,25 @@ This guide provides step-by-step instructions to show you how to install Homebri
 
 Before you get started, make sure you have the following ready:
 
-* A Raspberry Pi 2 or greater running Raspberry Pi OS, Ubuntu or other Debian based operating system. ( Last version supporting RPI 1 and RPi Zero W was [v1.3.12](https://github.com/homebridge/homebridge-apt-pkg/releases/tag/v1.3.12))
+* A Raspberry Pi 2 or greater running Raspberry Pi OS, Ubuntu or other Debian based operating system. The last version supporting the Raspberry Pi 1 and Pi Zero W was [v1.3.12](https://github.com/homebridge/homebridge-apt-pkg/releases/tag/v1.3.12).
+* A 64-bit operating system is recommended. Node.js is limited to v22 on 32-bit systems, and support for 32-bit systems ends in spring 2027.
 * Access to the Terminal. This can be via a desktop [Terminal app](https://www.raspberrypi.com/documentation/computers/using_linux.html#terminal), or remotely via [SSH](https://www.raspberrypi.com/documentation/computers/remote-access.html#ssh). You will need the ability to copy and paste commands from this guide into the terminal.
 
 Supported architectures:
 
-* armhf (armv7) - 32 bit
+* armhf (armv7) - 32 bit (Node.js v22 only)
 * aarch64 (arm64) - 64 bit
 
 # Installing Homebridge
 
 ## Step 1: Add Homebridge Repository
+
+Make sure the tools needed to add the repository are installed:
+
+```bash
+sudo apt-get update
+sudo apt-get install -y curl gpg
+```
 
 Add the Homebridge Repository GPG key:
 
