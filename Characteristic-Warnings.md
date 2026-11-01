@@ -11,9 +11,9 @@ If you see this message in the logs it means the plugin was very slow to respond
 
 🧑‍💻 **If you're the plugin developer:**
 
-* Make sure the `callback()` is called. 
-* Make sure you are catching any possible exceptions and still calling the `callback()` even if an error occurred.
-* If the action does take some time to complete, adjust your plugin code to return the `callback()` instantly, and call [characteristic.updateValue](https://developers.homebridge.io/#/api/characteristics#characteristicupdatevalue) once the action has completed.
+* Make sure your `onGet` / `onSet` handlers return quickly. If you use the older `on('get')` / `on('set')` style, make sure the `callback()` is called.
+* Make sure you are catching any possible exceptions and still returning (or calling the `callback()`) even if an error occurred.
+* If the action does take some time to complete, return the last known value straight away, and call [characteristic.updateValue](https://developers.homebridge.io/#/api/characteristics#characteristicupdatevalue) once the action has completed.
 * Recommend your users run your plugin as a [[Child Bridge|Child Bridges]]. This won't prevent the log message from occurring, but will prevent your plugin from impacting other plugins. 
 
 ## This plugin generated a warning from the characteristic...
@@ -44,7 +44,7 @@ If you see this message in the log, the plugin threw an unhandled exception whil
 
 ## This plugin is taking long time to load...
 
-If you see this message, the plugin is preventing Homebridge from starting up while, this could be because it's waiting for additional configuration, or a bug in the plugin code.
+If you see this message, the plugin is preventing Homebridge from starting up. This could be because it's waiting for additional configuration, or a bug in the plugin code.
 
 👤 **If you're an end user:**
 * Check the plugin logs to see if it's waiting for configuration, for example the `homebridge-hue` plugin might be waiting for you to press the "Link" button on your Hue hub.
