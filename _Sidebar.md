@@ -35,8 +35,6 @@
 - [Manual Configuration](https://github.com/homebridge/homebridge-config-ui-x/wiki/Manual-Configuration)
 - [Reverse Proxy: Apache](https://github.com/homebridge/homebridge-config-ui-x/wiki/Reverse-Proxy%3A-Apache)
 - [Reverse Proxy: Nginx and SSL](https://github.com/homebridge/homebridge-config-ui-x/wiki/Reverse-Proxy%3A-Nginx-and-SSL)
-- [Standalone Mode](https://github.com/homebridge/homebridge-config-ui-x/wiki/Standalone-Mode)
-- [Swap From Standalone To Service Mode](https://github.com/homebridge/homebridge-config-ui-x/wiki/How-To-Swap-From-Standalone-Mode-to-Service-Mode)
 
 ### Versioning
 * [Manage Homebridge Version](https://github.com/homebridge/homebridge/wiki/How-To-Change-Homebridge-Version)
