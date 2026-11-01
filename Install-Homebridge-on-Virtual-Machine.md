@@ -81,7 +81,7 @@ Choose the architecture that matches your host machine's processor:
 | Architecture | Description | Example Hardware |
 |:-------------|:------------|:-----------------|
 | amd64 | 64-bit Intel/AMD processors | Most Windows PCs, Intel Macs |
-| arm64 | 64-bit ARM processors | Apple Silicon Macs (M1/M2/M3), ARM servers |
+| arm64 | 64-bit ARM processors | Apple Silicon Macs (M-series), ARM servers |
 
 > **Important:** You must select the image matching your host CPU architecture. An amd64 image will not work on ARM hardware and vice versa.
 
@@ -100,7 +100,7 @@ All Homebridge VM images include the following:
   - Exact versions are listed in the manifest file included with each release
 - **Guest Additions:** UTM and Hyper-V kernel modules pre-installed
 
-> **Note:** The legacy build documentation is available [here](./README-deprecated.md).
+> **Note:** The legacy build documentation is available [here](https://github.com/homebridge/homebridge-vm-image/blob/latest/README-deprecated.md).
 
 ---
 
@@ -111,12 +111,12 @@ Homebridge VM images are available in three release streams to suit different ne
 | Stream | Node.js[*](https://github.com/nodejs/Release?tab=readme-ov-file#nodejs-release-working-group) | Homebridge | UI | FFmpeg | Recommended For |
 |--------|---------|------------|-------|--------|-----------------|
 | **Stable/Latest** | LTS | Latest | Latest | Latest | Production use - most stable |
-| **Beta** | Current | Beta V2 | Beta | Latest | Testing new features |
+| **Beta** | Current | Beta | Beta | Latest | Testing new features |
 | **Alpha** | Current | Alpha | Alpha | Latest | Experimental - developers only |
 
 ### Download Locations
 
-All virtual disk and appliance images are packaged in a GitHub releases:
+All virtual disk and appliance images are published as GitHub releases:
 
 - **Stable/Latest:** [Latest Release](https://github.com/homebridge/homebridge-vm-image/releases/latest)
 - **Beta/Alpha:** Select the appropriate tag from [All Releases](https://github.com/homebridge/homebridge-vm-image/tags)
@@ -129,13 +129,13 @@ All virtual disk and appliance images are packaged in a GitHub releases:
 
 The Hyper-V appliance provides the fastest setup for Windows users.
 
-> **Requirements:** Windows 11 Enterprise, Pro, or Education (64-bit). Windows Home Edition does not support Hyper-V - use VirtualBox instead.
+> **Requirements:** Windows 10/11 Enterprise, Pro, or Education (64-bit). Windows Home Edition does not support Hyper-V - use VirtualBox instead.
 > 
 > **HyperV Version:** Windows 10 - Version 8.0, Windows 11 - Version 10.0 [Support Matrix](https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/deploy/upgrade-virtual-machine-version-in-hyper-v-on-windows-or-windows-server#supported-vm-configuration-versions-for-long-term-servicing-hosts)
 
 #### Step 1: Download
 
-1. Download the latest Hyper-V appliance image (**HyperV**) for your CPU architecture and version
+1. Download the latest Hyper-V appliance image (**HyperV**) for your CPU architecture and Hyper-V version (`hyperv8.0` for Windows 10, `hyperv10.0` for Windows 11)
 
 2. Extract the downloaded archive, and move to a more permanent location.  
 
@@ -154,7 +154,7 @@ homebridge-vm-image-stable-arm64-hyperv8.0
 2. Select **Action** → **Import Virtual Machine**
 3. Browse to the extracted appliance folder ie `homebridge-vm-image-stable-arm64-hyperv8.0`
 4. Choose Import Type **Copy**
-4. Complete the import wizard
+5. Complete the import wizard
 
 **Pre-configured Settings:**
 - Generation 2 VM
@@ -176,7 +176,7 @@ The OVA appliance provides the simplest setup for VirtualBox users.
 
 #### Step 1: Download
 
-Download the OVA appliance for your CPU architecture:
+Download the OVA appliance (`.ova`) for your CPU architecture from the [latest release](https://github.com/homebridge/homebridge-vm-image/releases/latest).
 
 #### Step 2: Import the Appliance
 
@@ -208,7 +208,7 @@ The UTM appliance is optimized for macOS users, especially those with Apple Sili
 
 #### Step 1: Download
 
-Download the UTM appliance for your CPU architecture:
+Download the UTM appliance (`.utm.tgz`) from the [latest release](https://github.com/homebridge/homebridge-vm-image/releases/latest). The UTM appliance is available for arm64 (Apple Silicon) only.
 
 #### Step 2: Extract and Import
 
@@ -249,7 +249,7 @@ Virtual disk images provide maximum flexibility and work with most virtualizatio
 **Basic Settings:**
 - **Operating System:** Linux → Debian → Debian 12 (64-bit) or Debian 12 (ARM 64-bit)
 - **UEFI:** UEFI must be enabled
-- **Hyper-V Users:** Select "Generation 1 VM"
+- **Hyper-V Users:** Select "Generation 2" and turn off Secure Boot (the same settings the Hyper-V appliance uses)
 
 **Hardware Requirements:**
 - **RAM:** 4GB minimum (recommended: 8GB)
