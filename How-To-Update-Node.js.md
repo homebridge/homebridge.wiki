@@ -4,7 +4,7 @@ Homebridge (and [verified plugins](https://github.com/homebridge/plugins/wiki/Ve
 
 * ~~Node.js `18.x` until April 2025~~
 * ~~Node.js `20.x` until April 2026~~
-* Node.js `22.x` until April 2027
+* Node.js `22.x` until April 2027 - from Homebridge v2.5.0, this means `v22.12.0` or later
 * Node.js `24.x` from October 2025 until April 2028
 * Node.js `26.x` from October 2026 until April 2029
 
@@ -17,7 +17,8 @@ Homebridge does not support odd-numbered releases of Node.js, such as `23.x` and
 Updating Node.js is not a risk-free exercise, so users should only do so when required.
 
 * If you are running Node.js **v20.x** or below, now is a good time to update.
-* If you are running Node.js **v22.x** there is no urgent need to update, as we will still be supporting this version until April 2027, however, you can still do so if you like.
+* If you are running Node.js **v22.12.0** or a later v22 release, there is no urgent need to update, as we will still be supporting this version until April 2027, however, you can still do so if you like.
+* If you are running an **earlier v22 release** (v22.0.0 to v22.11.x), update to the latest v22 release before you update to Homebridge **v2.5.0** or later, which needs v22.12.0 or newer.
 
 ## Does my operating system support an updated NodeJS
 
