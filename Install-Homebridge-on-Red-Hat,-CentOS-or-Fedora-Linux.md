@@ -24,11 +24,14 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Install the LTS version of Node.js from the [official repository](https://github.com/nodesource/distributions#installation-instructions), as well as additional dependencies:
+Install Node.js 24 LTS from the [NodeSource repository](https://github.com/nodesource/distributions), as well as additional dependencies:
 
 ```shell
-# install additional dependencies and build tools
-sudo dnf install -y gcc-c++ make git net-tools python3
+# add the NodeSource repository for Node.js 24
+curl -fsSL https://rpm.nodesource.com/setup_24.x | sudo bash -
+
+# install Node.js, additional dependencies and build tools
+sudo dnf install -y nodejs gcc-c++ make git net-tools python3
 
 # test node is working
 node -v
@@ -58,7 +61,7 @@ This command will do everything that is required to setup Homebridge and the Hom
 
 When setting up Homebridge as a service using this command, the UI will stay online even if Homebridge is crashing due to a bad plugin or configuration error.
 
-You should also add the Homebridge port, available from the Config tab once you login to the Homebridge UI.
+If you use a firewall (such as `firewalld`), allow the Homebridge UI port (`8581`) and the Homebridge port. Once you log in to the Homebridge UI, you can see every port Homebridge uses under **Settings → Port Overview**.
 
 ## Complete: Login to the Homebridge UI
 
@@ -104,7 +107,7 @@ The `hb-service` command makes this easy to do via the `--service-name` flag.
 
 # Major Node.js Version Updates
 
-It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. You can update Node.js to the current LTS version of Node.js by running: 
+It is recommended to run Homebridge on the [current stable LTS](https://nodejs.org/en/about/previous-releases) version of Node.js. You can update Node.js to the current LTS version of Node.js by running: 
 
 ```shell
 sudo hb-service update-node 
