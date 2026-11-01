@@ -4,12 +4,12 @@ A Homebridge backup generated using the [Homebridge UI](https://github.com/homeb
 
 The backups can be used to rollback your existing system, or migrate to a new server.
 
-Backup archives are cross-platform compatible, for example, a backup archive generated on Homebridge running on Windows 10 can be restored to Homebridge running on a Raspberry Pi, or vice versa.
+Backup archives are cross-platform compatible, for example, a backup archive generated on Homebridge running on Windows can be restored to Homebridge running on a Raspberry Pi, or vice versa.
 
 ## Backup
 
 1. Log in to the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x), and from the side menu, click `Settings` and select `Backup & Restore` option.
-2. Clicking the *Backup Now* button
+2. Click the *Backup Now* button
 
 This will generate and download a `.tar.gz` file containing the entire contents of your Homebridge storage folder, including your `config.json`, a list of installed plugins, cached accessories, and HomeKit pairing information.
 
@@ -42,7 +42,7 @@ You can use the `Backup & Restore` window to manage the automated backups that y
 
 ## Connection Issues After Restoring
 
-In some cases, after doing a restore, you may need to [[Reset Homebridge|Connecting-Homebridge-To-HomeKit#how-to-remove-homebridge]] and re-add the bridge in the Home app. 
+In some cases, after doing a restore, you may need to [[Reset Homebridge|Connecting-Homebridge-To-HomeKit#how-to-reset-homebridge]] and re-add the bridge in the Home app.
 
 ## Backup and Restore without the Homebridge UI
 
