@@ -19,14 +19,14 @@ This guide provides step-by-step instructions to show you how to install Homebri
 Before you get started, make sure you have the following ready:
 
 * A Linux host with [Docker installed](https://docs.docker.com/install/) or a NAS that supports Docker.
-* Homebridge **does not work** when running in Docker for Mac or Docker for Windows due to [this](https://github.com/docker/for-mac/issues/68) and [this](https://github.com/docker/for-win/issues/543).
+* Homebridge **does not work** when running in Docker Desktop for Mac or Windows, because it cannot use host networking there ([details](https://github.com/homebridge/docker-homebridge/issues/570)). On a Mac or Windows PC, use the [[Virtual Machine|Install Homebridge on Virtual Machine]] instead.
 
 ### Synology, Unraid, or QNAP NAS Users:
 
 * [Homebridge with Docker on Synology DSM](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Synology)
 * [Homebridge with Docker on QNAP Container Station](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-QNAP)
 * [Homebridge with Docker on Unraid](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-Unraid)
-* [Homebridge with Docker on TrueNAS Scale](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale)
+* [Homebridge with Docker on TrueNAS Scale](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale-24.10-or-later)
 
 ### Portainer Users:
 
@@ -38,11 +38,13 @@ Before you get started, make sure you have the following ready:
 
 # Install Homebridge
 
-The [Homebridge Docker image](https://github.com/homebridge/docker-homebridge) supports `amd64`, `arm32v6` and `arm64v8` host architectures. The correct image for your system will automatically be downloaded.
+The [Homebridge Docker image](https://github.com/homebridge/docker-homebridge) supports `amd64` and `arm64v8` host architectures. The correct image for your system will automatically be downloaded.
+
+Node.js no longer publishes 32-bit ARM builds, so 32-bit ARM (`arm32v7`) hosts are being dropped as each image moves to Ubuntu 26.04. If you run Docker on a 32-bit ARM device, move to a 64-bit operating system to keep receiving updates.
 
 ## Step 1: Ensure Docker Compose is installed
 
-[Docker Compose](https://docs.docker.com/compose/install/) is the easiest way to start and maintain your Homebridge Docker image. Make sure you have the latest version of the `docker-compose` command installed on your system.
+[Docker Compose](https://docs.docker.com/compose/install/) is the easiest way to start and maintain your Homebridge Docker image. Make sure you have the latest version of Docker Compose installed on your system (the `docker compose` command).
 
 See https://docs.docker.com/compose/install/ for instructions.
 
@@ -51,7 +53,6 @@ See https://docs.docker.com/compose/install/ for instructions.
 After ensuring Docker Compose is installed create a new file named `docker-compose.yml` that contains the following:
 
 ```yml
-version: '2'
 services:
   homebridge:
     image: homebridge/homebridge:latest
@@ -62,7 +63,7 @@ services:
     logging:
       driver: json-file
       options:
-        max-size: "10mb"
+        max-size: "10m"
         max-file: "1"
 ```
 
@@ -73,7 +74,7 @@ For more details on the environment options see the [homebridge/docker-homebridg
 Run the following command to start the Homebridge Docker container:
 
 ```
-docker-compose up -d
+docker compose up -d
 ```
 
 ## Complete: Login to the Homebridge UI
@@ -100,8 +101,8 @@ To upgrade Node.js you will need to download the latest version of the Docker im
 
 ```shell
 # run these commands from the same directory you created the docker-compose.yml file in
-docker-compose pull
-docker-compose up -d
+docker compose pull
+docker compose up -d
 ```
 
 After running these commands your Homebridge Docker container will automatically restart if there was an update available.
@@ -110,11 +111,13 @@ After running these commands your Homebridge Docker container will automatically
 
 This table contains important information about your setup. You can use the information provided here as a reference when configuring or troubleshooting your environment after setting up Homebridge using the instructions below.
 
+Run these commands from the same directory as your `docker-compose.yml` file.
+
 |                       | File Location / Command                      |
 |-----------------------|----------------------------------------------|
 | **Config File Path**  | `/homebridge/config.json` (inside container) |
 | **Storage Path**      | `/homebridge` (inside container)             |
-| **Restart Command**   | `docker restart homebridge`                  |
-| **Stop Command**      | `docker stop homebridge`                     |
-| **Start Command**     | `docker start homebridge`                    |
-| **View Logs Command** | `docker logs -f homebridge`                  |
+| **Restart Command**   | `docker compose restart`                     |
+| **Stop Command**      | `docker compose stop`                        |
+| **Start Command**     | `docker compose start`                       |
+| **View Logs Command** | `docker compose logs -f`                     |
