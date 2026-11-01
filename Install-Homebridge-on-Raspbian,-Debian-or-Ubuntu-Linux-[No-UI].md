@@ -1,6 +1,6 @@
-This guide provides step-by-step instructions to show you how to install Homebridge on Raspbian, Debian or Ubuntu as a service so it will automatically start on boot.
+This guide provides step-by-step instructions to show you how to install Homebridge on Raspberry Pi OS, Debian or Ubuntu as a service so it will automatically start on boot.
 
-This guide will show you how to install Homebridge as a service using systemd manually without Homebridge Config UI X. If you want to use a Homebridge Config UI X to manage your Homebridge server see [[the wiki|Home]].
+This guide will show you how to install Homebridge as a service using systemd manually without the Homebridge UI. Most users should follow [[Install Homebridge on Debian or Ubuntu Linux]] instead, which installs Homebridge and the Homebridge UI for you. If you want to use the Homebridge UI to manage your Homebridge server see [[the wiki|Home]].
 
 - [Prerequisites](#prerequisites)
 - [Installing Homebridge](#installing-homebridge)
@@ -23,7 +23,7 @@ This guide will show you how to install Homebridge as a service using systemd ma
 
 Before you get started, make sure you have the following ready:
 
-* A Debian or Ubuntu Linux machine, or a Raspberry Pi running Raspbian.
+* A Debian or Ubuntu Linux machine, or a Raspberry Pi running Raspberry Pi OS.
 * Access to the Terminal. This can be via a desktop Terminal app, or remotely via SSH. You will need the ability to copy and paste commands from this guide into the terminal.
 * This guide is intended for a fresh install of Ubuntu or Debian Linux, at the very least you should ensure you do not already have Homebridge or Node.js installed on your system before getting started.
 
@@ -39,31 +39,31 @@ sudo su
 
 ## Step 2: Install Node.js and Homebridge
 
-Install the LTS version of Node.js from the official repository, as well as additional dependencies:
+Install Node.js 24 LTS from the [NodeSource repository](https://github.com/nodesource/distributions), as well as additional dependencies. On a 32-bit operating system, use `setup_22.x` instead, as Node.js v24 and later are 64-bit only on ARM.
 
 ```shell
-curl -sL https://deb.nodesource.com/setup_16.x | bash -
-apt-get install -y nodejs gcc g++ make python
+curl -fsSL https://deb.nodesource.com/setup_24.x | bash -
+apt-get install -y nodejs gcc g++ make python3
 
 # test node is working
 node -v
 ```
 
 <details>
-<summary>Raspberry Pi 1 and Zero users click here for alternative Node.js installation instructions.</summary>
+<summary>Raspberry Pi 1 and Zero (first generation) users click here for alternative Node.js installation instructions.</summary>
 <br>
 
-> The installation of Node.js on arm32v6 devices such as the Raspberry Pi 1 and Raspberry Pi Zero is not supported by the official repository using the steps above. Instead use the following commands to install Node.js.
+> The installation of Node.js on arm32v6 devices such as the Raspberry Pi 1 and Raspberry Pi Zero is not supported by the official repository using the steps above. Instead use the following commands to install an unofficial Node.js v22 build.
 
 ```shell
 # update repos
 sudo apt-get update
 
 # install deps
-sudo apt-get install -y gcc g++ make python git
+sudo apt-get install -y gcc g++ make python3 git
 
 # install node and npm
-curl -Lf# "https://unofficial-builds.nodejs.org/download/release/v16.16.0/node-v16.16.0-linux-armv6l.tar.gz" | sudo tar xzf - -C /usr/local --strip-components=1 --no-same-owner
+curl -Lf# "https://unofficial-builds.nodejs.org/download/release/v22.23.4/node-v22.23.4-linux-armv6l.tar.gz" | sudo tar xzf - -C /usr/local --strip-components=1 --no-same-owner
 
 # test node is working
 node -v
@@ -87,7 +87,7 @@ useradd -m --system homebridge
 
 ## Step 4: Create Homebridge Storage Directory
 
-This is where Homebridge will store all it's config and cache. Other plugins may also use this directory to store persistent data.
+This is where Homebridge will store all its config and cache. Other plugins may also use this directory to store persistent data.
 
 ```shell
 mkdir -p /var/lib/homebridge
@@ -208,7 +208,7 @@ systemctl restart homebridge
 
 # Major Node.js Version Updates
 
-This guide provides instructions on how to install the [current stable LTS](https://nodejs.org/en/about/releases/) version of Node.js. Should you need to upgrade to the next LTS in the future repeat the commands in Step 2 (this guide will be updated for each LTS).
+This guide provides instructions on how to install the [current stable LTS](https://nodejs.org/en/about/previous-releases) version of Node.js. Should you need to upgrade to the next LTS in the future, repeat the commands in Step 2 with the new version number. See [[How To Update Node.js]] for the versions Homebridge supports.
 
 # Configuration Reference
 
