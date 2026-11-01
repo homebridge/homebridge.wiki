@@ -24,7 +24,7 @@ Cameras and most TV devices are exposed as separate accessories and each needs t
 
 1. Open the Home <img src="https://user-images.githubusercontent.com/3979615/78010622-4ea1d380-738e-11ea-8a17-e6a465eeec35.png" height="16.42px"> app on your device.
 2. Tap the Home tab, then tap <img src="https://user-images.githubusercontent.com/3979615/78120215-4365ab00-7455-11ea-8191-f6ca7f1833dd.png" height="16.42px"> in the upper-left-corner and select *Home Settings*.
-3. Scroll down and select *Hubs and Bridges*.
+3. Scroll down and select *Home Hubs & Bridges*.
 4. Select the Homebridge instance you wish to remove and click *Remove Bridge from Home*.
 
 After removing a bridge from your Home, it must be *Reset* before it can be added again.
@@ -33,6 +33,21 @@ After removing a bridge from your Home, it must be *Reset* before it can be adde
 
 If you're having trouble adding Homebridge using the Home app or have previously removed the bridge and need to re-add it, you may need to reset the Homebridge instance.
 
-To do this, login to the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) and from the side menu, select *Settings* and then choose *Unpair All Bridges* (called *Reset Homebridge Accessory* in older UI versions).
+To do this, log in to the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) and from the side menu, select *Settings*. Under *Bridges*, choose *Reset All Bridges*, or *Reset Individual Bridges* to reset just one child bridge or accessory.
 
 Alternatively you can manually delete the `persist` and `accessories` folders in your Homebridge storage directory and then restart Homebridge.
+
+## How To Add Homebridge To Matter
+
+Homebridge v2 can also share accessories over [Matter](https://github.com/homebridge/homebridge#matter-support). Matter works with Apple Home, Google Home, Amazon Alexa, SmartThings and other Matter apps.
+
+Matter is optional and is turned off by default. Only turn it on if one of your plugins supports Matter. See [[Matter Plugins]] for a list.
+
+1. Log in to the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x).
+2. Turn on Matter for the bridge your plugin uses:
+    * For the main bridge: from the side menu, select *Settings*, then *Matter Settings*.
+    * For a [[child bridge|Child Bridges]]: open the plugin's *Child Bridge Config*.
+3. Restart Homebridge.
+4. Open your Matter app and scan the Matter QR code shown in the Homebridge UI.
+
+Homebridge is not a certified Matter product, so your app may warn that this is an *uncertified accessory*. This is expected.
