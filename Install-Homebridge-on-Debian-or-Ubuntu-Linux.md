@@ -22,12 +22,19 @@ Before you get started, make sure you have the following ready:
 Supported architectures:
 
 * x86_64
-* armhf (armv6 / armv7)
+* armhf (armv7) - 32 bit. Node.js is limited to v22 on 32-bit systems, and support for 32-bit systems ends in spring 2027.
 * aarch64 (arm64)
 
 # Installing Homebridge
 
 ## Step 1: Add Homebridge Repository
+
+Make sure the tools needed to add the repository are installed:
+
+```bash
+sudo apt-get update
+sudo apt-get install -y curl gpg
+```
 
 Add the Homebridge Repository GPG key:
 
@@ -96,15 +103,18 @@ Install latest version of the Homebridge package:
 sudo apt-get upgrade homebridge
 ```
 
-Please note that this will install the homebridge apt pkg versions of NodeJS, Homebridge and Homebridge-Config-UI-X overwriting any local changes to those packages. 
+Please note that this will install the Homebridge apt package versions of Node.js, Homebridge and the Homebridge UI, overwriting any local changes to those packages.
 
 ## Downgrading to previous release
 
-This will downgrade the homebridge apt package version to an earlier release ie `1.1.0` and not remove your existing homebridge configuration.  A list of previous releases is [here.](https://github.com/homebridge/homebridge-apt-pkg/releases) This will install the homebridge apt pkg versions of NodeJS, Homebridge and Homebridge-Config-UI-X overwriting any local changes.
+This will downgrade the Homebridge apt package to an earlier release and not remove your existing Homebridge configuration. You can see what each release contains on the [releases page](https://github.com/homebridge/homebridge-apt-pkg/releases). This will install the apt package versions of Node.js, Homebridge and the Homebridge UI, overwriting any local changes.
+
+List the versions you can install, then install the one you want (apt versions do not start with a `v`):
 
 ```
-sudo apt-get remove homebridge
-sudo apt-get install homebridge=1.1.0
+sudo apt-get update
+apt list -a homebridge
+sudo apt-get install homebridge=<version>
 ```
 
 # How To Uninstall Homebridge
