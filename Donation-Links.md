@@ -14,18 +14,18 @@ When clicked, a modal is displayed showing the donation options you have defined
 
 For your plugin to display a **Donate** link, it must:
 
-* published to the npm registry
+* be published to the npm registry
 * be [Verified by Homebridge](https://github.com/homebridge/plugins/wiki/Verified-Plugins)
 
 ## Why
 
-As more users install their plugins through the [Homebridge UI](https://github.com/oznu/homebridge-config-ui-x), they are less likely to visit the projects GitHub page where the ways to support a developer would typically be displayed. Adding donation links directly in the Homebridge UI ensures users know how to support Homebridge developers if they wish to do so.
+As more users install their plugins through the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x), they are less likely to visit the project's GitHub page where the ways to support a developer would typically be displayed. Adding donation links directly in the Homebridge UI ensures users know how to support Homebridge developers if they wish to do so.
 
 ## How
 
-The donation links use the existing, optional, `package.json` [funding](https://docs.npmjs.com/configuring-npm/package-json.html#funding) attribute.
+The donation links use the existing, optional, `package.json` [funding](https://docs.npmjs.com/cli/configuring-npm/package-json#funding) attribute.
 
-In your plugins `package.json` add the "funding" attribute in one of the following ways (`"type"` can be anything):
+In your plugin's `package.json` add the "funding" attribute in one of the following ways (`"type"` can be anything):
 
 #### Single donation option:
 
@@ -73,5 +73,6 @@ Platform icons are determined by the funding `type` attribute.
 * GitHub Sponsors - `github`
 * Patreon - `patreon`
 * Ko-Fi - `kofi` or `ko-fi`
+* Venmo - `venmo`
 
 All other types will display a generic link icon.
