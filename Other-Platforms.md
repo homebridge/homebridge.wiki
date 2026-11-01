@@ -1,10 +1,14 @@
-This page provides a list of third party guides showing show to install Homebridge on other platforms.
+This page provides a list of guides showing how to install Homebridge on other platforms.
 
 ### Firewalla Gold and Purple
 
 * [Homebridge on Firewalla Gold and Purple Router Installation Guide](https://github.com/homebridge/docker-homebridge/wiki/Running-Homebridge-on-Firewalla-Gold)
 
-### FreeNAS
+### FreeNAS / TrueNAS
+
+* [How to install Homebridge on TrueNAS Scale with Docker](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale-24.10-or-later)
+
+The FreeNAS guides below are old and no longer maintained:
 
 * [[Homebridge on FreeNAS 11.1 Installation Guide|FreeNAS 11.1 Installation using a Jail]]
 * [[Homebridge on FreeNAS 11 Installation Guide|FreeNAS 11 Installation using a Jail]]
@@ -13,11 +17,11 @@ This page provides a list of third party guides showing show to install Homebrid
 
 ### Intel Edison
 
-* [[Homebridge on Intel Edison|Intel Edison]]
+* [[Homebridge on Intel Edison|Intel Edison]] (old and no longer maintained)
 
 ### LibreELEC
 
-* [[Homebridge on LibreELEC|https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-LibreELEC]]
+* [Homebridge on LibreELEC](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-LibreELEC)
 
 ### QNAP NAS
 
