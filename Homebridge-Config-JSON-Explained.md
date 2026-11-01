@@ -2,7 +2,9 @@
 
 JSON can be a tricky thing to understand, but it is simpler than you might first think. Below are steps for understanding JSON structure and helpful tips to configure your Homebridge `config.json` file.
 
-Before going too far, be sure to use a code editor like [Visual Studio Code](https://code.visualstudio.com/) instead of just a text edit app to build your JSON file. Homebridge UI apps such as [Homebridge Config UI X](https://github.com/homebridge/homebridge-config-ui-x) have a built in JSON editors that will ensure your JSON is valid and matches what Homebridge is expecting.
+Most people never need to edit this file by hand. The [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) has a settings screen for most plugins, and its built-in JSON Config editor checks that your JSON is valid before it saves.
+
+If you do edit the file by hand, be sure to use a code editor like [Visual Studio Code](https://code.visualstudio.com/) instead of just a text edit app.
 
 Now that you have a good code editor installed, check out this example of a simple JSON file. It's been colour coded to help highlight each section.
 
@@ -72,7 +74,7 @@ The same rule here goes for structuring arrays within your sections. Look at the
 },
 ```
 
-The same principal as above works here, where you need to add a comma after each line except for the last line. Check the Lifx section (purple), which has 3 lines. Note which lines the commas are on.
+The same principle as above works here, where you need to add a comma after each line except for the last line. Check the Lifx section (purple), which has 3 lines. Note which lines the commas are on.
 
 ```json
 {
@@ -84,4 +86,4 @@ The same principal as above works here, where you need to add a comma after each
 
 Remember, **you will only have one Accessories and Platform sections**. You can have different accessories and platforms (just like in the example file) within each of these sections, but if you have Platforms or Accessories more than once, you'll get an error.
 
-A tip with JSON files and homebridge is your best to try figuring it out yourself. It may seem daunting at first, but once you learn correct syntax, you'll be able to add more complex structures to your config files, allowing for simply amazing Homebridge installs. I hope this write up helps!
+A tip with JSON files and Homebridge: it is best to try figuring it out yourself. It may seem daunting at first, but once you learn correct syntax, you'll be able to add more complex structures to your config files, allowing for simply amazing Homebridge installs. I hope this write up helps!
