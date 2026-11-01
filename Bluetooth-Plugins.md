@@ -65,7 +65,7 @@ $ sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
 $ sudo setcap cap_net_raw+eip $(eval readlink -f `which node`)
 ```
 
-The second command may need to be run in a direct SSH terminal to the Pi rather than the terminal in the Homebridge UI. Don't be too concerned if it doesn't work.
+The second command may need to be run in a direct SSH terminal to the machine rather than the terminal in the Homebridge UI. Don't be too concerned if it doesn't work.
 
 ### macOS
 
