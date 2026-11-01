@@ -10,19 +10,19 @@ If you've found yourself with multiple copies of Node.js installed, or need to u
 
 ### Check Your OS Version
 
-To run modern versions of Node.js you need to by running Ubuntu 16 / Debian Stretch (9) / Raspbian Stretch (9) or later. You can check your OS version by running this command:
+Current versions of Node.js need GLIBC 2.28 or later. This means you need to be running Ubuntu 20.04 / Debian 10 (Buster) / Raspberry Pi OS 10 (Buster) or later. You can check your OS version by running this command:
 
 ```
 cat /etc/os-release | grep VERSION
 ```
 
-You should not proceed with these instructions if you are running an earlier operating system, instead you should upgrade or re-install your operating system with an up-to-date OS.
+You should not proceed with these instructions if you are running an earlier operating system, instead you should upgrade or re-install your operating system with an up-to-date OS. See [GLIBC requirements](https://github.com/homebridge/homebridge-config-ui-x/wiki/Troubleshooting#error---update-node---your-version-of-linux-does-not-meet-the-glibc-version) for more details.
 
-:bulb: **Homebridge also provides a [Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image#readme) built on Raspbian Lite with the latest LTS version of Node.js included.**
+:bulb: **Homebridge also provides a [Raspberry Pi Image](https://github.com/homebridge/homebridge-raspbian-image#readme) built on Raspberry Pi OS Lite with a supported LTS version of Node.js included.**
 
 ### Homebridge Storage Folder
 
-Note down where your Homebridge storage folder is, this is the folder than contains your Homebridge `config.json` file.
+Note down where your Homebridge storage folder is, this is the folder that contains your Homebridge `config.json` file.
 
 This could be in one of a few locations, some possibilities are:
 
@@ -37,7 +37,7 @@ You will need to re-install all your Homebridge plugins after completing these s
 
 ### Remove Existing Homebridge Service
 
-The Homebridge service what makes Homebridge automatically start on boot. As part of this change we will change your process supervisor to use `hb-service` which is backed by `systemd`. To do this you will need to remove your existing Homebridge service.
+The Homebridge service is what makes Homebridge automatically start on boot. As part of this change we will change your process supervisor to use `hb-service` which is backed by `systemd`. To do this you will need to remove your existing Homebridge service.
 
 There are several tools you might be using to run Homebridge as a service:
 
@@ -85,7 +85,7 @@ sudo curl -fL https://gist.githubusercontent.com/oznu/312b54364616082c3c1e0b6b02
 
 ## Step 3: Copy Homebridge Config To `/var/lib/homebridge`
 
-If your Homebridge storage folder is not already set to `/var/lib/homebridge`, you will need to move it to this location to avoid loosing any Homebridge settings.
+If your Homebridge storage folder is not already set to `/var/lib/homebridge`, you will need to move it to this location to avoid losing any Homebridge settings.
 
 ```bash
 sudo mkdir -p /var/lib
@@ -99,7 +99,7 @@ sudo cp -R /var/homebridge /var/lib/homebridge
 
 ## Step 4: Follow the Wiki Install Guide
 
-You can now safely follow the wiki install guides that explain how to install Node.js and  setup Homebridge as a service again. If you have correctly moved your config to `/var/lib/homebridge` then you won't loose any existing settings.
+You can now safely follow the wiki install guides that explain how to install Node.js and  setup Homebridge as a service again. If you have correctly moved your config to `/var/lib/homebridge` then you won't lose any existing settings.
 
 * [[Install Homebridge on Raspbian]]
 * [[Install Homebridge on Debian or Ubuntu Linux]]
