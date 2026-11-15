@@ -13,6 +13,8 @@ Backup archives are cross-platform compatible, for example, a backup archive gen
 
 This will generate and download a `.tar.gz` file containing the entire contents of your Homebridge storage folder, including your `config.json`, a list of installed plugins, cached accessories, and HomeKit pairing information.
 
+From Homebridge UI v5.30.2, a backup leaves out the `.uix-secrets` file. This file holds the key the Homebridge UI uses to sign logins. Anyone with a copy of it could log in to your Homebridge UI as an admin, so it should not be in a backup you might share. After a restore, the Homebridge UI keeps its own key, or makes a new one. Because the key is kept, a restore does not end your login by itself. You may still need to log in again with a user from the backup, if its users are not the same as this machine's.
+
 <p align="center">
 <img alt="homebridge-ui-backup" width="600px" src="https://github.com/user-attachments/assets/6e133616-f746-4ae9-85be-93da57c1f11c">
 </p>
