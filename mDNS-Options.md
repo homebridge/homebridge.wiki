@@ -154,3 +154,10 @@ Alternatively, you can manually add this to the `config.json`:
   }
 }
 ```
+
+#### Matter and `bind`
+
+For the Matter bridge, `bind` only limits Matter's mDNS. It does not limit the Matter port itself, which always listens on all network interfaces.
+
+* Matter's mDNS uses only one interface: the first `bind` entry that matches an interface on this machine. The other entries are not used for Matter mDNS.
+* From Homebridge v2.5.1, an entry can also be an IP address (Matter uses the interface that has it). An entry that matches nothing on this machine is ignored for Matter, and a warning is shown in the log.
