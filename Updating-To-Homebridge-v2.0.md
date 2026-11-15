@@ -65,6 +65,9 @@ To see the complete set of changes between `v0.12.3` and `v1.0.0`, see the [vers
 You may need to change your plugins because of the **breaking changes** in Homebridge v2:
 
 - **HAP-NodeJS package rename.** `hap-nodejs` is now `@homebridge/hap-nodejs`. The recommended path is to import HAP types from `homebridge` (which re-exports them) rather than depending on HAP-NodeJS directly.
+  - Importing **types** from `homebridge` (`import type { API } from 'homebridge'`) costs nothing at run time.
+  - Importing a **value** from `homebridge` (for example `import { Categories } from 'homebridge'`) can make your plugin load the whole `homebridge` package at run time. That includes matter.js (about 0.6 seconds and 150 MB), even when Matter is switched off. It also only works if `homebridge` can be found from your plugin's folder, which is not true on every install. Read the values from the API object instead, which needs no import, for example `api.hap.Categories.LIGHTBULB` or `api.hap.HAPStatus`.
+  - From Homebridge v2.5.1, the Matter values (`MatterStatus`, `clusters`, `devices`, `deviceTypes`, `clusterNames`, and the Matter error classes and enums) are deprecated on the `homebridge` entry and will be removed from it later. Use `api.matter` instead where it has them (for example `api.matter.deviceTypes`, or `api.matter.status` in place of `MatterStatus`), or import them from `homebridge/matter`. `devices` and the Matter error classes are only in `homebridge/matter`.
 - **ES module only.** The `homebridge` package is now ESM (`"type": "module"`). Plugins that load `homebridge` with `require()` will not work; use `import` instead.
 - **`lib/` is now `dist/`.** Plugins that import from paths like `homebridge/lib/api` must switch to the public exports (`import { API } from 'homebridge'`).
 - **`bin/homebridge` is now `bin/homebridge.js`.** Only hardcoded paths to the script need updating.
