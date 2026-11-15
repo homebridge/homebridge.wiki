@@ -16,6 +16,18 @@ If you see this message in the logs it means the plugin was very slow to respond
 * If the action does take some time to complete, return the last known value straight away, and call [characteristic.updateValue](https://developers.homebridge.io/#/api/characteristics#characteristicupdatevalue) once the action has completed.
 * Recommend your users run your plugin as a [[Child Bridge|Child Bridges]]. This won't prevent the log message from occurring, but will prevent your plugin from impacting other plugins. 
 
+## This plugin did not answer in time, which slows down Homebridge...
+
+From Homebridge v2.5.1, you will see this message when the plugin did not answer a request at all. Homebridge waits about 9 seconds, then tells the Home app that the request timed out. In earlier releases, this case showed the "This plugin slows down Homebridge" message above.
+
+👤 **If you're an end user, you should report this issue to the plugin developer.**
+* Moving slow plugins to a [[Child Bridge|Child Bridges]] can prevent it from impacting other plugins.
+
+🧑‍💻 **If you're the plugin developer:**
+
+* Make sure your `onGet` / `onSet` handlers always return. If you use the older `on('get')` / `on('set')` style, make sure the `callback()` is always called.
+* The tips for "This plugin slows down Homebridge" above also apply here.
+
 ## This plugin generated a warning from the characteristic...
 
 If you see this message in the log, the plugin attempted to set an invalid value for a certain characteristic. This is just an informative warning message, Homebridge will automatically correct the value to a valid one.
