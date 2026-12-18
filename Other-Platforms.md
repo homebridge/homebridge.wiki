@@ -8,6 +8,8 @@ This page provides a list of guides showing how to install Homebridge on other p
 
 * [How to install Homebridge on TrueNAS Scale with Docker](https://github.com/homebridge/docker-homebridge/wiki/Homebridge-on-TrueNAS-Scale-24.10-or-later)
 
+For Homebridge 2 in a FreeBSD jail, see the community scripts under [Unofficial](#unofficial).
+
 The FreeNAS guides below are old and no longer maintained:
 
 * [[Homebridge on FreeNAS 11.1 Installation Guide|FreeNAS 11.1 Installation using a Jail]]
@@ -48,4 +50,5 @@ The following resources are community-created and not officially maintained by H
 
 * [Homebridge on Android](https://github.com/Orachigami/homebridge-android) 
 * [Homebridge FFmpeg Intel HW Transcoding Docker](https://github.com/keithah/homebridge-ffmpeg-intel)
+* [Homebridge on FreeBSD 15 or in an iocage jail (FreeCORE / TrueNAS CORE)](https://github.com/ssb-kod/freebsd-homebridge-iocage-install) - install scripts for Homebridge 2 and the Homebridge UI. They run as root, and the iocage script allows root login over SSH in the jail it creates. Don't update the Homebridge UI from within the UI: run the install script again instead.
 
