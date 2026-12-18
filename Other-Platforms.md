@@ -50,5 +50,5 @@ The following resources are community-created and not officially maintained by H
 
 * [Homebridge on Android](https://github.com/Orachigami/homebridge-android) 
 * [Homebridge FFmpeg Intel HW Transcoding Docker](https://github.com/keithah/homebridge-ffmpeg-intel)
-* [Homebridge on FreeBSD 15 or in an iocage jail (FreeCORE / TrueNAS CORE)](https://github.com/ssb-kod/freebsd-homebridge-iocage-install) - install scripts for Homebridge 2 and the Homebridge UI. They run as root, and the iocage script allows root login over SSH in the jail it creates. Don't update the Homebridge UI from within the UI: run the install script again instead.
+* [Homebridge on FreeBSD 15 or in an iocage jail (FreeCORE / TrueNAS CORE)](https://github.com/ssb-kod/freebsd-homebridge-iocage-install)
 
