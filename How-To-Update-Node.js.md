@@ -17,8 +17,8 @@ Homebridge does not support odd-numbered releases of Node.js, such as `23.x` and
 Updating Node.js is not a risk-free exercise, so users should only do so when required.
 
 * If you are running Node.js **v20.x** or below, now is a good time to update.
-* If you are running Node.js **v22.12.0** or a later v22 release, there is no urgent need to update, as we will still be supporting this version until April 2027, however, you can still do so if you like.
-* If you are running an **earlier v22 release** (v22.0.0 to v22.11.x), update to the latest v22 release before you update to Homebridge **v2.5.0** or later, which needs v22.12.0 or newer.
+* If you are running Node.js **v22.20.0** or a later v22 release, there is no urgent need to update, as we will still be supporting this version until April 2027, however, you can still do so if you like.
+* If you are running an **earlier v22 release** (v22.0.0 to v22.19.x), update to the latest v22 release before you update to Homebridge **v2.6.0** or later, which needs v22.20.0 or newer.
 * If you are on a **32-bit ARM** system (for example 32-bit Raspberry Pi OS), you cannot go past v22. Node.js v24 and later only come in 64-bit builds for ARM. To use a newer Node.js, move to a 64-bit operating system.
 
 ## Does my operating system support an updated NodeJS
@@ -50,7 +50,7 @@ This will install the latest available version of Node.js 24.x (e.g., v24.22.2).
 #### You can roll back to a previous version by appending the version number to the command:
 
 ```shell
-sudo hb-service update-node 22.12.0
+sudo hb-service update-node 22.20.0
 ```
 
 ### Windows

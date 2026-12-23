@@ -3,7 +3,7 @@
 #### Node.js
 
 - Homebridge v2 needs Node.js v22, v24 or v26. Node.js v18 and v20 are not supported.
-- From Homebridge v2.5.0, Node.js v22 must be v22.12.0 or later.
+- From Homebridge v2.6.0, Node.js v22 must be v22.20.0 or later. Homebridge v2.5 needs v22.12.0 or later.
 - Check and update your Node.js version **before** you update Homebridge. See [[How To Update Node.js]].
 
 #### Plugins

@@ -31,7 +31,7 @@ Before you get started, make sure you have the following ready:
 
 ## Step 1: Install Node.js
 
-Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (Homebridge supports v22.12.0 or later, v24 and v26) and run the installer with all the default options selected:
+Homebridge requires [Node.js](https://en.wikipedia.org/wiki/Node.js) installed on your system to run. Download the LTS version of Node.js (Homebridge supports v22.20.0 or later, v24 and v26) and run the installer with all the default options selected:
 
 <span align="center">
 
