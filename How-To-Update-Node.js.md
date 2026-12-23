@@ -4,7 +4,7 @@ Homebridge (and [verified plugins](https://github.com/homebridge/plugins/wiki/Ve
 
 * ~~Node.js `18.x` until April 2025~~
 * ~~Node.js `20.x` until April 2026~~
-* Node.js `22.x` until April 2027 - from Homebridge v2.5.0, this means `v22.12.0` or later
+* Node.js `22.x` until April 2027 - from Homebridge v2.6.0, this means `v22.20.0` or later
 * Node.js `24.x` from October 2025 until April 2028
 * Node.js `26.x` from October 2026 until April 2029
 
